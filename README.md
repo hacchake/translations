@@ -99,6 +99,7 @@
 | `spee-cautio-criminalis/` | Friedrich Spee『Cautio Criminalis』（1631年初版、ラテン語原典から。初版扉つき） | 全訳完了（用語集・人名解説の付録あり）・2026-11-19にnote公開済み（3本。URLは作業メモに記録） |
 | `scot-discoverie/` | Reginald Scot『The Discoverie of Witchcraft』（1584年初版。ニコルソン編1886年復刻のOCRテキストから） | 全訳完了（用語集・人名解説の付録あり）・2026-11-19にnote公開済み（5本。URLは作業メモに記録） |
 | `weyer-praestigiis/` | Johann Weyer『De praestigiis daemonum』（1563年初版、ラテン語原典から） | 全訳完了（用語集・人名解説の付録あり）・note公開済み（4本。URLは作業メモに記録） |
+| `iamblichus-mysteries/` | イアンブリコス『秘儀について』（De mysteriis、3世紀末〜4世紀初め。パルタイ校訂ギリシア語本文1857年） | 全訳完了（全十部、解説・顕現一覧・用語集・作業メモ・note用原稿4本あり。note公開：作業メモに記録） |
 
 ## 各フォルダの構成（原則）
 
