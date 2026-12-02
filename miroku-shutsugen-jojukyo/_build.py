@@ -52,7 +52,8 @@ def load(i):
     assert len(keys) == len(re.findall(r"^## @　", t, flags=re.M)), i
     for k, a, b in zip(keys, pos, pos[1:] + [len(src)]):
         q = "\n>\n".join("> " + x for x in paras(src[a:b]))
-        t = t.replace("{{" + k + "}}", f"**原文**\n\n{q}\n\n**現代語訳**")
+        fig = "".join(f"![{c}](images/{g}.jpg)\n\n" for n, h, g, c in FIG if n == i and h == k)
+        t = t.replace("{{" + k + "}}", f"{fig}**原文**\n\n{q}\n\n**現代語訳**")
 
     def f(_):
         global count
