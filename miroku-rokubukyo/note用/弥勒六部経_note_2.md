@@ -13,18 +13,18 @@
 
 ## 全五回のリンク
 
-- 第一回　弥勒、天に上る（上生経）　（URL未定）
+- 第一回　弥勒、天に上る（上生経）　https://note.com/magic_pothos3723/n/n250c2b1b5049
 - 第二回　弥勒、世に下る（羅什訳下生経・来時経）（この記事）
-- 第三回　詩でうたう弥勒と、魔王の喜び（義浄訳・竺法護訳）　（URL未定）
-- 第四回　成仏経　上　未来の都と、弥勒の悟り　（URL未定）
-- 第五回　成仏経　下　大迦葉、衣を渡す　（URL未定）
+- 第三回　詩でうたう弥勒と、魔王の喜び（義浄訳・竺法護訳）　https://note.com/magic_pothos3723/n/nf7552754fa1d
+- 第四回　成仏経　上　未来の都と、弥勒の悟り　https://note.com/magic_pothos3723/n/n109c540435c4
+- 第五回　成仏経　下　大迦葉、衣を渡す　https://note.com/magic_pothos3723/n/n8de490506e21
 
 ## 関連する投稿
 
 - 大石凝真素美『弥勒出顕成就経』　第一回　https://note.com/magic_pothos3723/n/nb801be2b0d10
-- 同　第二回　五十六億七千万年の謎解き　https://note.com/magic_pothos3723/n/n7f0019f31e0d
-- 同　第三回　https://note.com/magic_pothos3723/n/n90282801776b
-- 同　第四回　https://note.com/magic_pothos3723/n/n92a9510d4062
+- 大石凝真素美『弥勒出顕成就経』　第二回　五十六億七千万年の謎解き　https://note.com/magic_pothos3723/n/n7f0019f31e0d
+- 大石凝真素美『弥勒出顕成就経』　第三回　https://note.com/magic_pothos3723/n/n90282801776b
+- 大石凝真素美『弥勒出顕成就経』　第四回　https://note.com/magic_pothos3723/n/n92a9510d4062
 
 ---
 
@@ -491,18 +491,18 @@
 
 ## 全五回のリンク
 
-- 第一回　弥勒、天に上る（上生経）　（URL未定）
+- 第一回　弥勒、天に上る（上生経）　https://note.com/magic_pothos3723/n/n250c2b1b5049
 - 第二回　弥勒、世に下る（羅什訳下生経・来時経）（この記事）
-- 第三回　詩でうたう弥勒と、魔王の喜び（義浄訳・竺法護訳）　（URL未定）
-- 第四回　成仏経　上　未来の都と、弥勒の悟り　（URL未定）
-- 第五回　成仏経　下　大迦葉、衣を渡す　（URL未定）
+- 第三回　詩でうたう弥勒と、魔王の喜び（義浄訳・竺法護訳）　https://note.com/magic_pothos3723/n/nf7552754fa1d
+- 第四回　成仏経　上　未来の都と、弥勒の悟り　https://note.com/magic_pothos3723/n/n109c540435c4
+- 第五回　成仏経　下　大迦葉、衣を渡す　https://note.com/magic_pothos3723/n/n8de490506e21
 
 ## 関連する投稿
 
 - 大石凝真素美『弥勒出顕成就経』　第一回　https://note.com/magic_pothos3723/n/nb801be2b0d10
-- 同　第二回　五十六億七千万年の謎解き　https://note.com/magic_pothos3723/n/n7f0019f31e0d
-- 同　第三回　https://note.com/magic_pothos3723/n/n90282801776b
-- 同　第四回　https://note.com/magic_pothos3723/n/n92a9510d4062
+- 大石凝真素美『弥勒出顕成就経』　第二回　五十六億七千万年の謎解き　https://note.com/magic_pothos3723/n/n7f0019f31e0d
+- 大石凝真素美『弥勒出顕成就経』　第三回　https://note.com/magic_pothos3723/n/n90282801776b
+- 大石凝真素美『弥勒出顕成就経』　第四回　https://note.com/magic_pothos3723/n/n92a9510d4062
 
 ---
 

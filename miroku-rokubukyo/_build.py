@@ -19,13 +19,19 @@ SUB = [
 # 各回に入れる src/draft の番号
 PART = [[1], [2, 3], [4, 5], [6], [7]]
 # 各回の note の URL（下書きを作って決まったら入れる）
-URL = ["", "", "", "", ""]
+URL = [
+    "https://note.com/magic_pothos3723/n/n250c2b1b5049",
+    "https://note.com/magic_pothos3723/n/n7396532cd457",
+    "https://note.com/magic_pothos3723/n/nf7552754fa1d",
+    "https://note.com/magic_pothos3723/n/n109c540435c4",
+    "https://note.com/magic_pothos3723/n/n8de490506e21",
+]
 # 過去の関連する投稿
 REL = [
     ("大石凝真素美『弥勒出顕成就経』　第一回", "https://note.com/magic_pothos3723/n/nb801be2b0d10"),
-    ("同　第二回　五十六億七千万年の謎解き", "https://note.com/magic_pothos3723/n/n7f0019f31e0d"),
-    ("同　第三回", "https://note.com/magic_pothos3723/n/n90282801776b"),
-    ("同　第四回", "https://note.com/magic_pothos3723/n/n92a9510d4062"),
+    ("大石凝真素美『弥勒出顕成就経』　第二回　五十六億七千万年の謎解き", "https://note.com/magic_pothos3723/n/n7f0019f31e0d"),
+    ("大石凝真素美『弥勒出顕成就経』　第三回", "https://note.com/magic_pothos3723/n/n90282801776b"),
+    ("大石凝真素美『弥勒出顕成就経』　第四回", "https://note.com/magic_pothos3723/n/n92a9510d4062"),
 ]
 # 各経の題と訳者名、尾題（src には本文だけを置く）
 DAI = {
