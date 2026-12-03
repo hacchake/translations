@@ -57,6 +57,21 @@ PARTS = [
     ("その一　天狗の名義と経文", ["01", "02", "03", "04"], "![『天狗名義考』本文の巻頭（宝暦四年刊本、国立国会図書館デジタルコレクション）](images/kanto.jpg)"),
     ("その二　天狗の怪異談・善天狗・天狗星", ["05", "06"], "![『天狗名義考』の「善天狗」の段（宝暦四年刊本、国立国会図書館デジタルコレクション）](images/zentengu.jpg)"),
 ]
+# 各回の note の URL
+URL = [
+    "https://note.com/magic_pothos3723/n/ne59bd0fdfc63",
+    "https://note.com/magic_pothos3723/n/n3f3b2a5e1fa8",
+]
+
+
+def with_links(txt, k):
+    """全回の相互リンクを、最初の段の前と末尾に入れる"""
+    s = "## 全二回のリンク\n\n" + "\n".join(
+        f"- {x}" + ("（この記事）" if n == k else f"　{URL[n - 1]}") for n, x in enumerate([x[0] for x in PARTS], 1)
+    )
+    return txt.replace("\n\n---\n\n", f"\n\n{s}\n\n---\n\n", 1) + "\n\n---\n\n" + s
+
+
 TAIL = """---
 
 ## 出典
@@ -78,7 +93,7 @@ for k, (sub, ns, img) in enumerate(PARTS, 1):
         txt += "\n\n---\n\n第二回では、師との約束で天狗になった僧、天狗に剣術を習った男、箱根の魔境などの怪異談と、仏法を守る「善天狗」、流星としての「天狗星」の段を訳します。"
     else:
         txt += "\n\n---\n\n" + fu
-    txt += "\n\n" + TAIL
+    txt = with_links(txt, k) + "\n\n" + TAIL
     (D / f"note用/{T}_note_{k}.md").write_text(txt, encoding="utf-8", newline="\n")
     print(k, len(txt))
 print("段数", count, "全体", len(full))

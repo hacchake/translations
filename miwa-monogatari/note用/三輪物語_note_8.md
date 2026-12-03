@@ -11,6 +11,17 @@
 
 全八回のうち第八回です。全体の解説と「読むための約束」は、第一回に載せています。番号は第一回からの通し番号です。〔　〕は底本の注で、「信哉云」は編者の山本信哉の注です。原文の「は、話し手の切れ目を示す底本の印で、閉じる括弧はありません。はげしい仏教批判や差別的な言い方も、史料として省かずに訳しました。訳者が肯定するものではありません。
 
+## 全八回のリンク
+
+- 巻一　十五夜の三輪山、泰伯と三種の神器　https://note.com/magic_pothos3723/n/n84edfcbb1dcc
+- 巻二　公家の衰えと、失われた楽　https://note.com/magic_pothos3723/n/naa0dc0ca28b0
+- 巻三　海幸山幸と、三種の神器の徳　https://note.com/magic_pothos3723/n/nb8253995eee0
+- 巻四　源氏物語と、音楽の心　https://note.com/magic_pothos3723/n/ncf0e269551da
+- 巻五　絵の教え、茅葺きの家、皇子の学校　https://note.com/magic_pothos3723/n/n97c06aa696ca
+- 巻六　宗廟と社稷、貧しい神と富む仏　https://note.com/magic_pothos3723/n/nab0baa12b8b6
+- 巻七　公家と武家、仏法は日本の法か　https://note.com/magic_pothos3723/n/nfbe7f2ae25ef
+- 巻八　山を社とする神、稲荷と狐、遊民（この記事）
+
 ---
 
 ## 百四　大和姫はなぜ仏法を忌んだか
@@ -663,6 +674,19 @@
 
 - 宮崎道生校訂『自筆本 三輪物語』（大神神社、一九九一年）
 - 山田芳則『熊沢蕃山の思想冒険』（思文閣出版、二〇一四年）
+
+---
+
+## 全八回のリンク
+
+- 巻一　十五夜の三輪山、泰伯と三種の神器　https://note.com/magic_pothos3723/n/n84edfcbb1dcc
+- 巻二　公家の衰えと、失われた楽　https://note.com/magic_pothos3723/n/naa0dc0ca28b0
+- 巻三　海幸山幸と、三種の神器の徳　https://note.com/magic_pothos3723/n/nb8253995eee0
+- 巻四　源氏物語と、音楽の心　https://note.com/magic_pothos3723/n/ncf0e269551da
+- 巻五　絵の教え、茅葺きの家、皇子の学校　https://note.com/magic_pothos3723/n/n97c06aa696ca
+- 巻六　宗廟と社稷、貧しい神と富む仏　https://note.com/magic_pothos3723/n/nab0baa12b8b6
+- 巻七　公家と武家、仏法は日本の法か　https://note.com/magic_pothos3723/n/nfbe7f2ae25ef
+- 巻八　山を社とする神、稲荷と狐、遊民（この記事）
 
 ---
 

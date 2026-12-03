@@ -85,6 +85,23 @@ for i, b in enumerate(body, 1):
             hon.append(line[2:])
 (D / f"{T}_翻刻.txt").write_text("\n".join(hon) + "\n", encoding="utf-8", newline="\n")
 
+# 各回の note の URL
+URL = [
+    "https://note.com/magic_pothos3723/n/nb801be2b0d10",
+    "https://note.com/magic_pothos3723/n/n7f0019f31e0d",
+    "https://note.com/magic_pothos3723/n/n90282801776b",
+    "https://note.com/magic_pothos3723/n/n92a9510d4062",
+]
+
+
+def with_links(txt, k):
+    """全回の相互リンクを、最初の段の前と末尾に入れる"""
+    s = "## 全四回のリンク\n\n" + "\n".join(
+        f"- {x}" + ("（この記事）" if n == k else f"　{URL[n - 1]}") for n, x in enumerate(SUB, 1)
+    )
+    return txt.replace("\n\n---\n\n", f"\n\n{s}\n\n---\n\n", 1) + "\n\n---\n\n" + s
+
+
 TAIL = """---
 
 ## 出典
@@ -106,6 +123,6 @@ for k, (sub, b) in enumerate(zip(SUB, body), 1):
         txt += f"\n\n---\n\n次回は、{SUB[k]}です。"
     else:
         txt += "\n\n---\n\n" + fu
-    (D / f"note用/{T}_note_{k}.md").write_text(txt + "\n\n" + TAIL, encoding="utf-8", newline="\n")
+    (D / f"note用/{T}_note_{k}.md").write_text(with_links(txt, k) + "\n\n" + TAIL, encoding="utf-8", newline="\n")
     print(k, len(txt))
 print("段数", count, "全体", len(full))

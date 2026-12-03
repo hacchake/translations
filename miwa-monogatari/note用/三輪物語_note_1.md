@@ -50,6 +50,17 @@
 - 巻七　公家と武家、仏法は日本の法か
 - 巻八　山を社とする神、稲荷と狐、遊民
 
+## 全八回のリンク
+
+- 巻一　十五夜の三輪山、泰伯と三種の神器（この記事）
+- 巻二　公家の衰えと、失われた楽　https://note.com/magic_pothos3723/n/naa0dc0ca28b0
+- 巻三　海幸山幸と、三種の神器の徳　https://note.com/magic_pothos3723/n/nb8253995eee0
+- 巻四　源氏物語と、音楽の心　https://note.com/magic_pothos3723/n/ncf0e269551da
+- 巻五　絵の教え、茅葺きの家、皇子の学校　https://note.com/magic_pothos3723/n/n97c06aa696ca
+- 巻六　宗廟と社稷、貧しい神と富む仏　https://note.com/magic_pothos3723/n/nab0baa12b8b6
+- 巻七　公家と武家、仏法は日本の法か　https://note.com/magic_pothos3723/n/nfbe7f2ae25ef
+- 巻八　山を社とする神、稲荷と狐、遊民　https://note.com/magic_pothos3723/n/n2c3a461b4eed
+
 ---
 
 ## 一　三輪山のふもと、十五夜の客
@@ -566,6 +577,19 @@
 ---
 
 次回は、巻二　公家の衰えと、失われた楽です。
+
+---
+
+## 全八回のリンク
+
+- 巻一　十五夜の三輪山、泰伯と三種の神器（この記事）
+- 巻二　公家の衰えと、失われた楽　https://note.com/magic_pothos3723/n/naa0dc0ca28b0
+- 巻三　海幸山幸と、三種の神器の徳　https://note.com/magic_pothos3723/n/nb8253995eee0
+- 巻四　源氏物語と、音楽の心　https://note.com/magic_pothos3723/n/ncf0e269551da
+- 巻五　絵の教え、茅葺きの家、皇子の学校　https://note.com/magic_pothos3723/n/n97c06aa696ca
+- 巻六　宗廟と社稷、貧しい神と富む仏　https://note.com/magic_pothos3723/n/nab0baa12b8b6
+- 巻七　公家と武家、仏法は日本の法か　https://note.com/magic_pothos3723/n/nfbe7f2ae25ef
+- 巻八　山を社とする神、稲荷と狐、遊民　https://note.com/magic_pothos3723/n/n2c3a461b4eed
 
 ---
 

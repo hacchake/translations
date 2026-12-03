@@ -55,6 +55,21 @@ PARTS = [
     ("その一　鬼城縁起と温羅", ["01", "02"], "![『鬼城縁起写』の巻頭（『吉備津彦神社史料 文書篇』昭和十一年、国立国会図書館デジタルコレクション）](images/kinojo-engi.jpg)"),
     ("その二　陶山城とニギハヤヒの子", ["03"], "![『古戦場備中府志』の「陶山城」の段（右頁の左端から左頁。『吉備群書集成』第五輯、昭和六年、国立国会図書館デジタルコレクション）](images/suyamajo.jpg)"),
 ]
+# 各回の note の URL
+URL = [
+    "https://note.com/magic_pothos3723/n/n296fbc5bf1bf",
+    "https://note.com/magic_pothos3723/n/nf9805fdc65fb",
+]
+
+
+def with_links(txt, k):
+    """全回の相互リンクを、最初の段の前と末尾に入れる"""
+    s = "## 全二回のリンク\n\n" + "\n".join(
+        f"- {x}" + ("（この記事）" if n == k else f"　{URL[n - 1]}") for n, x in enumerate([x[0] for x in PARTS], 1)
+    )
+    return txt.replace("\n\n---\n\n", f"\n\n{s}\n\n---\n\n", 1) + "\n\n---\n\n" + s
+
+
 TAIL = """---
 
 ## 出典
@@ -75,6 +90,6 @@ for k, (sub, ns, img) in enumerate(PARTS, 1):
         txt += "\n\n---\n\n第二回では、ニギハヤヒの子が開いたという陶山城、笠置山の夜討ちの陶山義高とその子たちの最期、陶山の名のいわれをめぐる証言を訳します。"
     else:
         txt += "\n\n---\n\n" + fu
-    (D / f"note用/{T}_note_{k}.md").write_text(txt + "\n\n" + TAIL, encoding="utf-8", newline="\n")
+    (D / f"note用/{T}_note_{k}.md").write_text(with_links(txt, k) + "\n\n" + TAIL, encoding="utf-8", newline="\n")
     print(k, len(txt))
 print("段数", count, "全体", len(full))

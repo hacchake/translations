@@ -56,6 +56,22 @@ PARTS = [
     ("その二　祇園社の歴史", ["03"], "![祇園の祭神と祭礼の始めの丁（『牛頭天王暦神辯』、国立国会図書館デジタルコレクション）](images/gion.jpg)"),
     ("その三　天野信景の牛頭天王弁", ["04"], "![天野信景『牛頭天王辨』の、神淵村の楊札の書式を写した丁（国立国会図書館デジタルコレクション）](images/yanagifuda.jpg)"),
 ]
+# 各回の note の URL
+URL = [
+    "https://note.com/magic_pothos3723/n/n204efe197dcb",
+    "https://note.com/magic_pothos3723/n/nde68f504ef9b",
+    "https://note.com/magic_pothos3723/n/n9327eec1cdad",
+]
+
+
+def with_links(txt, k):
+    """全回の相互リンクを、最初の段の前と末尾に入れる"""
+    s = "## 全三回のリンク\n\n" + "\n".join(
+        f"- {x}" + ("（この記事）" if n == k else f"　{URL[n - 1]}") for n, x in enumerate([x[0] for x in PARTS], 1)
+    )
+    return txt.replace("\n\n---\n\n", f"\n\n{s}\n\n---\n\n", 1) + "\n\n---\n\n" + s
+
+
 TAIL = """---
 
 ## 出典
@@ -78,6 +94,6 @@ for k, (sub, ns, img) in enumerate(PARTS, 1):
         txt += "\n\n---\n\n第三回では、篤胤が先を越されたと知って巻末に付けた、天野信景『牛頭天王弁』の全文を訳します。"
     else:
         txt += "\n\n---\n\n" + fu
-    (D / f"note用/{T}_note_{k}.md").write_text(txt + "\n\n" + TAIL, encoding="utf-8", newline="\n")
+    (D / f"note用/{T}_note_{k}.md").write_text(with_links(txt, k) + "\n\n" + TAIL, encoding="utf-8", newline="\n")
     print(k, len(txt))
 print("段数", count, "全体", len(full))
