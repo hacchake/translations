@@ -18,7 +18,12 @@ SUB = [
 # 各回に入れる src/draft の番号
 PART = [[1], [2], [3], [4]]
 # 各回の note の URL（下書きを作って決まったら入れる）
-URL = ["", "", "", ""]
+URL = [
+    "https://note.com/magic_pothos3723/n/naa790a48e87e",
+    "https://note.com/magic_pothos3723/n/n0a265439bbb4",
+    "https://note.com/magic_pothos3723/n/n0efe577ce721",
+    "https://note.com/magic_pothos3723/n/n8da789277833",
+]
 # 過去の関連する投稿
 REL = [
     ("熊沢蕃山『三輪物語』　巻八（役の行者の記述あり）", "https://note.com/magic_pothos3723/n/n2c3a461b4eed"),
