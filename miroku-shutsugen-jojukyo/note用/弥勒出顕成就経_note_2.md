@@ -577,6 +577,13 @@
 - 第三回　至真の大度衡と、八つの物さし　https://note.com/magic_pothos3723/n/n90282801776b
 - 第四回　空の偈、五つの界、弥勒を待つ人々　https://note.com/magic_pothos3723/n/n92a9510d4062
 
+## 関連する投稿
+
+- 大石凝真素美『仏説観弥勒下生経』　第一回　迦葉は空海、日本は浄土　https://note.com/magic_pothos3723/n/na3cba68f4a25
+- 大石凝真素美『仏説観弥勒下生経』　第二回　竜華三会と、樹に餅がなる世　https://note.com/magic_pothos3723/n/nbd408fe01a7a
+- 弥勒三部経　第二回　弥勒下生経（翅頭城の未来と、龍華三会）　https://note.com/magic_pothos3723/n/n360b6798bf26
+- 『仏説弥勒六部経』　第一回　弥勒、天に上る（上生経）　https://note.com/magic_pothos3723/n/n250c2b1b5049
+
 ---
 
 ## 出典

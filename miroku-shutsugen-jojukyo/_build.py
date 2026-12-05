@@ -99,7 +99,17 @@ def with_links(txt, k):
     s = "## 全四回のリンク\n\n" + "\n".join(
         f"- {x}" + ("（この記事）" if n == k else f"　{URL[n - 1]}") for n, x in enumerate(SUB, 1)
     )
-    return txt.replace("\n\n---\n\n", f"\n\n{s}\n\n---\n\n", 1) + "\n\n---\n\n" + s
+    rel = "## 関連する投稿\n\n" + "\n".join(f"- {a}　{u}" for a, u in REL)
+    return txt.replace("\n\n---\n\n", f"\n\n{s}\n\n---\n\n", 1) + "\n\n---\n\n" + s + "\n\n" + rel
+
+
+# 過去の関連する投稿（末尾にだけ入れる）
+REL = [
+    ("大石凝真素美『仏説観弥勒下生経』　第一回　迦葉は空海、日本は浄土", "https://note.com/magic_pothos3723/n/na3cba68f4a25"),
+    ("大石凝真素美『仏説観弥勒下生経』　第二回　竜華三会と、樹に餅がなる世", "https://note.com/magic_pothos3723/n/nbd408fe01a7a"),
+    ("弥勒三部経　第二回　弥勒下生経（翅頭城の未来と、龍華三会）", "https://note.com/magic_pothos3723/n/n360b6798bf26"),
+    ("『仏説弥勒六部経』　第一回　弥勒、天に上る（上生経）", "https://note.com/magic_pothos3723/n/n250c2b1b5049"),
+]
 
 
 TAIL = """---
