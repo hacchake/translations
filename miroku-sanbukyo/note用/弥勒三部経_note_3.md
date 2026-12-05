@@ -16,6 +16,11 @@
 
 ## 関連する投稿
 
+- 『仏説弥勒六部経』　第一回　弥勒、天に上る（上生経）　https://note.com/magic_pothos3723/n/n250c2b1b5049
+- 『仏説弥勒六部経』　第二回　弥勒、世に下る（羅什訳下生経・来時経）　https://note.com/magic_pothos3723/n/n7396532cd457
+- 『仏説弥勒六部経』　第三回　詩でうたう弥勒と、魔王の喜び（義浄訳・竺法護訳）　https://note.com/magic_pothos3723/n/nf7552754fa1d
+- 『仏説弥勒六部経』　第四回　成仏経　上　未来の都と、弥勒の悟り　https://note.com/magic_pothos3723/n/n109c540435c4
+- 『仏説弥勒六部経』　第五回　成仏経　下　大迦葉、衣を渡す　https://note.com/magic_pothos3723/n/n8de490506e21
 - 『金剛峯寺建立修行縁起』　第二回（空海の入定と弥勒信仰）　https://note.com/magic_pothos3723/n/n849d3b3ddd36
 - 『金剛峯寺建立修行縁起』　第一回　https://note.com/magic_pothos3723/n/nf56faea4e158
 - 『龍樹五明論』　第一回（大正蔵の呪術書）　https://note.com/magic_pothos3723/n/n06302dbc8cf3
@@ -459,6 +464,11 @@
 
 ## 関連する投稿
 
+- 『仏説弥勒六部経』　第一回　弥勒、天に上る（上生経）　https://note.com/magic_pothos3723/n/n250c2b1b5049
+- 『仏説弥勒六部経』　第二回　弥勒、世に下る（羅什訳下生経・来時経）　https://note.com/magic_pothos3723/n/n7396532cd457
+- 『仏説弥勒六部経』　第三回　詩でうたう弥勒と、魔王の喜び（義浄訳・竺法護訳）　https://note.com/magic_pothos3723/n/nf7552754fa1d
+- 『仏説弥勒六部経』　第四回　成仏経　上　未来の都と、弥勒の悟り　https://note.com/magic_pothos3723/n/n109c540435c4
+- 『仏説弥勒六部経』　第五回　成仏経　下　大迦葉、衣を渡す　https://note.com/magic_pothos3723/n/n8de490506e21
 - 『金剛峯寺建立修行縁起』　第二回（空海の入定と弥勒信仰）　https://note.com/magic_pothos3723/n/n849d3b3ddd36
 - 『金剛峯寺建立修行縁起』　第一回　https://note.com/magic_pothos3723/n/nf56faea4e158
 - 『龍樹五明論』　第一回（大正蔵の呪術書）　https://note.com/magic_pothos3723/n/n06302dbc8cf3

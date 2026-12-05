@@ -21,6 +21,10 @@
 
 ## 関連する投稿
 
+- 弥勒三部経　第一回　観弥勒菩薩上生兜率天経（大正蔵による訳）　https://note.com/magic_pothos3723/n/nee85793d9e71
+- 弥勒三部経　第二回　弥勒下生経（大正蔵による訳）　https://note.com/magic_pothos3723/n/n360b6798bf26
+- 弥勒三部経　第三回　弥勒大成仏経（前半）　https://note.com/magic_pothos3723/n/ncd8ba9e9c2cd
+- 弥勒三部経　第四回　弥勒大成仏経（後半）　https://note.com/magic_pothos3723/n/n01ca40392970
 - 大石凝真素美『弥勒出顕成就経』　第一回　https://note.com/magic_pothos3723/n/nb801be2b0d10
 - 大石凝真素美『弥勒出顕成就経』　第二回　五十六億七千万年の謎解き　https://note.com/magic_pothos3723/n/n7f0019f31e0d
 - 大石凝真素美『弥勒出顕成就経』　第三回　https://note.com/magic_pothos3723/n/n90282801776b
@@ -565,6 +569,10 @@
 
 ## 関連する投稿
 
+- 弥勒三部経　第一回　観弥勒菩薩上生兜率天経（大正蔵による訳）　https://note.com/magic_pothos3723/n/nee85793d9e71
+- 弥勒三部経　第二回　弥勒下生経（大正蔵による訳）　https://note.com/magic_pothos3723/n/n360b6798bf26
+- 弥勒三部経　第三回　弥勒大成仏経（前半）　https://note.com/magic_pothos3723/n/ncd8ba9e9c2cd
+- 弥勒三部経　第四回　弥勒大成仏経（後半）　https://note.com/magic_pothos3723/n/n01ca40392970
 - 大石凝真素美『弥勒出顕成就経』　第一回　https://note.com/magic_pothos3723/n/nb801be2b0d10
 - 大石凝真素美『弥勒出顕成就経』　第二回　五十六億七千万年の謎解き　https://note.com/magic_pothos3723/n/n7f0019f31e0d
 - 大石凝真素美『弥勒出顕成就経』　第三回　https://note.com/magic_pothos3723/n/n90282801776b
