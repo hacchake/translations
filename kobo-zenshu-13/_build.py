@@ -21,7 +21,17 @@ SUB = [
     "第九回　五大明王義・納涼房次第・不動尊功能",
 ]
 # 各回の note の URL（下書きを作って決まったら入れる）
-URL = [""] * N
+URL = [
+    "https://note.com/magic_pothos3723/n/n980d5cbdf015",
+    "https://note.com/magic_pothos3723/n/n1c678b2dd4f6",
+    "https://note.com/magic_pothos3723/n/n1ed7705a8d3e",
+    "https://note.com/magic_pothos3723/n/n7eecc2cd7682",
+    "https://note.com/magic_pothos3723/n/nc06058fbb471",
+    "https://note.com/magic_pothos3723/n/nb89bf7ecf430",
+    "https://note.com/magic_pothos3723/n/n2c2562e22a2d",
+    "https://note.com/magic_pothos3723/n/ncaf1482b7475",
+    "https://note.com/magic_pothos3723/n/na1434bb27cc6",
+]
 # 過去の関連する投稿
 REL = [
     ("『弘法大師全集』巻十四　第一回（伝空海の小品集）", "https://note.com/magic_pothos3723/n/n2116fc584e93"),

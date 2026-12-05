@@ -25,14 +25,14 @@
 ## 全九回のリンク
 
 - 第一回　胎蔵備在次第――胎蔵曼荼羅の諸尊を順に供養する（この記事）
-- 第二回　備在次第――もう一つの胎蔵の次第　（URL未定）
-- 第三回　胎蔵界吽字次第――吽字による胎蔵の次第　（URL未定）
-- 第四回　求聞持次第――虚空蔵菩薩の記憶の法　（URL未定）
-- 第五回　仁王般若経念誦次第――護国の経の修法　（URL未定）
-- 第六回　守護国界経念誦次第・舎利法・持宝金剛念誦次第　（URL未定）
-- 第七回　双身毘沙門法・六種外護摩略記　（URL未定）
-- 第八回　護摩次第・観内護摩・法身三密観図　（URL未定）
-- 第九回　五大明王義・納涼房次第・不動尊功能　（URL未定）
+- 第二回　備在次第――もう一つの胎蔵の次第　https://note.com/magic_pothos3723/n/n1c678b2dd4f6
+- 第三回　胎蔵界吽字次第――吽字による胎蔵の次第　https://note.com/magic_pothos3723/n/n1ed7705a8d3e
+- 第四回　求聞持次第――虚空蔵菩薩の記憶の法　https://note.com/magic_pothos3723/n/n7eecc2cd7682
+- 第五回　仁王般若経念誦次第――護国の経の修法　https://note.com/magic_pothos3723/n/nc06058fbb471
+- 第六回　守護国界経念誦次第・舎利法・持宝金剛念誦次第　https://note.com/magic_pothos3723/n/nb89bf7ecf430
+- 第七回　双身毘沙門法・六種外護摩略記　https://note.com/magic_pothos3723/n/n2c2562e22a2d
+- 第八回　護摩次第・観内護摩・法身三密観図　https://note.com/magic_pothos3723/n/ncaf1482b7475
+- 第九回　五大明王義・納涼房次第・不動尊功能　https://note.com/magic_pothos3723/n/na1434bb27cc6
 
 ## 関連する投稿
 
@@ -1548,14 +1548,14 @@
 ## 全九回のリンク
 
 - 第一回　胎蔵備在次第――胎蔵曼荼羅の諸尊を順に供養する（この記事）
-- 第二回　備在次第――もう一つの胎蔵の次第　（URL未定）
-- 第三回　胎蔵界吽字次第――吽字による胎蔵の次第　（URL未定）
-- 第四回　求聞持次第――虚空蔵菩薩の記憶の法　（URL未定）
-- 第五回　仁王般若経念誦次第――護国の経の修法　（URL未定）
-- 第六回　守護国界経念誦次第・舎利法・持宝金剛念誦次第　（URL未定）
-- 第七回　双身毘沙門法・六種外護摩略記　（URL未定）
-- 第八回　護摩次第・観内護摩・法身三密観図　（URL未定）
-- 第九回　五大明王義・納涼房次第・不動尊功能　（URL未定）
+- 第二回　備在次第――もう一つの胎蔵の次第　https://note.com/magic_pothos3723/n/n1c678b2dd4f6
+- 第三回　胎蔵界吽字次第――吽字による胎蔵の次第　https://note.com/magic_pothos3723/n/n1ed7705a8d3e
+- 第四回　求聞持次第――虚空蔵菩薩の記憶の法　https://note.com/magic_pothos3723/n/n7eecc2cd7682
+- 第五回　仁王般若経念誦次第――護国の経の修法　https://note.com/magic_pothos3723/n/nc06058fbb471
+- 第六回　守護国界経念誦次第・舎利法・持宝金剛念誦次第　https://note.com/magic_pothos3723/n/nb89bf7ecf430
+- 第七回　双身毘沙門法・六種外護摩略記　https://note.com/magic_pothos3723/n/n2c2562e22a2d
+- 第八回　護摩次第・観内護摩・法身三密観図　https://note.com/magic_pothos3723/n/ncaf1482b7475
+- 第九回　五大明王義・納涼房次第・不動尊功能　https://note.com/magic_pothos3723/n/na1434bb27cc6
 
 ## 関連する投稿
 
