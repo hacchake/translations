@@ -118,6 +118,8 @@
 | `scot-discoverie/` | Reginald Scot『The Discoverie of Witchcraft』（1584年初版。ニコルソン編1886年復刻のOCRテキストから） | 全訳完了（用語集・人名解説の付録あり）・2026-11-19にnote公開済み（5本。URLは作業メモに記録） |
 | `weyer-praestigiis/` | Johann Weyer『De praestigiis daemonum』（1563年初版、ラテン語原典から） | 全訳完了（用語集・人名解説の付録あり）・note公開済み（4本。URLは作業メモに記録） |
 | `iamblichus-mysteries/` | イアンブリコス『秘儀について』（De mysteriis、3世紀末〜4世紀初め。パルタイ校訂ギリシア語本文1857年） | 全訳完了（全十部、解説・顕現一覧・用語集・作業メモ・note用原稿4本あり。2026-11-26にnote公開済み〈4本〉。URLは作業メモに記録） |
+| `kelly-alchemical-writings/` | エドワード・ケリー『The Alchemical Writings of Edward Kelly』（A. E. Waite 英訳・伝記的序文、1893年。『地上天文学の劇場』の寓意図16点つき） | 全訳完了（扉・図版を収録、用語集・作業メモ・note用原稿〈三回〉あり） |
+| `raphael-talismanic-magic/` | ラファエル『Raphael's Ancient Manuscript of Talismanic Magic』（1880年の手稿、de Laurence 刊1916年。ペンタクル・護符・魔方陣の図版つき） | 全訳完了（図版31ページを収録、用語集・作業メモ・note用原稿あり） |
 
 ## 各フォルダの構成（原則）
 
