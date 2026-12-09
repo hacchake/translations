@@ -122,6 +122,7 @@
 | `agrippa-occult-philosophy/` | アグリッパ『オカルト哲学三書』（De occulta philosophia libri tres、1533年。J. F. 英訳1651年を底本に1533年ラテン語版と照合、図版つき） | 第一書は既訳（伊藤博明訳）があるため章ごとの詳しい解説、第二書・第三書は全訳完了（用語集・作業メモ・note用原稿6本あり。2026-12-10にnote公開済み〈6本〉。URLは作業メモに記録） |
 | `kelly-alchemical-writings/` | エドワード・ケリー『The Alchemical Writings of Edward Kelly』（A. E. Waite 英訳・伝記的序文、1893年。『地上天文学の劇場』の寓意図16点つき） | 全訳完了（扉・図版を収録、用語集・作業メモ・note用原稿〈三回〉あり）・2026-12-10にnote公開済み（一 https://note.com/magic_pothos3723/n/n9e4c783c541e ／二 https://note.com/magic_pothos3723/n/n9396e3d5c0dd ／三 https://note.com/magic_pothos3723/n/n4314a7517fa4） |
 | `raphael-talismanic-magic/` | ラファエル『Raphael's Ancient Manuscript of Talismanic Magic』（1880年の手稿、de Laurence 刊1916年。ペンタクル・護符・魔方陣の図版つき） | 全訳完了（図版31ページを収録、用語集・作業メモ・note用原稿あり）・2026-12-10にnote公開済み（https://note.com/magic_pothos3723/n/nd854acee01a0） |
+| `susanoo-kaijo-shinkyo/` | 穂積耕雲『素盞嗚尊解除神教』（明治11年〈1878年〉、氷川神社刊。国立国会図書館デジタルコレクション pid 815739。表紙・扉・奥付つき） | 翻刻・全訳完了（画像から人が読んで翻刻。用語集・作業メモ・note用原稿あり。未公開） |
 
 ## 各フォルダの構成（原則）
 
