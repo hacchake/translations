@@ -124,7 +124,7 @@
 | `raphael-talismanic-magic/` | ラファエル『Raphael's Ancient Manuscript of Talismanic Magic』（1880年の手稿、de Laurence 刊1916年。ペンタクル・護符・魔方陣の図版つき） | 全訳完了（図版31ページを収録、用語集・作業メモ・note用原稿あり）・2026-12-10にnote公開済み（https://note.com/magic_pothos3723/n/nd854acee01a0） |
 | `susanoo-kaijo-shinkyo/` | 穂積耕雲『素盞嗚尊解除神教』（明治11年〈1878年〉、氷川神社刊。国立国会図書館デジタルコレクション pid 815739。表紙・扉・奥付つき） | 翻刻・全訳完了（画像から人が読んで翻刻。用語集・作業メモ・note用原稿あり。未公開） |
 | `bitchushi-oda-suyama/` | 『備中誌 小田郡』の陶山関係部分（NDL pid 766277。笠岡の陶山城・陶山宮・太平記の陶山氏ほか） | 翻刻・現代語訳（一部は機械文字起こしのまま未照合。note用原稿は未作成） |
-| `kokon-youmikou/` | 平田篤胤『古今妖魅考』（NDL pid 2562847〜49。全三巻、OCR約100万字） | 第一〜三回（縁起、天狗の名義、天狐、釈魔、五蘊）を訳出。残りは進行中 |
+| `kokon-youmikou/` | 平田篤胤『古今妖魅考』（NDL pid 2562847〜49。全三巻、OCR約100万字） | 第一〜四回（縁起〜魔業。note公開済み）を訳出。残りは進行中 |
 
 ## 各フォルダの構成（原則）
 
