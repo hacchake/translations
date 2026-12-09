@@ -3,7 +3,7 @@
 import pathlib, re
 D = pathlib.Path(__file__).parent
 # 各回の始まりの文字列
-CUT = ['○法流伝授切紙類集　第一', '○西大寺流走人盗賊足留', '○法流伝授切紙類集　第二']
+CUT = ['○法流伝授切紙類集　第一', '○西大寺流走人盗賊足留', '○法流伝授切紙類集　第二', '○朝暮例時次第', '○法流伝授切紙類集　第三']
 lines = []
 for f in sorted((D / 'src').glob('raw*.txt')):
     for l in f.read_text(encoding='utf-8').split('\n'):
