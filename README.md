@@ -6,13 +6,13 @@
 
 | フォルダ | 原作 | 状態 |
 |---|---|---|
-| `cosmic-consciousness/` | Richard Maurice Bucke『Cosmic Consciousness』（1901年初版／1905年版） | 全訳完了（全6部、用語集・作業メモ・note用原稿あり） |
-| `through-the-gates-of-death/` | Dion Fortune『Through the Gates of Death』（1930年） | 全訳完了（全15章、用語集・作業メモ・note用原稿あり） |
+| `cosmic-consciousness/` | Richard Maurice Bucke『Cosmic Consciousness』（1901年初版／1905年版） | 全訳完了（全6部、用語集・作業メモ・note用原稿あり）・2026-12-10にnote公開済み（https://note.com/magic_pothos3723/n/nd854acee01a0） |
+| `through-the-gates-of-death/` | Dion Fortune『Through the Gates of Death』（1930年） | 全訳完了（全15章、用語集・作業メモ・note用原稿あり）・2026-12-10にnote公開済み（https://note.com/magic_pothos3723/n/nd854acee01a0） |
 | `esoteric-orders/` | Dion Fortune『Esoteric Orders and Their Work』（1928年） | 全訳完了（序論と全14章、作業メモ・note用原稿2本あり。2026-10-31にnote公開済み） |
 | `sane-occultism/` | Dion Fortune『Sane Occultism』（1929年） | 全訳完了（全19章、作業メモ・note用原稿3本あり。2026-10-31にnote公開済み） |
-| `egyptian-magic/` | Florence Farr（S. S. D. D.）『Egyptian Magic』（1896年） | 全訳完了（表紙・口絵・表・印章の図を収録、用語集・作業メモ・note用原稿あり） |
-| `beloved-of-hathor/` | Florence Farr & O. Shakespear『The Beloved of Hathor / The Shrine of the Golden Hawk』（1902年ごろ） | 全訳完了（戯曲2本、表紙・扉を収録、用語集・作業メモ・note用原稿あり） |
-| `hermetic-art/` | A Lover of Philalethes『A Short Enquiry concerning the Hermetic Art』（1714年。1894年版、ファー〈S. S. D. D.〉の錬金術入門・注付き） | 全訳完了（表紙・扉を収録、用語集・作業メモ・note用原稿あり） |
+| `egyptian-magic/` | Florence Farr（S. S. D. D.）『Egyptian Magic』（1896年） | 全訳完了（表紙・口絵・表・印章の図を収録、用語集・作業メモ・note用原稿あり）・2026-12-10にnote公開済み（https://note.com/magic_pothos3723/n/nd854acee01a0） |
+| `beloved-of-hathor/` | Florence Farr & O. Shakespear『The Beloved of Hathor / The Shrine of the Golden Hawk』（1902年ごろ） | 全訳完了（戯曲2本、表紙・扉を収録、用語集・作業メモ・note用原稿あり）・2026-12-10にnote公開済み（https://note.com/magic_pothos3723/n/nd854acee01a0） |
+| `hermetic-art/` | A Lover of Philalethes『A Short Enquiry concerning the Hermetic Art』（1714年。1894年版、ファー〈S. S. D. D.〉の錬金術入門・注付き） | 全訳完了（表紙・扉を収録、用語集・作業メモ・note用原稿あり）・2026-12-10にnote公開済み（https://note.com/magic_pothos3723/n/nd854acee01a0） |
 | `mathers-tarot/` | S. L. MacGregor Mathers『The Tarot: Its Occult Signification, Use in Fortune-Telling, and Method of Play』（1888年） | 全訳完了（作業メモ・note用原稿あり。2026-10-31にnote公開済み） |
 | `westcott-numbers/` | W. Wynn Westcott『Numbers: Their Occult Power and Mystic Virtues』（第三版1911年） | 全訳完了（作業メモ・note用原稿3本あり。2026-10-31にnote公開済み） |
 | `westcott-kabalah/` | W. Wynn Westcott『An Introduction to the Study of the Kabalah』（1910年） | 全訳完了（作業メモ・note用原稿あり。2026-11-04にnote公開済み） |
@@ -98,8 +98,8 @@
 | `dakini-hiho/` | 『吒枳尼天秘法』『辰狐王菩薩法』（修験道に伝わった吒枳尼天＝稲荷の修法の次第。祝詞・式神の呪・愛敬の秘印・供物の心得と図。『修験聖典』1927、国立国会図書館の画像からの翻刻と現代語訳） | 翻刻・全訳完了・2026-12-09にnote公開済み（1本。URLは作業メモに記録） |
 | `horyu-kirigami/` | 『法流伝授切紙類集』第一〜第四（修験道の切紙百数十項。狐落とし・九字・金神除け・家出人を戻す法・疱瘡・安産・恋と離別の呪、日待・月待、引導と施餓鬼、臨終・断末魔の大事など。符の図を収録。『修験聖典』1927、国立国会図書館の画像からの翻刻と現代語訳） | 翻刻・全訳完了・2026-12-10にnote公開済み（6本。URLは作業メモに記録） |
 | `iliad/` | ホメロス『イーリアス』（ギリシア語原典） | 完了（4歌ずつ6本と各歌要約の記事をnoteで公開） |
-| `theogony/` | ヘーシオドス『神統記』（ギリシア語原典） | 全訳完了（用語集・作業メモ・note用原稿あり） |
-| `works-and-days/` | ヘーシオドス『仕事と日』（ギリシア語原典） | 全訳完了（用語集・作業メモ・note用原稿あり） |
+| `theogony/` | ヘーシオドス『神統記』（ギリシア語原典） | 全訳完了（用語集・作業メモ・note用原稿あり）・2026-12-10にnote公開済み（https://note.com/magic_pothos3723/n/nd854acee01a0） |
+| `works-and-days/` | ヘーシオドス『仕事と日』（ギリシア語原典） | 全訳完了（用語集・作業メモ・note用原稿あり）・2026-12-10にnote公開済み（https://note.com/magic_pothos3723/n/nd854acee01a0） |
 | `shield-of-heracles/` | 伝ヘーシオドス『ヘーラクレースの盾』（ギリシア語原典） | 全訳完了（作業メモ・note用原稿あり。2026-10-31にnote公開済み） |
 | `hymn-to-demeter/` | ホメーロス風讃歌『デーメーテール讃歌』（ギリシア語原典） | 全訳完了・note公開済み（https://note.com/magic_pothos3723/n/n6f998abae5af） |
 | `hymn-to-apollo/` | ホメーロス風讃歌『アポローン讃歌』（ギリシア語原典） | 全訳完了・note公開済み（https://note.com/magic_pothos3723/n/n3b9ab1b874fa） |
@@ -107,19 +107,19 @@
 | `hymn-to-aphrodite/` | ホメーロス風讃歌『アプロディーテー讃歌』（ギリシア語原典） | 全訳完了・note公開済み（https://note.com/magic_pothos3723/n/n5148882686de） |
 | `minor-homeric-hymns/` | ホメーロス風讃歌 小讃歌集（第一番・第六〜第三十三番、ギリシア語原典） | 全訳完了・note公開済み（https://note.com/magic_pothos3723/n/n07e2358959f7） |
 | `odyssey/` | ホメロス『オデュッセイア』（ギリシア語原典） | 完訳（全二十四歌。4歌ずつ6本。note公開済み。各記事のURLは作業メモに記録） |
-| `mescal/` | Havelock Ellis「Mescal: A New Artificial Paradise」（1898年） | 全訳完了（用語集・作業メモ・note用原稿あり） |
-| `fushikaden/` | 世阿弥『風姿花伝』第一「年来稽古条々」・第二「物学条々」・第三「問答条々」・第四「神儀云」・第五「奥儀云」・第六「花修云」・第七「花伝書別紙口伝」（全七篇） | 現代口語訳（原文対照、用語集・作業メモ・note用原稿あり） |
-| `kakyo/` | 世阿弥『花鏡』 | 全訳完了（現代口語訳、原文対照、3本に分けて公開。用語集・作業メモ・note用原稿あり） |
-| `shikado/` | 世阿弥『至花道』 | 全訳完了（現代口語訳、原文対照、用語集・作業メモ・note用原稿あり） |
-| `kintosho/` | 世阿弥『金島書』（佐渡配流の記） | 全訳完了（現代口語訳、原文対照、用語集・作業メモ・note用原稿あり） |
+| `mescal/` | Havelock Ellis「Mescal: A New Artificial Paradise」（1898年） | 全訳完了（用語集・作業メモ・note用原稿あり）・2026-12-10にnote公開済み（https://note.com/magic_pothos3723/n/nd854acee01a0） |
+| `fushikaden/` | 世阿弥『風姿花伝』第一「年来稽古条々」・第二「物学条々」・第三「問答条々」・第四「神儀云」・第五「奥儀云」・第六「花修云」・第七「花伝書別紙口伝」（全七篇） | 現代口語訳（原文対照、用語集・作業メモ・note用原稿あり）・2026-12-10にnote公開済み（https://note.com/magic_pothos3723/n/nd854acee01a0） |
+| `kakyo/` | 世阿弥『花鏡』 | 全訳完了（現代口語訳、原文対照、3本に分けて公開。用語集・作業メモ・note用原稿あり）・2026-12-10にnote公開済み（https://note.com/magic_pothos3723/n/nd854acee01a0） |
+| `shikado/` | 世阿弥『至花道』 | 全訳完了（現代口語訳、原文対照、用語集・作業メモ・note用原稿あり）・2026-12-10にnote公開済み（https://note.com/magic_pothos3723/n/nd854acee01a0） |
+| `kintosho/` | 世阿弥『金島書』（佐渡配流の記） | 全訳完了（現代口語訳、原文対照、用語集・作業メモ・note用原稿あり）・2026-12-10にnote公開済み（https://note.com/magic_pothos3723/n/nd854acee01a0） |
 | `minakata-kumagusu/` | 南方熊楠の論考・随筆（『十二支考』各篇、「神社合祀に関する意見」ほか24本。青空文庫未収録の『南方随筆』所収の論考・小篇はすべて訳了。小篇は数篇ずつまとめ、「紀州俗伝」は3本に分けた） | 現代語訳のnote用原稿、「田原藤太竜宮入りの話」の原文対応版。『南方随筆』分は国会図書館デジタルコレクションの全文テキストから訳した。note の公開状況は `note投稿記録.md`（『南方随筆』分も2026-10-30にすべて公開済み） |
 | `psychic-self-defense/` | Dion Fortune『Psychic Self-Defence』（1930年。商業出版の既訳あり：大島有子訳『心霊的自己防衛』国書刊行会） | 全訳完了（用語集・人名解説の付録あり）・2026-11-18にnote公開済み（3本。URLは作業メモに記録） |
 | `spee-cautio-criminalis/` | Friedrich Spee『Cautio Criminalis』（1631年初版、ラテン語原典から。初版扉つき） | 全訳完了（用語集・人名解説の付録あり）・2026-11-19にnote公開済み（3本。URLは作業メモに記録） |
 | `scot-discoverie/` | Reginald Scot『The Discoverie of Witchcraft』（1584年初版。ニコルソン編1886年復刻のOCRテキストから） | 全訳完了（用語集・人名解説の付録あり）・2026-11-19にnote公開済み（5本。URLは作業メモに記録） |
 | `weyer-praestigiis/` | Johann Weyer『De praestigiis daemonum』（1563年初版、ラテン語原典から） | 全訳完了（用語集・人名解説の付録あり）・note公開済み（4本。URLは作業メモに記録） |
 | `iamblichus-mysteries/` | イアンブリコス『秘儀について』（De mysteriis、3世紀末〜4世紀初め。パルタイ校訂ギリシア語本文1857年） | 全訳完了（全十部、解説・顕現一覧・用語集・作業メモ・note用原稿4本あり。2026-11-26にnote公開済み〈4本〉。URLは作業メモに記録） |
-| `kelly-alchemical-writings/` | エドワード・ケリー『The Alchemical Writings of Edward Kelly』（A. E. Waite 英訳・伝記的序文、1893年。『地上天文学の劇場』の寓意図16点つき） | 全訳完了（扉・図版を収録、用語集・作業メモ・note用原稿〈三回〉あり） |
-| `raphael-talismanic-magic/` | ラファエル『Raphael's Ancient Manuscript of Talismanic Magic』（1880年の手稿、de Laurence 刊1916年。ペンタクル・護符・魔方陣の図版つき） | 全訳完了（図版31ページを収録、用語集・作業メモ・note用原稿あり） |
+| `kelly-alchemical-writings/` | エドワード・ケリー『The Alchemical Writings of Edward Kelly』（A. E. Waite 英訳・伝記的序文、1893年。『地上天文学の劇場』の寓意図16点つき） | 全訳完了（扉・図版を収録、用語集・作業メモ・note用原稿〈三回〉あり）・2026-12-10にnote公開済み（一 https://note.com/magic_pothos3723/n/n9e4c783c541e ／二 https://note.com/magic_pothos3723/n/n9396e3d5c0dd ／三 https://note.com/magic_pothos3723/n/n4314a7517fa4） |
+| `raphael-talismanic-magic/` | ラファエル『Raphael's Ancient Manuscript of Talismanic Magic』（1880年の手稿、de Laurence 刊1916年。ペンタクル・護符・魔方陣の図版つき） | 全訳完了（図版31ページを収録、用語集・作業メモ・note用原稿あり）・2026-12-10にnote公開済み（https://note.com/magic_pothos3723/n/nd854acee01a0） |
 
 ## 各フォルダの構成（原則）
 
