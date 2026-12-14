@@ -2,9 +2,9 @@
 
 > **注意**：このファイルは `works.csv` と `articles.csv` から自動生成された閲覧用一覧です。直接編集せず、必ず CSV を更新して再生成してください。
 
-- **最終生成日時**：2026-12-14 12:32:38+09:00
-- **登録作品数（親エントリ）**：162 作品（収録作の子エントリ：38 件）
-- **Note公開記事総数**：468 記事（翻訳・解説系：452 件／エッセイ等：16 件）
+- **最終生成日時**：2026-12-14 13:06:30+09:00
+- **登録作品数（親エントリ）**：163 作品（収録作の子エントリ：38 件）
+- **Note公開記事総数**：472 記事（翻訳・解説系：456 件／エッセイ等：16 件）
 
 ## 作品一覧（親エントリ）
 
@@ -158,7 +158,7 @@
 | `ninnokyo-kaidai` | published | neon | 仁王経開題 / 仁王經開題 | 空海 | 1 | https://note.com/magic_pothos3723/n/n38bc55c9a4ed |
 | `kyookyo-kaidai` | published | neon | 教王経開題 / 教王經開題 | 空海 | 1 | https://note.com/magic_pothos3723/n/nce10633d20e9 |
 | `sokushin-jobutsugi` | published | neon | 即身成仏義 / 即身成佛義 | 空海 | 1 | https://note.com/magic_pothos3723/n/nbb7d469b470d |
-| `benkenmitsu-nikyoron` | published | neon | 弁顕密二教論 / 辨顯密二教論 | 空海 | 1 | https://note.com/magic_pothos3723/n/n625e08b488c1 |
+| `benkenmitsu-nikyoron` | published | neon | 弁顕密二教論 / 辨顯密二教論 | 空海 | 3 | https://note.com/magic_pothos3723/n/n625e08b488c1 |
 | `yugashijiron-digest` | published | neon | 瑜伽師地論（全100巻ダイジェスト） / 瑜伽師地論 | 弥勒菩薩（玄奘訳） | 1 | https://note.com/magic_pothos3723/n/nb1700bd75164 |
 | `benchuhenron` | published | neon | 弁中辺論 / 辨中邊論 | 弥勒菩薩（世親釈・玄奘訳） | 1 | https://note.com/magic_pothos3723/n/nb03cd9507e11 |
 | `kukyo-ichijo-hoshoren` | published | neon | 究竟一乗宝性論 / 究竟一乘寶性論 | 伝・弥勒菩薩（勒那摩提訳） | 1 | https://note.com/magic_pothos3723/n/n2e1ba075bccb |
@@ -166,9 +166,10 @@
 | `kongohannyaharamitsukyoron` | published | neon | 金剛般若波羅蜜経論 / 金剛般若波羅蜜經論 | 弥勒菩薩（無著・世親釈） | 1 | https://note.com/magic_pothos3723/n/n521b35e66a13 |
 | `shinjitsukyo-monku` | published | neon | 真実経文句 / 眞實經文句 | 空海 | 1 | https://note.com/magic_pothos3723/n/n0888304579db |
 | `sanmayakaijo` | published | neon | 三昧耶戒序 | 空海 | 1 | https://note.com/magic_pothos3723/n/n2da3859f6e74 |
-| `himitsu-sanmaya-bukkaigi` | published | neon | 秘密三昧耶仏戒儀 / 秘密三昧耶佛戒儀 | 空海 | 1 | https://note.com/magic_pothos3723/n/n92a8f7cc3b32 |
-| `bonji-shittan-jimo` | published | neon | 梵字悉曇字母并釈義 / 梵字悉曇字母幷釋義 | 空海 | 1 | https://note.com/magic_pothos3723/n/n271ae26c42da |
+| `himitsu-sanmaya-bukkaigi` | published | neon | 秘密三昧耶仏戒儀 / 秘密三昧耶佛戒儀 | 空海 | 2 | https://note.com/magic_pothos3723/n/n92a8f7cc3b32 |
+| `bonji-shittan-jimo` | published | neon | 梵字悉曇字母并釈義 / 梵字悉曇字母幷釋義 | 空海 | 2 | https://note.com/magic_pothos3723/n/n271ae26c42da |
 | `jujushinron` | published | neon | 秘密曼荼羅十住心論 | 空海 | 1 | https://note.com/magic_pothos3723/n/nb1e888367f54 |
 | `tansho-kasho` | published | claude | 化書 | 譚峭 | 1 | https://note.com/magic_pothos3723/n/n2cf63b083a9b |
 | `mckenna-archaic-revival` | published | claude | アルカイック・リヴァイヴァル（解説） / The Archaic Revival | Terence McKenna | 1 | https://note.com/magic_pothos3723/n/n16edbbecdfa2 |
 | `bardon-initiation-hermetics` | published | claude | 真のアデプトへの道（要約・解説） / Der Weg zum wahren Adepten | Franz Bardon | 1 | https://note.com/magic_pothos3723/n/n412825792fdc |
+| `izumo-jinja-junpaiki` | reserved | claude | 出雲神社巡拝記 | 渡部彝 | 0 |  |
