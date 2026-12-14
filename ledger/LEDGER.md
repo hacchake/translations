@@ -2,9 +2,9 @@
 
 > **注意**：このファイルは `works.csv` と `articles.csv` から自動生成された閲覧用一覧です。直接編集せず、必ず CSV を更新して再生成してください。
 
-- **最終生成日時**：2026-12-14 11:43:47+09:00
-- **登録作品数（親エントリ）**：155 作品（収録作の子エントリ：38 件）
-- **Note公開記事総数**：460 記事（翻訳・解説系：444 件／エッセイ等：16 件）
+- **最終生成日時**：2026-12-14 11:54:15+09:00
+- **登録作品数（親エントリ）**：157 作品（収録作の子エントリ：38 件）
+- **Note公開記事総数**：462 記事（翻訳・解説系：446 件／エッセイ等：16 件）
 
 ## 作品一覧（親エントリ）
 
@@ -162,6 +162,8 @@
 | `yugashijiron-digest` | published | neon | 瑜伽師地論（全100巻ダイジェスト） / 瑜伽師地論 | 弥勒菩薩（玄奘訳） | 1 | https://note.com/magic_pothos3723/n/nb1700bd75164 |
 | `benchuhenron` | published | neon | 弁中辺論 / 辨中邊論 | 弥勒菩薩（世親釈・玄奘訳） | 1 | https://note.com/magic_pothos3723/n/nb03cd9507e11 |
 | `kukyo-ichijo-hoshoren` | published | neon | 究竟一乗宝性論 / 究竟一乘寶性論 | 伝・弥勒菩薩（勒那摩提訳） | 1 | https://note.com/magic_pothos3723/n/n2e1ba075bccb |
+| `daijoshogonkyoron` | published | neon | 大乗荘厳経論 / 大乘莊嚴經論 | 弥勒菩薩（世親釈・波羅頗蜜多羅訳） | 1 | https://note.com/magic_pothos3723/n/n59a3ad66dba5 |
+| `kongohannyaharamitsukyoron` | published | neon | 金剛般若波羅蜜経論 / 金剛般若波羅蜜經論 | 弥勒菩薩（無著・世親釈） | 1 | https://note.com/magic_pothos3723/n/n521b35e66a13 |
 | `tansho-kasho` | published | claude | 化書 | 譚峭 | 1 | https://note.com/magic_pothos3723/n/n2cf63b083a9b |
 | `mckenna-archaic-revival` | published | claude | アルカイック・リヴァイヴァル（解説） / The Archaic Revival | Terence McKenna | 1 | https://note.com/magic_pothos3723/n/n16edbbecdfa2 |
 | `bardon-initiation-hermetics` | published | claude | 真のアデプトへの道（要約・解説） / Der Weg zum wahren Adepten | Franz Bardon | 1 | https://note.com/magic_pothos3723/n/n412825792fdc |
