@@ -2,9 +2,9 @@
 
 > **注意**：このファイルは `works.csv` と `articles.csv` から自動生成された閲覧用一覧です。直接編集せず、必ず CSV を更新して再生成してください。
 
-- **最終生成日時**：2026-12-14 20:42:39+09:00
-- **登録作品数（親エントリ）**：164 作品（収録作の子エントリ：38 件）
-- **Note公開記事総数**：497 記事（翻訳・解説系：481 件／エッセイ等：16 件）
+- **最終生成日時**：2026-12-14 21:54:28+09:00
+- **登録作品数（親エントリ）**：165 作品（収録作の子エントリ：38 件）
+- **Note公開記事総数**：498 記事（翻訳・解説系：482 件／エッセイ等：16 件）
 
 ## 作品一覧（親エントリ）
 
@@ -159,7 +159,7 @@
 | `kyookyo-kaidai` | published | neon | 教王経開題 / 教王經開題 | 空海 | 1 | https://note.com/magic_pothos3723/n/nce10633d20e9 |
 | `sokushin-jobutsugi` | published | neon | 即身成仏義 / 即身成佛義 | 空海 | 2 | https://note.com/magic_pothos3723/n/nbb7d469b470d |
 | `benkenmitsu-nikyoron` | published | neon | 弁顕密二教論 / 辨顯密二教論 | 空海 | 3 | https://note.com/magic_pothos3723/n/n625e08b488c1 |
-| `yugashijiron-digest` | published | neon | 瑜伽師地論（全100巻ダイジェスト） / 瑜伽師地論 | 弥勒菩薩（玄奘訳） | 3 | https://note.com/magic_pothos3723/n/nb1700bd75164 |
+| `yugashijiron-digest` | published | neon | 瑜伽師地論（全100巻ダイジェスト） / 瑜伽師地論 | 弥勒菩薩（玄奘訳） | 4 | https://note.com/magic_pothos3723/n/nb1700bd75164 |
 | `benchuhenron` | published | neon | 弁中辺論 / 辨中邊論 | 弥勒菩薩（世親釈・玄奘訳） | 2 | https://note.com/magic_pothos3723/n/nb03cd9507e11 |
 | `kukyo-ichijo-hoshoren` | published | neon | 究竟一乗宝性論 / 究竟一乘寶性論 | 伝・弥勒菩薩（勒那摩提訳） | 2 | https://note.com/magic_pothos3723/n/n2e1ba075bccb |
 | `daijoshogonkyoron` | published | neon | 大乗荘厳経論 / 大乘莊嚴經論 | 弥勒菩薩（世親釈・波羅頗蜜多羅訳） | 2 | https://note.com/magic_pothos3723/n/n59a3ad66dba5 |
@@ -174,3 +174,4 @@
 | `mckenna-archaic-revival` | published | claude | アルカイック・リヴァイヴァル（解説） / The Archaic Revival | Terence McKenna | 1 | https://note.com/magic_pothos3723/n/n16edbbecdfa2 |
 | `bardon-initiation-hermetics` | published | claude | 真のアデプトへの道（要約・解説） / Der Weg zum wahren Adepten | Franz Bardon | 1 | https://note.com/magic_pothos3723/n/n412825792fdc |
 | `izumo-jinja-junpaiki` | published | claude | 出雲神社巡拝記 | 渡部彝 | 11 | https://note.com/magic_pothos3723/n/n18c28d66ecce |
+| `kongochokyo` | drafted | muse | 金剛頂一切如来真実摂大乗現証大教王経 / 金剛頂一切如來眞實攝大乘現證大教王經 | 不空 | 0 |  |
