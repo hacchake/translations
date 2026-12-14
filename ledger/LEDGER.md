@@ -2,9 +2,9 @@
 
 > **注意**：このファイルは `works.csv` と `articles.csv` から自動生成された閲覧用一覧です。直接編集せず、必ず CSV を更新して再生成してください。
 
-- **最終生成日時**：2026-12-14 11:04:50+09:00
-- **登録作品数（親エントリ）**：153 作品（収録作の子エントリ：38 件）
-- **Note公開記事総数**：458 記事（翻訳・解説系：442 件／エッセイ等：16 件）
+- **最終生成日時**：2026-12-14 11:43:47+09:00
+- **登録作品数（親エントリ）**：155 作品（収録作の子エントリ：38 件）
+- **Note公開記事総数**：460 記事（翻訳・解説系：444 件／エッセイ等：16 件）
 
 ## 作品一覧（親エントリ）
 
@@ -160,6 +160,8 @@
 | `sokushin-jobutsugi` | published | neon | 即身成仏義 / 即身成佛義 | 空海 | 1 | https://note.com/magic_pothos3723/n/nbb7d469b470d |
 | `benkenmitsu-nikyoron` | published | neon | 弁顕密二教論 / 辨顯密二教論 | 空海 | 1 | https://note.com/magic_pothos3723/n/n625e08b488c1 |
 | `yugashijiron-digest` | published | neon | 瑜伽師地論（全100巻ダイジェスト） / 瑜伽師地論 | 弥勒菩薩（玄奘訳） | 1 | https://note.com/magic_pothos3723/n/nb1700bd75164 |
+| `benchuhenron` | published | neon | 弁中辺論 / 辨中邊論 | 弥勒菩薩（世親釈・玄奘訳） | 1 | https://note.com/magic_pothos3723/n/nb03cd9507e11 |
+| `kukyo-ichijo-hoshoren` | published | neon | 究竟一乗宝性論 / 究竟一乘寶性論 | 伝・弥勒菩薩（勒那摩提訳） | 1 | https://note.com/magic_pothos3723/n/n2e1ba075bccb |
 | `tansho-kasho` | published | claude | 化書 | 譚峭 | 1 | https://note.com/magic_pothos3723/n/n2cf63b083a9b |
 | `mckenna-archaic-revival` | published | claude | アルカイック・リヴァイヴァル（解説） / The Archaic Revival | Terence McKenna | 1 | https://note.com/magic_pothos3723/n/n16edbbecdfa2 |
 | `bardon-initiation-hermetics` | published | claude | 真のアデプトへの道（要約・解説） / Der Weg zum wahren Adepten | Franz Bardon | 1 | https://note.com/magic_pothos3723/n/n412825792fdc |
