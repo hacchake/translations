@@ -2,9 +2,9 @@
 
 > **注意**：このファイルは `works.csv` と `articles.csv` から自動生成された閲覧用一覧です。直接編集せず、必ず CSV を更新して再生成してください。
 
-- **最終生成日時**：2026-12-14 10:51:22+09:00
-- **登録作品数（親エントリ）**：152 作品（収録作の子エントリ：38 件）
-- **Note公開記事総数**：457 記事（翻訳・解説系：441 件／エッセイ等：16 件）
+- **最終生成日時**：2026-12-14 11:04:50+09:00
+- **登録作品数（親エントリ）**：153 作品（収録作の子エントリ：38 件）
+- **Note公開記事総数**：458 記事（翻訳・解説系：442 件／エッセイ等：16 件）
 
 ## 作品一覧（親エントリ）
 
@@ -159,6 +159,7 @@
 | `kyookyo-kaidai` | published | neon | 教王経開題 / 教王經開題 | 空海 | 1 | https://note.com/magic_pothos3723/n/nce10633d20e9 |
 | `sokushin-jobutsugi` | published | neon | 即身成仏義 / 即身成佛義 | 空海 | 1 | https://note.com/magic_pothos3723/n/nbb7d469b470d |
 | `benkenmitsu-nikyoron` | published | neon | 弁顕密二教論 / 辨顯密二教論 | 空海 | 1 | https://note.com/magic_pothos3723/n/n625e08b488c1 |
+| `yugashijiron-digest` | published | neon | 瑜伽師地論（全100巻ダイジェスト） / 瑜伽師地論 | 弥勒菩薩（玄奘訳） | 1 | https://note.com/magic_pothos3723/n/nb1700bd75164 |
 | `tansho-kasho` | published | claude | 化書 | 譚峭 | 1 | https://note.com/magic_pothos3723/n/n2cf63b083a9b |
 | `mckenna-archaic-revival` | published | claude | アルカイック・リヴァイヴァル（解説） / The Archaic Revival | Terence McKenna | 1 | https://note.com/magic_pothos3723/n/n16edbbecdfa2 |
 | `bardon-initiation-hermetics` | published | claude | 真のアデプトへの道（要約・解説） / Der Weg zum wahren Adepten | Franz Bardon | 1 | https://note.com/magic_pothos3723/n/n412825792fdc |
