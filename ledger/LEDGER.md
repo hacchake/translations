@@ -1,10 +1,10 @@
 # 翻訳・Note公開 共通台帳（自動生成・直接編集禁止）
 
-> **注意**：このファイルは works.csv と rticles.csv から自動生成された閲覧用一覧です。直接編集せず、必ず CSV を更新して再生成してください。
+> **注意**：このファイルは `works.csv` と `articles.csv` から自動生成された閲覧用一覧です。直接編集せず、必ず CSV を更新して再生成してください。
 
-- **最終生成日時**：2026-12-12 07:41:34+09:00
-- **登録作品数（親エントリ）**：130 作品（収録作の子エントリ：38 件）
-- **Note公開記事総数**：402 記事（翻訳・解説系：386 件／エッセイ等：16 件）
+- **最終生成日時**：2026-12-14 10:51:22+09:00
+- **登録作品数（親エントリ）**：152 作品（収録作の子エントリ：38 件）
+- **Note公開記事総数**：457 記事（翻訳・解説系：441 件／エッセイ等：16 件）
 
 ## 作品一覧（親エントリ）
 
@@ -134,9 +134,31 @@
 | `bitchushi-oda-suyama` | in_progress | claude | 備中誌 小田郡 |  | 0 |  |
 | `kokon-youmikou` | published | claude | 古今妖魅考 | 平田篤胤 | 26 | https://note.com/magic_pothos3723/n/n0e4f1f4a57cd |
 | `westcott-suicide` | published | claude | 自殺 / Suicide: its history, literature, jurisprudence, causation, and prevention | W. Wynn Westcott | 3 | https://note.com/magic_pothos3723/n/ndee5294af412 |
-| `twelve-keys` | drafted | claude | 十二の鍵（仮） / The Twelve Keys of Basil Valentine | Basil Valentine | 0 |  |
+| `twelve-keys` | in_progress | claude | 十二の鍵（バシリウス・ウァレンティヌス『実践』） / Practica, with Twelve Keys and an Appendix (Basil Valentine) | Basilius Valentinus | 0 |  |
 | `abe-no-seimei-monogatari` | published | neon | 安倍晴明物語 / 安倍晴明物語（全七巻・六冊） | 浅井了意 | 7 | https://note.com/magic_pothos3723/n/n820a12a8e2e8 |
-| `saishigyoku-zayumei` | published | claude | 崔子玉座右銘 | 崔瑗（伝空海筆） | 1 | https://note.com/magic_pothos3723/n/n3508a3d31b18 |
+| `saishigyoku-zayumei` | published | neon | 崔子玉座右銘 | 崔瑗（伝空海筆） | 1 | https://note.com/magic_pothos3723/n/n3508a3d31b18 |
+| `shingon-shichisozo-san` | published | neon | 真言七祖像 龍猛・龍智像賛文 / 真言七祖像 | 空海 | 1 | https://note.com/magic_pothos3723/n/n07c634d38dbd |
+| `kongo-hannyakyo-kaidai` | published | neon | 金剛般若経開題残巻 / 金剛般若波羅蜜経開題 | 空海 | 3 | https://note.com/magic_pothos3723/n/nd9d727ef74c9 |
+| `goyuigo-25` | published | neon | 二十五箇条御遺告 / 御遺告 | 伝空海 | 5 | https://note.com/magic_pothos3723/n/ncfe5cf7db11f |
+| `fushinjo` | published | neon | 風信帖 | 空海 | 1 | https://note.com/magic_pothos3723/n/na38b8181a750 |
+| `rokoshiki` | published | neon | 聾瞽指帰 | 空海 | 3 | https://note.com/magic_pothos3723/n/nb4acb76f7b82 |
+| `toboki-nukigaki` | published | neon | 東宝記（抜書） / 東寶記第一抜書 | 杲宝 | 7 | https://note.com/magic_pothos3723/n/nd31b91824638 |
+| `kukai-wajo-denki` | published | neon | 贈大僧正空海和上伝記 | 貞観寺座主（伝真雅・真然ら） | 1 | https://note.com/magic_pothos3723/n/n0d6b011d0010 |
+| `daishi-gyojo-shuki` | published | neon | 大師御行状集記 | 経範 | 6 | https://note.com/magic_pothos3723/n/nbd190a452162 |
+| `reikiki-7-18` | published | neon | 麗気記（全十八巻） / 麗氣記 | 伝空海 | 9 | https://note.com/magic_pothos3723/n/ndf954bbffc9b |
+| `koya-daishi-gokoden` | published | neon | 高野大師御広伝 / 高野大師御廣傳 | 聖賢 | 6 | https://note.com/magic_pothos3723/n/n310f6e73c626 |
+| `saishookyo-kaidai` | published | neon | 最勝王経開題 / 最勝王經開題 | 空海 | 2 | https://note.com/magic_pothos3723/n/n026776188d1c |
+| `hannya-shingyo-hiken` | published | neon | 般若心経秘鍵 / 般若心經秘鍵 | 空海 | 1 | https://note.com/magic_pothos3723/n/n5ffbc91bbd4c |
+| `shoji-jissogi` | published | neon | 声字実相義 / 聲字實相義 | 空海 | 1 | https://note.com/magic_pothos3723/n/n7d8c8da26e67 |
+| `dainichikyo-kaidai` | published | neon | 大日経開題 / 大日經開題 | 空海 | 1 | https://note.com/magic_pothos3723/n/n75ff57e464a7 |
+| `rishukyo-kaidai` | published | neon | 理趣経開題 / 理趣經開題 | 空海 | 1 | https://note.com/magic_pothos3723/n/ne6dbf8782074 |
+| `kongochokyo-kaidai` | published | neon | 金剛頂経開題 / 金剛頂經開題 | 空海 | 1 | https://note.com/magic_pothos3723/n/n1912c26eb235 |
+| `hokekyo-kaidai` | published | neon | 法華経開題 / 法華經開題 | 空海 | 1 | https://note.com/magic_pothos3723/n/na3c33957d5d7 |
+| `bonmokyo-kaidai` | published | neon | 梵網経開題 / 梵網經開題 | 空海 | 1 | https://note.com/magic_pothos3723/n/n697c1a6f1f2c |
+| `ninnokyo-kaidai` | published | neon | 仁王経開題 / 仁王經開題 | 空海 | 1 | https://note.com/magic_pothos3723/n/n38bc55c9a4ed |
+| `kyookyo-kaidai` | published | neon | 教王経開題 / 教王經開題 | 空海 | 1 | https://note.com/magic_pothos3723/n/nce10633d20e9 |
+| `sokushin-jobutsugi` | published | neon | 即身成仏義 / 即身成佛義 | 空海 | 1 | https://note.com/magic_pothos3723/n/nbb7d469b470d |
+| `benkenmitsu-nikyoron` | published | neon | 弁顕密二教論 / 辨顯密二教論 | 空海 | 1 | https://note.com/magic_pothos3723/n/n625e08b488c1 |
 | `tansho-kasho` | published | claude | 化書 | 譚峭 | 1 | https://note.com/magic_pothos3723/n/n2cf63b083a9b |
 | `mckenna-archaic-revival` | published | claude | アルカイック・リヴァイヴァル（解説） / The Archaic Revival | Terence McKenna | 1 | https://note.com/magic_pothos3723/n/n16edbbecdfa2 |
 | `bardon-initiation-hermetics` | published | claude | 真のアデプトへの道（要約・解説） / Der Weg zum wahren Adepten | Franz Bardon | 1 | https://note.com/magic_pothos3723/n/n412825792fdc |
