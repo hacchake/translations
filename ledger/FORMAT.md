@@ -39,3 +39,8 @@
 - articles.csv に1記事1行（note_key, url, work_id, part, title, published_at, model, role）。model欄には形態・モデル・effortを具体的に。
 - ledger/check.py を通してからpush。ledger/ のpushは無断で可、原稿のpushは指示待ち。
 - 公開済み記事に混入を見つけたら報告し、台帳のnote欄に発見日と修正メモを書く。
+
+## 底本ソースの種別
+- 翻刻から必要なもの（画像のみ）: 国立国会図書館デジタルコレクション、国立公文書館デジタルアーカイブ、国書データベース
+- テキストデータがあるもの: SAT大正新脩大蔵経テキストデータベース（転載不可・参照のみ）、CBETA中華電子佛典協会（CC BY-NC-SA）、青空文庫
+- 台帳のsource欄には、どちらの種別か分かるように書く。
