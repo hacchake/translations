@@ -206,79 +206,79 @@ rishukyo,published,muse,2026-12-14T23:35:00+09:00,大楽金剛不空真実三摩
 kishinron,published,muse,2026-12-15T00:19:00+09:00,大乗起信論,大乘起信論,起信論;きしんろん;T32n1666,馬鳴（真諦訳）,Aśvaghoṣa;Paramārtha,,,全1巻,,『大正新脩大蔵経』第32巻 No.1666（CBETA電子テキスト）,CC BY-NC-SA,kishinron,大乗起信論・現代語訳＋語釈・解説・書き下し文
 churon,published,muse,2026-12-15T05:00:00+09:00,中論,中論,ちゅうろん;T30n1564,龍樹（青目釈・鳩摩羅什訳）,Nāgārjuna;Kumārajīva,,,全4巻,,『大正新脩大蔵経』第30巻 No.1564（CBETA電子テキスト）,CC BY-NC-SA,churon,中論・現代語訳＋語釈・解説・書き下し文
 rigveda,in_progress,muse,2026-12-15T16:04:21+09:00,リグ・ヴェーダ,Ṛgveda,Rigveda;Rgveda;リグヴェーダ,,,,,全10巻1028讃歌,辻直四郎訳は抄訳のみ・全訳単行本なし,GRETIL電子テキスト（底本 Aufrecht『Die Hymnen des Rig Veda』第2版1877）https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvh1-10u.htm,底本はPD・GRETILは参照表記ありのため記事では底本明記＋リンク,rigveda,第1巻全191讃歌訳・解説済み（Gemini訳、2026-12-15）。第1巻は3投稿（1〜73/74〜126/127〜191）。第1〜7巻620讃歌公開済み（2026-12-16）。混入修正メモ: 第3巻記事巻末に「他 1 件」行・依頼文・Gemini問いかけの3件、第6巻記事巻末に依頼文と応答導入の2段落が残存し、ハーミーが修正予定（2026-12-16発見）。原稿チェックでは「続行」単独行・「下さい」「いただければ」等の依頼文・問いかけ・出典名行・引用マーカーを必ず検索する。
-atharva-veda,candidate,,,アタルヴァ・ヴェーダ,Atharvaveda,,,,,,,要確認,,,,候補（2026-12-16登録）ヴェーダ
-mahabharata,candidate,,,マハーバーラタ,Mahabharata,,,,,,,要確認,,,,候補（2026-12-16登録）インド叙事詩・巨大
-vishnu-purana,candidate,,,ヴィシュヌ・プラーナ,Vishnu Purana,,,,,,,要確認,,,,候補（2026-12-16登録）プラーナ
-shatapatha-brahmana,candidate,,,シャタパタ・ブラーフマナ,Shatapatha Brahmana,,,,,,,要確認,,,,候補（2026-12-16登録）ブラーフマナ
-jain-agama,candidate,,,ジャイナ教聖典（アーガマ）,Jaina Agama,,,,,,,要確認,,,,候補（2026-12-16登録）ジャイナ
-devi-gita,candidate,,,デーヴィー・ギーター,Devi Gita,,,,,,,要確認,,,,候補（2026-12-16登録）シャークタ
-taipingjing,candidate,,,太平経,Taipingjing,,,,,,,要確認,,,,候補（2026-12-16登録）道教・巨大
-zizhi-tongjian,candidate,,,資治通鑑,Zizhi Tongjian,,,,,,,要確認,,,,候補（2026-12-16登録）史書・巨大
-jingde-chuandeng,candidate,,,景徳伝灯録,Jingde Chuandeng Lu,,,,,,,要確認,,,,候補（2026-12-16登録）禅
-kojiki-den,candidate,,,古事記伝,Kojikiden,,,,,,,要確認,,,,候補（2026-12-16登録）本居宣長
-lingbao-wuliang,candidate,,,霊宝無量度人上品妙経,Lingbao Wuliang Duren,,,,,,,要確認,,,,候補（2026-12-16登録）道教
-shangqing-dadong,candidate,,,上清大洞真経,Shangqing Dadong Zhenjing,,,,,,,要確認,,,,候補（2026-12-16登録）道教
-dasheng-xuanlun,candidate,,,大乗玄論,Dasheng Xuanlun,,,,,,,要確認,,,,候補（2026-12-16登録）吉蔵
-dainichikyo-sho,candidate,,,大日経疏,Dainichikyo-sho,,,,,,,要確認,,,,候補（2026-12-16登録）一行・候補9作
-shinto-gobusho,candidate,,,神道五部書,Shinto Gobusho,,,,,,,要確認,,,,候補（2026-12-16登録）神道
-zhuzi-yulei,candidate,,,朱子語類,Zhuzi Yulei,,,,,,,要確認,,,,候補（2026-12-16登録）朱子学・巨大
-chunqiu-guliang,candidate,,,春秋穀梁伝,Chunqiu Guliang Zhuan,,,,,,,要確認,,,,候補（2026-12-16登録）経学
-zhouli,candidate,,,周礼,Zhouli,,,,,,,要確認,,,,候補（2026-12-16登録）経学
-gorin-kyuji,candidate,,,五輪九字明秘密釈,Gorin Kuji,,,,,,,要確認,,,,候補（2026-12-16登録）覚鑁
-proclus-platonic-theology,candidate,,,プロクロス『プラトン神学』,Platonic Theology,,,,,,,要確認,,,,候補（2026-12-16登録）作業中（Claude Duet）
-eckhart,candidate,,,エックハルト説教集,Meister Eckhart,,,,,,,要確認,,,,候補（2026-12-16登録）神秘主義
-galen,candidate,,,ガレノス著作集,Galen,,,,,,,要確認,,,,候補（2026-12-16登録）医学・巨大
-hippocrates,candidate,,,ヒポクラテス全集,Hippocratic Corpus,,,,,,,要確認,,,,候補（2026-12-16登録）医学
-boehme,candidate,,,ヤーコプ・ベーメ『アウローラ』,Aurora,,,,,,,要確認,,,,候補（2026-12-16登録）神秘主義
-swedenborg,candidate,,,スウェーデンボルグ『天界の秘義』,Arcana Coelestia,,,,,,,要確認,,,,候補（2026-12-16登録）巨大
-babylonian-talmud,candidate,,,バビロニア・タルムード,Babylonian Talmud,,,,,,,要確認,,,,候補（2026-12-16登録）巨大
-zohar,candidate,,,ゾーハル,Zohar,,,,,,,要確認,,,,候補（2026-12-16登録）カバラー・巨大
-shahnameh,candidate,,,シャーナーメ,Shahnameh,,,,,,,要確認,,,,候補（2026-12-16登録）ペルシア叙事詩・巨大
-tabari,candidate,,,タバリー『預言者と諸王の歴史』,Tarikh al-Tabari,,,,,,,要確認,,,,候補（2026-12-16登録）史書・巨大
-dead-sea-scrolls,candidate,,,死海文書,Dead Sea Scrolls,,,,,,,要確認,,,,候補（2026-12-16登録）文書ごと
-mishnah,candidate,,,ミシュナー,Mishnah,,,,,,,要確認,,,,候補（2026-12-16登録）ユダヤ
-bahir,candidate,,,セフェル・ハ＝バーヒール,Sefer ha-Bahir,,,,,,,要確認,,,,候補（2026-12-16登録）カバラー
-bundahishn,candidate,,,ブンダヒシュン,Bundahishn,,,,,,,要確認,,,,候補（2026-12-16登録）ゾロアスター
-rumi-masnavi,candidate,,,ルーミー『精神的マスナヴィー』,Masnavi,,,,,,,要確認,,,,候補（2026-12-16登録）スーフィー・巨大
-avicenna-shifa,candidate,,,アヴィセンナ『治癒の書』,Kitab al-Shifa,,,,,,,要確認,,,,候補（2026-12-16登録）哲学・巨大
-ugaritic,candidate,,,ウガリット神話（バアル叙事詩）,Baal Cycle,,,,,,,要確認,,,,候補（2026-12-16登録）古代近東
-atrahasis,candidate,,,アトラ・ハシース叙事詩,Atrahasis,,,,,,,要確認,,,,候補（2026-12-16登録）古代近東
-coffin-texts,candidate,,,コフィン・テキスト,Coffin Texts,,,,,,,要確認,,,,候補（2026-12-16登録）エジプト
-kumarbi,candidate,,,クマルビ神話,Kumarbi Cycle,,,,,,,要確認,,,,候補（2026-12-16登録）ヒッタイト
-popol-vuh,candidate,,,ポポル・ヴフ,Popol Vuh,,,,,,,要確認,,,,候補（2026-12-16登録）マヤ
-chilam-balam,candidate,,,チラム・バラムの書,Chilam Balam,,,,,,,要確認,,,,候補（2026-12-16登録）マヤ
-lebor-gabala,candidate,,,アイルランド来寇の書,Lebor Gabala Erenn,,,,,,,要確認,,,,候補（2026-12-16登録）アイルランド
-geser,candidate,,,ゲセル王伝,Epic of King Gesar,,,,,,,要確認,,,,候補（2026-12-16登録）チベット・巨大
-milarepa,candidate,,,ミラレパの十万歌,Hundred Thousand Songs,,,,,,,要確認,,,,候補（2026-12-16登録）チベット
-manas,candidate,,,マナス叙事詩,Epic of Manas,,,,,,,要確認,,,,候補（2026-12-16登録）キルギス・巨大
-jangar,candidate,,,ジャンガル叙事詩,Jangar,,,,,,,要確認,,,,候補（2026-12-16登録）モンゴル
-icelandic-sagas,candidate,,,アイスランド・サガ集,Icelandic Sagas,,,,,,,要確認,,,,候補（2026-12-16登録）北欧
-igor-tale,candidate,,,イーゴリ遠征物語,Tale of Igor Campaign,,,,,,,要確認,,,,候補（2026-12-16登録）ロシア
-ghazali-mishkat,candidate,,,ガザーリー『光の壁龕』,Mishkat al-Anwar,,,,,,,要確認,,,,候補（2026-12-16登録）保留: 市販全訳あり
-seiyu-ishiki,candidate,,,成唯識論,Cheng Weishi Lun,,,,,,,要確認,,,,候補（2026-12-16登録）候補9作
-sankyo-shiki,candidate,,,三教指帰,Sankyo Shiki,,,,,,,要確認,,,,候補（2026-12-16登録）候補9作・底本要確認
-kenkairon,candidate,,,顕戒論,Kenkairon,,,,,,,要確認,,,,候補（2026-12-16登録）候補9作・底本要確認
-ojo-yoshu,candidate,,,往生要集,Ojo Yoshu,,,,,,,要確認,,,,候補（2026-12-16登録）候補9作・底本要確認
-yanagita-tono,candidate,,,柳田国男『遠野物語』,Tono Monogatari,,,,,,,要確認,,,,候補（2026-12-17登録）民俗・青空文庫
-yanagita-kaijo,candidate,,,柳田国男『海南小記』,Kainan Shoki,,,,,,,要確認,,,,候補（2026-12-17登録）民俗
-orikuchi-shisha,candidate,,,折口信夫『死者の書』,Shisha no Sho,,,,,,,要確認,,,,候補（2026-12-17登録）民俗・小説
-orikuchi-kodai,candidate,,,折口信夫『古代研究』,Kodai Kenkyu,,,,,,,要確認,,,,候補（2026-12-17登録）民俗
-miyamoto-wasure,candidate,,,宮本常一『忘れられた日本人』,Wasurerareta Nihonjin,,,,,,,要確認,,,,候補（2026-12-17登録）民俗・著作権要確認
-minakata-essays,candidate,,,南方熊楠 随筆集,Minakata Kumagusu Essays,,,,,,,要確認,,,,候補（2026-12-17登録）民俗・博物
-edo-fuzoku,candidate,,,江戸風俗誌（守貞謾稿）,Morisada Manko,,,,,,,要確認,,,,候補（2026-12-17登録）風俗・喜田川守貞
-edo-meisho,candidate,,,江戸名所図会,Edo Meisho Zue,,,,,,,要確認,,,,候補（2026-12-17登録）地誌・図版
-wakan-sansai,candidate,,,和漢三才図会,Wakan Sansai Zue,,,,,,,要確認,,,,候補（2026-12-17登録）百科・図版
-honcho-shokkan,candidate,,,本朝食鑑,Honcho Shokkan,,,,,,,要確認,,,,候補（2026-12-17登録）食文化
-nogyo-zensho,candidate,,,農業全書,Nogyo Zensho,,,,,,,要確認,,,,候補（2026-12-17登録）農書・宮崎安貞
-kaibara-yojokun,candidate,,,貝原益軒『養生訓』,Yojokun,,,,,,,要確認,,,,候補（2026-12-17登録）養生
-terakoya,candidate,,,寺子屋往来物集,Oraimono,,,,,,,要確認,,,,候補（2026-12-17登録）教育・風俗
-edo-gonin,candidate,,,江戸の町人風俗（絵本江戸土産等）,Ehon Edo Miyage,,,,,,,要確認,,,,候補（2026-12-17登録）風俗・図版
-meiji-fuzoku,candidate,,,明治風俗誌,Meiji Fuzokushi,,,,,,,要確認,,,,候補（2026-12-17登録）風俗
-aichi-folklore,candidate,,,諸国風俗問状答,Shokoku Fuzoku Monjo Kotae,,,,,,,要確認,,,,候補（2026-12-17登録）民俗史料
-kyodo-kenkyu,candidate,,,郷土研究（柳田・高木）,Kyodo Kenkyu,,,,,,,要確認,,,,候補（2026-12-17登録）民俗雑誌
-minzoku-geijutsu,candidate,,,民俗芸術,Minzoku Geijutsu,,,,,,,要確認,,,,候補（2026-12-17登録）雑誌
-watabe-other,candidate,,,渡部彝 その他の著書,Watabe works,,,,,,,要確認,,,,候補（2026-12-17登録）要調査: 著者・書目確認
-frazer-golden,candidate,,,フレイザー『金枝篇』,The Golden Bough,,,,,,,要確認,,,,候補（2026-12-17登録）民俗・神話・巨大
-tylor-primitive,candidate,,,タイラー『原始文化』,Primitive Culture,,,,,,,要確認,,,,候補（2026-12-17登録）人類学
-grimm-mythology,candidate,,,グリム『ドイツ神話学』,Deutsche Mythologie,,,,,,,要確認,,,,候補（2026-12-17登録）神話・民俗
-eliade-shamanism,candidate,,,エリアーデ『シャーマニズム』,Shamanism,,,,,,,要確認,,,,候補（2026-12-17登録）著作権要確認
+atharva-veda,candidate,,,アタルヴァ・ヴェーダ,Atharvaveda,,,,,,,抄訳のみ（辻直四郎訳 岩波文庫1979、抜粋）,電子テキストあり: GRETIL http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs_acu.htm,原典著作権切れ。GRETILは reference purposes only、要確認,,候補（2026-12-16登録）ヴェーダ
+mahabharata,candidate,,,マハーバーラタ,Mahabharata,,,,,,,市販中（山際訳全9巻=英訳重訳全訳、上村原典訳は未完・刊行中）,電子テキストあり: GRETIL https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_17_u.htm,原典著作権切れ。GRETIL/BORI条件要確認,,候補（2026-12-16登録）インド叙事詩・巨大
+vishnu-purana,candidate,,,ヴィシュヌ・プラーナ,Vishnu Purana,,,,,,,抄訳のみ（部分訳のみ、全訳書なし）,電子テキストあり: GRETIL https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_viSNupurANa-crit.txt,原典著作権切れ。GRETIL CC BY-NC-SA 4.0,,候補（2026-12-16登録）プラーナ
+shatapatha-brahmana,candidate,,,シャタパタ・ブラーフマナ,Shatapatha Brahmana,,,,,,,抄訳のみ（論文レベルの部分訳のみ）,電子テキストあり: GRETIL（第12カーンダ欠）http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_02_u.htm,原典著作権切れ。GRETIL reference only 要確認,,候補（2026-12-16登録）ブラーフマナ
+jain-agama,candidate,,,ジャイナ教聖典（アーガマ）,Jaina Agama,,,,,,,抄訳のみ（『ジャイナ教聖典選』2022、8点程度）,散在。統一コーパス確認できず。写本画像中心 https://textgridrep.org/project/TGPR-2ba9cb1b-9602-202d-71ce-67e63a29de55,原典著作権切れ。校訂本・電子テキスト条件要確認,,候補（2026-12-16登録）ジャイナ
+devi-gita,candidate,,,デーヴィー・ギーター,Devi Gita,,,,,,,なし（日本語訳確認できず）,電子テキストあり: GRETIL http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_devIgItA.txt,原典著作権切れ。GRETIL CC BY-NC-SA 4.0,,候補（2026-12-16登録）シャークタ
+taipingjing,candidate,,,太平経,Taipingjing,,,,,,,抄訳のみ（全訳市販書なし）,電子テキストあり: 斯文 https://siwen.ink/ja/classics/%E5%A4%AA%E5%B9%B3%E7%B6%93/ 、ctext https://ctext.org/datawiki.pl?if=en&res=591650 （残存57巻/170巻）,著作権切れ。電子テキスト条件要確認,,候補（2026-12-16登録）道教・巨大
+zizhi-tongjian,candidate,,,資治通鑑,Zizhi Tongjian,,,,,,,抄訳のみ（精選訳市販中、全訳刊行中で完結未確認）,電子テキストあり: ctext.org https://ctext.org/wiki.pl?if=gb&res=638056 （OCR由来）,著作権切れ。ctext転載条件要確認,,候補（2026-12-16登録）史書・巨大
+jingde-chuandeng,candidate,,,景徳伝灯録,Jingde Chuandeng Lu,,,,,,,抄訳のみ（選訳2008等、まとまった現代語訳なし）,電子テキストあり: CBETA T51n2076 https://cbetaonline.dila.edu.tw/zh/T2076,原典著作権切れ。CBETA条件要確認（CC BY-NC-SA）,,候補（2026-12-16登録）禅
+kojiki-den,candidate,,,古事記伝,Kojikiden,,,,,,,抄訳のみ（現代語訳全訳なし）,スキャンのみ: NDL https://dl.ndl.go.jp/pid/1920805,著作権切れ。校訂本・画像条件要確認,,候補（2026-12-16登録）本居宣長
+lingbao-wuliang,candidate,,,霊宝無量度人上品妙経,Lingbao Wuliang Duren,,,,,,,なし（日本語訳確認できず）,電子テキストあり: 中文ウィキソース https://zh.wikisource.org/zh-hans/%E9%9D%88%E5%AF%B6%E7%84%A1%E9%87%8F%E5%BA%A6%E4%BA%BA%E4%B8%8A%E5%93%81%E5%A6%99%E7%B6%93/14,原典著作権切れ。転載ライセンス要確認,,候補（2026-12-16登録）道教
+shangqing-dadong,candidate,,,上清大洞真経,Shangqing Dadong Zhenjing,,,,,,,なし（日本語訳書確認できず）,電子テキストあり: ctext https://ctext.org/wiki.pl?if=en&chapter=170474,原典著作権切れ。ctext条件要確認,,候補（2026-12-16登録）道教
+dasheng-xuanlun,candidate,,,大乗玄論,Dasheng Xuanlun,,,,,,,不明（国訳一切経1989改訂版あり、販売状況未確認）,電子テキストあり: SAT/CBETA 大正蔵No.1853。案内 https://ndlsearch.ndl.go.jp/rnavi/humanities/post_101024,原典著作権切れ。SAT/CBETA条件要確認,,候補（2026-12-16登録）吉蔵
+dainichikyo-sho,candidate,,,大日経疏,Dainichikyo-sho,,,,,,,抄訳のみ（宮坂訳注 巻1-3抄出、市販中）,電子テキストあり: CBETA T39n1796。ライセンス https://cbeta.org/en/copyright,原典著作権切れ。CBETA CC BY-NC-SA 4.0,,候補（2026-12-16登録）一行・候補9作
+shinto-gobusho,candidate,,,神道五部書,Shinto Gobusho,,,,,,,なし（市販現代語訳なし。ウェブ口語訳あり）,電子テキストあり: Inuuu JAPAN https://inuuu.inumakedon.com/library/shinto-gobusho/ （国史大系本）,著作権切れ。校訂版・ウェブ訳権利要確認,,候補（2026-12-16登録）神道
+zhuzi-yulei,candidate,,,朱子語類,Zhuzi Yulei,,,,,,,抄訳のみ（訳注分冊刊行中、全140巻完訳なし）,電子テキストあり: ctext https://ctext.org/wiki.pl?if=gb&res=413318&remap=gb （OCR由来）,著作権切れ。ctext条件要確認,,候補（2026-12-16登録）朱子学・巨大
+chunqiu-guliang,candidate,,,春秋穀梁伝,Chunqiu Guliang Zhuan,,,,,,,絶版・入手困難（岩本訳注1988 SoldOut）,電子テキストあり: ctext https://ctext.org/wiki.pl?if=gb&chapter=478674,著作権切れ。ctext条件要確認,,候補（2026-12-16登録）経学
+zhouli,candidate,,,周礼,Zhouli,,,,,,,絶版・入手困難（本田『周礼通釈』1977-79、古本のみ）,電子テキストあり: ctext等リンク集 http://yatanavi.org/linkch/kei.htm （本文URL直接確認できず）,著作権切れ,,候補（2026-12-16登録）経学
+gorin-kyuji,candidate,,,五輪九字明秘密釈,Gorin Kuji,,,,,,,絶版・入手困難（国訳一切経1989、古書高額）,"電子テキストあり: SAT 大正蔵79巻No.2514 https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?mode=detail&useid=2514_,00,0016&nonum=1&kaeri=",原典著作権切れ。SAT条件要確認（転載不可）,,候補（2026-12-16登録）覚鑁
+proclus-platonic-theology,candidate,,,プロクロス『プラトン神学』,Platonic Theology,,,,,,,なし（日本語訳確認できず。『神学綱要』は別作）,スキャンのみ: 1618年版 https://neoplatonism.org/text/proclus-platonic-theology-portus-1618/ 。標準校訂版1968-97は電子テキストなし,原典著作権切れ。標準校訂版は著作権存続,,候補（2026-12-16登録）作業中（Claude Duet）
+eckhart,candidate,,,エックハルト説教集,Meister Eckhart,,,,,,,抄訳のみ（岩波文庫1990等選集。ラテン語説教全56篇訳2011あり）,スキャン/英訳全文: Internet Archive https://archive.org/stream/meistereckhart0001eckh/meistereckhart0001eckh_djvu.txt 。独語統一電子テキスト未確認,原典著作権切れ。近代校訂版条件要確認,,候補（2026-12-16登録）神秘主義
+galen,candidate,,,ガレノス著作集,Galen,,,,,,,抄訳のみ（個別著作訳市販中、全集訳なし）,電子テキストあり: Perseus/First1KGreek 例 https://atlas.perseus.tufts.edu/library/urn:cts:greekLit:tlg0057.tlg085/,原典著作権切れ。CC BY-SA 4.0表示あり（個別確認）,,候補（2026-12-16登録）医学・巨大
+hippocrates,candidate,,,ヒポクラテス全集,Hippocratic Corpus,,,,,,,絶版・入手困難（全集訳は古書。抄訳岩波文庫2022市販中）,電子テキストあり: Perseus https://www.perseus.tufts.edu/hopper/text?doc=intro&fromdoc=Perseus:text:1999.01.0251 （一部）,著作権切れ。Perseus CC BY-SA,,候補（2026-12-16登録）医学
+boehme,candidate,,,ヤーコプ・ベーメ『アウローラ』,Aurora,,,,,,,市販中（薗田訳2000、電子版2024）,"電子テキストあり: Zeno.org（独語全文）http://www.zeno.org/Philosophie/M/B%C3%B6hme,+Jakob/Aurora+oder+Morgenr%C3%B6te+im+Aufgang/3.+Von+der+hochgebenedeiten+triumphierenden+heiligen,+heiligen,+heiligen+Dreifaltigkeit,+Gott+Vater,+Sohn,+Heiliger+Geist,+einiger+Gott?hl=%2A%5Bae%5D%5Byiu%5Dh%25s{1;2}",著作権切れ。Zeno校訂版条件要確認,,候補（2026-12-16登録）神秘主義
+swedenborg,candidate,,,スウェーデンボルグ『天界の秘義』,Arcana Coelestia,,,,,,,絶版・入手困難（柳瀬訳全28巻1970-89、古書のみ）,電子テキストあり（英訳OCR）: Internet Archive https://archive.org/details/arcanacaelestia06swed 。ラテン語原典全巻は不明,著作権切れ,,候補（2026-12-16登録）巨大
+babylonian-talmud,candidate,,,バビロニア・タルムード,Babylonian Talmud,,,,,,,抄訳のみ（抜粋のみ、完全訳なし）,電子テキストあり: Sefaria（紹介 https://practice.j101.net/sefaria-org 、本文URL直接確認できず）,原典著作権切れ。Steinsaltz英訳CC BY-NC、版ごと要確認,,候補（2026-12-16登録）巨大
+zohar,candidate,,,ゾーハル,Zohar,,,,,,,抄訳のみ（独語抄訳からの邦訳、全訳なし）,電子テキストあり: Sefaria 例 https://www.sefaria.org/Zohar%2C_Vayakhel.15.206-17.218,原典著作権切れ。Sefaria版ライセンス要確認,,候補（2026-12-16登録）カバラー・巨大
+shahnameh,candidate,,,シャーナーメ,Shahnameh,,,,,,,抄訳のみ（東洋文庫1969・岩波文庫1999とも抄訳）,電子テキストあり: Ganjoor（ペルシア語全文、紹介 https://www.spectrecreation.com/apadana/shahnameh/ ）,原典著作権切れ。モスクワ版/Ganjoor条件要確認,,候補（2026-12-16登録）ペルシア叙事詩・巨大
+tabari,candidate,,,タバリー『預言者と諸王の歴史』,Tarikh al-Tabari,,,,,,,抄訳のみ（部分刊行、全訳完了未確認）,電子テキストあり: Shamela由来 https://hadits.net/sirah/books/al-tabari,原典著作権切れ。校訂・転載条件要確認,,候補（2026-12-16登録）史書・巨大
+dead-sea-scrolls,candidate,,,死海文書,Dead Sea Scrolls,,,,,,,市販中（ぷねうま舎全12冊、既刊販売中）,電子テキストあり: ETCBC/dss https://github.com/ETCBC/dss,原典著作権切れ。転写CC BY-NC 4.0,,候補（2026-12-16登録）文書ごと
+mishnah,candidate,,,ミシュナー,Mishnah,,,,,,,なし（日本語完全訳確認できず）,電子テキストあり: Sefaria 例 https://www.sefaria.org/Mishnah_Berakhot.1?ven=Mishnah_Yomit_by_Dr._Joshua_Kulp,原文著作権切れ。Sefaria版ごとCC0/BY/BY-SA/BY-NC、要確認,,候補（2026-12-16登録）ユダヤ
+bahir,candidate,,,セフェル・ハ＝バーヒール,Sefer ha-Bahir,,,,,,,なし（日本語訳書確認できず）,電子テキストあり: Hekhal https://hekhal.org/texts/sefer-ha-bahir,著作権切れ。転記CC-BY-SA。Kaplan英訳は存続,,候補（2026-12-16登録）カバラー
+bundahishn,candidate,,,ブンダヒシュン,Bundahishn,,,,,,,絶版・入手困難（紀要訳2009-11、書籍市販確認できず）,電子テキストあり（英訳）: avesta.org https://avesta.org/pahlavi/bundahis.pdf 。パフラヴィー語原典は不明,著作権切れ。avesta.org CC-BY 4.0,,候補（2026-12-16登録）ゾロアスター
+rumi-masnavi,candidate,,,ルーミー『精神的マスナヴィー』,Masnavi,,,,,,,抄訳のみ（1964収録等、全訳市販本なし）,電子テキストあり: Ganjoor（ganjoor.net/moulavi/masnavi）、報告 https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-21K00452/,著作権切れ。Ganjoorライセンス未確認,,候補（2026-12-16登録）スーフィー・巨大
+avicenna-shifa,candidate,,,アヴィセンナ『治癒の書』,Kitab al-Shifa,,,,,,,抄訳のみ（『魂について』2012等部分訳）,スキャンのみ: Internet Archive https://archive.org/details/avicenna-the-physics-of-the-healing-kitab-al-shifa-a-parallel-english-arabic-text-in-two-volumes,原典著作権切れ。現代校訂版権利要確認,,候補（2026-12-16登録）哲学・巨大
+ugaritic,candidate,,,ウガリット神話（バアル叙事詩）,Baal Cycle,,,,,,,絶版・入手困難（谷川訳1998販売休止）,電子テキストあり: Copenhagen Ugaritic Corpus https://github.com/DT-UCPH/cuc,原典著作権切れ。CUC CC BY-NC 4.0。KTU音写版は存続,,候補（2026-12-16登録）古代近東
+atrahasis,candidate,,,アトラ・ハシース叙事詩,Atrahasis,,,,,,,絶版・入手困難（『古代オリエント集』1978/80所収）,電子テキストあり: eBL/SEAL https://seal.huji.ac.il/node/1518?tid=80,原典著作権切れ。eBL翻字CC BY-NC-SA 4.0例あり,,候補（2026-12-16登録）古代近東
+coffin-texts,candidate,,,コフィン・テキスト,Coffin Texts,,,,,,,なし（日本語全訳・抄訳書確認できず）,電子テキストあり: MORTEXVAR http://database.mortexvar.com,原典著作権切れ。de Buck版/MORTEXVAR条件要確認,,候補（2026-12-16登録）エジプト
+kumarbi,candidate,,,クマルビ神話,Kumarbi Cycle,,,,,,,抄訳のみ（『古代オリエント集』1978所収）,電子テキストあり（部分）: https://snakecult.net/texts/hittite-kingship-in-heaven-kumarbi-theogony/,原文著作権切れ。転写・校訂版権利要確認,,候補（2026-12-16登録）ヒッタイト
+popol-vuh,candidate,,,ポポル・ヴフ,Popol Vuh,,,,,,,市販中（中公文庫、重訳）,電子テキストあり: Mesoweb キチェ語転記PDF https://www.mesoweb.com/publications/Christenson/PV-Original.pdf,原典著作権切れ。Christenson転記は現代著作物、要確認,,候補（2026-12-16登録）マヤ
+chilam-balam,candidate,,,チラム・バラムの書,Chilam Balam,,,,,,,抄訳のみ（新潮社1981選訳）,スキャンのみ: Internet Archive https://archive.org/details/libro-de-chilam-balam-de-chumayel 。マヤ語電子テキスト不明,著作権切れ。Roys訳非商用注記要確認,,候補（2026-12-16登録）マヤ
+lebor-gabala,candidate,,,アイルランド来寇の書,Lebor Gabala Erenn,,,,,,,なし（日本語訳確認できず）,電子テキストあり: Internet Archive（Macalister編訳OCR）https://archive.org/stream/leborgablare01macauoft/leborgablare01macauoft_djvu.txt,中世原典著作権切れ。Macalister編訳部分要確認,,候補（2026-12-16登録）アイルランド
+geser,candidate,,,ゲセル王伝,Epic of King Gesar,,,,,,,絶版・入手困難（若松訳1993注文不可、部分的訳あり）,不明（公開電子テキスト確認できず。諸版多く底本特定要検討）,伝承・古刊本著作権切れ。現代校訂版要確認,,候補（2026-12-16登録）チベット・巨大
+milarepa,candidate,,,ミラレパの十万歌,Hundred Thousand Songs,,,,,,,絶版・入手困難（1983年訳、古書高額。英訳重訳）,スキャンのみ: BDRC https://archive.org/details/bdrc-W21762 。etext有無不明,原典著作権切れ。刊本・スキャン条件要確認,,候補（2026-12-16登録）チベット
+manas,candidate,,,マナス叙事詩,Epic of Manas,,,,,,,抄訳のみ（若松訳2001-05、第一部の一部）,不明（キルギス語全文電子テキスト確認できず）,要確認（吟唱者1930没、定本1984-95刊）,,候補（2026-12-16登録）キルギス・巨大
+jangar,candidate,,,ジャンガル叙事詩,Jangar,,,,,,,抄訳のみ（若松訳1995抄訳、在庫不明）,不明（電子テキスト確認できず）,要確認（採録者・校訂版権利不明）,,候補（2026-12-16登録）モンゴル
+icelandic-sagas,candidate,,,アイスランド・サガ集,Icelandic Sagas,,,,,,,市販中（新潮社2024主要6編。未訳サガ多い）,電子テキストあり: heimskringla.no http://heimskringla.no/index.php?title=Main_Page&direction=prev&oldid=67143,原文著作権切れ。近代校訂版含むため要確認,,候補（2026-12-16登録）北欧
+igor-tale,candidate,,,イーゴリ遠征物語,Tale of Igor Campaign,,,,,,,絶版・入手困難（岩波文庫1983、中古のみ）,電子テキストあり: 露語Wikisource https://ru.wikisource.org/wiki/%D0%A1%D0%BB%D0%BE%D0%B2%D0%BE_%D0%BE_%D0%BF%D0%BE%D0%BB%D0%BA%D1%83_%D0%98%D0%B3%D0%BE%D1%80%D0%B5%D0%B2%D0%B5/%D0%A2%D0%B5%D0%BA%D1%81%D1%82,著作権切れ。Wikisourceライセンス未確認,,候補（2026-12-16登録）ロシア
+ghazali-mishkat,candidate,,,ガザーリー『光の壁龕』,Mishkat al-Anwar,,,,,,,市販中（東洋文庫2013に全訳収録）,電子テキストあり: OpenITI（解説 https://www.mashraba.org/read/mishkat/about ）,著作権切れ。OpenITI CC BY-NC-SA 4.0、校訂版は著作権あり注記,,候補（2026-12-16登録）保留: 市販全訳あり
+seiyu-ishiki,candidate,,,成唯識論,Cheng Weishi Lun,,,,,,,抄訳のみ（現代語訳・講義は巻4-6のみ刊行）,電子テキストあり: CBETA T31n1585（書誌 https://ask.bunkankun.org/KR6/KR6n/KR6n0016 ）,著作権切れ。CBETA条件要確認（CC BY-NC-SA）,,候補（2026-12-16登録）候補9作
+sankyo-shiki,candidate,,,三教指帰,Sankyo Shiki,,,,,,,市販中（角川ソフィア2007、中公2003）,スキャンのみ: NDL https://dl.ndl.go.jp/pid/819333/1/7 。底本は定本弘法大師全集,著作権切れ。現代校訂版権利要確認,,候補（2026-12-16登録）候補9作・底本要確認
+kenkairon,candidate,,,顕戒論,Kenkairon,,,,,,,市販中（現代語訳2021在庫あり）,電子テキストあり: SAT 大正蔵74巻No.2376（直接URL確認できず、所在 https://keishosho.jp/buddhism/schools/tendai ）,原典著作権切れ。SAT条件要確認,,候補（2026-12-16登録）候補9作・底本要確認
+ojo-yoshu,candidate,,,往生要集,Ojo Yoshu,,,,,,,市販中（新訳2017完訳、講談社2018）,電子テキストあり: SAT 大正蔵No.2682。案内 https://ndlsearch.ndl.go.jp/rnavi/humanities/post_101024,原典著作権切れ。SAT条件要確認,,候補（2026-12-16登録）候補9作・底本要確認
+yanagita-tono,candidate,,,柳田国男『遠野物語』,Tono Monogatari,,,,,,,市販中（文庫版・現代語訳とも）,電子テキストあり: 青空文庫 https://www.aozora.gr.jp/cards/001566/card52504.html,著作権切れ,,候補（2026-12-17登録）民俗・青空文庫
+yanagita-kaijo,candidate,,,柳田国男『海南小記』,Kainan Shoki,,,,,,,市販中（角川ソフィア2013）,電子テキストあり: 青空文庫（作品ID 53816/55608、直接URL不明）。スキャン https://commons.m.wikimedia.org/wiki/File:NDL1871757_%E6%B5%B7%E5%8D%97%E5%B0%8F%E8%A8%98_part2.pdf,著作権切れ,,候補（2026-12-17登録）民俗
+orikuchi-shisha,candidate,,,折口信夫『死者の書』,Shisha no Sho,,,,,,,市販中（角川ソフィア2017等）,電子テキストあり: 青空文庫 https://www.aozora.gr.jp/cards/000933/card4398.html,著作権切れ,,候補（2026-12-17登録）民俗・小説
+orikuchi-kodai,candidate,,,折口信夫『古代研究』,Kodai Kenkyu,,,,,,,市販中（角川ソフィア全6冊2016-17）,電子テキストあり: 青空文庫論文群 https://ao-read.com/authors/933/ 、NDL https://dl.ndl.go.jp/pid/1449506,著作権切れ,,候補（2026-12-17登録）民俗
+miyamoto-wasure,candidate,,,宮本常一『忘れられた日本人』,Wasurerareta Nihonjin,,,,,,,市販中（岩波文庫）,スキャンのみ: NDL館内限定 https://ndlsearch.ndl.go.jp/books/R100000002-I000001681094,要確認（1907-1981、著作権存続中）,,候補（2026-12-17登録）民俗・著作権要確認
+minakata-essays,candidate,,,南方熊楠 随筆集,Minakata Kumagusu Essays,,,,,,,市販中（ちくま学芸文庫）,電子テキストあり: 青空文庫 例 https://www.aozora.gr.jp/cards/000093/card526.html,著作権切れ。編成・解説は要確認,,候補（2026-12-17登録）民俗・博物
+edo-fuzoku,candidate,,,江戸風俗誌（守貞謾稿）,Morisada Manko,,,,,,,市販中（翻刻のみ。現代語訳全訳なし）,スキャンのみ/翻刻必要: NDL自筆稿本 https://ndlsearch.ndl.go.jp/books/R100000039-I2542961,著作権切れ（pdm）。校訂・翻刻部分要確認,,候補（2026-12-17登録）風俗・喜田川守貞
+edo-meisho,candidate,,,江戸名所図会,Edo Meisho Zue,,,,,,,なし（全編現代語訳なし。校註本あり）,スキャンあり: NDL https://dl.ndl.go.jp/pid/2563380 。翻刻例 https://app.honkoku.org/transcription/33C3110BB079CAF6C9A50455E062A887/14,原典著作権切れ。校註・翻刻成果物条件要確認,,候補（2026-12-17登録）地誌・図版
+wakan-sansai,candidate,,,和漢三才図会,Wakan Sansai Zue,,,,,,,市販中（東洋文庫全18巻現代語訳）,スキャンのみ: NDL https://dl.ndl.go.jp/pid/1899462,著作権切れ（pdm）,,候補（2026-12-17登録）百科・図版
+honcho-shokkan,candidate,,,本朝食鑑,Honcho Shokkan,,,,,,,絶版・入手困難（東洋文庫全5巻1976-81完訳、古書のみ）,電子テキストあり: Inuuu JAPAN 例 https://inuuu.inumakedon.com/library/honcho-shokkan/kado/ 。スキャンNDL元禄刊本,著作権切れ。島田訳注は存続中,,候補（2026-12-17登録）食文化
+nogyo-zensho,candidate,,,農業全書,Nogyo Zensho,,,,,,,市販中（日本農書全集1978、現代語訳付）,スキャンのみ: NDL https://dl.ndl.go.jp/pid/2557373 。翻刻はルーラル電子図書館 https://lib.ruralnet.or.jp/ns/01kanjun.html,著作権切れ。翻刻・現代語訳は転載不可,,候補（2026-12-17登録）農書・宮崎安貞
+kaibara-yojokun,candidate,,,貝原益軒『養生訓』,Yojokun,,,,,,,市販中（現代語訳・岩波文庫）,電子テキストあり（部分確認）: https://www.ne.jp/asahi/poko/apple/youjyoukun1.html 全文か不明,著作権切れ,,候補（2026-12-17登録）養生
+terakoya,candidate,,,寺子屋往来物集,Oraimono,,,,,,,不明（特定書名の訳・翻刻集確認できず。日本教科書大系往来編1978あり）,スキャンのみ: 広島大・東京学芸大アーカイブ（案内 https://ndlsearch.ndl.go.jp/rnavi/business/post_102022 ）,要確認（対象未特定）,,候補（2026-12-17登録）教育・風俗
+edo-gonin,candidate,,,江戸の町人風俗（絵本江戸土産等）,Ehon Edo Miyage,,,,,,,抄訳のみ（翻刻・現代表記一部ウェブ公開）,電子テキストあり: 翻刻 http://ezoushi.g2.xrea.com/edomiyage.html ／スキャンNDL https://dl.ndl.go.jp/pid/8369312/1/5 （2系統あり）,著作権切れ。転載・画像条件要確認,,候補（2026-12-17登録）風俗・図版
+meiji-fuzoku,candidate,,,明治風俗誌,Meiji Fuzokushi,,,,,,,不明（作品特定できず。候補: 黄遵憲『日本雑事詩』/柴田宵曲『明治風物誌』/藤沢衛彦『明治風俗史』）,不明,不明,,候補（2026-12-17登録）風俗
+aichi-folklore,candidate,,,諸国風俗問状答,Shokoku Fuzoku Monjo Kotae,,,,,,,なし（全体現代語訳なし。校註1942、秋田分のみ現代語訳2016）,不明（NDL書誌NDLJP:1460055、公開スキャン未確認）,原典著作権切れ。写本所蔵・利用条件要確認,,候補（2026-12-17登録）民俗史料
+kyodo-kenkyu,candidate,,,郷土研究（柳田・高木）,Kyodo Kenkyu,,,,,,,絶版・入手困難（1913-17雑誌、複製版1975-76）,不明（電子テキスト確認できず。NDL https://ndlsearch.ndl.go.jp/books/R100000002-I000000005465 ）,要確認（寄稿者ごと）,,候補（2026-12-17登録）民俗雑誌
+minzoku-geijutsu,candidate,,,民俗芸術,Minzoku Geijutsu,,,,,,,絶版・入手困難（1928-32、複製版1973）,不明（電子テキスト確認できず）,要確認（寄稿者ごと）,,候補（2026-12-17登録）雑誌
+watabe-other,candidate,,,渡部彝 その他の著書,Watabe works,,,,,,,なし（現代語訳確認できず）。著者は江戸後期国学者・松江の商人。著作:『出雲神社巡拝記』1833全10巻、『出雲神社考』1833、『出雲稽古知今図説』写本,スキャンのみ: 島根大学 https://da.lib.shimane-u.ac.jp/content/ja/692 。翻刻から必要,著作権切れ。写本纂補部分・画像条件要確認,,候補（2026-12-17登録）要調査: 著者・書目確認
+frazer-golden,candidate,,,フレイザー『金枝篇』,The Golden Bough,,,,,,,市販中（国書刊行会完訳刊行中、岩波文庫は簡約版訳）,電子テキストあり: Gutenberg簡約版 https://www.gutenberg.org/ebooks/3623 、第3版1巻 https://www.gutenberg.org/files/59607/59607-h/59607-h.htm,著作権切れ,,候補（2026-12-17登録）民俗・神話・巨大
+tylor-primitive,candidate,,,タイラー『原始文化』,Primitive Culture,,,,,,,市販中（国書刊行会2019全訳）,電子テキストあり: Gutenberg https://www.gutenberg.org/ebooks/70458,著作権切れ,,候補（2026-12-17登録）人類学
+grimm-mythology,candidate,,,グリム『ドイツ神話学』,Deutsche Mythologie,,,,,,,なし（未邦訳と明記した報告あり）,電子テキストあり: Gutenberg-DE https://www.projekt-gutenberg.org/grimm/demyth/chap012.html ／スキャン https://archive.org/details/11256264bsb,著作権切れ。転載条件要確認,,候補（2026-12-17登録）神話・民俗
+eliade-shamanism,candidate,,,エリアーデ『シャーマニズム』,Shamanism,,,,,,,絶版・入手困難（ちくま学芸文庫2004品切れ）,合法な電子テキスト確認できず,著作権存続中・要確認（1907-1986、許諾必要）,,候補（2026-12-17登録）著作権要確認
