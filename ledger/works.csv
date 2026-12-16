@@ -206,3 +206,56 @@ rishukyo,published,muse,2026-12-14T23:35:00+09:00,大楽金剛不空真実三摩
 kishinron,published,muse,2026-12-15T00:19:00+09:00,大乗起信論,大乘起信論,起信論;きしんろん;T32n1666,馬鳴（真諦訳）,Aśvaghoṣa;Paramārtha,,,全1巻,,『大正新脩大蔵経』第32巻 No.1666（CBETA電子テキスト）,CC BY-NC-SA,kishinron,大乗起信論・現代語訳＋語釈・解説・書き下し文
 churon,published,muse,2026-12-15T05:00:00+09:00,中論,中論,ちゅうろん;T30n1564,龍樹（青目釈・鳩摩羅什訳）,Nāgārjuna;Kumārajīva,,,全4巻,,『大正新脩大蔵経』第30巻 No.1564（CBETA電子テキスト）,CC BY-NC-SA,churon,中論・現代語訳＋語釈・解説・書き下し文
 rigveda,in_progress,muse,2026-12-15T16:04:21+09:00,リグ・ヴェーダ,Ṛgveda,Rigveda;Rgveda;リグヴェーダ,,,,,全10巻1028讃歌,辻直四郎訳は抄訳のみ・全訳単行本なし,GRETIL電子テキスト（底本 Aufrecht『Die Hymnen des Rig Veda』第2版1877）https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvh1-10u.htm,底本はPD・GRETILは参照表記ありのため記事では底本明記＋リンク,rigveda,第1巻全191讃歌訳・解説済み（Gemini訳、2026-12-15）。第1巻は3投稿（1〜73/74〜126/127〜191）。第1〜7巻620讃歌公開済み（2026-12-16）。混入修正メモ: 第3巻記事巻末に「他 1 件」行・依頼文・Gemini問いかけの3件、第6巻記事巻末に依頼文と応答導入の2段落が残存し、ハーミーが修正予定（2026-12-16発見）。原稿チェックでは「続行」単独行・「下さい」「いただければ」等の依頼文・問いかけ・出典名行・引用マーカーを必ず検索する。
+atharva-veda,candidate,,,アタルヴァ・ヴェーダ,Atharvaveda,,,,,,,要確認,,,,候補（2026-12-16登録）ヴェーダ
+mahabharata,candidate,,,マハーバーラタ,Mahabharata,,,,,,,要確認,,,,候補（2026-12-16登録）インド叙事詩・巨大
+vishnu-purana,candidate,,,ヴィシュヌ・プラーナ,Vishnu Purana,,,,,,,要確認,,,,候補（2026-12-16登録）プラーナ
+shatapatha-brahmana,candidate,,,シャタパタ・ブラーフマナ,Shatapatha Brahmana,,,,,,,要確認,,,,候補（2026-12-16登録）ブラーフマナ
+jain-agama,candidate,,,ジャイナ教聖典（アーガマ）,Jaina Agama,,,,,,,要確認,,,,候補（2026-12-16登録）ジャイナ
+devi-gita,candidate,,,デーヴィー・ギーター,Devi Gita,,,,,,,要確認,,,,候補（2026-12-16登録）シャークタ
+taipingjing,candidate,,,太平経,Taipingjing,,,,,,,要確認,,,,候補（2026-12-16登録）道教・巨大
+zizhi-tongjian,candidate,,,資治通鑑,Zizhi Tongjian,,,,,,,要確認,,,,候補（2026-12-16登録）史書・巨大
+jingde-chuandeng,candidate,,,景徳伝灯録,Jingde Chuandeng Lu,,,,,,,要確認,,,,候補（2026-12-16登録）禅
+kojiki-den,candidate,,,古事記伝,Kojikiden,,,,,,,要確認,,,,候補（2026-12-16登録）本居宣長
+lingbao-wuliang,candidate,,,霊宝無量度人上品妙経,Lingbao Wuliang Duren,,,,,,,要確認,,,,候補（2026-12-16登録）道教
+shangqing-dadong,candidate,,,上清大洞真経,Shangqing Dadong Zhenjing,,,,,,,要確認,,,,候補（2026-12-16登録）道教
+dasheng-xuanlun,candidate,,,大乗玄論,Dasheng Xuanlun,,,,,,,要確認,,,,候補（2026-12-16登録）吉蔵
+dainichikyo-sho,candidate,,,大日経疏,Dainichikyo-sho,,,,,,,要確認,,,,候補（2026-12-16登録）一行・候補9作
+shinto-gobusho,candidate,,,神道五部書,Shinto Gobusho,,,,,,,要確認,,,,候補（2026-12-16登録）神道
+zhuzi-yulei,candidate,,,朱子語類,Zhuzi Yulei,,,,,,,要確認,,,,候補（2026-12-16登録）朱子学・巨大
+chunqiu-guliang,candidate,,,春秋穀梁伝,Chunqiu Guliang Zhuan,,,,,,,要確認,,,,候補（2026-12-16登録）経学
+zhouli,candidate,,,周礼,Zhouli,,,,,,,要確認,,,,候補（2026-12-16登録）経学
+gorin-kyuji,candidate,,,五輪九字明秘密釈,Gorin Kuji,,,,,,,要確認,,,,候補（2026-12-16登録）覚鑁
+proclus-platonic-theology,candidate,,,プロクロス『プラトン神学』,Platonic Theology,,,,,,,要確認,,,,候補（2026-12-16登録）作業中（Claude Duet）
+eckhart,candidate,,,エックハルト説教集,Meister Eckhart,,,,,,,要確認,,,,候補（2026-12-16登録）神秘主義
+galen,candidate,,,ガレノス著作集,Galen,,,,,,,要確認,,,,候補（2026-12-16登録）医学・巨大
+hippocrates,candidate,,,ヒポクラテス全集,Hippocratic Corpus,,,,,,,要確認,,,,候補（2026-12-16登録）医学
+boehme,candidate,,,ヤーコプ・ベーメ『アウローラ』,Aurora,,,,,,,要確認,,,,候補（2026-12-16登録）神秘主義
+swedenborg,candidate,,,スウェーデンボルグ『天界の秘義』,Arcana Coelestia,,,,,,,要確認,,,,候補（2026-12-16登録）巨大
+babylonian-talmud,candidate,,,バビロニア・タルムード,Babylonian Talmud,,,,,,,要確認,,,,候補（2026-12-16登録）巨大
+zohar,candidate,,,ゾーハル,Zohar,,,,,,,要確認,,,,候補（2026-12-16登録）カバラー・巨大
+shahnameh,candidate,,,シャーナーメ,Shahnameh,,,,,,,要確認,,,,候補（2026-12-16登録）ペルシア叙事詩・巨大
+tabari,candidate,,,タバリー『預言者と諸王の歴史』,Tarikh al-Tabari,,,,,,,要確認,,,,候補（2026-12-16登録）史書・巨大
+dead-sea-scrolls,candidate,,,死海文書,Dead Sea Scrolls,,,,,,,要確認,,,,候補（2026-12-16登録）文書ごと
+mishnah,candidate,,,ミシュナー,Mishnah,,,,,,,要確認,,,,候補（2026-12-16登録）ユダヤ
+bahir,candidate,,,セフェル・ハ＝バーヒール,Sefer ha-Bahir,,,,,,,要確認,,,,候補（2026-12-16登録）カバラー
+bundahishn,candidate,,,ブンダヒシュン,Bundahishn,,,,,,,要確認,,,,候補（2026-12-16登録）ゾロアスター
+rumi-masnavi,candidate,,,ルーミー『精神的マスナヴィー』,Masnavi,,,,,,,要確認,,,,候補（2026-12-16登録）スーフィー・巨大
+avicenna-shifa,candidate,,,アヴィセンナ『治癒の書』,Kitab al-Shifa,,,,,,,要確認,,,,候補（2026-12-16登録）哲学・巨大
+ugaritic,candidate,,,ウガリット神話（バアル叙事詩）,Baal Cycle,,,,,,,要確認,,,,候補（2026-12-16登録）古代近東
+atrahasis,candidate,,,アトラ・ハシース叙事詩,Atrahasis,,,,,,,要確認,,,,候補（2026-12-16登録）古代近東
+coffin-texts,candidate,,,コフィン・テキスト,Coffin Texts,,,,,,,要確認,,,,候補（2026-12-16登録）エジプト
+kumarbi,candidate,,,クマルビ神話,Kumarbi Cycle,,,,,,,要確認,,,,候補（2026-12-16登録）ヒッタイト
+popol-vuh,candidate,,,ポポル・ヴフ,Popol Vuh,,,,,,,要確認,,,,候補（2026-12-16登録）マヤ
+chilam-balam,candidate,,,チラム・バラムの書,Chilam Balam,,,,,,,要確認,,,,候補（2026-12-16登録）マヤ
+lebor-gabala,candidate,,,アイルランド来寇の書,Lebor Gabala Erenn,,,,,,,要確認,,,,候補（2026-12-16登録）アイルランド
+geser,candidate,,,ゲセル王伝,Epic of King Gesar,,,,,,,要確認,,,,候補（2026-12-16登録）チベット・巨大
+milarepa,candidate,,,ミラレパの十万歌,Hundred Thousand Songs,,,,,,,要確認,,,,候補（2026-12-16登録）チベット
+manas,candidate,,,マナス叙事詩,Epic of Manas,,,,,,,要確認,,,,候補（2026-12-16登録）キルギス・巨大
+jangar,candidate,,,ジャンガル叙事詩,Jangar,,,,,,,要確認,,,,候補（2026-12-16登録）モンゴル
+icelandic-sagas,candidate,,,アイスランド・サガ集,Icelandic Sagas,,,,,,,要確認,,,,候補（2026-12-16登録）北欧
+igor-tale,candidate,,,イーゴリ遠征物語,Tale of Igor Campaign,,,,,,,要確認,,,,候補（2026-12-16登録）ロシア
+ghazali-mishkat,candidate,,,ガザーリー『光の壁龕』,Mishkat al-Anwar,,,,,,,要確認,,,,候補（2026-12-16登録）保留: 市販全訳あり
+seiyu-ishiki,candidate,,,成唯識論,Cheng Weishi Lun,,,,,,,要確認,,,,候補（2026-12-16登録）候補9作
+sankyo-shiki,candidate,,,三教指帰,Sankyo Shiki,,,,,,,要確認,,,,候補（2026-12-16登録）候補9作・底本要確認
+kenkairon,candidate,,,顕戒論,Kenkairon,,,,,,,要確認,,,,候補（2026-12-16登録）候補9作・底本要確認
+ojo-yoshu,candidate,,,往生要集,Ojo Yoshu,,,,,,,要確認,,,,候補（2026-12-16登録）候補9作・底本要確認
