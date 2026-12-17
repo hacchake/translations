@@ -211,7 +211,7 @@ mahabharata,candidate,,,マハーバーラタ,Mahabharata,,,,,,,市販中（山�
 vishnu-purana,candidate,,,ヴィシュヌ・プラーナ,Vishnu Purana,,,,,,,抄訳のみ（部分訳のみ、全訳書なし）,電子テキストあり: GRETIL https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_viSNupurANa-crit.txt,原典著作権切れ。GRETIL CC BY-NC-SA 4.0,,候補（2026-12-16登録）プラーナ
 shatapatha-brahmana,candidate,,,シャタパタ・ブラーフマナ,Shatapatha Brahmana,,,,,,,抄訳のみ（論文レベルの部分訳のみ）,電子テキストあり: GRETIL（第12カーンダ欠）http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_02_u.htm,原典著作権切れ。GRETIL reference only 要確認,,候補（2026-12-16登録）ブラーフマナ
 jain-agama,candidate,,,ジャイナ教聖典（アーガマ）,Jaina Agama,,,,,,,抄訳のみ（『ジャイナ教聖典選』2022、8点程度）,散在。統一コーパス確認できず。写本画像中心 https://textgridrep.org/project/TGPR-2ba9cb1b-9602-202d-71ce-67e63a29de55,原典著作権切れ。校訂本・電子テキスト条件要確認,,候補（2026-12-16登録）ジャイナ
-devi-gita,candidate,,,デーヴィー・ギーター,Devi Gita,,,,,,,なし（日本語訳確認できず）,電子テキストあり: GRETIL http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_devIgItA.txt,原典著作権切れ。GRETIL CC BY-NC-SA 4.0,,候補（2026-12-16登録）シャークタ
+devi-gita,reserved,muse,2026-12-17T17:07:00+09:00,デーヴィー・ギーター,Devi Gita,,,,,,,なし（日本語訳確認できず）,電子テキストあり: GRETIL http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_devIgItA.txt,原典著作権切れ。GRETIL CC BY-NC-SA 4.0,,候補（2026-12-16登録）シャークタ / Gemini web版で翻訳予定（2026-12-17予約、Muse Spark選定）
 taipingjing,candidate,,,太平経,Taipingjing,,,,,,,抄訳のみ（全訳市販書なし）,電子テキストあり: 斯文 https://siwen.ink/ja/classics/%E5%A4%AA%E5%B9%B3%E7%B6%93/ 、ctext https://ctext.org/datawiki.pl?if=en&res=591650 （残存57巻/170巻）,著作権切れ。電子テキスト条件要確認,,候補（2026-12-16登録）道教・巨大
 zizhi-tongjian,candidate,,,資治通鑑,Zizhi Tongjian,,,,,,,抄訳のみ（精選訳市販中、全訳刊行中で完結未確認）,電子テキストあり: ctext.org https://ctext.org/wiki.pl?if=gb&res=638056 （OCR由来）,著作権切れ。ctext転載条件要確認,,候補（2026-12-16登録）史書・巨大
 jingde-chuandeng,candidate,,,景徳伝灯録,Jingde Chuandeng Lu,,,,,,,抄訳のみ（選訳2008等、まとまった現代語訳なし）,電子テキストあり: CBETA T51n2076 https://cbetaonline.dila.edu.tw/zh/T2076,原典著作権切れ。CBETA条件要確認（CC BY-NC-SA）,,候補（2026-12-16登録）禅
@@ -237,7 +237,7 @@ shahnameh,candidate,,,シャーナーメ,Shahnameh,,,,,,,抄訳のみ（東洋�
 tabari,candidate,,,タバリー『預言者と諸王の歴史』,Tarikh al-Tabari,,,,,,,抄訳のみ（部分刊行、全訳完了未確認）,電子テキストあり: Shamela由来 https://hadits.net/sirah/books/al-tabari,原典著作権切れ。校訂・転載条件要確認,,候補（2026-12-16登録）史書・巨大
 dead-sea-scrolls,candidate,,,死海文書,Dead Sea Scrolls,,,,,,,市販中（ぷねうま舎全12冊、既刊販売中）,電子テキストあり: ETCBC/dss https://github.com/ETCBC/dss,原典著作権切れ。転写CC BY-NC 4.0,,候補（2026-12-16登録）文書ごと
 mishnah,candidate,,,ミシュナー,Mishnah,,,,,,,なし（日本語完全訳確認できず）,電子テキストあり: Sefaria 例 https://www.sefaria.org/Mishnah_Berakhot.1?ven=Mishnah_Yomit_by_Dr._Joshua_Kulp,原文著作権切れ。Sefaria版ごとCC0/BY/BY-SA/BY-NC、要確認,,候補（2026-12-16登録）ユダヤ
-bahir,candidate,,,セフェル・ハ＝バーヒール,Sefer ha-Bahir,,,,,,,なし（日本語訳書確認できず）,電子テキストあり: Hekhal https://hekhal.org/texts/sefer-ha-bahir,著作権切れ。転記CC-BY-SA。Kaplan英訳は存続,,候補（2026-12-16登録）カバラー
+bahir,reserved,muse,2026-12-17T17:07:00+09:00,セフェル・ハ＝バーヒール,Sefer ha-Bahir,,,,,,,なし（日本語訳書確認できず）,電子テキストあり: Hekhal https://hekhal.org/texts/sefer-ha-bahir,著作権切れ。転記CC-BY-SA。Kaplan英訳は存続,,候補（2026-12-16登録）カバラー / Gemini web版で翻訳予定（2026-12-17予約、Muse Spark選定）
 bundahishn,candidate,,,ブンダヒシュン,Bundahishn,,,,,,,絶版・入手困難（紀要訳2009-11、書籍市販確認できず）,電子テキストあり（英訳）: avesta.org https://avesta.org/pahlavi/bundahis.pdf 。パフラヴィー語原典は不明,著作権切れ。avesta.org CC-BY 4.0,,候補（2026-12-16登録）ゾロアスター
 rumi-masnavi,candidate,,,ルーミー『精神的マスナヴィー』,Masnavi,,,,,,,抄訳のみ（1964収録等、全訳市販本なし）,電子テキストあり: Ganjoor（ganjoor.net/moulavi/masnavi）、報告 https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-21K00452/,著作権切れ。Ganjoorライセンス未確認,,候補（2026-12-16登録）スーフィー・巨大
 avicenna-shifa,candidate,,,アヴィセンナ『治癒の書』,Kitab al-Shifa,,,,,,,抄訳のみ（『魂について』2012等部分訳）,スキャンのみ: Internet Archive https://archive.org/details/avicenna-the-physics-of-the-healing-kitab-al-shifa-a-parallel-english-arabic-text-in-two-volumes,原典著作権切れ。現代校訂版権利要確認,,候補（2026-12-16登録）哲学・巨大
@@ -386,7 +386,7 @@ nasir-khusraw-divan,candidate,,,ナーセル・ホスロー『詩集』,Dīvān-
 sanai-hadiqat-al-haqiqa,candidate,,,サナーイー『真理の園』,Ḥadīqat al-Ḥaqīqa,,,,,,,全訳確認できず,有: ganjoor.net/sanaee,原典PD。Ganjoor条件要確認,,候補（2026-12-17登録）神秘主義マスナヴィー 英訳: 抄訳（Stephenson訳1910は第1書のみ）
 anvari-divan,candidate,,,アンワリー『詩集』,Dīvān-i Anwarī,,,,,,,全訳書確認できず。部分訳のみ,有と推定: Ganjoor,原典PD,,候補（2026-12-17登録）頌詩・抒情詩 英訳: 抄訳（選詩のみ）
 khaqani-tuhfat-al-iraqayn,candidate,,,ハーカーニー『二つのイラクの贈物』,Tuḥfat al-ʿIrāqayn,,,,,,,確認できず（不明）,有と推定: Ganjoor。旧石版1877,原典PD,,候補（2026-12-17登録）巡礼叙事詩 英訳: なし／不明
-nizami-makhzan-al-asrar,candidate,,,ニザーミー『神秘の宝庫』,Makhzan al-Asrār,,,,,,,なし（五部作中未訳）,有: Ganjoorペルシア語全文,原典PD。英訳・Ganjoor条件要確認,,候補（2026-12-17登録）神秘主義マスナヴィー（五部作第1作） 英訳: 全訳あり Darab訳1945
+nizami-makhzan-al-asrar,reserved,muse,2026-12-17T17:07:00+09:00,ニザーミー『神秘の宝庫』,Makhzan al-Asrār,,,,,,,なし（五部作中未訳）,有: Ganjoorペルシア語全文,原典PD。英訳・Ganjoor条件要確認,,候補（2026-12-17登録）神秘主義マスナヴィー（五部作第1作） 英訳: 全訳あり Darab訳1945 / Gemini web版で翻訳予定（2026-12-17予約、Muse Spark選定）
 attar-asrar-nama,candidate,,,アッタール『神秘の書』,Asrār-nāma,,,,,,,なし,有: Ganjoor,原典PD。近代校訂は著作権存続,,候補（2026-12-17登録）神秘主義マスナヴィー 英訳: 抄訳（部分英訳のみ）
 attar-musibat-nama,candidate,,,アッタール『厄災の書』,Muṣībat-nāma,,,,,,,なし,有と推定: Ganjoor,原典PD,,候補（2026-12-17登録）神秘主義マスナヴィー 英訳: なし（仏訳全訳1981あり）
 attar-mukhtar-nama,candidate,,,アッタール『四行詩選集』,Mukhtār-nāma,,,,,,,確認できず,有: Ganjoor,原典PD,,候補（2026-12-17登録）四行詩集 英訳: 抄訳（選訳135首等）
@@ -407,7 +407,7 @@ kubra-fawaih-al-jamal,candidate,,,クブラー『美の芳香と威厳の開示�
 kubra-usul-al-ashara,candidate,,,クブラー『十の原理』,al-Uṣūl al-ʿAshara,,,,,,,全訳なし,印刷テキストあり。電子テキスト不明,原作PD。英訳は権利あり,,候補（2026-12-17登録）アラビア語・修行論 英訳: 全訳ありとみられる Zargar訳2013
 simnani-al-urwa,candidate,,,シムナーニー『隠遁と顕現の人々のための取っ手』,al-ʿUrwa li-Ahl al-Khalwa wa’l-Jalwa,,,,,,,全訳なし,印刷校訂版1983。電子テキスト不明,原作PD,,候補（2026-12-17登録）アラビア語・修行論 英訳: 不明（全訳確認できず）
 najm-razi-mirsad-al-ibad,candidate,,,ナジュムッディーン・ラーズィー『神の僕たちの待機所』,Mirṣād al-ʿIbād,,,,,,,全訳なし,印刷校訂版あり。ペルシア語電子テキスト不明,原作PD。校訂・英訳は権利あり,,候補（2026-12-17登録）散文・スーフィー総論 英訳: 全訳あり Algar訳1982
-shabistari-gulshan-i-raz,candidate,,,シャブスタリー『秘密の薔薇園』,Gulshan-i Rāz,,,,,,,全訳なし,有: ganjoor.net/shabestari/golshaneraz,原作・Whinfield訳PD,,候補（2026-12-17登録）マスナヴィー・神秘思想詩 英訳: 全訳あり Whinfield訳1880（本文付き）
+shabistari-gulshan-i-raz,reserved,muse,2026-12-17T17:07:00+09:00,シャブスタリー『秘密の薔薇園』,Gulshan-i Rāz,,,,,,,全訳なし,有: ganjoor.net/shabestari/golshaneraz,原作・Whinfield訳PD,,候補（2026-12-17登録）マスナヴィー・神秘思想詩 英訳: 全訳あり Whinfield訳1880（本文付き） / Gemini web版で翻訳予定（2026-12-17予約、Muse Spark選定）
 ibn-arabi-turjuman-al-ashwaq,candidate,,,イブン・アラビー『熱望の翻訳者』,Turjumān al-Ashwāq,,,,,,,抄訳のみ（紀要論文2019）,有: Nicholson版1911にアラビア語本文,原作・Nicholson版PD。Sells訳は権利あり,,候補（2026-12-17登録）アラビア語神秘詩 英訳: 全訳あり Sells訳2021。Nicholson訳1911は自注抄訳付き
 ansari-sad-maydan,candidate,,,アンサーリー『百の原野』,Ṣad Maydān,,,,,,,全訳なし,印刷校訂版あり。電子テキスト不明,原作PD,,候補（2026-12-17登録）散文・修行階梯論 英訳: 全訳ありとみられる Angha訳2010
 farabi-ihsa-al-ulum,candidate,,,ファーラービー『学問の数え上げ』,Iḥṣāʾ al-ʿulūm,,,,,,,全訳確認できず,有: Internet Archiveアラビア語校訂版スキャン,原典PD,,候補（2026-12-17登録）学問分類 英訳: 全訳なし（仏訳2015あり）
@@ -420,7 +420,7 @@ biruni-india,candidate,,,ビールーニー『インド誌』,Taḥqīq mā li-l
 biruni-athar-baqiya,candidate,,,ビールーニー『古代民族年代記』,al-Āthār al-bāqiya,,,,,,,全訳確認できず,有: Wikisource英訳スキャン,原典・Sachau訳PD圏,,候補（2026-12-17登録）年代学・暦法・宗教史 英訳: 全訳あり Sachau訳1879
 biruni-qanun-masudi,candidate,,,ビールーニー『マスウード宝典』,al-Qānūn al-Masʿūdī,,,,,,,全訳確認できず,有: Internet Archive 1954-56版スキャン,原典PD。1954年校訂要確認,,候補（2026-12-17登録）天文学百科 英訳: なし（英訳なしと明言あり）
 biruni-tafhim,candidate,,,ビールーニー『占星術教程の書』,Kitāb al-tafhīm,,,,,,,部分訳のみ（雑誌連載、完結未確認）,対訳本あり。オンライン本文不明,原典・Wright訳PD圏,,候補（2026-12-17登録）数学・天文学・占星術入門 英訳: 全訳あり Wright訳1934
-khwarizmi-jabr,candidate,,,フワーリズミー『ジャブルとムカーバラの計算の書』,al-Kitāb al-mukhtaṣar fī ḥisāb al-jabr,,,,,,,全訳確認できず,有: Internet Archive Rosen英訳スキャン,原典・Rosen訳PD,,候補（2026-12-17登録）代数学 英訳: 全訳あり Rosen訳1831
+khwarizmi-jabr,reserved,muse,2026-12-17T17:07:00+09:00,フワーリズミー『ジャブルとムカーバラの計算の書』,al-Kitāb al-mukhtaṣar fī ḥisāb al-jabr,,,,,,,全訳確認できず,有: Internet Archive Rosen英訳スキャン,原典・Rosen訳PD,,候補（2026-12-17登録）代数学 英訳: 全訳あり Rosen訳1831 / Gemini web版で翻訳予定（2026-12-17予約、Muse Spark選定）
 khwarizmi-surat-al-ard,candidate,,,フワーリズミー『大地の姿の書』,Kitāb ṣūrat al-arḍ,,,,,,,全訳確認できず,写本画像・校訂スキャン入口あり（Hogendijk）,原典PD。1926年校訂要確認,,候補（2026-12-17登録）地理学 英訳: 不明
 tusi-akhlaq-nasiri,candidate,,,トゥースィー『ナースィルの倫理学』,Akhlāq-i Nāṣirī,,,,,,,全訳確認できず,有: Ganjoorペルシア語テキスト,原典PD。英訳は著作権あり,,候補（2026-12-17登録）ペルシア語倫理学 英訳: 全訳あり Wickens訳1964
 tusi-tadhkira,candidate,,,トゥースィー『天文学の覚書』,al-Tadhkira fī ʿilm al-hayʾa,,,,,,,全訳確認できず,画像のみ: Qatar Digital Library写本,原典PD。校訂・英訳は著作権あり,,候補（2026-12-17登録）天文学 英訳: 全訳あり Ragep校訂・英訳1993
