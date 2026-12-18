@@ -1,43 +1,49 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>アルゼの書 — hacchake 翻訳アーカイブ</title>
-<meta name="description" content="アルゼの書。原文・訳・解説を切り替えて読めます。">
+<meta name="description" content="アルゼの書。日本語訳・英語訳・原典・解説を切り替えて読めます。">
 <style>
 body{font-family:sans-serif;max-width:900px;margin:auto;padding:20px;line-height:1.8;color:#222}
 a{color:#5b2a86;text-decoration:none}a:hover{text-decoration:underline}
 .meta{color:#666;font-size:14px}.lab{display:inline-block;font-size:12px;color:#fff;background:#5b2a86;
 border-radius:3px;padding:0 6px;margin-right:8px;vertical-align:2px}
-.blk.orig{color:#333}.blk.kana{color:#777;font-size:15px}.blk.trans{font-size:17px}
+.blk.orig{color:#333}.blk.en{color:#333}.blk.kana{color:#777;font-size:15px}.blk.ja{font-size:17px}
 .blk.comment{background:#f7f3fc;border-left:3px solid #b79ce0;padding:8px 14px}
 .controls{position:sticky;top:0;background:#fff;padding:10px 0;border-bottom:1px solid #ddd;z-index:5}
 .controls button{font-size:15px;padding:6px 14px;margin-right:8px;border:1px solid #5b2a86;
 background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer}
 .controls button.on{background:#5b2a86;color:#fff}
-body[data-mode=trans] .blk.orig,body[data-mode=trans] .blk.kana{display:none}
-body[data-mode=orig] .blk.trans,body[data-mode=orig] .blk.comment{display:none}
+body[data-mode=ja] .blk.orig,body[data-mode=ja] .blk.en,body[data-mode=ja] .blk.kana,
+body[data-mode=ja] .blk.heading.sec-orig,body[data-mode=ja] .blk.heading.sec-en,
+body[data-mode=ja] .blk.heading.sec-kana{display:none}
+body[data-mode=en] .blk.orig,body[data-mode=en] .blk.ja,body[data-mode=en] .blk.kana,
+body[data-mode=en] .blk.comment,body[data-mode=en] .blk.heading.sec-orig,
+body[data-mode=en] .blk.heading.sec-ja,body[data-mode=en] .blk.heading.sec-kana,
+body[data-mode=en] .blk.heading.sec-comment{display:none}
+body[data-mode=orig] .blk.ja,body[data-mode=orig] .blk.en,body[data-mode=orig] .blk.comment,
+body[data-mode=orig] .blk.heading.sec-ja,body[data-mode=orig] .blk.heading.sec-en,
+body[data-mode=orig] .blk.heading.sec-comment{display:none}
 footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;padding-top:16px}
 </style></head><body data-mode="parallel">
 <p class="meta"><a href="../../">← トップへ</a></p>
 <h1>アルゼの書</h1><p class="meta">note版: <a href="https://note.com/magic_pothos3723/n/n0cbb3d2b2d76">https://note.com/magic_pothos3723/n/n0cbb3d2b2d76</a></p>
 <div class="controls">
-<button data-mode="trans" onclick="setMode('trans')">訳のみ</button>
-<button data-mode="orig" onclick="setMode('orig')">原文のみ</button>
-<button data-mode="parallel" onclick="setMode('parallel')">並列（原文→訳→解説）</button>
+<button data-mode="parallel" onclick="setMode('parallel')">並列</button>
 </div>
 <p class="blk other">&lt;!-- note投稿用（全訳から生成） --&gt;</p>
-<h2>【全訳】『アルゼの書』（『ヘルメス博物館』所収、ウェイト英訳）</h2>
+<h2 class="blk heading sec-other">【全訳】『アルゼの書』（『ヘルメス博物館』所収、ウェイト英訳）</h2>
 <p class="blk other">ドイツの無名の賢者／全訳</p>
 <p class="blk other">![『アルゼの書』の扉（『ヘルメス博物館』英訳第一巻、1893年）](images/title-1893.jpg)</p>
 <ul class="blk other"><li>原題：A Very Brief Tract concerning the Philosophical Stone, written by an unknown German Sage, about 200 years ago, and called the Book of Alze（1625年、ヨハン・グラスホフ編の錬金術論集『化学の三部作』〔Dyas Chymica Tripartita〕にドイツ語で収められたとされる。ラテン語訳が1678年の『ヘルメス博物館』〔Musaeum Hermeticum〕増補版に入り、A・E・ウェイトが1893年の英訳第一巻に収めた）</li><li>内容：作者が「我々のもっともすぐれた薬アルゼ」と呼ぶものの作り方を、『哲学者の群（トゥルバ）』などの古い賢者たちの言葉を次々に引いて説く短い論文。物質はただ一つの「白い鉱石」であり、体・魂・霊の三つから成ること、水（男の原理、もっとも鋭い酸）と体との結合、黒から白へ、白から赤へと進む色の順序（「白の前に赤があってはならない」）、四十夜の結合と胎児の成長のたとえ、冬に始めて秋に赤く熟させる季節の目安、「輝きからその影を抽き出せ」という言葉などが語られる。最後に作者は、同居人に邪魔されて作業をあきらめかけ、友人にゆだねて完成させたという身の上話で結ぶ</li><li>作業の基にした本文と扉：Internet Archive 所蔵の1893年英訳第一巻のスキャン（OCR を画像と照合した）</li><li>著作権：原典は十六〜十七世紀、ウェイトは1942年に死去。日本・米国・英国で保護期間が満了している</li><li>訳者：人工知能（Claude Opus 5.5）</li><li>訳の性格：全文を訳した。訳者の調べたかぎりでは、日本語訳は出ていない</li></ul>
-<h3>この本について</h3>
+<h3 class="blk heading sec-other">この本について</h3>
 <p class="blk other">扉には「およそ二百年前にドイツの無名の賢者が書いた」とあるが、作者は分からない。「アルゼ」が何を意味するかもはっきりしない。</p>
 <p class="blk other">扉の図は、バシリウス・ヴァレンティヌスの名で伝わる『哲学者のアゾート』（一六一三年）に出てくる名高い「VITRIOL」の紋章である。中央の顔と七つの光線を持つ星のまわりに、ラテン語で「地の内部を訪ねよ、浄めることによって、隠された石を見いだすであろう（Visita Interiora Terrae Rectificando Invenies Occultum Lapidem）」と書かれ、その頭文字が「VITRIOL（緑礬）」となる。上の三角には魂（ANIMA、太陽）と霊（SPIRITUS、月）、下の三角には体（CORPUS）が配され、七つの円には作業の七つの段階が描かれている。両脇には、獅子にまたがる王（硫黄）と、鯨にまたがる女（メルクリウス）がいる。</p>
 <p class="blk other">![VITRIOL の紋章（部分）](images/vitriol.jpg)</p>
 <p class="blk other">本文はほとんど古い賢者たちの言葉の寄せ集めで、論理の運びにはわかりにくいところも多い。英訳のままでは文意のとりにくい箇所には〔原文の文意はやや不明〕と注した。</p>
 <hr>
-<h3>賢者の石についてのごく短い論文</h3>
+<h3 class="blk heading sec-other">賢者の石についてのごく短い論文</h3>
 <p class="blk other"><strong>ドイツの無名の賢者がおよそ二百年前に書き、『アルゼの書』と呼ばれ、このたびはじめて刊行されるもの</strong></p>
-<h4>アルゼの書</h4>
+<h4 class="blk heading sec-other">アルゼの書</h4>
 <p class="blk other">心やさしい読者よ、私がまず月について、次に太陽とほかの惑星について語り、ようやく三番目に我々のもっともすぐれた薬アルゼについて語ることを、とがめないでほしい。この場合、最後のものが最初のものよりもすぐれ、尊いのである。物質はまず白くなり、それから赤くならねばならない。まず白くならなければ、赤くなることはできない。だから賢者シモンは言う。「知れ、まず石を白くしなければ、それを赤くすることはできない」。赤によってほかの惑星は結び合わされ、白と赤とにかんしてこの順序が守られなければ、薬は思いがけず現れる〔原文の文意はやや不明〕からである。こうしてまず月が取られ、白とともにエリクシルを作る。すなわち月の白が、体から出たメルクリウスの白へと、赤に至る〔原文の文意不明〕。それゆえ我々の賢者たちは、赤は白の中に隠れていて、物質全体が赤くなるまでは、それを抽き出そうとはしない、と言う。物質が月の影響にかけられたなら、次に第二に、太陽の影響の下に置くことができる。太陽は、ほかの惑星の助けなしに薬を完成させるであろう。</p>
 <p class="blk other">このことから、父から子が出、この両者から聖霊が出るように、なぜ薬が最後に来るのかがわかるであろう。聞く耳のある者は聞き、『群衆』〔『哲学者の群』〕に示された我々の術の簡潔な言葉を悟れ。「知れ、まことのチンキは我々の鉱石からしか作ることができない」。それゆえ私はこの鉱石について、必要な唯一の説明を与え、自分の意見をほかの賢者たちの引用で補い確かめるよう心がけよう。我々の鉱石についてだけでなく、水とメルクリウスとの我々の結合すなわち合一についても語ろう。エクシメヌスは言う。「元素からは、結合とおだやかな煮熟となしには、何も益のあるものは生じえない」。</p>
 <p class="blk other">我々の鉱石をルカスは白い鉱石と呼び、それは化学の過程のさまざまな段階で示す多くの色のゆえに、ほかにも多くの名で通っている。しかし賢者たちのねたみがそれをさまざまな名で述べてきたとはいえ、それはただ一つの物質であり、またありつづける。ピュタゴラスは言う。「それには多くの名が与えられている。それでもそれは一つのまことの物質にほかならず、それはその本性の発展のゆえである。ねたむ者たちは、その色の多様さに従って、それをあらゆる体の名、たとえば貨幣、鉛、銅などの名で述べてきた」。だからルカスは、我々は多くのものを必要とせず、ただ一つのものだけを必要とすると告げる。ディアメデスとバサンとは言う。「それに何の異物も加えてはならない。金属の共通の物質は一つのものであり、ほかのすべてのものよりもすぐれているからである」。それゆえ我々の術全体は、水と、その水を改良する双子の物質とにかかわっている。シノンは、硫黄と我々の鉱石とは一つのものから出て、四つに変えられると告げる。ルカスは言う。「白い鉱石は、それが自らを生むまで煮熟にかけられる。こうしてそれはその四元素すべてにおいて結び合わされ、生きた魂を受ける。それはけっして一つのもの以上にはならないが、人が体と魂と霊とから成りながら一人の人にすぎないように、我々の物質は体と魂と霊とから成る。鉱石はその強さと霊と成長とを水から受ける」。</p>
@@ -60,12 +66,14 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other">まことの方法を見いだしたのち物質を調製していたとき、私はいっしょに暮らしていた人々にひどく邪魔されたので、絶望して事全体をほとんど投げ出しかけた。とうとう私は一人の友に自分の発見を伝えた。友は私の指図を忠実に実行し、作業をめでたく成しとげた。この祝福された賜物のために、神が世々限りなくほめたたえられますように。アーメン。</p>
 <p class="blk other"><strong>（終わり）</strong></p>
 <hr>
-<h3>出典</h3>
+<h3 class="blk heading sec-other">出典</h3>
 <p class="blk other">&gt; 原典：The Book of Alze（Dyas Chymica Tripartita, Frankfurt, 1625 所収とされる。ラテン語訳 Musaeum Hermeticum, Frankfurt, 1678 所収）。英訳：A. E. Waite, The Hermetic Museum, Restored and Enlarged, vol. 1, London: James Elliott, 1893. 作業の基にした本文と扉：Internet Archive 所蔵の1893年英訳第一巻のスキャン<br>&gt; 原典と英訳とは日本・米国・英国で保護期間が満了しています。訳文は人工知能（Claude Opus 5.5）による翻訳であり、誤りを含む可能性があります。</p>
 <p class="blk other">#錬金術 #賢者の石 #VITRIOL #ヘルメス主義 #オカルト #翻訳 #パブリックドメイン</p>
 <footer>翻訳・解説は人工知能によるもので、誤りを含む可能性があります。各記事に底本とライセンスを明記しています。</footer>
 <script>
-function setMode(m){document.body.dataset.mode=m;
+function setMode(m){if(m==='trans')m='ja';
+if(!document.querySelector('.controls button[data-mode="'+m+'"]'))m='parallel';
+document.body.dataset.mode=m;
 document.querySelectorAll('.controls button').forEach(function(b){
 b.classList.toggle('on',b.dataset.mode===m);});
 try{localStorage.setItem('viewMode',m);}catch(e){}}
