@@ -1,40 +1,46 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>錬金術問答 — hacchake 翻訳アーカイブ</title>
-<meta name="description" content="錬金術問答。原文・訳・解説を切り替えて読めます。">
+<meta name="description" content="錬金術問答。日本語訳・英語訳・原典・解説を切り替えて読めます。">
 <style>
 body{font-family:sans-serif;max-width:900px;margin:auto;padding:20px;line-height:1.8;color:#222}
 a{color:#5b2a86;text-decoration:none}a:hover{text-decoration:underline}
 .meta{color:#666;font-size:14px}.lab{display:inline-block;font-size:12px;color:#fff;background:#5b2a86;
 border-radius:3px;padding:0 6px;margin-right:8px;vertical-align:2px}
-.blk.orig{color:#333}.blk.kana{color:#777;font-size:15px}.blk.trans{font-size:17px}
+.blk.orig{color:#333}.blk.en{color:#333}.blk.kana{color:#777;font-size:15px}.blk.ja{font-size:17px}
 .blk.comment{background:#f7f3fc;border-left:3px solid #b79ce0;padding:8px 14px}
 .controls{position:sticky;top:0;background:#fff;padding:10px 0;border-bottom:1px solid #ddd;z-index:5}
 .controls button{font-size:15px;padding:6px 14px;margin-right:8px;border:1px solid #5b2a86;
 background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer}
 .controls button.on{background:#5b2a86;color:#fff}
-body[data-mode=trans] .blk.orig,body[data-mode=trans] .blk.kana{display:none}
-body[data-mode=orig] .blk.trans,body[data-mode=orig] .blk.comment{display:none}
+body[data-mode=ja] .blk.orig,body[data-mode=ja] .blk.en,body[data-mode=ja] .blk.kana,
+body[data-mode=ja] .blk.heading.sec-orig,body[data-mode=ja] .blk.heading.sec-en,
+body[data-mode=ja] .blk.heading.sec-kana{display:none}
+body[data-mode=en] .blk.orig,body[data-mode=en] .blk.ja,body[data-mode=en] .blk.kana,
+body[data-mode=en] .blk.comment,body[data-mode=en] .blk.heading.sec-orig,
+body[data-mode=en] .blk.heading.sec-ja,body[data-mode=en] .blk.heading.sec-kana,
+body[data-mode=en] .blk.heading.sec-comment{display:none}
+body[data-mode=orig] .blk.ja,body[data-mode=orig] .blk.en,body[data-mode=orig] .blk.comment,
+body[data-mode=orig] .blk.heading.sec-ja,body[data-mode=orig] .blk.heading.sec-en,
+body[data-mode=orig] .blk.heading.sec-comment{display:none}
 footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;padding-top:16px}
 </style></head><body data-mode="parallel">
 <p class="meta"><a href="../../">← トップへ</a></p>
 <h1>錬金術問答</h1><p class="meta">note版: <a href="https://note.com/magic_pothos3723/n/nce132d659d44">https://note.com/magic_pothos3723/n/nce132d659d44</a></p>
 <div class="controls">
-<button data-mode="trans" onclick="setMode('trans')">訳のみ</button>
-<button data-mode="orig" onclick="setMode('orig')">原文のみ</button>
-<button data-mode="parallel" onclick="setMode('parallel')">並列（原文→訳→解説）</button>
+<button data-mode="parallel" onclick="setMode('parallel')">並列</button>
 </div>
 <p class="blk other">&lt;!-- note投稿用（全訳から生成） --&gt;</p>
-<h2>【全訳】『錬金術問答』（ウェイト英訳、1894年）</h2>
+<h2 class="blk heading sec-other">【全訳】『錬金術問答』（ウェイト英訳、1894年）</h2>
 <p class="blk other">著者不詳（チュディ男爵『燃える星』所収とされる）／全訳</p>
 <ul class="blk other"><li>原題：The Alchemical Catechism（A・E・ウェイトの英訳。『パラケルススのヘルメス・錬金術著作集』第一巻、1894年に「パラケルススの錬金術問答」として収録）</li><li>内容：「哲学者の主な研究は何か」「自然の探究である」に始まる、問いと答えとの形の錬金術の入門書。自然と四元素、金属の種と第一の物質、大地の中での金属の生成、哲学者のメルクリウスと硫黄と塩、三つの溶解と三つの火、創造の順序をまねる作業の道筋、読むべき錬金術書の案内までを、約百六十の問答で語る。最後は「哲学者の年齢はいくつか」「探求から発見まで、哲学者は年をとらない」で結ばれる</li><li>作業の基にした本文：Global Grey の電子版（著者「不詳」として刊行）</li><li>著作権：原典は十八世紀、ウェイトは1942年に死去。日本・米国・英国で保護期間が満了している</li><li>訳者：人工知能（Claude Opus 5.5）</li><li>訳の性格：全文を訳した。訳者の調べたかぎりでは、日本語訳は出ていない</li></ul>
-<h3>この本について</h3>
+<h3 class="blk heading sec-other">この本について</h3>
 <p class="blk other">この「錬金術問答」は、ウェイトがパラケルススの著作集の英訳に「パラケルススの錬金術問答」として収めたものである。しかし内容にはパラケルススより後の人物（センディウォギウス、ジャン・デスパニェなど）が登場し、「我々の団の賢者たち」という言い方もあることから、実際には十八世紀のフランスのフリーメイソン、チュディ男爵の『燃える星』（一七六六年）に収められた、メイソンの高位階のための問答に由来するとみなされている。Global Grey 版も著者を「不詳」としている。</p>
 <p class="blk other">問答の形式は、キリスト教の教理問答（カテキズム）や、フリーメイソンの位階の問答にならったもので、最後の「マグネシアの合言葉」「哲学者たちの挨拶」「あなたは哲学者の徒弟か」というやりとりは、結社の入会儀礼を思わせる。</p>
 <p class="blk other">内容は、本サイトで訳してきた『哲学者の曙』（パラケルスス）、『王の閉ざされた宮殿への開かれた入口』（フィラレテス）、『ヘルメスの秘法』（デスパニェ）などの錬金術思想の、要領のよい要約になっている。金属は硫黄とメルクリウスとの「二重の蒸気」から大地の中で生まれ、通俗の金や水銀ではなく「哲学者の」メルクリウスと金とを用いよ、作業は神による世界の創造の順序をまねるべし、といった教えが、短い問いと答えとで次々に示される。</p>
 <p class="blk other">この版は Global Grey の電子版によるもので、もとの印刷の誤りと思われる語（motion を moon、grain を gin とするなど）がいくつもある。本訳では意味を取って訳し、〔原文 X〕と示した。</p>
 <hr>
-<h3>錬金術問答</h3>
+<h3 class="blk heading sec-other">錬金術問答</h3>
 <p class="blk other"><strong>問</strong>　哲学者の主な研究は何か。</p>
 <p class="blk other"><strong>答</strong>　自然の働きを探究することである。</p>
 <p class="blk other"><strong>問</strong>　自然の終わりは何か。</p>
@@ -353,12 +359,14 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other"><strong>答</strong>　その探求の瞬間からその発見の瞬間まで、哲学者は年をとらない。</p>
 <p class="blk other"><strong>終わり</strong></p>
 <hr>
-<h3>出典</h3>
+<h3 class="blk heading sec-other">出典</h3>
 <p class="blk other">&gt; 原典：The Alchemical Catechism（Baron de Tschoudy, L'Étoile flamboyante, 1766 所収とされる）。英訳：A. E. Waite, The Hermetic and Alchemical Writings of Paracelsus, vol. 1, 1894. 作業の基にした本文：Global Grey の電子版<br>&gt; 原典と英訳とは日本・米国・英国で保護期間が満了しています。訳文は人工知能（Claude Opus 5.5）による翻訳であり、誤りを含む可能性があります。</p>
 <p class="blk other">#錬金術 #賢者の石 #フリーメイソン #ヘルメス主義 #オカルト #翻訳 #パブリックドメイン</p>
 <footer>翻訳・解説は人工知能によるもので、誤りを含む可能性があります。各記事に底本とライセンスを明記しています。</footer>
 <script>
-function setMode(m){document.body.dataset.mode=m;
+function setMode(m){if(m==='trans')m='ja';
+if(!document.querySelector('.controls button[data-mode="'+m+'"]'))m='parallel';
+document.body.dataset.mode=m;
 document.querySelectorAll('.controls button').forEach(function(b){
 b.classList.toggle('on',b.dataset.mode===m);});
 try{localStorage.setItem('viewMode',m);}catch(e){}}
