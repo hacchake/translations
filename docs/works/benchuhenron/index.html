@@ -1,158 +1,43 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>弁中辺論 — hacchake 翻訳アーカイブ</title>
-<meta name="description" content="弁中辺論。原文・訳・解説を切り替えて読めます。">
+<meta name="description" content="弁中辺論。日本語訳・英語訳・原典・解説を切り替えて読めます。">
 <style>
 body{font-family:sans-serif;max-width:900px;margin:auto;padding:20px;line-height:1.8;color:#222}
 a{color:#5b2a86;text-decoration:none}a:hover{text-decoration:underline}
 .meta{color:#666;font-size:14px}.lab{display:inline-block;font-size:12px;color:#fff;background:#5b2a86;
 border-radius:3px;padding:0 6px;margin-right:8px;vertical-align:2px}
-.blk.orig{color:#333}.blk.kana{color:#777;font-size:15px}.blk.trans{font-size:17px}
+.blk.orig{color:#333}.blk.en{color:#333}.blk.kana{color:#777;font-size:15px}.blk.ja{font-size:17px}
 .blk.comment{background:#f7f3fc;border-left:3px solid #b79ce0;padding:8px 14px}
 .controls{position:sticky;top:0;background:#fff;padding:10px 0;border-bottom:1px solid #ddd;z-index:5}
 .controls button{font-size:15px;padding:6px 14px;margin-right:8px;border:1px solid #5b2a86;
 background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer}
 .controls button.on{background:#5b2a86;color:#fff}
-body[data-mode=trans] .blk.orig,body[data-mode=trans] .blk.kana{display:none}
-body[data-mode=orig] .blk.trans,body[data-mode=orig] .blk.comment{display:none}
+body[data-mode=ja] .blk.orig,body[data-mode=ja] .blk.en,body[data-mode=ja] .blk.kana,
+body[data-mode=ja] .blk.heading.sec-orig,body[data-mode=ja] .blk.heading.sec-en,
+body[data-mode=ja] .blk.heading.sec-kana{display:none}
+body[data-mode=en] .blk.orig,body[data-mode=en] .blk.ja,body[data-mode=en] .blk.kana,
+body[data-mode=en] .blk.comment,body[data-mode=en] .blk.heading.sec-orig,
+body[data-mode=en] .blk.heading.sec-ja,body[data-mode=en] .blk.heading.sec-kana,
+body[data-mode=en] .blk.heading.sec-comment{display:none}
+body[data-mode=orig] .blk.ja,body[data-mode=orig] .blk.en,body[data-mode=orig] .blk.comment,
+body[data-mode=orig] .blk.heading.sec-ja,body[data-mode=orig] .blk.heading.sec-en,
+body[data-mode=orig] .blk.heading.sec-comment{display:none}
 footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;padding-top:16px}
 </style></head><body data-mode="parallel">
 <p class="meta"><a href="../../">← トップへ</a></p>
-<h1>弁中辺論</h1><p class="meta">note版: <a href="https://note.com/magic_pothos3723/n/nb03cd9507e11">https://note.com/magic_pothos3723/n/nb03cd9507e11</a></p>
+<h1>弁中辺論</h1><p class="meta">note版: <a href="https://note.com/magic_pothos3723/n/n0a590d11f783">https://note.com/magic_pothos3723/n/n0a590d11f783</a></p>
 <div class="controls">
-<button data-mode="trans" onclick="setMode('trans')">訳のみ</button>
-<button data-mode="orig" onclick="setMode('orig')">原文のみ</button>
-<button data-mode="parallel" onclick="setMode('parallel')">並列（原文→訳→解説）</button>
+<button data-mode="parallel" onclick="setMode('parallel')">並列</button>
 </div>
-<h2>『弁中辺論』弥勒菩薩ふう口語訳・解説・書き下し文——「ある（執着）」と「ない（虚無）」の極端を超える唯識の中道</h2>
-<p class="blk other">&lt;!-- noteから回収: https://note.com/magic_pothos3723/n/nb03cd9507e11 （2026-12-17） --&gt;</p>
-<h2>『弁中辺論』弥勒菩薩ふう口語訳・解説・書き下し文——「ある（執着）」と「ない（虚無）」の極端を超える唯識の中道｜hacchake</h2>
-<h3>はじめに（本記事の構成）</h3>
-<p class="blk other">『弁中辺論（べんちゅうへんろん）』は、弥勒菩薩が説いたとされる「弥勒五論」の代表作のひとつです。タイトルの「弁中辺」とは、<strong>「偏った極端な見方（辺）を離れ、バランスのとれた真実の道（中道）をはっきりと見分ける（弁）」</strong>という意味です。</p>
-<p class="blk other">全7品（7つの章）で構成される本論のすべてを、弥勒菩薩が優しく語りかける口語訳（🪷「…」）で通読できるようにまとめました。巻頭に全体マップを置き、<strong>現代語訳＋語釈 → 現代的解説 → 書き下し文</strong>の順で収録しています。</p>
-<h3>関連する投稿</h3>
-<ul class="blk other"><li>『瑜伽師地論』全100巻・完全ダイジェスト（弥勒菩薩ふう口語訳・解説・書き下し文）——「十七地」から「阿頼耶識の八証」「三性説」「摂事分」まで1記事で完全網羅</li></ul>
-<ul class="blk other"><li>空海『声字実相義』現代語訳・解説・書き下し文——宇宙そのものを「巨大な言語・ソースコード」と見た衝撃の書</li></ul>
-<ul class="blk other"><li>空海『即身成仏義』現代語訳・解説・書き下し文——生身のまま宇宙と同期する「インプレース進化」の設計書</li></ul>
-<ul class="blk other"><li>空海『弁顕密二教論（全）』現代語訳・解説・書き下し文——「真理は沈黙する」という仏教の常識を覆した『法身説法』の完全証明</li></ul>
-<hr>
-<h3>巻頭特集：『弁中辺論』全7品 全体マップ</h3>
-<p class="blk other">1. <strong>第1品 弁相品（べんそうほん）</strong>：心の働き（虚妄分別）と「空」の正しい関係。唯識の中道。</p>
-<p class="blk other">2. <strong>第2品 弁障品（べんしょうほん）</strong>：悟りを妨げる「障り（煩悩障・所知障など）」の正体と分類。</p>
-<p class="blk other">3. <strong>第3品 弁真実品（べんしんじつほん）</strong>：宇宙の真理を10の角度（十種真実・三性説など）から解き明かす。</p>
-<p class="blk other">4. <strong>第4品 弁修対治品（べんしゅたいじほん）</strong>：心の偏りを治す具体的な実践法（三十七道品・止観）。</p>
-<p class="blk other">5. <strong>第5品 弁修分位品（べんしゅぶんいほん）</strong>：修行が進むにつれて心がどう変化していくか（18のステージ）。</p>
-<p class="blk other">6. <strong>第6品 弁得果品（べんとっかほん）</strong>：実践の先に得られる5つの実り（果報）と悟りの完成。</p>
-<p class="blk other">7. <strong>第7品 弁無上乗品（べんむじょうじょうほん）</strong>：すべての人を救う大乗（無上乗）の3つの素晴らしさ。</p>
-<hr>
-<h3>第1部：現代語訳（弥勒菩薩ふう口語訳・全7品通読用）</h3>
-<h4>第1品：弁相品——「ある」と「ない」の極端を離れる中道</h4>
-<p class="blk other">🪷「さあ、よく来てくれたね。今日はね、『中道（ちゅうどう）』——つまり、極端な思い込みに振り回されず、世界のありのままの姿を見つめるための大切な話をしよう。</p>
-<p class="blk other">人はよく、二つの極端（辺）に迷い込んでしまうんだ。ひとつは『目に映るものは全部そのまま実体としてんだ』と執着してしまう極端。もうひとつは、『空（くう）って言うなら、どうせ何にもんでしょ』と虚無に陥ってしまう極端だよ。</p>
-<p class="blk other">でもね、真実はそのどちらでもないんだ。いちばん最初に、この論の核心となる言葉を贈るよ。</p>
-<p class="blk other"><strong>『虚妄分別（こもうふんべつ）は有（あ）り。此（これ）に於（お）いて二（に）は都（すべ）て無（な）し。此の中に唯（ただ）空（くう）のみ有り。彼（か）に於いて亦（ま）た此（これ）有り。』</strong></p>
-<p class="blk other">少し噛み砕いて話そうね。</p>
-<p class="blk other">きみの心の中で『あれこれと考え、世界を映し出している働き（虚妄分別）』そのものは、たしかに今ここにんだ。ゼロじゃないよ。</p>
-<p class="blk other">けれど、その心が勝手に作り出した『見る私（能取）』と『見られる対象（所取）』というは、本当はどこにもんだ。</p>
-<p class="blk other">だから、きみの心の働きの中には、その二つの対立が消えた清らかな『空（くう）』がちゃんとし、逆にその『空』の広がりの中に、きみの生き生きとした心の働きもまたんだよ。</p>
-<p class="blk other">『すべてが有る』わけでもなく、『すべてが無い』わけでもない。この絶妙なバランスこそが、きみを苦しみから解放する『中道』なんだよ。」</p>
-<p class="blk other">****</p>
-<ul class="blk other"><li><strong>虚妄分別（こもうふんべつ）</strong>：主観（私）と客観（世界）を分けて捉えてしまう、私たちの通常の心の働き。</li></ul>
-<ul class="blk other"><li><strong>二（能取・所取）</strong>：捉える側（主観）と捉えられる側（客観）という二元的な対立。これが苦しみや執着を生む。</li></ul>
-<hr>
-<h4>第2品：弁障品——心の目を曇らせる「障り」の正体</h4>
-<p class="blk other">🪷「せっかく美しい中道が見えても、私たちの心にはそれを邪魔する『障り（障害）』がいくつかあるんだ。大きく分けると二つだね。</p>
-<p class="blk other">ひとつは<strong>『煩悩障（ぼんのうしょう）』</strong>。貪りや怒り、嫉妬みたいに、心をかき乱して苦しみを生み出す感情のノイズだよ。</p>
-<p class="blk other">もうひとつは<strong>『所知障（しょちしょう）』</strong>。『世界はこうに違いない』という深い思い込みや固定観念のフィルターのこと。これがあると、物事のありのままの真実（空）が見えなくなってしまうんだ。</p>
-<p class="blk other">他にも、怠け心（懈怠）や、自分ひとりの安らぎに満足してしまう狭い心など、いくつもの障りがあるけれど、怖がらなくていいよ。障りの正体を知って『ああ、いま心が曇っているな』と気づくだけで、もう半分は乗り越えたようなものだからね。」</p>
-<p class="blk other">****</p>
-<ul class="blk other"><li><strong>煩悩障と所知障</strong>：解脱を妨げる感情的な障り（煩悩障）と、真実の智慧を妨げる認知的な障り（所知障）。</li></ul>
-<hr>
-<h4>第3品：弁真実品——世界を10の角度から見つめる</h4>
-<p class="blk other">🪷「障りの正体がわかったら、次は『真実とは何か』をはっきりさせよう。ここでは10の切り口（十種真実）があるけれど、いちばんの土台になるのは、やっぱり<strong>『三性（さんしょう）』</strong>の見方だよ。</p>
-<p class="blk other">1. <strong>遍計所執性（へんげしょしゅうしょう）</strong>：言葉や思い込みで勝手に貼り付けたレッテル。これは『無い（無）』と知って手放すもの。</p>
-<p class="blk other">2. <strong>依他起性（えたきしょう）</strong>：さまざまな縁が組み合わさって現れている心の働きや現象。これは『仮に有る』けれど、執着しないもの。</p>
-<p class="blk other">3. <strong>円成実性（えんじょうじつしょう）</strong>：勝手なレッテルが消えたあとに現れる、澄み切ったありのままの真実（空）。これは『真実に有る』もの。</p>
-<p class="blk other">『有る』と『無い』を、この3つのレイヤーにきちんと整理して見分けられるようになると、きみはもう言葉のトリックや思い込みに惑わされなくなるよ。」</p>
-<p class="blk other">****</p>
-<ul class="blk other"><li><strong>十種真実</strong>：根本真実（三性）、相真実、無顛倒真実、因果真実など、真理を多角的に分類した10の項目。</li></ul>
-<hr>
-<h4>第4品：弁修対治品——心の偏りを整える実践法</h4>
-<p class="blk other">🪷「頭でわかったら、実際に心を整えていこうね。心の偏りを治すための薬（対治）として、古くから伝わる<strong>『三十七道品（さんじゅうしちどうほん）』</strong>——四念住や八正道といった実践法があるんだ。</p>
-<p class="blk other">たとえば、自分の身体・感覚・心・現象をありのままに観察する『四念住（しねんじゅう）』。これをね、ただ『身体は汚れている、無常だ』と暗く見つめるんじゃなくて、唯識の中道で実践するんだよ。</p>
-<p class="blk other">『いま感じているこの苦しみも喜びも、縁によって現れた心の波なんだな』と優しく観察していくと、心の偏りがスッとほどけて、穏やかなバランスが戻ってくるからね。」</p>
-<p class="blk other">****</p>
-<ul class="blk other"><li><strong>三十七道品</strong>：四念住・四正断・四神足・五根・五力・七覚支・八正道の合計37の実践項目。</li></ul>
-<hr>
-<h4>第5品：弁修分位品——心が成長していく18のステージ</h4>
-<p class="blk other">🪷「実践を続けていくと、きみの心は少しずつ、でも確実に変化していくよ。ここではその成長のプロセスを18のステージ（分位）に分けて見てみよう。</p>
-<p class="blk other">最初は、教えを聞いて『なるほど』と納得する段階（因位）。そこから実際に瞑想や善い行いを積み重ねていく段階（入位・加行位）を経て、あるとき『主観と客観の壁』がふっと消えて真実を直接体験する瞬間（通達位）がやってくるんだ。</p>
-<p class="blk other">でも、そこで終わりじゃないよ。その体験を日常の中で何度も磨き上げ（修習位）、ついには何ものにも揺るがない究極の安らぎ（究竟位）へと至るんだ。焦らなくていいよ。一段一段、自分のペースで登っていけばいいからね。」</p>
-<p class="blk other">****</p>
-<ul class="blk other"><li><strong>分位（ぶんい）</strong>：修行の進み具合に応じた心の階梯・ステージ。</li></ul>
-<hr>
-<h4>第6品：弁得果品——実践の先にある「実り」</h4>
-<p class="blk other">🪷「そうして心を整え続けていくと、必ず豊かな『実り（果報）』がやってくるよ。</p>
-<p class="blk other">たとえば、過去の善い種が熟して穏やかな環境が整うこと（異熟果）、善い習慣が自然と次も善い行いを呼ぶこと（等流果）、そして何より、煩悩の束縛から完全に自由になること（離繫果）。</p>
-<p class="blk other">これらの実りは、誰かが外からご褒美としてくれるものじゃない。きみ自身が自分の心を丁寧に耕した結果として、内側から自然に花開いていくものなんだよ。」</p>
-<p class="blk other">****</p>
-<ul class="blk other"><li><strong>五果（ごか）</strong>：異熟果・等流果・離繫果・士用果・増上果という5種類の結果。</li></ul>
-<hr>
-<h4>第7品：弁無上乗品——すべてを包み込む「無上乗」の道</h4>
-<p class="blk other">🪷「さあ、最後の章だよ。これまで話してきた中道の教えは、自分ひとりの救いにとどまらず、すべての生き物と共に幸せを目指す<strong>『無上乗（むじょうじょう＝大乗）』</strong>へと開かれているんだ。</p>
-<p class="blk other">この道が何よりも素晴らしいのは、次の3つの『無上（最高）』を具えているからだよ。</p>
-<p class="blk other">1. <strong>正行無上（しょうぎょうむじょう）</strong>：六波羅蜜（布施・持戒・忍辱・精進・禅定・智慧）という、自分も他者も生かす最も美しい実践。</p>
-<p class="blk other">2. <strong>所縁無上（しょえんむじょう）</strong>：狭い自分だけでなく、宇宙のあらゆる存在と真理をまるごと見据える広大な視野。</p>
-<p class="blk other">3. <strong>修証無上（しゅしょうむじょう）</strong>：迷いの世界から逃げ出すのではなく、この現実世界の中で慈悲を働かせ続ける、尽きることのない悟りの境地。</p>
-<p class="blk other">『ある』にも偏らず、『ない』にも偏らない中道の心で、どうか目の前の世界を優しく照らしていってね。」</p>
-<p class="blk other">****</p>
-<ul class="blk other"><li><strong>無上乗（むじょうじょう）</strong>：これ以上ない最高の乗り物（教え）という意味で、大乗仏教（菩薩道）を指す。</li></ul>
-<hr>
-<h3>第2部：現代的解説——「過剰な意味づけ（有）」と「虚無（無）」を避ける認知のバランス</h3>
-<h4>1. 現代人が陥りやすい「2つの極端（辺）」</h4>
-<p class="blk other">私たちが現代社会で苦しむとき、そのほとんどは『弁中辺論』が指摘する「2つの極端（辺）」のどちらかに振り切れています。</p>
-<p class="blk other"><strong>有辺（過剰な実体視）</strong></p>
-<ul class="blk other"><li><strong>- 現代のメンタル・認知の状態</strong>：「あの人の言葉＝絶対の悪意」「失敗＝自分の価値の崩壊」と、脳の解釈を<strong>絶対的な事実だと信じ込む</strong>状態。</li></ul>
-<ul class="blk other"><li><strong>『弁中辺論』の中道による処方箋</strong>：主観と客観の対立（二）は<strong>「無い」</strong>。それは脳が貼った勝手なレッテル（遍計所執性）にすぎないと見抜く。</li></ul>
-<p class="blk other"><strong>無辺（虚無・ニヒリズム）</strong></p>
-<ul class="blk other"><li><strong>現代のメンタル・認知の状態</strong>：「どうせ人生に意味なんてない」「すべて空しい」と、<strong>行動や感情のすべてを無価値と切り捨てる</strong>状態。</li></ul>
-<ul class="blk other"><li><strong>『弁中辺論』の中道による処方箋</strong>：今ここで感じ、考えている心の働き（虚妄分別）と、その奥の澄み切った空はたしかに<strong>「有る」</strong>。</li></ul>
-<h4>2. 「虚妄分別は有り」という徹底したリアリズム</h4>
-<p class="blk other">『弁中辺論』の冒頭偈「虚妄分別は有り」は、心理学や脳科学の視点から見ても極めて誠実な宣言です。「すべては幻想だから気にするな」と乱暴に突き放すのではなく、**「いまあなたが苦しんでいるその心の働き自体は、たしかに起きている（有る）。しかし、その中にある『私 vs<br>世界』という対立構造は実体がない（無い）」**と寄り添いながら、認知のバグだけを丁寧に取り除いていくのです。</p>
-<hr>
-<h3>第3部：書き下し文（まとめ）</h3>
-<p class="blk other">※原文（漢文：SAT Vol.31, No.1600）と照らし合わせながら確認できるよう、冒頭の最重要偈および核心部分の書き下し文をまとめています。</p>
-<h4>第1品・弁相品（冒頭の中道偈）</h4>
-<p class="blk other">虚妄分別（こもうふんべつ）は有（あ）り、</p>
-<p class="blk other">此（これ）に於（お）いて二（に）は都（すべ）て無（な）し。</p>
-<p class="blk other">此の中（うち）に唯（ただ）空（くう）のみ有り、</p>
-<p class="blk other">彼（か）に於いて亦（ま）た此（これ）有り。</p>
-<p class="blk other">故（ゆえ）に一切（いっさい）の法（ほう）は、</p>
-<p class="blk other">空（くう）に非（あら）ず不空（ふくう）に非ずと説（と）く。</p>
-<p class="blk other">有（う）と無（む）と及び有（う）との故（ゆえ）に、</p>
-<p class="blk other">是（こ）れ則（すなわ）ち中道（ちゅうどう）に契（かな）う。</p>
-<h4>第7品・弁無上乗品（結びの核心）</h4>
-<p class="blk other">正行（しょうぎょう）と所縁（しょえん）と修証（しゅしょう）との、</p>
-<p class="blk other">三種（さんしゅ）の無上（むじょう）を具足（ぐそく）するを以（もっ）て、</p>
-<p class="blk other">此（こ）の乗（じょう）を名（なづ）けて無上乗（むじょうじょう）と曰（い）うなり。</p>
-<hr>
-<h3>書誌・出典</h3>
-<ul class="blk other"><li><strong>原書</strong>：弥勒菩薩頌・世親菩薩釈・玄奘三蔵訳『弁中辺論』（全三巻・全七品）</li></ul>
-<ul class="blk other"><li><strong>底本</strong>：『大正新脩大蔵経』第31巻 No.1600『弁中辺論』（SAT大正新脩大蔵経テキストデータベース にて T1600 または 弁中辺論 で原文を検索・閲覧可能）</li></ul>
-<ul class="blk other"><li><strong>翻刻のしかた</strong>：『大正新脩大蔵経』所収の漢文テキストを参照し、冒頭の中道偈および結びの核心を書き下し文に起こすとともに、全7品全体の要旨を弥勒菩薩ふう口語訳・語釈・現代的解説として構成した。</li></ul>
-<ul class="blk other"><li><strong>著作権</strong>：原典は古典仏典につき著作権保護期間満了（PDM）。</li></ul>
-<ul class="blk other"><li><strong>訳者</strong>：人工知能（Gemini 4 Neon）</li></ul>
-<ul class="blk other"><li><strong>訳の性格</strong>：『弁中辺論』全7品を通読する弥勒菩薩ふう口語訳、語釈、現代的解説、および主要箇所の書き下し文。</li></ul>
-<p class="blk other">&gt; 翻刻・訳文・解説は人工知能（Gemini 4 Neon）によるもので、誤りを含む可能性があります。お気づきの点があれば、お知らせください。</p>
-<hr>
-<h2>弥勒菩薩『弁中辺論（全七品）』逐語訳・解説・書き下し文——「有」と「空」の極端を離れ、心の迷いを悟りへ転換する唯識中道の設計図</h2>
+<h2 class="blk heading sec-other">弥勒菩薩『弁中辺論（全七品）』逐語訳・解説・書き下し文——「有」と「空」の極端を離れ、心の迷いを悟りへ転換する唯識中道の設計図</h2>
 <p class="blk other">&lt;!-- noteから回収: https://note.com/magic_pothos3723/n/n0a590d11f783 （2026-12-17） --&gt;</p>
-<h2>弥勒菩薩『弁中辺論（全七品）』逐語訳・解説・書き下し文——「有」と「空」の極端を離れ、心の迷いを悟りへ転換する唯識中道の設計図｜hacchake</h2>
+<h2 class="blk heading sec-other">弥勒菩薩『弁中辺論（全七品）』逐語訳・解説・書き下し文——「有」と「空」の極端を離れ、心の迷いを悟りへ転換する唯識中道の設計図｜hacchake</h2>
 <p class="blk other">本書『弁中辺論（べんちゅうへんろん／サンスクリット原題：Madhyānta-vibhāga）』は、兜率天（とそつてん）にまします弥勒菩薩（マイトレーヤ）が、無著（アサンガ）菩薩に授けた「弥勒五論」のなかでも、最も洗練された哲学的構造を持つ名著です（本頌は弥勒菩薩、長行の注釈は世親菩薩、漢訳は玄奘三蔵による）。</p>
 <p class="blk other">タイトルの「弁中辺（べんちゅうへん）」とは、「中（中道＝真実のあり方）と、辺（極端な偏見）とを明確に見分ける（弁別する）」という意味です。すべてが実在すると執着する「有辺（うへん）」と、何もないと虚無に陥る「無辺（むへん）」の両極端を離れ、いかにして迷いの意識（虚妄分別）を悟りの智慧（真如・無上乗）へと転換していくのかを、全7品（7章）の体系によって解き明かしています。</p>
 <p class="blk other">全7品・逐語訳（品ごとの語釈付き） → 現代的解説 → 書き下し文（核心部まとめ）の順で収録しています。</p>
 <hr>
-<h3>巻頭マップ：『弁中辺論』全七品の全体構造</h3>
+<h3 class="blk heading sec-other">巻頭マップ：『弁中辺論』全七品の全体構造</h3>
 <ul class="blk other"><li><strong>第1品：弁相品（べんそうほん）</strong>——<strong>存在の真相</strong>：迷いの心（虚妄分別）の仕組みと、その奥にある真実（空性）の二面性（相）。</li></ul>
 <ul class="blk other"><li><strong>第2品：弁障品（べんしょうほん）</strong>——<strong>障害の特定</strong>：悟りを妨げる煩悩障・所知障をはじめとする30種の障害（障）の分類。</li></ul>
 <ul class="blk other"><li><strong>第3品：弁真実品（べんしんじつほん）</strong>——<strong>真理の検証</strong>：三性説を軸に、10種類の視点（根本真実・相真実など）から真理を検証。</li></ul>
@@ -161,8 +46,8 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>第6品：弁得果品（べんとっかほん）</strong>——<strong>成果と果実</strong>：修行によって得られる5つの果実（五果）の明確化。</li></ul>
 <ul class="blk other"><li><strong>第7品：弁無上乗品（べんむじょうじょうほん）</strong>——<strong>究極のゴール</strong>：大乗菩薩道が「無上（最高）」である3つの理由（正行・所縁・修証）。</li></ul>
 <hr>
-<h3>第1部：全七品・逐語訳（通読用）</h3>
-<h4>第1品：弁相品（べんそうほん）——「虚妄分別」と「空性」の絶妙な中道</h4>
+<h3 class="blk heading sec-other">第1部：全七品・逐語訳（通読用）</h3>
+<h4 class="blk heading sec-other">第1品：弁相品（べんそうほん）——「虚妄分別」と「空性」の絶妙な中道</h4>
 <p class="blk other"><strong>1. 本論の幕開け（七つのテーマと中道の宣言）</strong></p>
 <p class="blk other">まず、本論全体を貫く7つのテーマ――すなわち「相（真相）・障（障害）・真実・対治（実践法）・分位（段階）・得果（成果）・無上乗（究極の乗り物）」を順を追って解き明かそう。</p>
 <p class="blk other">ここで最も重要な出発点は、次の有名な詩頌（本頌）に凝縮されている。</p>
@@ -188,7 +73,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other">****</p>
 <ul class="blk other"><li><strong>虚妄分別（こもうふんべつ）</strong>：原因と縁によって生じる迷いの意識作��（阿頼耶識から展開する八識の働き）。真実ではない対象（主観と客観）をあるかのように思い浮かべる心の働き。</li></ul>
 <ul class="blk other"><li><strong>能取・所取（のうしゅ・しょしゅ）</strong>：「能取」は認識する主体（主観・自我）、「所取」は認識される対象（客観・外界のモノ）。唯識ではこの主客の分裂こそが迷いの根源であるとする。---</li></ul>
-<h4>第2品：弁障品（べんしょうほん）——悟りを妨げる「障害」の徹底分類</h4>
+<h4 class="blk heading sec-other">第2品：弁障品（べんしょうほん）——悟りを妨げる「障害」の徹底分類</h4>
 <p class="blk other">次に、私たちが真実（空性）に目覚めるのを妨げている「障害（障＝しょう）」を明らかにしよう。障害には大きく分けて二つある。</p>
 <p class="blk other">1. <strong>煩悩障（ぼんのうしょう）</strong>：貪り・怒り・無知・慢心などの感情的な乱れであり、心が静かな安らぎ（涅槃）を得るのを妨げる障害。</p>
 <p class="blk other">2. <strong>所知障（しょちしょう）</strong>：物事のありのままの真実（空性・唯識）を正しく知ることを妨げる、認知の歪みや固定観念（一切智を妨げる障害）。</p>
@@ -196,7 +81,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other">****</p>
 <ul class="blk other"><li><strong>煩悩障と所知障</strong>：自分の心の平穏を乱す感情的な障り（煩悩障）と、真理の全体像を見えなくする知的な思い込みの障り（所知障）。大乗菩薩はこの両方を乗り越えることを目指す。</li></ul>
 <hr>
-<h4>第3品：弁真実品（べんしんじつほん）——十の視点から検証する「真実（タットヴァ）」</h4>
+<h4 class="blk heading sec-other">第3品：弁真実品（べんしんじつほん）——十の視点から検証する「真実（タットヴァ）」</h4>
 <p class="blk other">次に、私たちが到達すべき「真実（タットヴァ）」とは何かを、<strong>十種類の視点（十種真実）</strong>から多角的に検証しよう。</p>
 <p class="blk other">1. <strong>根本真実（こんぽんしんじつ）</strong>：すべての土台となる「三性（遍計所執性・依他起性・円成実性）」。</p>
 <p class="blk other">2. <strong>相真実（そうしんじつ）</strong>：「有（実体視）」と「無（虚無主義）」の偏見を離れた、物事のありのままの姿。</p>
@@ -211,7 +96,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other">このように「真実」を十の角度から立体的に捉えることで、独りよがりな思い込みに陥るのを防ぐのである。</p>
 <p class="blk other">****</p>
 <ul class="blk other"><li><strong>二諦（にたい）</strong>：「世俗諦（せぞくたい＝日常的な言語や常識のレベルの真実）」と「勝義諦（しょうぎたい＝言葉を超えた究極の空性の真実）」。この両方をバランスよく理解することが中道につながる。</li></ul>
-<h4>第4品：弁修対治品（べんしゅたいじほん）——障害を治す「三十七道品」の実践プログラム</h4>
+<h4 class="blk heading sec-other">第4品：弁修対治品（べんしゅたいじほん）——障害を治す「三十七道品」の実践プログラム</h4>
 <p class="blk other">障害（第2品）を知り、真実（第3品）を見定めたならば、次はそれを体得するための具体的な実践法（対治＝たいじ）を修めなければならない。それが仏教伝統の<strong>「三十七道品（さんじゅうしちどうほん）」</strong>である。</p>
 <p class="blk other">1. <strong>四念処（しねんじょ）</strong>：身体は不浄・感覚は苦・心は無常・存在は無我であると、今ここの心身をありのままに観察する（マインドフルネスの基礎）。</p>
 <p class="blk other">2. <strong>四正断（ししょうだん）</strong>：悪い習慣を防ぎ断ち切り、善い習慣を生み出し育てる4つの努力。</p>
@@ -223,7 +108,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other">****</p>
 <ul class="blk other"><li><strong>三十七道品（さんじゅうしちどうほん）</strong>：仏教のあらゆる宗派に共通する37項目の基本修行パッケージ（4+4+4+5+5+7+8＝37）。弥勒菩薩はここで、初期仏教の修行法を大乗の唯識・空の視点から再定義した。</li></ul>
 <hr>
-<h4>第5品：弁修分位品（べんしゅぶんいほん）——凡夫から仏へ至る「十八の成長ステージ」</h4>
+<h4 class="blk heading sec-other">第5品：弁修分位品（べんしゅぶんいほん）——凡夫から仏へ至る「十八の成長ステージ」</h4>
 <p class="blk other">実践を積み重ねていくとき、修行者の心はどのような段階（分位＝ぶんい）を経て成熟していくのか。本品ではそれを<strong>十八のステージ（十八分位）</strong>として整理する。その大きな流れは次の5つのフェーズ（五位）に集約される。</p>
 <p class="blk other">1. <strong>資糧位（しりょうい）</strong>：悟りへ向かうための善根と智慧のエネルギーを蓄える準備段階。</p>
 <p class="blk other">2. <strong>加行位（けぎょうい）</strong>：「対象も主体も実体がない（唯識無境）」という真理を深く観想し、言葉の枠組みを突破する直前の集中段階。</p>
@@ -233,7 +118,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other">****</p>
 <ul class="blk other"><li><strong>見道（けんどう）と修道（しゅうどう）</strong>：真理を初めて直観するブレークスルーの瞬間（���道）と、その悟りを人格と行動の隅々まで定着させていく継続的なトレーニング期間（修道）。</li></ul>
 <hr>
-<h4>第6品：弁得果品（べんとっかほん）——実践がもたらす「五つの果実（五果）」</h4>
+<h4 class="blk heading sec-other">第6品：弁得果品（べんとっかほん）——実践がもたらす「五つの果実（五果）」</h4>
 <p class="blk other">このような段階的な実践（分位）を経ることで、修行者は次の<strong>五つの確かな成果（五果）</strong>を獲得する。</p>
 <p class="blk other">1. <strong>異熟果（いじゅくか）</strong>：善い行いと智慧の種が成熟し、すべての生き物を導くのにふさわしい素晴らしい環境と心身を得ること。</p>
 <p class="blk other">2. <strong>等流果（とうるか）</strong>：善い習慣が自然な流れとなり、努力せずとも慈悲と智慧の行動が湧き出てくること。</p>
@@ -243,7 +128,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other">****</p>
 <ul class="blk other"><li><strong>五果（ごか）</strong>：仏教の因果論における5種類の結果。修行の成果が「現在の習慣の変化（等流果）」から「束縛からの解放（離繋果）」「他者への貢献（士用果）」まで多面的に現れることを示す。</li></ul>
 <hr>
-<h4>第7品：弁無上乗品（べんむじょうじょうほん）——なぜ大乗の道は「無上（最高）」なのか</h4>
+<h4 class="blk heading sec-other">第7品：弁無上乗品（べんむじょうじょうほん）——なぜ大乗の道は「無上（最高）」なのか</h4>
 <p class="blk other">最後に、全七品の締めくくりとして、私たちが歩むこの大乗の道（菩薩乗）が、なぜ他のいかなる道よりも優れた「無上乗（むじょうじょう＝これ以上ない最高の乗り物）」と呼ばれるのかを、三つの理由（三無上）によって明らかにしよう。</p>
 <p class="blk other">1. <strong>正行無上（しょうぎょうむじょう・実践の最高性）</strong>：布施・持戒・忍辱・精進・禅定・智慧という「六波羅蜜（ろくはらみつ）」を、自分ひとりのためではなく、すべての生き物のために円満に実践するから。</p>
 <p class="blk other">2. <strong>所縁無上（しょえんむじょう・視野の最高性）</strong>：狭い個人の悩みだけでなく、宇宙のすべての現象（法界）と、ありのままの真実（真如）の全体を視野（所縁）に収めているから。</p>
@@ -253,7 +138,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other">****</p>
 <ul class="blk other"><li><strong>無住処涅槃（むじゅうしょねはん）</strong>：大乗仏教の究極の理想。「迷いの世界（輪廻）」にも執着せず、かといって「自分だけの静かな安らぎ（涅槃）」にも閉じこもらず、悟りの智慧を保ったまま現実世界の中で人々を救い続ける自由自在な生き方。</li></ul>
 <hr>
-<h3>第2部：現代的解説——「極端な二元論」を乗り越える認知のバランス・システム</h3>
+<h3 class="blk heading sec-other">第2部：現代的解説——「極端な二元論」を乗り越える認知のバランス・システム</h3>
 <p class="blk other">『弁中辺論』全7品は、現代の認知心理学やシステム思考、あるいはメンタルヘルスの視点から見ても、驚くほど精密な「心の取扱説明書」です。</p>
 <ul class="blk other"><li><strong>虚妄分別は有なり</strong></li></ul>
 <ul class="blk other"><li><strong>陥りやすい極端（辺）</strong>：「すべては幻だから何をしても無意味だ」という虚無主義（ニヒリズム・無辺）。</li></ul>
@@ -266,9 +151,9 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li>- <strong>中道（中）の視点</strong>：<strong>本来のクリアさ（空性）の信頼</strong>――余計なレッテル（二元論）を外した奥には、澄み切った本来の知性（真如）が必ず輝いている。</li></ul>
 <ul class="blk other"><li>また、最終第7品で示される「無住処涅槃（むじゅうしょねはん）――現実逃避（静寂への閉じこもり）もせず、現実の波にも飲み込まれない生き方」は、現代社会でストレスを抱えながら働くすべての人にとって、最も健康的で力強いレジリエンスのあり方を教えてくれます。</li></ul>
 <hr>
-<h3>第3部：書き下し文（核心部まとめ）</h3>
+<h3 class="blk heading sec-other">第3部：書き下し文（核心部まとめ）</h3>
 <p class="blk other">※原文（漢文：SAT Vol.31, No.1600 玄奘訳）と照らし合わせながら確認できるよう、第1品冒頭の核心偈（中道の宣言）および三性の書き下し文をまとめています。</p>
-<h4>第1品冒頭（虚妄分別と空性の中道）</h4>
+<h4 class="blk heading sec-other">第1品冒頭（虚妄分別と空性の中道）</h4>
 <p class="blk other">虚妄分別（こもうふんべつ）は有（う）なり、</p>
 <p class="blk other">此（ここ）に於（お）いて二（に）は都（すべ）て無（な）し。</p>
 <p class="blk other">此（ここ）に於いて空性（くうしょう）は有（う）なり、</p>
@@ -277,18 +162,18 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other">空（くう）にも非（あら）ず不空（ふくう）にも非ず。</p>
 <p class="blk other">有（う）と無（む）と及び有（う）との故（ゆえ）に、</p>
 <p class="blk other">是（こ）れ則（すなわ）ち中道（ちゅうどう）に契（かな）う。</p>
-<h4>三性の位置づけ（第1品より）</h4>
+<h4 class="blk heading sec-other">三性の位置づけ（第1品より）</h4>
 <p class="blk other">唯（ただ）所執（しょしゅう）は常に無（む）にして、</p>
 <p class="blk other">依他（えた）は有（う）なれども真（しん）に非（あら）ず。</p>
 <p class="blk other">円成実（えんじょうじつ）は真の有（う）なり、</p>
 <p class="blk other">是（こ）れを三性（さんしょう）の理（り）と名（な）づく。</p>
 <hr>
-<h3>関連する投稿</h3>
+<h3 class="blk heading sec-other">関連する投稿</h3>
 <ul class="blk other"><li>『弁中辺論』弥勒菩薩ふう口語訳・解説・書き下し文——「ある（執着）」と「ない（虚無）」の極端を超える唯識の中道</li></ul>
 <ul class="blk other"><li>『瑜伽師地論』全100巻・完全ダイジェスト（弥勒菩薩ふう口語訳・解説・書き下し文）</li></ul>
 <ul class="blk other"><li>『究竟一乗宝性論』弥勒菩薩ふう口語訳・解説・書き下し文</li></ul>
 <hr>
-<h3>書誌・出典</h3>
+<h3 class="blk heading sec-other">書誌・出典</h3>
 <ul class="blk other"><li><strong>原書</strong>：弥勒菩薩頌・世親菩薩釈・玄奘三蔵訳『弁中辺論』（全三巻・全七品）</li></ul>
 <ul class="blk other"><li><strong>底本</strong>：『大正新脩大蔵経』第31巻 No.1600（SAT大正新脩大蔵経テキストデータベース にて T1600 で検索可能��</li></ul>
 <ul class="blk other"><li><strong>翻刻のしかた</strong>：SAT大正新脩大蔵経テキストデータベース収録の漢文本文を参照し、全七品の逐語訳・品ごとの語釈・現代的解説・核心部の書き下し文を付した。</li></ul>
@@ -296,9 +181,132 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>訳者</strong>：人工知能（Gemini 4 Neon）</li></ul>
 <ul class="blk other"><li><strong>訳の性格</strong>：『弁中辺論』全七品の逐語訳・語釈・解説・書き下し文。</li></ul>
 <p class="blk other">&gt; 本記事は非営利の学習・研究目的で公開しています。訳文・解説はAIによる参考訳であり、厳密な学術引用の際は必ず底本・原典および専門の研究書をご参照ください。</p>
+<hr>
+<h2 class="blk heading sec-other">『弁中辺論』弥勒菩薩ふう口語訳・解説・書き下し文——「ある（執着）」と「ない（虚無）」の極端を超える唯識の中道</h2>
+<p class="blk other">&lt;!-- noteから回収: https://note.com/magic_pothos3723/n/nb03cd9507e11 （2026-12-17） --&gt;</p>
+<h2 class="blk heading sec-other">『弁中辺論』弥勒菩薩ふう口語訳・解説・書き下し文——「ある（執着）」と「ない（虚無）」の極端を超える唯識の中道｜hacchake</h2>
+<h3 class="blk heading sec-other">はじめに（本記事の構成）</h3>
+<p class="blk other">『弁中辺論（べんちゅうへんろん）』は、弥勒菩薩が説いたとされる「弥勒五論」の代表作のひとつです。タイトルの「弁中辺」とは、<strong>「偏った極端な見方（辺）を離れ、バランスのとれた真実の道（中道）をはっきりと見分ける（弁）」</strong>という意味です。</p>
+<p class="blk other">全7品（7つの章）で構成される本論のすべてを、弥勒菩薩が優しく語りかける口語訳（🪷「…」）で通読できるようにまとめました。巻頭に全体マップを置き、<strong>現代語訳＋語釈 → 現代的解説 → 書き下し文</strong>の順で収録しています。</p>
+<h3 class="blk heading sec-other">関連する投稿</h3>
+<ul class="blk other"><li>『瑜伽師地論』全100巻・完全ダイジェスト（弥勒菩薩ふう口語訳・解説・書き下し文）——「十七地」から「阿頼耶識の八証」「三性説」「摂事分」まで1記事で完全網羅</li></ul>
+<ul class="blk other"><li>空海『声字実相義』現代語訳・解説・書き下し文——宇宙そのものを「巨大な言語・ソースコード」と見た衝撃の書</li></ul>
+<ul class="blk other"><li>空海『即身成仏義』現代語訳・解説・書き下し文——生身のまま宇宙と同期する「インプレース進化」の設計書</li></ul>
+<ul class="blk other"><li>空海『弁顕密二教論（全）』現代語訳・解説・書き下し文——「真理は沈黙する」という仏教の常識を覆した『法身説法』の完全証明</li></ul>
+<hr>
+<h3 class="blk heading sec-other">巻頭特集：『弁中辺論』全7品 全体マップ</h3>
+<p class="blk other">1. <strong>第1品 弁相品（べんそうほん）</strong>：心の働き（虚妄分別）と「空」の正しい関係。唯識の中道。</p>
+<p class="blk other">2. <strong>第2品 弁障品（べんしょうほん）</strong>：悟りを妨げる「障り（煩悩障・所知障など）」の正体と分類。</p>
+<p class="blk other">3. <strong>第3品 弁真実品（べんしんじつほん）</strong>：宇宙の真理を10の角度（十種真実・三性説など）から解き明かす。</p>
+<p class="blk other">4. <strong>第4品 弁修対治品（べんしゅたいじほん）</strong>：心の偏りを治す具体的な実践法（三十七道品・止観）。</p>
+<p class="blk other">5. <strong>第5品 弁修分位品（べんしゅぶんいほん）</strong>：修行が進むにつれて心がどう変化していくか（18のステージ）。</p>
+<p class="blk other">6. <strong>第6品 弁得果品（べんとっかほん）</strong>：実践の先に得られる5つの実り（果報）と悟りの完成。</p>
+<p class="blk other">7. <strong>第7品 弁無上乗品（べんむじょうじょうほん）</strong>：すべての人を救う大乗（無上乗）の3つの素晴らしさ。</p>
+<hr>
+<h3 class="blk heading sec-other">第1部：現代語訳（弥勒菩薩ふう口語訳・全7品通読用）</h3>
+<h4 class="blk heading sec-other">第1品：弁相品——「ある」と「ない」の極端を離れる中道</h4>
+<p class="blk other">🪷「さあ、よく来てくれたね。今日はね、『中道（ちゅうどう）』——つまり、極端な思い込みに振り回されず、世界のありのままの姿を見つめるための大切な話をしよう。</p>
+<p class="blk other">人はよく、二つの極端（辺）に迷い込んでしまうんだ。ひとつは『目に映るものは全部そのまま実体としてんだ』と執着してしまう極端。もうひとつは、『空（くう）って言うなら、どうせ何にもんでしょ』と虚無に陥ってしまう極端だよ。</p>
+<p class="blk other">でもね、真実はそのどちらでもないんだ。いちばん最初に、この論の核心となる言葉を贈るよ。</p>
+<p class="blk other"><strong>『虚妄分別（こもうふんべつ）は有（あ）り。此（これ）に於（お）いて二（に）は都（すべ）て無（な）し。此の中に唯（ただ）空（くう）のみ有り。彼（か）に於いて亦（ま）た此（これ）有り。』</strong></p>
+<p class="blk other">少し噛み砕いて話そうね。</p>
+<p class="blk other">きみの心の中で『あれこれと考え、世界を映し出している働き（虚妄分別）』そのものは、たしかに今ここにんだ。ゼロじゃないよ。</p>
+<p class="blk other">けれど、その心が勝手に作り出した『見る私（能取）』と『見られる対象（所取）』というは、本当はどこにもんだ。</p>
+<p class="blk other">だから、きみの心の働きの中には、その二つの対立が消えた清らかな『空（くう）』がちゃんとし、逆にその『空』の広がりの中に、きみの生き生きとした心の働きもまたんだよ。</p>
+<p class="blk other">『すべてが有る』わけでもなく、『すべてが無い』わけでもない。この絶妙なバランスこそが、きみを苦しみから解放する『中道』なんだよ。」</p>
+<p class="blk other">****</p>
+<ul class="blk other"><li><strong>虚妄分別（こもうふんべつ）</strong>：主観（私）と客観（世界）を分けて捉えてしまう、私たちの通常の心の働き。</li></ul>
+<ul class="blk other"><li><strong>二（能取・所取）</strong>：捉える側（主観）と捉えられる側（客観）という二元的な対立。これが苦しみや執着を生む。</li></ul>
+<hr>
+<h4 class="blk heading sec-other">第2品：弁障品——心の目を曇らせる「障り」の正体</h4>
+<p class="blk other">🪷「せっかく美しい中道が見えても、私たちの心にはそれを邪魔する『障り（障害）』がいくつかあるんだ。大きく分けると二つだね。</p>
+<p class="blk other">ひとつは<strong>『煩悩障（ぼんのうしょう）』</strong>。貪りや怒り、嫉妬みたいに、心をかき乱して苦しみを生み出す感情のノイズだよ。</p>
+<p class="blk other">もうひとつは<strong>『所知障（しょちしょう）』</strong>。『世界はこうに違いない』という深い思い込みや固定観念のフィルターのこと。これがあると、物事のありのままの真実（空）が見えなくなってしまうんだ。</p>
+<p class="blk other">他にも、怠け心（懈怠）や、自分ひとりの安らぎに満足してしまう狭い心など、いくつもの障りがあるけれど、怖がらなくていいよ。障りの正体を知って『ああ、いま心が曇っているな』と気づくだけで、もう半分は乗り越えたようなものだからね。」</p>
+<p class="blk other">****</p>
+<ul class="blk other"><li><strong>煩悩障と所知障</strong>：解脱を妨げる感情的な障り（煩悩障）と、真実の智慧を妨げる認知的な障り（所知障）。</li></ul>
+<hr>
+<h4 class="blk heading sec-other">第3品：弁真実品——世界を10の角度から見つめる</h4>
+<p class="blk other">🪷「障りの正体がわかったら、次は『真実とは何か』をはっきりさせよう。ここでは10の切り口（十種真実）があるけれど、いちばんの土台になるのは、やっぱり<strong>『三性（さんしょう）』</strong>の見方だよ。</p>
+<p class="blk other">1. <strong>遍計所執性（へんげしょしゅうしょう）</strong>：言葉や思い込みで勝手に貼り付けたレッテル。これは『無い（無）』と知って手放すもの。</p>
+<p class="blk other">2. <strong>依他起性（えたきしょう）</strong>：さまざまな縁が組み合わさって現れている心の働きや現象。これは『仮に有る』けれど、執着しないもの。</p>
+<p class="blk other">3. <strong>円成実性（えんじょうじつしょう）</strong>：勝手なレッテルが消えたあとに現れる、澄み切ったありのままの真実（空）。これは『真実に有る』もの。</p>
+<p class="blk other">『有る』と『無い』を、この3つのレイヤーにきちんと整理して見分けられるようになると、きみはもう言葉のトリックや思い込みに惑わされなくなるよ。」</p>
+<p class="blk other">****</p>
+<ul class="blk other"><li><strong>十種真実</strong>：根本真実（三性）、相真実、無顛倒真実、因果真実など、真理を多角的に分類した10の項目。</li></ul>
+<hr>
+<h4 class="blk heading sec-other">第4品：弁修対治品——心の偏りを整える実践法</h4>
+<p class="blk other">🪷「頭でわかったら、実際に心を整えていこうね。心の偏りを治すための薬（対治）として、古くから伝わる<strong>『三十七道品（さんじゅうしちどうほん）』</strong>——四念住や八正道といった実践法があるんだ。</p>
+<p class="blk other">たとえば、自分の身体・感覚・心・現象をありのままに観察する『四念住（しねんじゅう）』。これをね、ただ『身体は汚れている、無常だ』と暗く見つめるんじゃなくて、唯識の中道で実践するんだよ。</p>
+<p class="blk other">『いま感じているこの苦しみも喜びも、縁によって現れた心の波なんだな』と優しく観察していくと、心の偏りがスッとほどけて、穏やかなバランスが戻ってくるからね。」</p>
+<p class="blk other">****</p>
+<ul class="blk other"><li><strong>三十七道品</strong>：四念住・四正断・四神足・五根・五力・七覚支・八正道の合計37の実践項目。</li></ul>
+<hr>
+<h4 class="blk heading sec-other">第5品：弁修分位品——心が成長していく18のステージ</h4>
+<p class="blk other">🪷「実践を続けていくと、きみの心は少しずつ、でも確実に変化していくよ。ここではその成長のプロセスを18のステージ（分位）に分けて見てみよう。</p>
+<p class="blk other">最初は、教えを聞いて『なるほど』と納得する段階（因位）。そこから実際に瞑想や善い行いを積み重ねていく段階（入位・加行位）を経て、あるとき『主観と客観の壁』がふっと消えて真実を直接体験する瞬間（通達位）がやってくるんだ。</p>
+<p class="blk other">でも、そこで終わりじゃないよ。その体験を日常の中で何度も磨き上げ（修習位）、ついには何ものにも揺るがない究極の安らぎ（究竟位）へと至るんだ。焦らなくていいよ。一段一段、自分のペースで登っていけばいいからね。」</p>
+<p class="blk other">****</p>
+<ul class="blk other"><li><strong>分位（ぶんい）</strong>：修行の進み具合に応じた心の階梯・ステージ。</li></ul>
+<hr>
+<h4 class="blk heading sec-other">第6品：弁得果品——実践の先にある「実り」</h4>
+<p class="blk other">🪷「そうして心を整え続けていくと、必ず豊かな『実り（果報）』がやってくるよ。</p>
+<p class="blk other">たとえば、過去の善い種が熟して穏やかな環境が整うこと（異熟果）、善い習慣が自然と次も善い行いを呼ぶこと（等流果）、そして何より、煩悩の束縛から完全に自由になること（離繫果）。</p>
+<p class="blk other">これらの実りは、誰かが外からご褒美としてくれるものじゃない。きみ自身が自分の心を丁寧に耕した結果として、内側から自然に花開いていくものなんだよ。」</p>
+<p class="blk other">****</p>
+<ul class="blk other"><li><strong>五果（ごか）</strong>：異熟果・等流果・離繫果・士用果・増上果という5種類の結果。</li></ul>
+<hr>
+<h4 class="blk heading sec-other">第7品：弁無上乗品——すべてを包み込む「無上乗」の道</h4>
+<p class="blk other">🪷「さあ、最後の章だよ。これまで話してきた中道の教えは、自分ひとりの救いにとどまらず、すべての生き物と共に幸せを目指す<strong>『無上乗（むじょうじょう＝大乗）』</strong>へと開かれているんだ。</p>
+<p class="blk other">この道が何よりも素晴らしいのは、次の3つの『無上（最高）』を具えているからだよ。</p>
+<p class="blk other">1. <strong>正行無上（しょうぎょうむじょう）</strong>：六波羅蜜（布施・持戒・忍辱・精進・禅定・智慧）という、自分も他者も生かす最も美しい実践。</p>
+<p class="blk other">2. <strong>所縁無上（しょえんむじょう）</strong>：狭い自分だけでなく、宇宙のあらゆる存在と真理をまるごと見据える広大な視野。</p>
+<p class="blk other">3. <strong>修証無上（しゅしょうむじょう）</strong>：迷いの世界から逃げ出すのではなく、この現実世界の中で慈悲を働かせ続ける、尽きることのない悟りの境地。</p>
+<p class="blk other">『ある』にも偏らず、『ない』にも偏らない中道の心で、どうか目の前の世界を優しく照らしていってね。」</p>
+<p class="blk other">****</p>
+<ul class="blk other"><li><strong>無上乗（むじょうじょう）</strong>：これ以上ない最高の乗り物（教え）という意味で、大乗仏教（菩薩道）を指す。</li></ul>
+<hr>
+<h3 class="blk heading sec-other">第2部：現代的解説——「過剰な意味づけ（有）」と「虚無（無）」を避ける認知のバランス</h3>
+<h4 class="blk heading sec-other">1. 現代人が陥りやすい「2つの極端（辺）」</h4>
+<p class="blk other">私たちが現代社会で苦しむとき、そのほとんどは『弁中辺論』が指摘する「2つの極端（辺）」のどちらかに振り切れています。</p>
+<p class="blk other"><strong>有辺（過剰な実体視）</strong></p>
+<ul class="blk other"><li><strong>- 現代のメンタル・認知の状態</strong>：「あの人の言葉＝絶対の悪意」「失敗＝自分の価値の崩壊」と、脳の解釈を<strong>絶対的な事実だと信じ込む</strong>状態。</li></ul>
+<ul class="blk other"><li><strong>『弁中辺論』の中道による処方箋</strong>：主観と客観の対立（二）は<strong>「無い」</strong>。それは脳が貼った勝手なレッテル（遍計所執性）にすぎないと見抜く。</li></ul>
+<p class="blk other"><strong>無辺（虚無・ニヒリズム）</strong></p>
+<ul class="blk other"><li><strong>現代のメンタル・認知の状態</strong>：「どうせ人生に意味なんてない」「すべて空しい」と、<strong>行動や感情のすべてを無価値と切り捨てる</strong>状態。</li></ul>
+<ul class="blk other"><li><strong>『弁中辺論』の中道による処方箋</strong>：今ここで感じ、考えている心の働き（虚妄分別）と、その奥の澄み切った空はたしかに<strong>「有る」</strong>。</li></ul>
+<h4 class="blk heading sec-other">2. 「虚妄分別は有り」という徹底したリアリズム</h4>
+<p class="blk other">『弁中辺論』の冒頭偈「虚妄分別は有り」は、心理学や脳科学の視点から見ても極めて誠実な宣言です。「すべては幻想だから気にするな」と乱暴に突き放すのではなく、**「いまあなたが苦しんでいるその心の働き自体は、たしかに起きている（有る）。しかし、その中にある『私 vs<br>世界』という対立構造は実体がない（無い）」**と寄り添いながら、認知のバグだけを丁寧に取り除いていくのです。</p>
+<hr>
+<h3 class="blk heading sec-other">第3部：書き下し文（まとめ）</h3>
+<p class="blk other">※原文（漢文：SAT Vol.31, No.1600）と照らし合わせながら確認できるよう、冒頭の最重要偈および核心部分の書き下し文をまとめています。</p>
+<h4 class="blk heading sec-other">第1品・弁相品（冒頭の中道偈）</h4>
+<p class="blk other">虚妄分別（こもうふんべつ）は有（あ）り、</p>
+<p class="blk other">此（これ）に於（お）いて二（に）は都（すべ）て無（な）し。</p>
+<p class="blk other">此の中（うち）に唯（ただ）空（くう）のみ有り、</p>
+<p class="blk other">彼（か）に於いて亦（ま）た此（これ）有り。</p>
+<p class="blk other">故（ゆえ）に一切（いっさい）の法（ほう）は、</p>
+<p class="blk other">空（くう）に非（あら）ず不空（ふくう）に非ずと説（と）く。</p>
+<p class="blk other">有（う）と無（む）と及び有（う）との故（ゆえ）に、</p>
+<p class="blk other">是（こ）れ則（すなわ）ち中道（ちゅうどう）に契（かな）う。</p>
+<h4 class="blk heading sec-other">第7品・弁無上乗品（結びの核心）</h4>
+<p class="blk other">正行（しょうぎょう）と所縁（しょえん）と修証（しゅしょう）との、</p>
+<p class="blk other">三種（さんしゅ）の無上（むじょう）を具足（ぐそく）するを以（もっ）て、</p>
+<p class="blk other">此（こ）の乗（じょう）を名（なづ）けて無上乗（むじょうじょう）と曰（い）うなり。</p>
+<hr>
+<h3 class="blk heading sec-other">書誌・出典</h3>
+<ul class="blk other"><li><strong>原書</strong>：弥勒菩薩頌・世親菩薩釈・玄奘三蔵訳『弁中辺論』（全三巻・全七品）</li></ul>
+<ul class="blk other"><li><strong>底本</strong>：『大正新脩大蔵経』第31巻 No.1600『弁中辺論』（SAT大正新脩大蔵経テキストデータベース にて T1600 または 弁中辺論 で原文を検索・閲覧可能）</li></ul>
+<ul class="blk other"><li><strong>翻刻のしかた</strong>：『大正新脩大蔵経』所収の漢文テキストを参照し、冒頭の中道偈および結びの核心を書き下し文に起こすとともに、全7品全体の要旨を弥勒菩薩ふう口語訳・語釈・現代的解説として構成した。</li></ul>
+<ul class="blk other"><li><strong>著作権</strong>：原典は古典仏典につき著作権保護期間満了（PDM）。</li></ul>
+<ul class="blk other"><li><strong>訳者</strong>：人工知能（Gemini 4 Neon）</li></ul>
+<ul class="blk other"><li><strong>訳の性格</strong>：『弁中辺論』全7品を通読する弥勒菩薩ふう口語訳、語釈、現代的解説、および主要箇所の書き下し文。</li></ul>
+<p class="blk other">&gt; 翻刻・訳文・解説は人工知能（Gemini 4 Neon）によるもので、誤りを含む可能性があります。お気づきの点があれば、お知らせください。</p>
 <footer>翻訳・解説は人工知能によるもので、誤りを含む可能性があります。各記事に底本とライセンスを明記しています。</footer>
 <script>
-function setMode(m){document.body.dataset.mode=m;
+function setMode(m){if(m==='trans')m='ja';
+if(!document.querySelector('.controls button[data-mode="'+m+'"]'))m='parallel';
+document.body.dataset.mode=m;
 document.querySelectorAll('.controls button').forEach(function(b){
 b.classList.toggle('on',b.dataset.mode===m);});
 try{localStorage.setItem('viewMode',m);}catch(e){}}
