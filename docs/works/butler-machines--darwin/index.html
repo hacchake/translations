@@ -1,41 +1,47 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>機械の中のダーウィン — hacchake 翻訳アーカイブ</title>
-<meta name="description" content="機械の中のダーウィン。原文・訳・解説を切り替えて読めます。">
+<meta name="description" content="機械の中のダーウィン。日本語訳・英語訳・原典・解説を切り替えて読めます。">
 <style>
 body{font-family:sans-serif;max-width:900px;margin:auto;padding:20px;line-height:1.8;color:#222}
 a{color:#5b2a86;text-decoration:none}a:hover{text-decoration:underline}
 .meta{color:#666;font-size:14px}.lab{display:inline-block;font-size:12px;color:#fff;background:#5b2a86;
 border-radius:3px;padding:0 6px;margin-right:8px;vertical-align:2px}
-.blk.orig{color:#333}.blk.kana{color:#777;font-size:15px}.blk.trans{font-size:17px}
+.blk.orig{color:#333}.blk.en{color:#333}.blk.kana{color:#777;font-size:15px}.blk.ja{font-size:17px}
 .blk.comment{background:#f7f3fc;border-left:3px solid #b79ce0;padding:8px 14px}
 .controls{position:sticky;top:0;background:#fff;padding:10px 0;border-bottom:1px solid #ddd;z-index:5}
 .controls button{font-size:15px;padding:6px 14px;margin-right:8px;border:1px solid #5b2a86;
 background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer}
 .controls button.on{background:#5b2a86;color:#fff}
-body[data-mode=trans] .blk.orig,body[data-mode=trans] .blk.kana{display:none}
-body[data-mode=orig] .blk.trans,body[data-mode=orig] .blk.comment{display:none}
+body[data-mode=ja] .blk.orig,body[data-mode=ja] .blk.en,body[data-mode=ja] .blk.kana,
+body[data-mode=ja] .blk.heading.sec-orig,body[data-mode=ja] .blk.heading.sec-en,
+body[data-mode=ja] .blk.heading.sec-kana{display:none}
+body[data-mode=en] .blk.orig,body[data-mode=en] .blk.ja,body[data-mode=en] .blk.kana,
+body[data-mode=en] .blk.comment,body[data-mode=en] .blk.heading.sec-orig,
+body[data-mode=en] .blk.heading.sec-ja,body[data-mode=en] .blk.heading.sec-kana,
+body[data-mode=en] .blk.heading.sec-comment{display:none}
+body[data-mode=orig] .blk.ja,body[data-mode=orig] .blk.en,body[data-mode=orig] .blk.comment,
+body[data-mode=orig] .blk.heading.sec-ja,body[data-mode=orig] .blk.heading.sec-en,
+body[data-mode=orig] .blk.heading.sec-comment{display:none}
 footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;padding-top:16px}
 </style></head><body data-mode="parallel">
 <p class="meta"><a href="../../">← トップへ</a></p>
 <h1>機械の中のダーウィン</h1>
 <div class="controls">
-<button data-mode="trans" onclick="setMode('trans')">訳のみ</button>
-<button data-mode="orig" onclick="setMode('orig')">原文のみ</button>
-<button data-mode="parallel" onclick="setMode('parallel')">並列（原文→訳→解説）</button>
+<button data-mode="parallel" onclick="setMode('parallel')">並列</button>
 </div>
 <p class="blk other">&lt;!-- note投稿用（全訳から生成） --&gt;</p>
-<h2>【全訳】サミュエル・バトラー「機械の中のダーウィン」（1863年）</h2>
+<h2 class="blk heading sec-other">【全訳】サミュエル・バトラー「機械の中のダーウィン」（1863年）</h2>
 <p class="blk other">サミュエル・バトラー著（筆名「ケラリウス」）／全訳</p>
 <ul class="blk other"><li>原題：Darwin Among the Machines</li><li>内容：ニュージーランドの新聞に寄せられた投書。ダーウィンの進化論を機械にあてはめ、機械は動物界・植物界に続く新しい「界」として進化しつつあり、やがて人間は機械にとっての家畜になると論じ、すべての機械に対する即時の宣戦を呼びかける</li><li>初出：『プレス』紙（ニュージーランド、クライストチャーチ）1863年6月13日</li><li>作業の基にした本文：R. A. Streatfeild 編 <em>A First Year in Canterbury Settlement, with Other Early Essays</em>（London, Jonathan Cape, 1923年再刊。初版1914年）pp. 179–185 の Internet Archive 公開スキャン（firstyearincante00butluoft）</li><li>著作権：バトラーは1902年に死去。日本・米国・英国で保護期間が満了している</li><li>訳者：人工知能（Claude Opus 5.5）</li><li>訳の性格：編者ストリートフィールドのまえがき、投書の全文と原注を訳した。訳者の調べたかぎりでは、日本語訳は出ていない</li></ul>
-<h3>この作品について</h3>
+<h3 class="blk heading sec-other">この作品について</h3>
 <p class="blk other">サミュエル・バトラー（一八三五〜一九〇二）は、一八五九年にイングランドからニュージーランドへ渡り、一八六四年まで同地で暮らした。「機械の中のダーウィン」は、その滞在中、ダーウィンの『種の起源』（一八五九年）が出てまもない一八六三年に、「ケラリウス」の筆名でクライストチャーチの『プレス』紙に寄せた投書である。</p>
 <p class="blk other">編者のまえがきにあるとおり、この投書は、のちの小説『エレホン』（一八七二年）の「機械の書」の成り立ちにつながるものとして、フェスティング・ジョーンズ編『サミュエル・バトラーの手帖』（一九一二年）に再録された。二年後に同じ新聞に載った続編「酔いどれの夜なべ仕事（ルクブラティオ・エブリア）」では、機械を独立した生き物とみなすこの投書の見解が、「以前の寄稿者」の誤りとして退けられている。続編も別の記事として訳した。</p>
 <hr>
-<h3>編者まえがき（ストリートフィールド）</h3>
+<h3 class="blk heading sec-other">編者まえがき（ストリートフィールド）</h3>
 <p class="blk other">「機械の中のダーウィン」は、もとクライストチャーチの『プレス』紙、1863年6月13日号に掲載された。のちにフェスティング・ジョーンズ氏が、自ら編んだ『サミュエル・バトラーの手帖』（ロンドン、フィフィールド社、1912年／ニューヨーク、ケナリー社）に再録し、本篇と『エレホン』成立との関わりを指摘する前書きを付している。詳しく知りたい読者はそちらを参照されたい。</p>
 <hr>
-<h3>機械の中のダーウィン</h3>
+<h3 class="blk heading sec-other">機械の中のダーウィン</h3>
 <p class="blk other">〔ニュージーランド、クライストチャーチ、『プレス』紙編集者宛、1863年6月13日〕</p>
 <p class="blk other">拝啓――現代の人々がこれほど正当に誇りとしているものは、あらゆる種類の機械装置において日々もたらされている驚くべき改良をおいて、ほかにそう多くはない。そして実際、それは多くの点で大いに慶賀すべきことである。その理由をここで挙げる必要はない。十分に明白だからである。われわれの当面の用件は、むしろわれわれの誇りをいくぶん挫き、人類の将来の見通しについて真剣に考えさせるような事柄のほうにある。機械的生命のもっとも初期の原始的な型――梃子、楔、斜面、螺子、滑車――にまで立ち返るなら、あるいは（類推はさらに一歩先へとわれわれを導くので）機械界の全体がそこから発展してきたただ一つの原始的な型、すなわち梃子そのものにまで立ち返り、しかるのちにグレート・イースタン号の機関を調べてみるなら、われわれは機械世界の途方もない発展ぶりに、そして動物界・植物界の遅々たる進歩に比べてそれが踏み出してきた巨人の歩みに、ほとんど畏怖の念に打たれるであろう。この強大な運動の行き着く果てがどうなるのか、自問せずにはいられまい。それはどの方向へ向かっているのか。その帰結はいかなるものか。これらの問いの解決に向けて、不完全ながらいくつかの示唆を与えること、それが本書簡の目的である。</p>
 <p class="blk other">われわれは「機械的生命」「機械界」「機械世界」などといった言葉を用いてきたが、それは熟慮のうえでのことである。というのも、植物界が鉱物界からゆっくりと発展し、同様に動物界が植物界のあとに続いて現れたように、いまこの最近の数時代のうちに、まったく新しい一つの界が出現したからである。その界について、われわれはまだ、いつの日かその種族の大洪水以前の原型と見なされるであろうものしか目にしていない。</p>
@@ -51,22 +57,22 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other">敬具</p>
 <p class="blk other">ケラリウス</p>
 <hr>
-<h3>出典</h3>
+<h3 class="blk heading sec-other">出典</h3>
 <p class="blk other">&gt; 原著：Samuel Butler, "Darwin Among the Machines", The Press (Christchurch), 13 June 1863. 作業の基にした本文：R. A. Streatfeild (ed.), A First Year in Canterbury Settlement, with Other Early Essays, London: Jonathan Cape, 1923 (first ed. 1914) の Internet Archive 公開スキャン<br>&gt; 原著は日本・米国・英国で保護期間が満了しています。訳文は人工知能（Claude Opus 5.5）による翻訳であり、誤りを含む可能性があります。</p>
 <p class="blk other">#サミュエルバトラー #エレホン #機械 #人工知能 #ダーウィン #進化論 #翻訳 #パブリックドメイン</p>
 <hr>
 <p class="blk other">&lt;!-- note投稿用（全訳から生成） --&gt;</p>
-<h2>【全訳】サミュエル・バトラー「酔いどれの夜なべ仕事（ルクブラティオ・エブリア）」（1865年）</h2>
+<h2 class="blk heading sec-other">【全訳】サミュエル・バトラー「酔いどれの夜なべ仕事（ルクブラティオ・エブリア）」（1865年）</h2>
 <p class="blk other">サミュエル・バトラー著／全訳</p>
 <ul class="blk other"><li>原題：Lucubratio Ebria</li><li>内容：「機械の中のダーウィン」の続編にあたる新聞寄稿。夜更けのウイスキー一杯の「夢」として、道具や機械は人間の身体の外に付け足された四肢であり、人間はそれによって進化してきたと論じる。機械を独立した生き物とみなす「以前の寄稿者」の見解を退け、富者と貧者こそが人類の主要な「変種」だと説く</li><li>初出：『プレス』紙（ニュージーランド、クライストチャーチ）1865年7月29日</li><li>作業の基にした本文：R. A. Streatfeild 編 <em>A First Year in Canterbury Settlement, with Other Early Essays</em>（London, Jonathan Cape, 1923年再刊。初版1914年）pp. 186–194 の Internet Archive 公開スキャン（firstyearincante00butluoft）</li><li>著作権：バトラーは1902年に死去。日本・米国・英国で保護期間が満了している</li><li>訳者：人工知能（Claude Opus 5.5）</li><li>訳の性格：編者ストリートフィールドのまえがきと本文の全文を訳した。訳者の調べたかぎりでは、日本語訳は出ていない</li></ul>
-<h3>この作品について</h3>
+<h3 class="blk heading sec-other">この作品について</h3>
 <p class="blk other">題の「ルクブラティオ・エブリア」はラテン語で、「灯火のもとの夜なべ仕事」と「酔った」を組み合わせたもの。編者のまえがきにあるとおり、バトラーがニュージーランドからイングランドに帰ったのちに書いてニュージーランドへ送り、一八六五年に『プレス』紙に載った。</p>
 <p class="blk other">二年前の投書「機械の中のダーウィン」は、機械がやがて人間に取って代わると論じた。本篇はそれを「以前の寄稿者」の誤りとして退け、道具や機械は人間の「身体外の四肢」であり、人間という有機体はそれによって進化してきたのだと説く。雨傘は器官であり、ロスチャイルド家は世界でもっとも驚くべき有機体である、という論は、のちの『エレホン』（一八七二年）の「機械の書」にも、両方の見方が登場人物の議論として取り入れられることになる。</p>
 <hr>
-<h3>編者まえがき（ストリートフィールド）</h3>
+<h3 class="blk heading sec-other">編者まえがき（ストリートフィールド）</h3>
 <p class="blk other">「ルクブラティオ・エブリア」は、「機械の中のダーウィン」と同じく、すでに『サミュエル・バトラーの手帖』に収められており、そこにはフェスティング・ジョーンズ氏による前書きが付されて、本篇と『エレホン』および『生命と習慣』との関わりが説明されている。それゆえ、ここでは次のことを繰り返すだけでよい。すなわち、本篇はバトラーがイングランドに帰国したのちに書かれてニュージーランドへ送られ、1865年7月29日、同地の『プレス』紙に掲載された。</p>
 <hr>
-<h3>酔いどれの夜なべ仕事</h3>
+<h3 class="blk heading sec-other">酔いどれの夜なべ仕事</h3>
 <p class="blk other">〔『プレス』紙、1865年7月29日〕</p>
 <p class="blk other">夕べのある時刻、あるいはもっと多くは明け方の静かな小さな時刻に向かうころ、われわれはいささか肩の力を抜いて、ウイスキーのお湯割りを一杯だけ飲むことにしている。この習慣を弁護するつもりも、言い訳するつもりもない。われわれはそれを、本稿の読者に心に留めておいていただかねばならない一つの事実として述べるのである。というのも、それが酒の霊感によるのか、一日を占めていた煩わしい仕事から解放されたためなのか、あるいはほかのいかなる原因によるのか知らないが、ともかくわれわれは、この時刻になると、ほかではめったに経験しないような予言的な感化を確かに受けやすくなるからである。われわれは一つの夢に心を奪われる。それが夢であることはわれわれ自身が知っており、ほかの夢と同じく、明確な言葉にはほとんど表しえないような夢である。われわれが見ているものは、一種の知的なシャム双生児のようなものにすぎず、一方は実体、他方は影であるが、両方を殺さずにどちらか一方を自由にすることはできない、ということをわれわれは知っている。真理を包んでいる空想の帳を手荒く引き剥がすことはわれわれにはできない。そこで読者には衣をまとった姿を差し出すことにする。衣と身体とを見分けるのは、読者自身の判断にまかせるほかない。真理の栄えは冗談のそれに似て、聞く者の耳のうちにある*。われわれの夜なべ仕事を、われわれが見たとおりに見てくれる人もあろうし、酔いどれの夢か、病んだ想像力の悪夢しか見ない人もあろう。われわれ自身にとって、それは初代のコリント人たちにとっての異言を語ることに等しい**。われわれは自分の語ることを十分には理解できず、われわれの発言を徳を高めるものとするのに足るだけの通訳者が居合わせないのではないかと恐れる。だが、まあよい！（このまま本論へお進みいただきたい。）</p>
 <p class="blk other">&gt; *〔訳注〕シェイクスピア『恋の骨折り損』第五幕第二場の台詞 "A jest's prosperity lies in the ear / Of him that hears it"（冗談の栄えは聞く者の耳のうちにある）を踏まえる。<br>&gt; **〔訳注〕新約聖書『コリントの信徒への手紙一』第十四章で、パウロが異言（知られざる言葉）と、その解き明かし（通訳）について論じている箇所を踏まえる。</p>
@@ -79,12 +85,14 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other">これら最後の数文に異論の余地があることは認める。そこに表された心情に取り返しのつかないほど深入りすることは、われわれとしてもあまり気が進まない。しかし、次のことだけは確かに言っておこう。すなわち、富者こそは詩人たちの語る真の百手のギュゲスである、と。富裕の頂点に立つ者のみが、四肢の完全な定数を所有している。そしてわれわれは、厳密に科学的な正確さをもって、ロスチャイルド家こそ世界がこれまでに見たうちでもっとも驚くべき有機体であると断言してよい。というのも、富者の欲望という舵に応じて動く神経なり組織なり、何であれそうしたものには、見える四肢と見えない四肢の一大軍団を接続できるからである。彼はその馬力によって、彼が動かすだけの金をもっているフィート・ポンドの数によって測られうる。それならば、その意志が千頭の馬の動力を表している人間が、ただ一頭の馬の力に等しいにすぎない人間とは大いに異なる存在であることを、誰が否定しようか。</p>
 <p class="blk other">それゆえ今後は、ある人が金に困っていると言う代わりに、その人の組織が低潮にある、と言うことにしようではないか。あるいは、その人の幸を願うなら、どうかたくさんの四肢が生えますように、と願うことにしよう。忘れてはならないのは、われわれが扱っているのは身体組織だけだということである。われわれは、千馬力の人間が一馬力の人間より善いと言っているのではない。ただ、彼のほうがより高度に組織されており、当代の科学の指導者たちによってそのように認められるべきだと言っているにすぎない。人の意志、誠実、忍耐もまたその人の一部であって、故コブデン氏の場合のように、それら自体のうちに、それらが動かしうるあらゆる馬力に相当する力をもつこともある。だが、問題のこの部分に立ち入るなら、われわれは決して終わりにすることができないであろう。それゆえわれわれは、心ならずも、われわれの夢をその現在の断片的な状態のまま残しておかざるをえないのである。</p>
 <hr>
-<h3>出典</h3>
+<h3 class="blk heading sec-other">出典</h3>
 <p class="blk other">&gt; 原著：Samuel Butler, "Lucubratio Ebria", The Press (Christchurch), 29 July 1865. 作業の基にした本文：R. A. Streatfeild (ed.), A First Year in Canterbury Settlement, with Other Early Essays, London: Jonathan Cape, 1923 (first ed. 1914) の Internet Archive 公開スキャン<br>&gt; 原著は日本・米国・英国で保護期間が満了しています。訳文は人工知能（Claude Opus 5.5）による翻訳であり、誤りを含む可能性があります。</p>
 <p class="blk other">#サミュエルバトラー #エレホン #機械 #人工知能 #ダーウィン #進化論 #翻訳 #パブリックドメイン</p>
 <footer>翻訳・解説は人工知能によるもので、誤りを含む可能性があります。各記事に底本とライセンスを明記しています。</footer>
 <script>
-function setMode(m){document.body.dataset.mode=m;
+function setMode(m){if(m==='trans')m='ja';
+if(!document.querySelector('.controls button[data-mode="'+m+'"]'))m='parallel';
+document.body.dataset.mode=m;
 document.querySelectorAll('.controls button').forEach(function(b){
 b.classList.toggle('on',b.dataset.mode===m);});
 try{localStorage.setItem('viewMode',m);}catch(e){}}
