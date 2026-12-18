@@ -1,37 +1,43 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>秘蔵宝鑰 — hacchake 翻訳アーカイブ</title>
-<meta name="description" content="秘蔵宝鑰。原文・訳・解説を切り替えて読めます。">
+<meta name="description" content="秘蔵宝鑰。日本語訳・英語訳・原典・解説を切り替えて読めます。">
 <style>
 body{font-family:sans-serif;max-width:900px;margin:auto;padding:20px;line-height:1.8;color:#222}
 a{color:#5b2a86;text-decoration:none}a:hover{text-decoration:underline}
 .meta{color:#666;font-size:14px}.lab{display:inline-block;font-size:12px;color:#fff;background:#5b2a86;
 border-radius:3px;padding:0 6px;margin-right:8px;vertical-align:2px}
-.blk.orig{color:#333}.blk.kana{color:#777;font-size:15px}.blk.trans{font-size:17px}
+.blk.orig{color:#333}.blk.en{color:#333}.blk.kana{color:#777;font-size:15px}.blk.ja{font-size:17px}
 .blk.comment{background:#f7f3fc;border-left:3px solid #b79ce0;padding:8px 14px}
 .controls{position:sticky;top:0;background:#fff;padding:10px 0;border-bottom:1px solid #ddd;z-index:5}
 .controls button{font-size:15px;padding:6px 14px;margin-right:8px;border:1px solid #5b2a86;
 background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer}
 .controls button.on{background:#5b2a86;color:#fff}
-body[data-mode=trans] .blk.orig,body[data-mode=trans] .blk.kana{display:none}
-body[data-mode=orig] .blk.trans,body[data-mode=orig] .blk.comment{display:none}
+body[data-mode=ja] .blk.orig,body[data-mode=ja] .blk.en,body[data-mode=ja] .blk.kana,
+body[data-mode=ja] .blk.heading.sec-orig,body[data-mode=ja] .blk.heading.sec-en,
+body[data-mode=ja] .blk.heading.sec-kana{display:none}
+body[data-mode=en] .blk.orig,body[data-mode=en] .blk.ja,body[data-mode=en] .blk.kana,
+body[data-mode=en] .blk.comment,body[data-mode=en] .blk.heading.sec-orig,
+body[data-mode=en] .blk.heading.sec-ja,body[data-mode=en] .blk.heading.sec-kana,
+body[data-mode=en] .blk.heading.sec-comment{display:none}
+body[data-mode=orig] .blk.ja,body[data-mode=orig] .blk.en,body[data-mode=orig] .blk.comment,
+body[data-mode=orig] .blk.heading.sec-ja,body[data-mode=orig] .blk.heading.sec-en,
+body[data-mode=orig] .blk.heading.sec-comment{display:none}
 footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;padding-top:16px}
 </style></head><body data-mode="parallel">
 <p class="meta"><a href="../../">← トップへ</a></p>
-<h1>秘蔵宝鑰</h1><p class="meta">note版: <a href="https://note.com/magic_pothos3723/n/n251e453a5b92">https://note.com/magic_pothos3723/n/n251e453a5b92</a></p>
+<h1>秘蔵宝鑰</h1><p class="meta">note版: <a href="https://note.com/magic_pothos3723/n/nd6f92facaf2b">https://note.com/magic_pothos3723/n/nd6f92facaf2b</a></p>
 <div class="controls">
-<button data-mode="trans" onclick="setMode('trans')">訳のみ</button>
-<button data-mode="orig" onclick="setMode('orig')">原文のみ</button>
-<button data-mode="parallel" onclick="setMode('parallel')">並列（原文→訳→解説）</button>
+<button data-mode="parallel" onclick="setMode('parallel')">並列</button>
 </div>
-<h2>空海『秘蔵宝鑰（上巻）』完全逐語訳・解説・書き下し文——宇宙の秘密の宝庫を開く鍵と、第一〜第三住心（本能・道徳・天界への憧れ）</h2>
+<h2 class="blk heading sec-other">空海『秘蔵宝鑰（上巻）』完全逐語訳・解説・書き下し文——宇宙の秘密の宝庫を開く鍵と、第一〜第三住心（本能・道徳・天界への憧れ）</h2>
 <p class="blk other">&lt;!-- noteから回収: https://note.com/magic_pothos3723/n/n251e453a5b92 （2026-12-17） --&gt;</p>
 <p class="blk other">本書『秘蔵宝鑰（ひぞうほうやく）』は、淳和天皇の勅命によって著された全10巻の『秘密曼荼羅十住心論』を、空海自身が全3巻（上・中・下）の格調高い美文と詩頌（韻文）によって再構成した「十住心思想の決定版ガイド」です。タイトルの「秘蔵宝鑰」とは、「大日如来の秘密の宝庫（秘蔵）を開くための、尊い黄金の鍵（宝鑰）」を意味します。</p>
 <p class="blk other">全3巻を省略なく完全訳出するシリーズの<strong>第1回（上巻）</strong>となる本記事では、空海の詩才が光る有名な<strong>「総序（三界の狂人は狂せることを知らず…）」</strong>から、<strong>第一住心（異生羝羊心）・第二住心（愚童持斎心）・第三住心（嬰童無畏心）</strong>までの全詩頌と散文解説を収録しています。</p>
 <p class="blk other">完全逐語訳（段ごとの語釈付き） → 現代的解説 → 書き下し文（核心部まとめ）の順でまとめました。</p>
 <hr>
-<h3>第1部：完全逐語訳（巻上・全段通読用）</h3>
-<h4>序説：総序——「三界の狂人は狂せることを知らず」</h4>
+<h3 class="blk heading sec-other">第1部：完全逐語訳（巻上・全段通読用）</h3>
+<h4 class="blk heading sec-other">序説：総序——「三界の狂人は狂せることを知らず」</h4>
 <p class="blk other">悠々（ゆうゆう）として果てしなく広い宇宙よ、また漫々（まんまん）として底知れぬ迷いの大海よ。</p>
 <p class="blk other">そこに生きる人々は、輪廻の闇に迷い続け、いったいどれほどの長い時間、苦しみの生と死を繰り返してきたことだろうか。</p>
 <p class="blk other">おお、痛ましいかな、三界（欲界・色界・無色界）の迷える人々（狂人）は、自分が迷い狂っていることにさえ気づかず、</p>
@@ -44,7 +50,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>三界（さんがい）と四生（ししょう）</strong>：迷いある生き物が輪廻する3つの世界（欲界・色界・無色界）と、4つの生まれ方（卵から生まれる・胎内から生まれる・湿気から生じる・忽然と化生する）。</li></ul>
 <ul class="blk other"><li><strong>秘密宝鑰（ひみつほうやく）</strong>：自分の心という「秘密の宝蔵」を開けるための鍵（仏の教え）。</li></ul>
 <hr>
-<h4>第一住心：異生羝羊心（いしょうていようしん）——本能のままに生きる凡夫の心</h4>
+<h4 class="blk heading sec-other">第一住心：異生羝羊心（いしょうていようしん）——本能のままに生きる凡夫の心</h4>
 <p class="blk other">****</p>
 <p class="blk other">凡夫（ぼんぷ）は狂い酔いて、自らの過ちを悟らず、</p>
 <p class="blk other">ただ貪り（貪）・怒り（瞋）・無知（痴）の三毒に振り回されて、悪しき行い（十悪）ばかりを重ねる。</p>
@@ -58,7 +64,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>異生（いしょう）</strong>：凡夫の別名。無知ゆえにさまざまな迷いの世界に生まれ変わる存在。</li></ul>
 <ul class="blk other"><li><strong>羝羊（ていよう）</strong>：雄の羊。仏教の譬喩において、目の前の食欲と性欲しか考えず、自分の置かれた状況を省みない愚かさの象徴とされる。</li></ul>
 <hr>
-<h4>第二住心：愚童持斎心（ぐどうじさいじゅうしん）——道徳と節制に目覚める人乗（儒教・倫理）</h4>
+<h4 class="blk heading sec-other">第二住心：愚童持斎心（ぐどうじさいじゅうしん）——道徳と節制に目覚める人乗（儒教・倫理）</h4>
 <p class="blk other">****</p>
 <p class="blk other">やがて人は、外からの良き縁（善友や教え）に触れて、少しずつ善い心（節制と施し）を起こす。</p>
 <p class="blk other">まるで幼い子ども（愚童）が、親の教えに従って行儀よく食事を慎む（持斎）ように、</p>
@@ -71,7 +77,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>持斎（じさい）</strong>：心を慎み、規律ある清らかな生活を送ること（本来は正午以降に食事をとらない戒律などを指すが、ここでは道徳的な節制全般を意味する）。</li></ul>
 <ul class="blk other"><li><strong>人乗（にんじょう）</strong>：人間としての尊厳と道徳を保ち、次の生でも再び人間界に生まれるための教え。</li></ul>
 <hr>
-<h4>第三住心：嬰童無畏心（ようどうむいじゅうしん）——天界と不老不死を憧れる天乗（道教・バラモン教）</h4>
+<h4 class="blk heading sec-other">第三住心：嬰童無畏心（ようどうむいじゅうしん）——天界と不老不死を憧れる天乗（道教・バラモン教）</h4>
 <p class="blk other">****</p>
 <p class="blk other">この世の苦しみと無常を厭い、天上の安らかな世界（天界）に生まれたいと願う心。</p>
 <p class="blk other">それはちょうど、恐れおののく幼子（嬰童）が、母親の温かい懐に抱かれて初めて安心（無畏）を得るようなものである。</p>
@@ -85,25 +91,25 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>嬰童無畏（ようどうむい）</strong>：幼児が母の胸に抱かれて恐れを忘れること。真理の根本解決（出世間の悟り）ではないが、信仰や瞑想によって一時的な心の平安を得た状態を指す。</li></ul>
 <ul class="blk other"><li><strong>天乗（てんじょう）</strong>：十善や世俗の禅定を修めることで、天界に生まれることを目指す教え。</li></ul>
 <hr>
-<h3>第2部：現代的解説——「無自覚な本能」から「倫理」「超越的安心」へ登る最初の3ステップ</h3>
+<h3 class="blk heading sec-other">第2部：現代的解説——「無自覚な本能」から「倫理」「超越的安心」へ登る最初の3ステップ</h3>
 <p class="blk other">『秘蔵宝鑰』上巻では、人間の意識が動物的な本能から出発し、人間社会のルールを学び、さらに目に見えない精神世界へと憧れていく最初の3つのステップ（世間三心）が描かれています。</p>
-<h4>1. 異生羝羊心</h4>
+<h4 class="blk heading sec-other">1. 異生羝羊心</h4>
 <ul class="blk other"><li><strong>心理・行動の特徴</strong>：目先の快楽と感情（怒り・欲）に流され、自分の行動の結果（因果）を考えない。</li></ul>
 <ul class="blk other"><li><strong>現代のメタファー</strong>：<strong>衝動的な状態</strong>――短期的なドーパミン報酬に振り回され、長期的な視点を持たない。</li></ul>
 <ul class="blk other"><li><strong>次へ進む理由</strong>：自己中心的な行動が、結局は自分自身の苦しみ（トラブル）を招くことに気づく。</li></ul>
-<h4>2. 愚童持斎心</h4>
+<h4 class="blk heading sec-other">2. 愚童持斎心</h4>
 <ul class="blk other"><li><strong>心理・行動の特徴</strong>：社会のルール、マナー、誠実さ（五常・五戒）を身につけ、他者と調和する。</li></ul>
 <ul class="blk other"><li><strong>現代のメタファー</strong>：<strong>社会人の基礎・コンプライアンス</strong>――信頼を築き、人間社会の中で健全に生きる力を得る。</li></ul>
 <ul class="blk other"><li><strong>次へ進む理由</strong>：ルールを守って真面目に生きていても、「老い・病・死」や人生の意味への不安は消えない。</li></ul>
-<h4>3. 嬰童無畏心</h4>
+<h4 class="blk heading sec-other">3. 嬰童無畏心</h4>
 <ul class="blk other"><li><strong>心理・行動の特徴</strong>：物質的な成功を超え、神仏への祈りやスピリチュアル、メンタルの安らぎを求める。</li></ul>
 <ul class="blk other"><li><strong>現代のメタファー</strong>：<strong>癒やし・マインドフルネス初期</strong>――心の平安（安心感）を得るが、まだ「自分（自我）」への執着は残っている。</li></ul>
 <ul class="blk other"><li><strong>次へ進む理由</strong>：一時的な癒やしやご利益だけでは、苦しみの根本原因（エゴ・無明）は消えないと気づく。</li></ul>
 <p class="blk other">空海は、これら最初の3つの段階を「低いからダメだ」と切り捨てるのではなく、<strong>「誰しもが通る自然な成長の階梯（ステップ）」</strong>として温かく位置づけています。そして中巻からは、いよいよ「自我（エゴ）そのものを解体する仏教の智慧（第四〜第七住心）」へと踏み込んでいきます。</p>
 <hr>
-<h3>第3部：書き下し文（核心部まとめ）</h3>
+<h3 class="blk heading sec-other">第3部：書き下し文（核心部まとめ）</h3>
 <p class="blk other">※原文（漢文：SAT Vol.77, No.2426 巻上）と照らし合わせながら確認できるよう、有名な総序の書き下し文をまとめています。</p>
-<h4>総序（三界の狂人は狂せることを知らず）</h4>
+<h4 class="blk heading sec-other">総序（三界の狂人は狂せることを知らず）</h4>
 <p class="blk other">悠々（ゆうゆう）たり悠々たり、太（はなは）だ悠々たり。</p>
 <p class="blk other">内外（ないげ）の書籍（しょじゃく）、何（なん）ぞ其（そ）れ繁（しげ）き。</p>
 <p class="blk other">漫々（まんまん）たり漫々たり、甚（はなは）だ漫々たり。</p>
@@ -116,13 +122,13 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other">生（しょう）まれ生まれて生（しょう）の始（はじ）めに暗（くら）く、</p>
 <p class="blk other">死（し）し死して死（し）の終（おわ）りに冥（くら）し。</p>
 <hr>
-<h3>関連する投稿</h3>
+<h3 class="blk heading sec-other">関連する投稿</h3>
 <ul class="blk other"><li>空海『秘蔵宝鑰（中巻）』完全逐語訳・解説・書き下し文——「私（我執）」を解体し、唯識と空の智慧へ至る第四〜第七住心</li></ul>
 <ul class="blk other"><li>空海『秘蔵宝鑰（下巻）』完全逐語訳・解説・書き下し文——天台・華厳の宇宙観を超え、すべての教えを包み込む第十「秘密荘厳心」へ</li></ul>
 <p class="blk other">空海『秘密曼荼羅十住心論（全十巻）』現代語訳・解説・書き下し文——全人類の思想と宗教を10巻の「心の進化論」へと統合した空海の最高主著</p>
 <ul class="blk other"><li>空海『秘密曼荼羅十住心論（全十巻）』現代語訳・解説・書き下し文——全人類の思想と宗教を10巻の「心の進化論」へと統合した空海の最高主著</li></ul>
 <hr>
-<h3>書誌・出典</h3>
+<h3 class="blk heading sec-other">書誌・出典</h3>
 <ul class="blk other"><li><strong>原書</strong>：空海『秘蔵宝鑰』（巻上）</li></ul>
 <ul class="blk other"><li><strong>底本</strong>：『大正新脩大蔵経』第77巻 No.2426（SAT大正新脩大蔵経テキストデータベースにて T2426 で検索可能）</li></ul>
 <ul class="blk other"><li><strong>翻刻のしかた</strong>：SAT大正新脩大蔵経テキストデータベース収録の漢文本文を参照し、巻上の全段逐語訳・段ごとの語釈・現代的解説・総序の書き下し文を付した。</li></ul>
@@ -131,14 +137,14 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>訳の性格</strong>：『秘蔵宝鑰』上巻（総序および第一〜第三住心）の完全逐語訳・語釈・解説・書き下し文。</li></ul>
 <p class="blk other">&gt; 本記事は非営利の学習・研究目的で公開しています。訳文・解説はAIによる参考訳であり、厳密な学術引用の際は必ず底本・原典および専門の研究書をご参照ください。</p>
 <hr>
-<h2>空海『秘蔵宝鑰（中巻）』完全逐語訳・解説・書き下し文——「私（我執）」を解体し、唯識と空の智慧へ至る第四〜第七住心</h2>
+<h2 class="blk heading sec-other">空海『秘蔵宝鑰（中巻）』完全逐語訳・解説・書き下し文——「私（我執）」を解体し、唯識と空の智慧へ至る第四〜第七住心</h2>
 <p class="blk other">&lt;!-- noteから回収: https://note.com/magic_pothos3723/n/ncc33df8e4250 （2026-12-17） --&gt;</p>
 <p class="blk other">本書『秘蔵宝鑰（ひぞうほうやく）』中巻では、上巻の「世間三心（本能・道徳・天界への憧れ）」を卒業し、いよいよ真実の仏教（出世間）のステージへと足を踏み入れます。</p>
 <p class="blk other">ここには、自分ひとりの苦しみを断つ小乗仏教の2段階（<strong>第四住心：唯蘊無我心</strong>・<strong>第五住心：抜業因種心</strong>）と、すべての生き物を救う大乗仏教の論理的基盤である2段階（<strong>第六住心：他縁大乗心［法相宗・唯識］</strong>・<strong>第七住心：覚心不生心［三論宗・中観］</strong>）の全詩頌と散文解説が収められています。</p>
 <p class="blk other">本記事では、完全逐語訳（段ごとの語釈付き） → 現代的解説 → 書き下し文（核心部まとめ）の順で収録しています。</p>
 <hr>
-<h3>第1部：完全逐語訳（巻中・全段通読用）</h3>
-<h4>第四住心：唯蘊無我心（ゆいうんむがしん）——「私」という思い込みを解体する声聞乗（小乗・倶舎宗）</h4>
+<h3 class="blk heading sec-other">第1部：完全逐語訳（巻中・全段通読用）</h3>
+<h4 class="blk heading sec-other">第四住心：唯蘊無我心（ゆいうんむがしん）——「私」という思い込みを解体する声聞乗（小乗・倶舎宗）</h4>
 <p class="blk other">****</p>
 <p class="blk other">ただ五蘊（ごうん＝心身の要素）の集まりがあるだけで、「永遠の私（我）」などどこにもないと悟る。</p>
 <p class="blk other">無常・苦・空・無我の真理を観じ、煩悩の網を断ち切って、</p>
@@ -154,7 +160,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>唯蘊無我（ゆいうんむが）</strong>：存在するのは五蘊（5つの構成要素）の仮の結合だけであり、固定的な「私（我）」は存在しないという小乗仏教の根本真理。</li></ul>
 <ul class="blk other"><li><strong>灰身滅智（けしんめっち）</strong>：肉体を焼き尽くし、心の働きを滅して、二度と迷いの世界に生まれ変わらない小乗の涅槃のあり方。</li></ul>
 <hr>
-<h4>第五住心：抜業因種心（ばつごういんしゅしん）——苦しみの根本原因「無明」を引き抜く縁覚乗（独覚）</h4>
+<h4 class="blk heading sec-other">第五住心：抜業因種心（ばつごういんしゅしん）——苦しみの根本原因「無明」を引き抜く縁覚乗（独覚）</h4>
 <p class="blk other">****</p>
 <p class="blk other">花びらが散り、木の葉が落ちるのを見て、宇宙の無常と因縁の理（ことわり）を深く観ずる。</p>
 <p class="blk other">十二因縁の鎖を逆さにたどり、すべての苦しみの種である「無明（無知）」を根こそぎ引き抜く。</p>
@@ -169,7 +175,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>抜業因種（ばつごういんしゅ）</strong>：輪廻の苦しみを生み出す「業（カルマ）の原因の種（無明）」を根本から引き抜くこと。</li></ul>
 <ul class="blk other"><li><strong>飛花落葉（ひからくよう）</strong>：花が散り葉が落ちる自然の現象を見て、無常と縁起の真理を悟る縁覚の象徴的なエピソード。</li></ul>
 <hr>
-<h4>第六住心：他縁大乗心（たえんだいじょうしん）——「世界は心の投影である」と知る大乗の幕開け（法相宗・唯識）</h4>
+<h4 class="blk heading sec-other">第六住心：他縁大乗心（たえんだいじょうしん）——「世界は心の投影である」と知る大乗の幕開け（法相宗・唯識）</h4>
 <p class="blk other">****</p>
 <p class="blk other">自分ひとりの救いを超えて、苦しむ他者（他縁）を救おうとする広大な慈悲（無縁の大悲）を起こす。</p>
 <p class="blk other">そして「外界のあらゆる存在は実体がなく、すべては心の奥底（阿頼耶識）が映し出した映像にすぎない（万法唯識）」と悟る。</p>
@@ -184,7 +190,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>他縁大乗（たえんだいじょう）</strong>：「他（すべての生き物）」を縁として救済へと向かう大乗の心。</li></ul>
 <ul class="blk other"><li><strong>万法唯識（まんぽうゆいしき）</strong>：宇宙のあらゆる現象（万法）は、心の働き（識）の現れに他ならないという唯識思想の核心。</li></ul>
 <hr>
-<h4>第七住心：覚心不生心（かくしんふしょうしん）——あらゆる固定観念を「空」で解き放つ（三論宗・中観）</h4>
+<h4 class="blk heading sec-other">第七住心：覚心不生心（かくしんふしょうしん）——あらゆる固定観念を「空」で解き放つ（三論宗・中観）</h4>
 <p class="blk other">****</p>
 <p class="blk other">心も物質も、生じることも滅びることもなく（不生不滅）、本来どこまでも清らかな「空（くう）」であると覚る。</p>
 <p class="blk other">「ある」にも偏らず、「ない」にも偏らない八不の中道によって、</p>
@@ -200,7 +206,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>覚心不生（かくしんふしょう）</strong>：自らの心が、原因と縁によって仮に現れているだけであり、固定的な「生じたり滅びたりする実体」を持たない（不生である）と悟ること。</li></ul>
 <ul class="blk other"><li><strong>戯論（けろん）</strong>：「ある・ない」「善い・悪い」といった言葉や概念によって実体を作り出し、無意味な対立や迷いを生み出す思考の遊び。</li></ul>
 <hr>
-<h3>第2部：現代的解説——「自我の解体（小乗）」から「認知の書き換え（唯識・空）」への4段階</h3>
+<h3 class="blk heading sec-other">第2部：現代的解説——「自我の解体（小乗）」から「認知の書き換え（唯識・空）」への4段階</h3>
 <p class="blk other">『秘蔵宝鑰』中巻は、仏教哲学の最もシャープな分析ツールが凝縮されたパートです。現代の心理学や認知科学の視点で見ると、人間の心を苦しみから解放する4段階のデバッグ・プロセスになっています。</p>
 <p class="blk other"><strong>4. 唯蘊無我心（声聞乗・倶舎宗）</strong></p>
 <ul class="blk other"><li><strong>アプローチ</strong>：「私」という塊を、身体・感覚・思考などの要素（五蘊）に分解して観察する。</li></ul>
@@ -216,30 +222,30 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>現代のメタファー</strong>：<strong>バイナリ思考（0か1か）の超越</strong>――言葉のラベリングを完全に停止し、静寂なゼロ・ステートへ戻る。</li></ul>
 <p class="blk other">この第7段階（空・中観）まで到達すれば、個人の迷いや言語の罠は完全に解体されます。しかし空海は、ここで立ち止まりません。下巻（第八〜第十住心）では、<strong>「すべてが『空』だとして、ではその『空』の中から、なぜこの美しく豊かな宇宙と生命が生き生きと輝き出しているのか？（空から有への大転換・真言密教の秘密荘厳）」</strong>という、最もダイナミックなクライマックスへと突入します。</p>
 <hr>
-<h3>第3部：書き下し文（核心部まとめ）</h3>
+<h3 class="blk heading sec-other">第3部：書き下し文（核心部まとめ）</h3>
 <p class="blk other">※原文（漢文：SAT Vol.77, No.2426 巻中）と照らし合わせながら確認できるよう、第四〜第七住心の各詩頌の書き下し文をまとめています。</p>
-<h4>第四住心（唯蘊無我心）の詩頌</h4>
+<h4 class="blk heading sec-other">第四住心（唯蘊無我心）の詩頌</h4>
 <p class="blk other">唯（ただ）蘊（うん）のみ有（あ）りて我（が）無（な）しと悟（さと）り、</p>
 <p class="blk other">無常（むじょう）・苦（く）・空（くう）を観（かん）じて涅槃（ねはん）に入（い）る。</p>
 <p class="blk other">煩悩（ぼんのう）の網（あみ）を断（た）ちて寂静（じゃくじょう）に住（じゅう）す、</p>
 <p class="blk other">是（こ）れを第四（だいし）の唯蘊無我心（ゆいうんむがしん）と名（な）づく。</p>
-<h4>第六住心（他縁大乗心）の詩頌</h4>
+<h4 class="blk heading sec-other">第六住心（他縁大乗心）の詩頌</h4>
 <p class="blk other">無縁（むえん）の大悲（だいひ）を起（お）こして群生（ぐんじょう）を救（すく）い、</p>
 <p class="blk other">万法（まんぽう）は唯識（ゆいしき）にして外境（げきょう）無（な）しと悟（さと）る。</p>
 <p class="blk other">阿頼耶（あらや）の種子（しゅじ）を観（かん）じて夢（ゆめ）より覚（さ）む、</p>
 <p class="blk other">是（こ）れを第六（だいろく）の他縁大乗心（たえんだいじょうしん）と名づく。</p>
-<h4>第七住心（覚心不生心）の詩頌</h4>
+<h4 class="blk heading sec-other">第七住心（覚心不生心）の詩頌</h4>
 <p class="blk other">心（しん）も境（きょう）も不生（ふしょう）にして本来（ほんらい）空（くう）なりと覚（さと）り、</p>
 <p class="blk other">八不（はっぷ）の中道（ちゅうどう）に戯論（けろん）を息（や）む。</p>
 <p class="blk other">寂滅（じゃくめつ）の真如（しんにょ）に安住（あんじゅう）す、</p>
 <p class="blk other">是（こ）れを第七（だいしち）の覚心不生心（かくしんふしょうしん）と名づく。</p>
 <hr>
-<h3>関連する投稿</h3>
+<h3 class="blk heading sec-other">関連する投稿</h3>
 <ul class="blk other"><li>空海『秘蔵宝鑰（上巻）』完全逐語訳・解説・書き下し文——宇宙の秘密の宝庫を開く鍵と、第一〜第三住心（本能・道徳・天界への憧れ）</li></ul>
 <ul class="blk other"><li>空海『秘蔵宝鑰（下巻）』完全逐語訳・解説・書き下し文——天台・華厳の宇宙観を超え、すべての教えを包み込む第十「秘密荘厳心」へ</li></ul>
 <ul class="blk other"><li>空海『秘密曼荼羅十住心論（全十巻）』現代語訳・解説・書き下し文——全人類の思想と宗教を10巻の「心の進化論」へと統合した空海の最高主著</li></ul>
 <hr>
-<h3>書誌・出典</h3>
+<h3 class="blk heading sec-other">書誌・出典</h3>
 <ul class="blk other"><li><strong>原書</strong>：空海『秘蔵宝鑰』（巻中）</li></ul>
 <ul class="blk other"><li><strong>底本</strong>：『大正新脩大蔵経』第77巻 No.2426（SAT大正新脩大蔵経テキストデータベース にて T2426 で検索可能）</li></ul>
 <ul class="blk other"><li><strong>翻刻のしかた</strong>：SAT大正新脩大蔵経テキストデータベース収録の漢文本文を参照し、巻中の全段逐語訳・段ごとの語釈・現代的解説・詩頌の書き下し文を付した。</li></ul>
@@ -248,14 +254,14 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>訳の性格</strong>：『秘蔵宝鑰』中巻（第四〜第七住心）の完全逐語訳・語釈・解説・書き下し文。</li></ul>
 <p class="blk other">&gt; 本記事は非営利の学習・研究目的で公開しています。訳文・解説はAIによる参考訳であり、厳密な学術引用の際は必ず底本・原典および専門の研究書をご参照ください。</p>
 <hr>
-<h2>空海『秘蔵宝鑰（下巻）』完全逐語訳・解説・書き下し文——天台・華厳の宇宙観を超え、すべての教えを包み込む第十「秘密荘厳心」へ</h2>
+<h2 class="blk heading sec-other">空海『秘蔵宝鑰（下巻）』完全逐語訳・解説・書き下し文——天台・華厳の宇宙観を超え、すべての教えを包み込む第十「秘密荘厳心」へ</h2>
 <p class="blk other">&lt;!-- noteから回収: https://note.com/magic_pothos3723/n/nd6f92facaf2b （2026-12-17） --&gt;</p>
 <p class="blk other">本書『秘蔵宝鑰（ひぞうほうやく）』下巻は、十住心の旅がいよいよ最高峰へと到達する完結編です。</p>
 <p class="blk other">中巻（第七住心）で「すべては空（不生）である」と悟った心は、単なる静寂な「無」にとどまることなく、そこから再び豊かで生き生きとした宇宙の輝き（大乗顕教の極致である<strong>第八住心：一道無為心［天台宗］</strong>と<strong>第九住心：極無自性心［華厳宗］</strong>）を見出します。そして最後に、それらすべての教えを「医王の秘密の宝蔵」へと統合し、今この身のまま大日如来と響き合う<strong>第十住心：秘密荘厳心（真言密教）</strong>が開示されます。</p>
 <p class="blk other">本記事では、完全逐語訳（段ごとの語釈付き） → 現代的解説 → 書き下し文（核心部まとめ）の順で収録しています。</p>
 <hr>
-<h3>第1部：完全逐語訳（巻下・全段通読用）</h3>
-<h4>第八住心：一道無為心（いちどうむいしん）——「自らの心をありのままに知る」一仏乗の境地（天台宗・法華経）</h4>
+<h3 class="blk heading sec-other">第1部：完全逐語訳（巻下・全段通読用）</h3>
+<h4 class="blk heading sec-other">第八住心：一道無為心（いちどうむいしん）——「自らの心をありのままに知る」一仏乗の境地（天台宗・法華経）</h4>
 <p class="blk other">****</p>
 <p class="blk other">すべてを包み込む清らかなひとつの道（一道）は、何の作為もなく澄み切っている（無為）。</p>
 <p class="blk other">本来の心（自心）をありのままに覚るとき、すべての存在がそのまま仏の智慧の現れ（一念三千・諸法実相）となる。</p>
@@ -270,7 +276,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>一道無為（いちどうむい）</strong>：『大日経』に説かれる語。真理の道はただひとつ（一道）であり、人間の勝手な計らいを超えた自然法爾の境地（無為）であることを示す。</li></ul>
 <ul class="blk other"><li><strong>如実知自心（にょじつちじしん）</strong>：『大日経』の核心句。「自分の心のありのままの姿を、曇りなく正しく知ること」。空海はこの一句を天台（第八）から密教（第十）への架け橋として極めて重視した。</li></ul>
 <hr>
-<h4>第九住心：極無自性心（ごくむじしょうしん）——水と波のように宇宙全体が融け合う法界縁起（華厳宗・華厳経）</h4>
+<h4 class="blk heading sec-other">第九住心：極無自性心（ごくむじしょうしん）——水と波のように宇宙全体が融け合う法界縁起（華厳宗・華厳経）</h4>
 <p class="blk other">****</p>
 <p class="blk other">あらゆる存在には固定された実体（自性）がまったくない（極無自性）からこそ、</p>
 <p class="blk other">大海の「水（真理）」と無数の「波（現象）」のように、互いに妨げることなく溶け合っている（事事無礙）。</p>
@@ -286,7 +292,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>極無自性（ごくむじしょう）</strong>：「自性（固有の固定された実体）が極限までない（空である）」という意味。空海はこれを華厳宗の核心を表す名称とした。</li></ul>
 <ul class="blk other"><li><strong>水波の喩え（すいはのたとえ）</strong>：水（真如・真理）と波（現象・私たちの心）の関係。波の形は千差万別でも、その本質（湿性）はすべて同じ水であることから、迷いの心と仏の心が本質において同一であることを示す。</li></ul>
 <hr>
-<h4>第十住心：秘密荘厳心（ひみつしょうごんしん）——すべての教えを統合し、今ここで仏となる真言密教</h4>
+<h4 class="blk heading sec-other">第十住心：秘密荘厳心（ひみつしょうごんしん）——すべての教えを統合し、今ここで仏となる真言密教</h4>
 <p class="blk other">****</p>
 <p class="blk other">顕教の教えはすべて、心の病を治すための「薬（顕薬）」にすぎず、</p>
 <p class="blk other">ついに真言密教に至って、大日如来の「秘密の宝蔵」が開かれる。</p>
@@ -303,13 +309,13 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>秘密荘厳心（ひみつしょうごんしん）</strong>：大日如来の「身・口・意の三密（秘密）」と「六大・四曼（荘厳）」によって美しく飾り整えられた、真言密教の究極の心。</li></ul>
 <ul class="blk other"><li><strong>顕薬（けんやく）と秘密宝蔵（ひみつほうぞう）</strong>：第一〜第九の教えが煩悩を治す対症療法（顕薬）であるのに対し、第十の密教は本来具わっている無限の宝（秘密宝蔵）を直接開くものであるとする空海の名表現。</li></ul>
 <hr>
-<h4>結び：宝の鍵（宝鑰）を手にしたあなたへ</h4>
+<h4 class="blk heading sec-other">結び：宝の鍵（宝鑰）を手にしたあなたへ</h4>
 <p class="blk other">以上、第一から第十までの十住心（秘蔵宝鑰）のすべてを解き明かした。</p>
 <p class="blk other">偉大な医師（医王＝大日如来）の薬箱には、あらゆる病を治す薬（十住心の教え）がすべて収められている。迷いの長い眠りから目覚めよ。外の世界に宝を探し求める必要はない。この黄金の鍵（宝鑰）をもって、あなた自身の心の奥底にある「秘密の宝蔵」の扉を開き、今この生身のまま、宇宙の無限の光明と共に歩み出しなさい。</p>
 <p class="blk other">（『秘蔵宝鑰』全三巻・完）</p>
 <hr>
-<h3>第2部：現代的解説——「否定（空）」の先に現れる「全肯定のネットワーク（秘密荘厳）」</h3>
-<h4>1. なぜ第7（空）で終わらず、第8・第9・第10へと続くのか？</h4>
+<h3 class="blk heading sec-other">第2部：現代的解説——「否定（空）」の先に現れる「全肯定のネットワーク（秘密荘厳）」</h3>
+<h4 class="blk heading sec-other">1. なぜ第7（空）で終わらず、第8・第9・第10へと続くのか？</h4>
 <p class="blk other">現代人が仏教を学ぶとき、しばしば「すべては空（無）である」という第7段階（中観）を最終ゴールだと思い込み、現実の人生や感情に対して少し冷めた（ニヒリスティックな）態度をとってしまうことがあります。しかし空海の『秘蔵宝鑰』下巻は、「空（第7）は通過点にすぎない」と高らかに宣言します。</p>
 <p class="blk other"><strong>8. 一道無為心（天台宗・法華経）</strong></p>
 <ul class="blk other"><li><strong>世界の見え方の進化</strong>：「空」と「現実」が溶け合い、今ここにある日常のすべてが真理の現れ（諸法実相）になる。</li></ul>
@@ -320,18 +326,18 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other"><strong>10. 秘密荘厳心（真言密教）</strong></p>
 <ul class="blk other"><li><strong>世界の見え方の進化</strong>：理論（設計図）にとどまらず、身体・言葉・意識（三密）を使って<strong>今この身のまま宇宙と共鳴・実行する（即身成仏）</strong>。</li></ul>
 <ul class="blk other"><li><strong>現代のメタファー</strong>：<strong>フルスタック・ライブ実行</strong>――過去のすべての段階（1〜9）を排除せずプラグインとして統合し、今ここで生きる。</li></ul>
-<h4>2. 「排除しない統合（インクルージョン）」の思想</h4>
+<h4 class="blk heading sec-other">2. 「排除しない統合（インクルージョン）」の思想</h4>
 <p class="blk other">『秘蔵宝鑰』全3巻を通じて最も感動的なのは、第10住心（秘密荘厳心）が、第1の本能や第2の道徳、さらには他宗の教えを「間違い」として切り捨てず、<strong>「すべてが大日如来の曼荼羅を飾る大切な一部である」と丸ごと包み込む（全肯定する）構造</strong>です。</p>
 <p class="blk other">これこそが、空海が1200年前に提示した、最も包容力のある「人間の意識の地図（秘蔵宝鑰）」なのです。</p>
 <hr>
-<h3>第3部：書き下し文（核心部まとめ）</h3>
+<h3 class="blk heading sec-other">第3部：書き下し文（核心部まとめ）</h3>
 <p class="blk other">※原文（漢文：SAT Vol.77, No.2426 巻下）と照らし合わせながら確認できるよう、第九住心・第十住心および結びの核心部分の書き下し文をまとめています。</p>
-<h4>第九住心（極無自性心）の詩頌</h4>
+<h4 class="blk heading sec-other">第九住心（極無自性心）の詩頌</h4>
 <p class="blk other">水（みず）と波（なみ）と一（いつ）にして異（い）ならず、</p>
 <p class="blk other">塵（ちり）と刹（せつ）と重々（じゅうじゅう）にして融（ゆう）ず。</p>
 <p class="blk other">極無自性（ごくむじしょう）の故（ゆえ）に事事無礙（じじむげ）なり、</p>
 <p class="blk other">是（こ）れを第九（だいく）の極無自性心（ごくむじしょうしん）と名（な）づく。</p>
-<h4>第十住心（秘密荘厳心）の詩頌と結び</h4>
+<h4 class="blk heading sec-other">第十住心（秘密荘厳心）の詩頌と結び</h4>
 <p class="blk other">顕薬（けんやく）は塵（ちり）を払（はら）い、真言（しんごん）は庫（くら）を開（ひら）く。</p>
 <p class="blk other">秘密（ひみつ）の宝蔵（ほうぞう）忽（たちま）ち現（あらわ）れて、万徳（まんとく）円満（えんまん）す。</p>
 <p class="blk other">父母所生（ぶもしょしょう）の身（み）に即（すなわ）ち仏位（ぶつい）を証（しょう）す、</p>
@@ -341,12 +347,12 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other">知（し）ると知らざると、何（なん）ぞ自（みずか）ら棄（す）てんや。</p>
 <hr>
 <hr>
-<h3>関連する投稿</h3>
+<h3 class="blk heading sec-other">関連する投稿</h3>
 <ul class="blk other"><li>空海『秘蔵宝鑰（上巻）』完全逐語訳・解説・書き下し文——宇宙の秘密の宝庫を開く鍵と、第一〜第三住心（本能・道徳・天界への憧れ）</li></ul>
 <ul class="blk other"><li>空海『秘蔵宝鑰（中巻）』完全逐語訳・解説・書き下し文——「私（我執）」を解体し、唯識と空の智慧へ至る第四〜第七住心</li></ul>
 <ul class="blk other"><li>空海『秘密曼荼羅十住心論（全十巻）』現代語訳・解説・書き下し文——全人類の思想と宗教を10巻の「心の進化論」へと統合した空海の最高主著</li></ul>
 <hr>
-<h3>書誌・出典</h3>
+<h3 class="blk heading sec-other">書誌・出典</h3>
 <ul class="blk other"><li><strong>原書</strong>：空海『秘蔵宝鑰』（巻下）</li></ul>
 <ul class="blk other"><li><strong>底本</strong>：『大正新脩大蔵経』第77巻 No.2426（SAT大正新脩大蔵経テキストデータベース にて T2426 で検索可能）</li></ul>
 <ul class="blk other"><li><strong>翻刻のしかた</strong>：SAT大正新脩大蔵経テキストデータベース収録の漢文本文を参照し、巻下の全段逐語訳・段ごとの語釈・現代的解説・核心詩頌の書き下し文を付した。</li></ul>
@@ -356,7 +362,9 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other">&gt; 本記事は非営利の学習・研究目的で公開しています。訳文・解説はAIによる参考訳であり、厳密な学術引用の際は必ず底本・原典および専門の研究書をご参照ください。</p>
 <footer>翻訳・解説は人工知能によるもので、誤りを含む可能性があります。各記事に底本とライセンスを明記しています。</footer>
 <script>
-function setMode(m){document.body.dataset.mode=m;
+function setMode(m){if(m==='trans')m='ja';
+if(!document.querySelector('.controls button[data-mode="'+m+'"]'))m='parallel';
+document.body.dataset.mode=m;
 document.querySelectorAll('.controls button').forEach(function(b){
 b.classList.toggle('on',b.dataset.mode===m);});
 try{localStorage.setItem('viewMode',m);}catch(e){}}
