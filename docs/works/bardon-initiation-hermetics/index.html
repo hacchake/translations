@@ -1,30 +1,36 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>真のアデプトへの道（要約・解説） — hacchake 翻訳アーカイブ</title>
-<meta name="description" content="真のアデプトへの道（要約・解説）。原文・訳・解説を切り替えて読めます。">
+<meta name="description" content="真のアデプトへの道（要約・解説）。日本語訳・英語訳・原典・解説を切り替えて読めます。">
 <style>
 body{font-family:sans-serif;max-width:900px;margin:auto;padding:20px;line-height:1.8;color:#222}
 a{color:#5b2a86;text-decoration:none}a:hover{text-decoration:underline}
 .meta{color:#666;font-size:14px}.lab{display:inline-block;font-size:12px;color:#fff;background:#5b2a86;
 border-radius:3px;padding:0 6px;margin-right:8px;vertical-align:2px}
-.blk.orig{color:#333}.blk.kana{color:#777;font-size:15px}.blk.trans{font-size:17px}
+.blk.orig{color:#333}.blk.en{color:#333}.blk.kana{color:#777;font-size:15px}.blk.ja{font-size:17px}
 .blk.comment{background:#f7f3fc;border-left:3px solid #b79ce0;padding:8px 14px}
 .controls{position:sticky;top:0;background:#fff;padding:10px 0;border-bottom:1px solid #ddd;z-index:5}
 .controls button{font-size:15px;padding:6px 14px;margin-right:8px;border:1px solid #5b2a86;
 background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer}
 .controls button.on{background:#5b2a86;color:#fff}
-body[data-mode=trans] .blk.orig,body[data-mode=trans] .blk.kana{display:none}
-body[data-mode=orig] .blk.trans,body[data-mode=orig] .blk.comment{display:none}
+body[data-mode=ja] .blk.orig,body[data-mode=ja] .blk.en,body[data-mode=ja] .blk.kana,
+body[data-mode=ja] .blk.heading.sec-orig,body[data-mode=ja] .blk.heading.sec-en,
+body[data-mode=ja] .blk.heading.sec-kana{display:none}
+body[data-mode=en] .blk.orig,body[data-mode=en] .blk.ja,body[data-mode=en] .blk.kana,
+body[data-mode=en] .blk.comment,body[data-mode=en] .blk.heading.sec-orig,
+body[data-mode=en] .blk.heading.sec-ja,body[data-mode=en] .blk.heading.sec-kana,
+body[data-mode=en] .blk.heading.sec-comment{display:none}
+body[data-mode=orig] .blk.ja,body[data-mode=orig] .blk.en,body[data-mode=orig] .blk.comment,
+body[data-mode=orig] .blk.heading.sec-ja,body[data-mode=orig] .blk.heading.sec-en,
+body[data-mode=orig] .blk.heading.sec-comment{display:none}
 footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;padding-top:16px}
 </style></head><body data-mode="parallel">
 <p class="meta"><a href="../../">← トップへ</a></p>
 <h1>真のアデプトへの道（要約・解説）</h1><p class="meta">note版: <a href="https://note.com/magic_pothos3723/n/n412825792fdc">https://note.com/magic_pothos3723/n/n412825792fdc</a></p>
 <div class="controls">
-<button data-mode="trans" onclick="setMode('trans')">訳のみ</button>
-<button data-mode="orig" onclick="setMode('orig')">原文のみ</button>
-<button data-mode="parallel" onclick="setMode('parallel')">並列（原文→訳→解説）</button>
+<button data-mode="parallel" onclick="setMode('parallel')">並列</button>
 </div>
-<h2>フランツ・バルドン『真のアデプトへの道』――十段階の魔術修行はどう組み立てられているか</h2>
+<h2 class="blk heading sec-other">フランツ・バルドン『真のアデプトへの道』――十段階の魔術修行はどう組み立てられているか</h2>
 <p class="blk other">&lt;!-- noteから回収: https://note.com/magic_pothos3723/n/n412825792fdc （2026-12-17） --&gt;</p>
 <ul class="blk other"><li>原題：Der Weg zum wahren Adepten. Ein Lehrgang in zehn Stufen. Theorie und Praxis</li></ul>
 <ul class="blk other"><li>著者：Franz Bardon（フランツ・バルドン、1909〜1958年）</li></ul>
@@ -34,10 +40,10 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li>著作権：著者は1958年に死去。日本では保護期間が満了していると考えられる（1967年以前に亡くなった著作者の作品は「死後50年」で満了しており、2018年の延長は満了済みの作品に及ばない）。ドイツでは2028年末まで保護期間内にあるため、本稿は全訳ではなく、要約と解説にとどめた</li></ul>
 <ul class="blk other"><li>執筆：人工知能（Claude Opus 5.5）</li></ul>
 <ul class="blk other"><li>記事の性格：要約と解説（全訳ではない）。引用は短い語句に限った</li></ul>
-<h3>この記事について</h3>
+<h3 class="blk heading sec-other">この記事について</h3>
 <p class="blk other">二十世紀の西洋魔術でいちばん読まれている「実践の教科書」は何か。そう問われて、チェコの魔術家フランツ・バルドンの『真のアデプトへの道』を挙げる人は多い。理論のあとに、思考の観察から始まり、神との合一で終わる十段階の講座が続く。各段階が「霊・魂・身体」の三つの系統に分かれている。本稿は、その全体の組み立てを要約し、思想史的な背景と読むうえでの注意を添えたものである。</p>
 <p class="blk other">&gt; 本書には、健康や身体に関する多くの主張（病気の治療、体温の操作、自家製の液体の使用など）が含まれるが、いずれも医学的な裏づけはない。本稿は研究・読書のための紹介であり、記述された行法を試すことを勧めるものではない。</p>
-<h3>目次</h3>
+<h3 class="blk heading sec-other">目次</h3>
 <ul class="blk other"><li>一 著者と本書</li></ul>
 <ul class="blk other"><li>二 本書の組み立て</li></ul>
 <ul class="blk other"><li>三 理論編の要点</li></ul>
@@ -48,16 +54,16 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li>八 読むうえでの注意</li></ul>
 <ul class="blk other"><li>九 小さな用語集</li></ul>
 <hr>
-<h3>一 著者と本書</h3>
+<h3 class="blk heading sec-other">一 著者と本書</h3>
 <p class="blk other">フランツ・バルドンは1909年、当時オーストリア領だったトロッパウ（現在のチェコのオパヴァ）に生まれた。若いころは「フラバート」の芸名で舞台の奇術師をしていたと伝えられる。戦後はチェコスロヴァキアで暮らし、1958年に共産主義政権下で逮捕され、同年、獄中で亡くなった。伝記には弟子筋の伝承が多く混ざっているので、細部は慎重に扱う必要がある。</p>
 <p class="blk other">本書は1956年に刊行された。バルドン自身は本書を「タロットの第一札『魔術師』」の課程と位置づけている。続く『魔術的喚起の実践』（第二札）、『真のカバラへの鍵』（第三札）と合わせて、三部作の第一巻にあたる。本文の中でも「次の著作で詳しく述べる」という予告がくり返し出てくる。</p>
 <p class="blk other">序文は弟子が書いた体裁をとっていて、著者は「神の摂理」の命で書いた、東洋の最高の秘儀参入者たちを師とした、と語られる。本書は出典をほとんど示さない。この自己演出をどう読むかが、研究の最初の論点になる。</p>
-<h3>二 本書の組み立て</h3>
+<h3 class="blk heading sec-other">二 本書の組み立て</h3>
 <p class="blk other">本書は二部からなる。</p>
 <ul class="blk other"><li><strong>第一部 理論</strong>：四元素とアーカーシャ、電気流体と磁気流体、人間の三つの部分（身体・魂・霊）と三つの界（物質界・アストラル界・メンタル界）、真理・宗教・神・禁欲。</li></ul>
 <ul class="blk other"><li><strong>第二部 実践</strong>：十段階の講座。各段階は必ず次の三系統に分かれる。霊の訓練（思考と意識。メンタル体とメンタル界に対応）、魂の訓練（性格・感情・元素。アストラル体とアストラル界に対応）、身体の訓練（身体と生命力、のちには応用の技法）。</li></ul>
 <p class="blk other">この三つを<strong>同時に並行して</strong>進めることが、本書の最大の原則である。どれかに偏った修行は害になると何度も警告される。物質界やアストラル界を「幻影（マーヤー）」として軽んじ、いきなり高次の瞑想へ向かう流派への批判が、その裏にある。急がないこと、毎日同じ時間に練習すること、自分の進歩を人に語らないこと（沈黙）も、全編を通じてくり返される。</p>
-<h3>三 理論編の要点</h3>
+<h3 class="blk heading sec-other">三 理論編の要点</h3>
 <p class="blk other">理論編の骨格は、<strong>四元素とアーカーシャ</strong>である。</p>
 <ul class="blk other"><li><strong>アーカーシャ</strong>（エーテル、第五の力）は原因の領域で、時間も空間もない。宗教が「神」と呼ぶものに当たる。</li></ul>
 <ul class="blk other"><li>そこから<strong>火</strong>（熱と膨張）と<strong>水</strong>（冷と収縮）が生まれ、火からは「電気流体」が、水からは「磁気流体」が生じた。</li></ul>
@@ -69,7 +75,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>霊（メンタル体）</strong>：不死の部分。意志＝火、知性＝風、感情＝水、意識＝土。</li></ul>
 <p class="blk other">三つの体は、それぞれの「マトリクス」（結合材）でつながっていて、身体と魂の結びつきがほどけることが死だとされる。界ごとの法則も示される。物質界は時間と空間に、アストラル界は空間に縛られ、メンタル界とアーカーシャは時間も空間ももたない。</p>
 <p class="blk other">理論編の終わりでは、宗教・神・禁欲が論じられる。どの宗教も尊重し、神を四元素に対応する四つの相（全能・叡智・愛・遍在）で捉え、神と一つになることを最終目標とする。禁欲は、霊（思考の規律）・魂（情念の支配）・身体（節度ある生活）の三つを並行させるもので、極端な苦行や菜食の強制は退けられる。</p>
-<h3>四 十段階の概観</h3>
+<h3 class="blk heading sec-other">四 十段階の概観</h3>
 <p class="blk other">各段階の主題を、三系統ごとに大づかみにまとめる。</p>
 <p class="blk other"><strong>第1段階</strong><br>自分を観察する段階。思考の流れを眺める練習から、望まない思考を退ける練習、一つの思考を保つ練習、思考を空にする練習へ進む。魂の側では、自分の長所と短所を元素ごとに分類した「白い魂の鏡」と「黒い魂の鏡」をつくる。身体の側では、規則正しい生活に加えて、呼吸や食事に願いを込める「意識的な呼吸」「意識的な食事」を行う。</p>
 <p class="blk other"><strong>第2段階</strong> 自己暗示と五感の集中。潜在意識は時間と空間を必要とするので、暗示の言葉は必ず<strong>現在形・命令形</strong>にする、という規則が示される。視・聴・触・嗅・味の各感覚でイメージを保つ練習をし、魂の鏡をもとに性格の<strong>元素の均衡</strong>をつくる。</p>
@@ -82,14 +88,14 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other"><strong>第9段階</strong> 魔法の鏡の多様な用法。アストラル体を肉体から離す「脱魂」は、死の過程の模倣として描かれる。神の四つの性質をアストラル体に刷り込む瞑想。護符の充填法、電気と磁気の二重の球「ヴォルト」による願望実現。自分の未来や前世を覗くことは、自由意志を失う、摂理に干渉する、として強く戒められている。</p>
 <p class="blk other"><strong>第10段階</strong><br>元素の存在（グノーム・ニクセ・シルフ・サラマンダー）の国を訪ね、守護霊と目に見える形で出会い、カバラの生命の樹の順に月から土星までの惑星の圏を遍歴する。最後は、自分の神と具体的・抽象的に一つになり、「汝はそれなり」の境地に至る。身体の章では、暗示・テレパシー・催眠・サイコメトリー・浮揚などの「能力」を概観する。ただし、すべてを習得する必要はない、とされる。</p>
 <p class="blk other">巻末の「結び」では、白魔術も黒魔術もなく、魔術と神秘主義に違いはない、と述べられる。オカルトの能力は発達の副産物で「羅針盤」にすぎず、自慢のために力を求める者は道を外れる、とも言う。</p>
-<h3>五 本書を貫く三つの発想</h3>
+<h3 class="blk heading sec-other">五 本書を貫く三つの発想</h3>
 <p class="blk other"><strong>1. すべてを四項で読む</strong></p>
 <p class="blk other">四極の磁石の図式は、体の部位、気質、霊の機能、感覚、神の性質、果ては指の一本一本にまで当てはめられる。この図式の徹底ぶりが本書の魅力であり、同時に無理が出るところでもある（第七節）。</p>
 <p class="blk other"><strong>2. 想像力の段階的な訓練</strong></p>
 <p class="blk other">第10段階でバルドン自身が、インドのクンダリニー・ヨーガの図像を読み解きながら、創造の力シャクティとは<strong>想像力</strong>のことであり、十段階を振り返れば想像力の育成が最大の役割を果たしてきた、と総括している。実際、練習の大部分は「思い描く」「感じる」「確信する」の積み重ねでできている。本書を「想像力のための体系的な訓練書」として読み直すことは、十分に可能である。</p>
 <p class="blk other"><strong>3. 倫理の自己規律</strong></p>
 <p class="blk other">力は善にも悪にも使えるとして、本書は性格の向上を前提に置き、「人は蒔いたものを刈り取る」というカルマの論理で悪用を戒め続ける。一方で、他人の思考や記憶に介入する技法の記述もあり、倫理面には緊張が残っている。</p>
-<h3>六 どこから来た考えか――思想史的な背景</h3>
+<h3 class="blk heading sec-other">六 どこから来た考えか――思想史的な背景</h3>
 <p class="blk other">本書は出典を示さないが、語彙と枠組みから、少なくとも次のような系譜が読み取れる。</p>
 <ul class="blk other"><li><strong>ルネサンス以来のヘルメス主義</strong>：大宇宙と小宇宙、「上なるものは下なるもののごとし」、パラケルススの四元素の霊（サラマンダー、シルフ、ウンディーネ、グノーム）。</li></ul>
 <ul class="blk other"><li><strong>エリファス・レヴィ</strong>：魔術師の四つの徳「知る・あえて行う・意志する・沈黙する」、タロットとカバラの結びつき。</li></ul>
@@ -99,18 +105,18 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li><strong>アレイスター・クロウリー</strong>：「愛は法なり、意志の下の愛」という定式が、出典を示さずに二度引かれる。</li></ul>
 <ul class="blk other"><li><strong>同時代のドイツ語圏の心霊主義</strong>：振り子、プランシェット、自動書記。</li></ul>
 <p class="blk other">ほかに目を引くのは、ラジオ・テレビ・電池・写真乾板といった<strong>電気技術の比喩</strong>の多さである。アーカーシャを「エーテル」と言い換え、魔術を技術の先取りのように語る書き方は、二十世紀半ばのオカルティズムが科学の語彙をどう取り込んだかを示すよい例になっている。ナチ党の敬礼を「集団の力の貯蔵庫が濫用され、創始者に跳ね返った例」として挙げる箇所にも、戦後間もない中欧の書物らしい時代性が表れている。</p>
-<h3>七 本文の中の揺れ</h3>
+<h3 class="blk heading sec-other">七 本文の中の揺れ</h3>
 <p class="blk other">通読すると、図式どおりにいかない箇所がいくつか見つかる。研究の手がかりとして挙げておく。</p>
 <ul class="blk other"><li><strong>タロットの道具と元素</strong>：本書では剣＝火、杖＝風、杯＝水、貨幣＝土とされる。一般的な黄金の夜明け団系の対応（杖＝火、剣＝風）とは、火と風が逆になっている。</li></ul>
 <ul class="blk other"><li><strong>体の左右の極性</strong>：「右利きは右半身が電気的」という原則と、部位ごとの極性の一覧や治療の記述が、必ずしもかみ合わない。</li></ul>
 <ul class="blk other"><li><strong>神の四つの性質の割り当て</strong>：理論編（水＝愛と永遠の生命、土＝遍在）と、第9段階（水＝不死、土＝遍在）、第10段階で、少しずつずれている。</li></ul>
 <ul class="blk other"><li><strong>「エレメンタリー」の二つの意味</strong>：理論編では人間の振動を糧にするアストラル界の存在を指し、実践編では魔術師が元素から作る存在を指している。</li></ul>
 <ul class="blk other"><li><strong>指と元素</strong>：人差し指＝火、親指＝水、中指＝アーカーシャ、薬指＝土、小指＝風。インドのムドラーの通例とは大きく異なる。</li></ul>
-<h3>八 読むうえでの注意</h3>
+<h3 class="blk heading sec-other">八 読むうえでの注意</h3>
 <ul class="blk other"><li>病気の治療、体温の操作、自家製の液体の使用、点火の実験など、本書の身体や物質に関わる主張には科学的・医学的な裏づけがない。著者自身も、医師と協力せよ、外科的処置や感染症を自分だけで扱うな、と書いている。</li></ul>
 <ul class="blk other"><li>体外離脱の想像、トランス、自動書記のような、意識の変容を伴う練習について、著者は「前の段階を修めていない者には意識の障害が起こりうる」と警告している。</li></ul>
 <ul class="blk other"><li>他人の思考や記憶に働きかける技法、催眠などは、同意のない他者への介入という倫理の問題として読むべきだろう。</li></ul>
-<h3>九 小さな用語集</h3>
+<h3 class="blk heading sec-other">九 小さな用語集</h3>
 <ul class="blk other"><li><strong>アーカーシャ</strong>：第五の力。原因の領域で、時間も空間もない。</li></ul>
 <ul class="blk other"><li><strong>電気流体／磁気流体</strong>：火から生じる膨張の力と、水から生じる収縮し引きつける力。物理の電気・磁気と「類比的」とされる。</li></ul>
 <ul class="blk other"><li><strong>アストラル体／メンタル体</strong>：魂と霊の体。それぞれアストラル界・メンタル界に属する。</li></ul>
@@ -126,7 +132,9 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other">本稿は、原書第7版の本文をもとに、人工知能（Claude Opus 5.5）が要約と解説を書いたものである。原文の引用は短い語句に限り、各段階の具体的な手順や調合は載せていない。</p>
 <footer>翻訳・解説は人工知能によるもので、誤りを含む可能性があります。各記事に底本とライセンスを明記しています。</footer>
 <script>
-function setMode(m){document.body.dataset.mode=m;
+function setMode(m){if(m==='trans')m='ja';
+if(!document.querySelector('.controls button[data-mode="'+m+'"]'))m='parallel';
+document.body.dataset.mode=m;
 document.querySelectorAll('.controls button').forEach(function(b){
 b.classList.toggle('on',b.dataset.mode===m);});
 try{localStorage.setItem('viewMode',m);}catch(e){}}
