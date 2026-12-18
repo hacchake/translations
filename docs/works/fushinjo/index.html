@@ -1,82 +1,92 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>風信帖 — hacchake 翻訳アーカイブ</title>
-<meta name="description" content="風信帖。原文・訳・解説を切り替えて読めます。">
+<meta name="description" content="風信帖。日本語訳・英語訳・原典・解説を切り替えて読めます。">
 <style>
 body{font-family:sans-serif;max-width:900px;margin:auto;padding:20px;line-height:1.8;color:#222}
 a{color:#5b2a86;text-decoration:none}a:hover{text-decoration:underline}
 .meta{color:#666;font-size:14px}.lab{display:inline-block;font-size:12px;color:#fff;background:#5b2a86;
 border-radius:3px;padding:0 6px;margin-right:8px;vertical-align:2px}
-.blk.orig{color:#333}.blk.kana{color:#777;font-size:15px}.blk.trans{font-size:17px}
+.blk.orig{color:#333}.blk.en{color:#333}.blk.kana{color:#777;font-size:15px}.blk.ja{font-size:17px}
 .blk.comment{background:#f7f3fc;border-left:3px solid #b79ce0;padding:8px 14px}
 .controls{position:sticky;top:0;background:#fff;padding:10px 0;border-bottom:1px solid #ddd;z-index:5}
 .controls button{font-size:15px;padding:6px 14px;margin-right:8px;border:1px solid #5b2a86;
 background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer}
 .controls button.on{background:#5b2a86;color:#fff}
-body[data-mode=trans] .blk.orig,body[data-mode=trans] .blk.kana{display:none}
-body[data-mode=orig] .blk.trans,body[data-mode=orig] .blk.comment{display:none}
+body[data-mode=ja] .blk.orig,body[data-mode=ja] .blk.en,body[data-mode=ja] .blk.kana,
+body[data-mode=ja] .blk.heading.sec-orig,body[data-mode=ja] .blk.heading.sec-en,
+body[data-mode=ja] .blk.heading.sec-kana{display:none}
+body[data-mode=en] .blk.orig,body[data-mode=en] .blk.ja,body[data-mode=en] .blk.kana,
+body[data-mode=en] .blk.comment,body[data-mode=en] .blk.heading.sec-orig,
+body[data-mode=en] .blk.heading.sec-ja,body[data-mode=en] .blk.heading.sec-kana,
+body[data-mode=en] .blk.heading.sec-comment{display:none}
+body[data-mode=orig] .blk.ja,body[data-mode=orig] .blk.en,body[data-mode=orig] .blk.comment,
+body[data-mode=orig] .blk.heading.sec-ja,body[data-mode=orig] .blk.heading.sec-en,
+body[data-mode=orig] .blk.heading.sec-comment{display:none}
 footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;padding-top:16px}
 </style></head><body data-mode="parallel">
 <p class="meta"><a href="../../">← トップへ</a></p>
 <h1>風信帖</h1><p class="meta">note版: <a href="https://note.com/magic_pothos3723/n/na38b8181a750">https://note.com/magic_pothos3723/n/na38b8181a750</a></p>
 <div class="controls">
-<button data-mode="trans" onclick="setMode('trans')">訳のみ</button>
-<button data-mode="orig" onclick="setMode('orig')">原文のみ</button>
-<button data-mode="parallel" onclick="setMode('parallel')">並列（原文→訳→解説）</button>
+<button data-mode="ja" onclick="setMode('ja')">日本語のみ</button>
+<button data-mode="orig" onclick="setMode('orig')">原典のみ</button>
+<button data-mode="parallel" onclick="setMode('parallel')">並列</button>
 </div>
-<h2>国宝・空海真筆『風信帖』全三通――最澄宛ての直筆書状（風信帖・忽披帖・忽恵帖）を、原文・書き下し文・現代語訳・語釈で読み解く</h2>
+<h2 class="blk heading sec-other">国宝・空海真筆『風信帖』全三通――最澄宛ての直筆書状（風信帖・忽披帖・忽恵帖）を、原文・書き下し文・現代語訳・語釈で読み解く</h2>
 <p class="blk other">&lt;!-- noteから回収: https://note.com/magic_pothos3723/n/na38b8181a750 （2026-12-17） --&gt;</p>
-<h3>この記事について</h3>
+<h3 class="blk heading sec-other">この記事について</h3>
 <p class="blk other">京都・東寺（教王護国寺）に伝わる国宝<strong>『風信帖（ふうしんじょう）』</strong>は、弘法大師空海が天台宗の開祖・最澄（伝教大師）に宛てた直筆の書状3通を1巻にまとめた、空海真筆の最高傑作です。各通の冒頭2文字をとって、第一通「風信帖」、第二通「忽披帖（こっぴじょう）」、第三通「忽恵帖（こっけいじょう）」と呼ばれます。</p>
 <p class="blk other">王羲之や顔真卿の書法を消化した自由闊達な筆致とともに、最澄から借りた天台止観の書物への感動や、「膝を交えて共に仏法を語り合いたい」という若き二人の巨星の熱い交流が刻まれています。本記事では、全3通を<strong>省略なしで全文</strong>、<strong>原文・書き下し文・現代語訳・語釈</strong>のセットでお届けします。</p>
-<h3>関連する投稿</h3>
+<h3 class="blk heading sec-other">関連する投稿</h3>
 <ul class="blk other"><li>伝空海『二十五箇条御遺告』第一回（序・第一〜五条）</li><li>伝空海筆『崔子玉座右銘』全文完全訳</li><li>国宝『真言七祖像』龍猛・龍智像の賛文（行状文）全文完全訳</li><li>国宝・空海真筆『金剛般若経開題残巻』完全対訳</li><li>『金剛峯寺建立修行縁起』第二回（高野山の開創・御遺告・入定）</li></ul>
 <hr>
-<h3>1. 『風信帖』第一通（風信帖・全文）</h3>
+<h3 class="blk heading sec-other">1. 『風信帖』第一通（風信帖・全文）</h3>
 <p class="blk other">国宝『風信帖』第一通（風信帖）空海筆・東寺蔵（Wikimedia Commons / Public Domain）</p>
 <p class="blk other">812年（弘仁3年）9月11日の筆とされます。</p>
-<h4>原文</h4>
-<p class="blk other">&gt; 風信雲書、自天翔臨。披之閲之、如揭雲霧。兼惠止觀妙門、頂戴供養、不知攸措。<br>&gt;<br>&gt; 某今月五日、至乙訓寺、住持彼院。縁有少事、不能走謁。彼山如何、願聞法音。<br>&gt;<br>&gt; 蒙賜忽々、不宣。謹空。<br>&gt;<br>&gt; 九月十一日<br>&gt;<br>&gt; 沙門空海狀上<br>&gt;<br>&gt; 東山闍梨法前</p>
-<h4>書き下し文</h4>
-<p class="blk other">&gt; 風信雲書（ふうしんうんしょ）、天より翔臨（しょうりん）す。これを披（ひら）きこれを閲（けみ）するに、雲霧（うんむ）を掲（かか）ぐるがごとし。兼ねて止観（しかん）の妙門を恵まる、頂戴（ちょうだい）供養して措（お）くところを知らず。<br>&gt;<br>&gt; 某（それがし）、今月五日、乙訓寺（おとくにでら）に至り、彼の院に住持（じゅうじ）す。少事（しょうじ）あるに縁（よ）りて、走謁（そうえつ）するあたわず。彼の山いかん、願わくは法音（ほうおん）を聞かん。<br>&gt;<br>&gt; 賜（たまもの）を蒙（こうむ）り忽々（そうそう）、不宣（ふせん）。謹空（きんくう）。<br>&gt;<br>&gt; 九月十一日<br>&gt;<br>&gt; 沙門空海（しゃもんくうかい）状上（じょうじょう）<br>&gt;<br>&gt; 東山闍梨（とうざんじゃり）法前（ほうぜん）</p>
-<h4>現代語訳</h4>
-<p class="blk other">&gt; 爽やかな風に乗ったお便りと雲のように美しい御筆跡が、まるで天から舞い降りるように届きました。封を開いて拝読いたしますと、立ち込めていた雲や霧が一気に晴れていくような清々しい心地です。あわせて天台止観の深遠な法門（書物）までお恵みいただき、ありがたく頭上に押しいただいて供養し、どこに安置すればよいか戸惑うほど感激しております。<br>&gt;<br>&gt; わたくしは今月五日に乙訓寺へ到着し、同院の住持を務めております。少々用務があるため、そちらへ駆けつけてお目にかかることができません。そちらの比叡山のご様子はいかがでしょうか。ぜひとも貴僧の尊い教えのお声を拝聴したいと願っております。<br>&gt;<br>&gt; 貴重な贈り物をいただいた御礼まで、取り急ぎ筆を執りましたので意を尽くせません。謹んで余白を残します。<br>&gt;<br>&gt; 九月十一日<br>&gt;<br>&gt; 沙門 空海 拝呈<br>&gt;<br>&gt; 東山（比叡山）の阿闍梨（最澄）様の御前へ</p>
-<h4>語釈</h4>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">&gt; 風信雲書、自天翔臨。披之閲之、如揭雲霧。兼惠止觀妙門、頂戴供養、不知攸措。<br>&gt;<br>&gt; 某今月五日、至乙訓寺、住持彼院。縁有少事、不能走謁。彼山如何、願聞法音。<br>&gt;<br>&gt; 蒙賜忽々、不宣。謹空。<br>&gt;<br>&gt; 九月十一日<br>&gt;<br>&gt; 沙門空海狀上<br>&gt;<br>&gt; 東山闍梨法前</p>
+<h4 class="blk heading sec-ja">書き下し文</h4>
+<p class="blk ja">&gt; 風信雲書（ふうしんうんしょ）、天より翔臨（しょうりん）す。これを披（ひら）きこれを閲（けみ）するに、雲霧（うんむ）を掲（かか）ぐるがごとし。兼ねて止観（しかん）の妙門を恵まる、頂戴（ちょうだい）供養して措（お）くところを知らず。<br>&gt;<br>&gt; 某（それがし）、今月五日、乙訓寺（おとくにでら）に至り、彼の院に住持（じゅうじ）す。少事（しょうじ）あるに縁（よ）りて、走謁（そうえつ）するあたわず。彼の山いかん、願わくは法音（ほうおん）を聞かん。<br>&gt;<br>&gt; 賜（たまもの）を蒙（こうむ）り忽々（そうそう）、不宣（ふせん）。謹空（きんくう）。<br>&gt;<br>&gt; 九月十一日<br>&gt;<br>&gt; 沙門空海（しゃもんくうかい）状上（じょうじょう）<br>&gt;<br>&gt; 東山闍梨（とうざんじゃり）法前（ほうぜん）</p>
+<h4 class="blk heading sec-ja">現代語訳</h4>
+<p class="blk ja">&gt; 爽やかな風に乗ったお便りと雲のように美しい御筆跡が、まるで天から舞い降りるように届きました。封を開いて拝読いたしますと、立ち込めていた雲や霧が一気に晴れていくような清々しい心地です。あわせて天台止観の深遠な法門（書物）までお恵みいただき、ありがたく頭上に押しいただいて供養し、どこに安置すればよいか戸惑うほど感激しております。<br>&gt;<br>&gt; わたくしは今月五日に乙訓寺へ到着し、同院の住持を務めております。少々用務があるため、そちらへ駆けつけてお目にかかることができません。そちらの比叡山のご様子はいかがでしょうか。ぜひとも貴僧の尊い教えのお声を拝聴したいと願っております。<br>&gt;<br>&gt; 貴重な贈り物をいただいた御礼まで、取り急ぎ筆を執りましたので意を尽くせません。謹んで余白を残します。<br>&gt;<br>&gt; 九月十一日<br>&gt;<br>&gt; 沙門 空海 拝呈<br>&gt;<br>&gt; 東山（比叡山）の阿闍梨（最澄）様の御前へ</p>
+<h4 class="blk heading sec-other">語釈</h4>
 <ul class="blk other"><li><strong>風信雲書：</strong>風のように爽やかな便りと、雲のように麗しい筆跡。最澄の手紙と筆致への最大級の賛辞。</li><li><strong>如揭雲霧：</strong>雲や霧を払い除けるようだ。心が晴れ晴れとするたとえ。</li><li><strong>止観妙門：</strong>天台宗の根本教義である『摩訶止観（まかしかん）』など、最澄が空海に貸し与えた天台教学の経疏（きょうしょ）類を指す。</li><li><strong>乙訓寺：</strong>京都府長岡京市にある古刹。空海が別当（住職）に任じられ、最澄との交流や密教の拠点とした寺。</li><li><strong>謹空：</strong>書状の末尾に記す敬語。「謹んで余白（空）を残し、相手の返信や配慮を待つ」という意を表す当時の書礼札（しょれいさつ）の定型句。</li><li><strong>東山闍梨：</strong>京都の東北（東山）に位置する比叡山の阿闍梨（高僧）、すなわち最澄のこと。</li></ul>
 <hr>
-<h3>2. 『風信帖』第二通（忽披帖・全文）</h3>
+<h3 class="blk heading sec-other">2. 『風信帖』第二通（忽披帖・全文）</h3>
 <p class="blk other">国宝『風信帖』第二通（忽披帖）空海筆・東寺蔵（Wikimedia Commons / Public Domain）</p>
 <p class="blk other">第一通と同じく812年（弘仁3年）頃の書状とされ、天台宗の要諦である「止観」と真言密教の奥義をめぐって、最澄と直接語り合いたいという空海の熱意が記されています。筆致は行書から草書へと変化し、感情の高まりが表れています。</p>
-<h4>原文</h4>
-<p class="blk other">&gt; 忽披芳翰、宛如面會。承知彼山安穩、甚慰下情。<br>&gt;<br>&gt; 抑止觀妙門、甚深甚深。自非大聖、誰能演說。<br>&gt;<br>&gt; 欲與闍梨、共談此法。何日何時、得遂斯願。<br>&gt;<br>&gt; 翹企之至、無任下情。謹狀。<br>&gt;<br>&gt; 廿九日<br>&gt;<br>&gt; 空海狀上<br>&gt;<br>&gt; 東山闍梨法前</p>
-<h4>書き下し文</h4>
-<p class="blk other">&gt; 忽（たちま）ち芳翰（ほうかん）を披（ひら）くに、宛（あたか）も面会（めんかい）するがごとし。彼の山（やま）安穏（あんのん）なるを承知（しょうち）し、甚（はなは）だ下情（かじょう）を慰（なぐさ）む。<br>&gt;<br>&gt; そもそも止観（しかん）の妙門（みょうもん）は、甚深（じんじん）なり甚深なり。大聖（だいしょう）にあらざるよりは、誰（たれ）かよく演説（えんぜつ）せん。<br>&gt;<br>&gt; 闍梨（じゃり）と与（とも）に、この法を共談（きょうだん）せんと欲（ほっ）す。何（いず）れの日、何れの時か、この願いを遂（と）ぐるを得（え）ん。<br>&gt;<br>&gt; 翹企（ぎょうき）の至（いた）り、下情に任（た）うるなし。謹状（きんじょう）。<br>&gt;<br>&gt; 廿九日（にじゅうくにち）<br>&gt;<br>&gt; 空海状上（じょうじょう）<br>&gt;<br>&gt; 東山闍梨（とうざんじゃり）法前（ほうぜん）</p>
-<h4>現代語訳</h4>
-<p class="blk other">&gt; ただいま貴僧の芳しいお手紙を開封いたしましたところ、まるで直接お目にかかってお話ししているかのような心地がいたします。そちらの比叡山が平穏無事であると承知し、わたくしの心も大いに慰められました。<br>&gt;<br>&gt; さて、先にお借りした天台止観の深遠な法門は、まことに奥深く、言葉に尽くせないほど深遠な教えでございます。大いなる聖人でなければ、どうしてこれほどの教えを説き明かすことができましょうか（天台大師智顗の偉大さ、そしてそれを伝える貴僧への敬意）。<br>&gt;<br>&gt; つきましては、阿闍梨様とぜひ膝を交えて、この深遠な法門について共に語り合いたいと願っております。いつの日、いつの時になれば、この願いを叶えることができるでしょうか。<br>&gt;<br>&gt; つま先立ちして首を長くしてお待ち申し上げる気持ちが募り、この思いに堪えきれないほどでございます。謹んで申し上げました。<br>&gt;<br>&gt; 二十九日<br>&gt;<br>&gt; 空海 拝呈<br>&gt;<br>&gt; 東山（比叡山）の阿闍梨（最澄）様の御前へ</p>
-<h4>語釈</h4>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">&gt; 忽披芳翰、宛如面會。承知彼山安穩、甚慰下情。<br>&gt;<br>&gt; 抑止觀妙門、甚深甚深。自非大聖、誰能演說。<br>&gt;<br>&gt; 欲與闍梨、共談此法。何日何時、得遂斯願。<br>&gt;<br>&gt; 翹企之至、無任下情。謹狀。<br>&gt;<br>&gt; 廿九日<br>&gt;<br>&gt; 空海狀上<br>&gt;<br>&gt; 東山闍梨法前</p>
+<h4 class="blk heading sec-ja">書き下し文</h4>
+<p class="blk ja">&gt; 忽（たちま）ち芳翰（ほうかん）を披（ひら）くに、宛（あたか）も面会（めんかい）するがごとし。彼の山（やま）安穏（あんのん）なるを承知（しょうち）し、甚（はなは）だ下情（かじょう）を慰（なぐさ）む。<br>&gt;<br>&gt; そもそも止観（しかん）の妙門（みょうもん）は、甚深（じんじん）なり甚深なり。大聖（だいしょう）にあらざるよりは、誰（たれ）かよく演説（えんぜつ）せん。<br>&gt;<br>&gt; 闍梨（じゃり）と与（とも）に、この法を共談（きょうだん）せんと欲（ほっ）す。何（いず）れの日、何れの時か、この願いを遂（と）ぐるを得（え）ん。<br>&gt;<br>&gt; 翹企（ぎょうき）の至（いた）り、下情に任（た）うるなし。謹状（きんじょう）。<br>&gt;<br>&gt; 廿九日（にじゅうくにち）<br>&gt;<br>&gt; 空海状上（じょうじょう）<br>&gt;<br>&gt; 東山闍梨（とうざんじゃり）法前（ほうぜん）</p>
+<h4 class="blk heading sec-ja">現代語訳</h4>
+<p class="blk ja">&gt; ただいま貴僧の芳しいお手紙を開封いたしましたところ、まるで直接お目にかかってお話ししているかのような心地がいたします。そちらの比叡山が平穏無事であると承知し、わたくしの心も大いに慰められました。<br>&gt;<br>&gt; さて、先にお借りした天台止観の深遠な法門は、まことに奥深く、言葉に尽くせないほど深遠な教えでございます。大いなる聖人でなければ、どうしてこれほどの教えを説き明かすことができましょうか（天台大師智顗の偉大さ、そしてそれを伝える貴僧への敬意）。<br>&gt;<br>&gt; つきましては、阿闍梨様とぜひ膝を交えて、この深遠な法門について共に語り合いたいと願っております。いつの日、いつの時になれば、この願いを叶えることができるでしょうか。<br>&gt;<br>&gt; つま先立ちして首を長くしてお待ち申し上げる気持ちが募り、この思いに堪えきれないほどでございます。謹んで申し上げました。<br>&gt;<br>&gt; 二十九日<br>&gt;<br>&gt; 空海 拝呈<br>&gt;<br>&gt; 東山（比叡山）の阿闍梨（最澄）様の御前へ</p>
+<h4 class="blk heading sec-other">語釈</h4>
 <ul class="blk other"><li><strong>芳翰：</strong>相手の手紙を敬う美称。「翰」は筆や手紙のこと。</li><li><strong>下情：</strong>自分の気持ちをへりくだっていう謙譲語。</li><li><strong>大聖：</strong>大いなる聖人。ここでは天台宗の事実上の開祖である中国の天台大師・智顗（ちぎ）を指しつつ、それを日本に伝えた最澄への敬意も含まれています。</li><li><strong>共談此法：</strong>この仏法（天台教学と真言密教）について共に論じ合うこと。当時、最澄は空海から密教の灌頂（かんじょう）や経典の書写を熱心に求めており、空海もまた最澄の学識を高く評価していました。</li><li><strong>翹企：</strong>「翹」はつま先立つこと、「企」はかかとを上げて遠くを望むこと。転じて、心を込めて待ち望むこと。</li></ul>
 <hr>
-<h3>3. 『風信帖』第三通（忽恵帖・全文）</h3>
+<h3 class="blk heading sec-other">3. 『風信帖』第三通（忽恵帖・全文）</h3>
 <p class="blk other">国宝『風信帖』第三通（忽恵帖）空海筆・東寺蔵（Wikimedia Commons / Public Domain）</p>
 <p class="blk other">最澄から贈り物をいただいたことへの礼状で、前の2通よりも短い消息文です。草書を交えた軽快で伸びやかな筆致で書かれており、王羲之（おうぎし）や顔真卿（がんしんけい）の書法を消化した空海ならではの自由闊達なリズムが見られます。</p>
-<h4>原文</h4>
-<p class="blk other">&gt; 忽惠佳信、兼賜珍菓。頂戴供養、不知攸措。<br>&gt;<br>&gt; 某縁有少事、不能走謁。彼山如何、願聞法音。<br>&gt;<br>&gt; 蒙賜忽々、不宣。謹空。<br>&gt;<br>&gt; 五日<br>&gt;<br>&gt; 沙門空海狀上<br>&gt;<br>&gt; 東山闍梨法前</p>
-<h4>書き下し文</h4>
-<p class="blk other">&gt; 忽（たちま）ち佳信（かしん）を恵（めぐ）まれ、兼ねて珍菓（ちんか）を賜（たま）う。頂戴（ちょうだい）供養（くよう）して措（お）くところを知らず。<br>&gt;<br>&gt; 某（それがし）、少事（しょうじ）あるに縁（よ）りて、走謁（そうえつ）するあたわず。彼の山（やま）いかん、願わくは法音（ほうおん）を聞かん。<br>&gt;<br>&gt; 賜（たまもの）を蒙（こうむ）り忽々（そうそう）、不宣（ふせん）。謹空（きんくう）。<br>&gt;<br>&gt; 五日（いつか）<br>&gt;<br>&gt; 沙門空海（しゃもんくうかい）状上（じょうじょう）<br>&gt;<br>&gt; 東山闍梨（とうざんじゃり）法前（ほうぜん）</p>
-<h4>現代語訳</h4>
-<p class="blk other">&gt; ただいま結構なお便りをお恵みいただき、あわせて珍しい果物（または菓子）まで頂戴いたしました。ありがたく頭上に押しいただいて仏前にお供えし、どこに安置すればよいか戸惑うほど感激しております。<br>&gt;<br>&gt; わたくしは少々用務があるため、そちらへ駆けつけてお目にかかることができません。そちらの比叡山のご様子はいかがでしょうか。ぜひとも貴僧の尊い教えのお声を拝聴したいと願っております。<br>&gt;<br>&gt; 貴重な贈り物をいただいた御礼まで、取り急ぎ筆を執りましたので意を尽くせません。謹んで余白を残します。<br>&gt;<br>&gt; 五日<br>&gt;<br>&gt; 沙門 空海 拝呈<br>&gt;<br>&gt; 東山（比叡山）の阿闍梨（最澄）様の御前へ</p>
-<h4>語釈</h4>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">&gt; 忽惠佳信、兼賜珍菓。頂戴供養、不知攸措。<br>&gt;<br>&gt; 某縁有少事、不能走謁。彼山如何、願聞法音。<br>&gt;<br>&gt; 蒙賜忽々、不宣。謹空。<br>&gt;<br>&gt; 五日<br>&gt;<br>&gt; 沙門空海狀上<br>&gt;<br>&gt; 東山闍梨法前</p>
+<h4 class="blk heading sec-ja">書き下し文</h4>
+<p class="blk ja">&gt; 忽（たちま）ち佳信（かしん）を恵（めぐ）まれ、兼ねて珍菓（ちんか）を賜（たま）う。頂戴（ちょうだい）供養（くよう）して措（お）くところを知らず。<br>&gt;<br>&gt; 某（それがし）、少事（しょうじ）あるに縁（よ）りて、走謁（そうえつ）するあたわず。彼の山（やま）いかん、願わくは法音（ほうおん）を聞かん。<br>&gt;<br>&gt; 賜（たまもの）を蒙（こうむ）り忽々（そうそう）、不宣（ふせん）。謹空（きんくう）。<br>&gt;<br>&gt; 五日（いつか）<br>&gt;<br>&gt; 沙門空海（しゃもんくうかい）状上（じょうじょう）<br>&gt;<br>&gt; 東山闍梨（とうざんじゃり）法前（ほうぜん）</p>
+<h4 class="blk heading sec-ja">現代語訳</h4>
+<p class="blk ja">&gt; ただいま結構なお便りをお恵みいただき、あわせて珍しい果物（または菓子）まで頂戴いたしました。ありがたく頭上に押しいただいて仏前にお供えし、どこに安置すればよいか戸惑うほど感激しております。<br>&gt;<br>&gt; わたくしは少々用務があるため、そちらへ駆けつけてお目にかかることができません。そちらの比叡山のご様子はいかがでしょうか。ぜひとも貴僧の尊い教えのお声を拝聴したいと願っております。<br>&gt;<br>&gt; 貴重な贈り物をいただいた御礼まで、取り急ぎ筆を執りましたので意を尽くせません。謹んで余白を残します。<br>&gt;<br>&gt; 五日<br>&gt;<br>&gt; 沙門 空海 拝呈<br>&gt;<br>&gt; 東山（比叡山）の阿闍梨（最澄）様の御前へ</p>
+<h4 class="blk heading sec-other">語釈</h4>
 <ul class="blk other"><li><strong>佳信：</strong>よい便り、喜ばしい手紙。</li><li><strong>珍菓：</strong>珍しい果物、あるいは唐から渡来した貴重な菓子類。最澄が比叡山で採れた木の実や、遣唐使ゆかりの珍しい品を贈ったものと考えられています。</li><li><strong>頂戴供養：</strong>僧侶同士の儀礼として、いただいた品物をまず仏前にお供えしてからいただくことを表す表現。</li><li><strong>後半部分の共通性：</strong>「某縁有少事〜」から末尾の「謹空」までは、第一通（風信帖）の後半とほぼ同じ定型的な挨拶文が用いられています。当時の書礼札（手紙の作法）の型に沿いつつ、筆致の勢いや空間の取り方で親愛の情を表現しています。</li></ul>
 <hr>
-<h3>関連する投稿</h3>
+<h3 class="blk heading sec-other">関連する投稿</h3>
 <ul class="blk other"><li>伝空海『二十五箇条御遺告』第一回（序・第一〜五条）</li><li>伝空海筆『崔子玉座右銘』全文完全訳</li><li>国宝『真言七祖像』龍猛・龍智像の賛文（行状文）全文完全訳</li><li>国宝・空海真筆『金剛般若経開題残巻』完全対訳</li><li>『金剛峯寺建立修行縁起』第二回（高野山の開創・御遺告・入定）</li></ul>
 <hr>
-<h3>書誌・出典</h3>
+<h3 class="blk heading sec-other">書誌・出典</h3>
 <ul class="blk other"><li><strong>原書</strong>：空海筆『風信帖』（国宝、教王護国寺〈東寺〉蔵、弘仁三年〈812〉頃。最澄宛て書状三通・一巻）</li><li><strong>底本</strong>：東寺蔵国宝『風信帖』の標準釈文（『弘法大師全集』および書道史・古筆研究の標準翻刻を参照）</li><li><strong>翻刻のしかた</strong>：原文は旧字・正字を尊重し、読みやすさのため句読点を補った。書き下し文には難読語・書簡用語の読み仮名を括弧内に付した</li><li><strong>著作権</strong>：原典は平安時代初期の書状につき著作権保護期間満了（PDM）</li><li><strong>訳者</strong>：人工知能（翻訳アーカイブ原案 ／ 構成・編集：Gemini 4 Neon）</li><li><strong>訳の性格</strong>：国宝『風信帖』全三通（第一通「風信帖」・第二通「忽披帖」・第三通「忽恵帖」）の省略なし全文対訳（原文・書き下し文・現代語訳・語釈）</li></ul>
 <p class="blk other">&gt; 翻刻・訳文・解説は人工知能（Gemini 4 Neon）によるもので、誤りを含む可能性があります。お気づきの点があれば、お知らせください。</p>
 <footer>翻訳・解説は人工知能によるもので、誤りを含む可能性があります。各記事に底本とライセンスを明記しています。</footer>
 <script>
-function setMode(m){document.body.dataset.mode=m;
+function setMode(m){if(m==='trans')m='ja';
+if(!document.querySelector('.controls button[data-mode="'+m+'"]'))m='parallel';
+document.body.dataset.mode=m;
 document.querySelectorAll('.controls button').forEach(function(b){
 b.classList.toggle('on',b.dataset.mode===m);});
 try{localStorage.setItem('viewMode',m);}catch(e){}}
