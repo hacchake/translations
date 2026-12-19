@@ -13,7 +13,7 @@ ARTICLES_CSV = LEDGER_DIR / "articles.csv"
 EXPECTED_WORKS = [
     "work_id", "status", "owner", "locked_at", "title_ja", "title_orig",
     "aliases", "author", "aliases_author", "parent_id", "contains",
-    "volumes", "existing_ja", "source", "license", "folder", "note",
+    "volumes", "existing_ja", "source", "license", "folder", "note", "region", "era",
 ]
 EXPECTED_ARTICLES = [
     "note_key", "url", "work_id", "part", "title", "published_at", "model", "role",
