@@ -29,7 +29,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <h1>備中誌 小田郡</h1>
 <div class="controls">
 <button data-mode="parallel" onclick="setMode('parallel')">並列</button>
-<button id="tts-play" onclick="ttsPlay()">音読</button><button id="tts-stop" onclick="ttsHalt()">停止</button><span id="tts-status" class="meta"></span>
+<select id="tts-voice" aria-label="音読の声"><option value="mio">声: mio</option><option value="yamato">声: yamato</option></select><button id="tts-play" onclick="ttsPlay()">音読</button><button id="tts-stop" onclick="ttsHalt()">停止</button><span id="tts-status" class="meta"></span>
 </div>
 <h2 class="blk heading sec-other">『備中誌』小田郡　陶山関係部分　現代語訳</h2>
 <p class="blk other">『備中誌』は江戸後期に備中国（いまの岡山県西部）の村ごとの地誌をまとめた本で、この小田郡の巻では、笠岡周辺の「陶山（すやま）氏」の城・墓・伝承がまとめて語られます。陶山氏は、『太平記』に勇猛な武士として何度も名が出る一族です。</p>
@@ -139,7 +139,8 @@ async function ttsPlay(){
    const parts=texts[i].split(/(?<=[。！？])/).filter(function(x){return x.trim();});
    for(const part of parts){
     if(ttsStop)break;
-    const r=sp.speak(part,{voice:'mio'});
+    const v=(document.getElementById('tts-voice')||{}).value||'mio';
+    const r=sp.speak(part,{voice:v});
     const buf=ttsCtx.createBuffer(1,r.audio.length,r.sampleRate);
     buf.copyToChannel(r.audio,0);
     await new Promise(function(res){
@@ -153,4 +154,9 @@ async function ttsPlay(){
  ttsPlaying=false;btn.disabled=false;
 }
 function ttsHalt(){ttsStop=true;if(ttsSource){try{ttsSource.stop();}catch(e){}}}
+document.addEventListener('DOMContentLoaded',function(){
+ var sel=document.getElementById('tts-voice');if(!sel)return;
+ try{var v=localStorage.getItem('ttsVoice');if(v==='mio'||v==='yamato')sel.value=v;}catch(e){}
+ sel.addEventListener('change',function(){try{localStorage.setItem('ttsVoice',sel.value);}catch(e){}});
+});
 </script></body></html>
