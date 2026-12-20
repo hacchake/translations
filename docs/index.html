@@ -31,15 +31,13 @@ body[data-mode=orig] .blk.heading.sec-comment{display:none}
 footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;padding-top:16px}
 
 input{width:100%;padding:10px;font-size:16px;box-sizing:border-box}
-.bar{height:10px;background:#e8e0f2;border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;width:100%;background:#5b2a86}
 .genres button,.sorts button,.regions button,.eras button{font-size:14px;padding:5px 12px;margin:0 6px 8px 0;border:1px solid #5b2a86;background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer}
 .genres button.on,.sorts button.on,.regions button.on,.eras button.on{background:#5b2a86;color:#fff}li{margin:4px 0}
 </style></head><body>
 <h1>古典を、現代語で開く。</h1>
 <p>世界各地の古典を原典から現代語訳し、解説とともに公開しています。『リグ・ヴェーダ』全訳は全10巻・1,028讃歌の公開が完了しました（全17回＋ダイジェスト）。本文ページでは「日本語のみ」「英語のみ」「原典のみ」「並列」を切り替えて読めます。</p>
 <p class="meta">公開記事 548 本 ／ 翻訳候補 508 作 ／ 本文ページ 242 ページ</p>
-<div class="bar" role="img" aria-label="リグ・ヴェーダ進捗 1028/1028讃歌"><i></i></div>
-<p class="meta">『リグ・ヴェーダ』進捗 1,028 / 1,028 讃歌（100%）　<a href="works/rigveda/digest.html">ダイジェスト本文</a> ／ <a href="https://note.com/magic_pothos3723">note（magic_pothos3723）で読む</a></p>
+<div id="recent" style="display:none"><h2>最近読んだ作品</h2><ul id="recent-list"></ul></div>
 <input id="q" type="search" placeholder="作品名・原題・著者で検索" oninput="applyFilter()">
 <div class="genres" style="margin-top:12px">
 <span class="meta">ジャンル:</span>
@@ -58,9 +56,9 @@ input{width:100%;padding:10px;font-size:16px;box-sizing:border-box}
 <button data-sort="new" class="on" onclick="setSort('new')">新しい順</button><button data-sort="old" onclick="setSort('old')">古い順</button><button data-sort="name" onclick="setSort('name')">名前順</button>
 </div>
 <p class="meta" id="count">771 件表示中</p>
-<h2>作品一覧（新しい順）</h2>
+<h2 id="works-heading">作品一覧（新しい順）</h2>
 <ul id="works">
-<li data-date="2026-12-20T12:47:06.000+09:00" data-title="ピラミッド・テキスト（原典訳）" data-genre="エジプト・古代近東" data-region="エジプト・古代近東" data-era="紀元前" data-search="ピラミッド・テキスト（原典訳） pyramid texts / pyramidentexte "><strong>ピラミッド・テキスト（原典訳）</strong> <span class="meta">[エジプト・古代近東]</span> <span class="meta">2026-12-20</span> <a href="works/pyramid-texts/part1.html">本文:本文1</a> ／ <a href="works/pyramid-texts/part2.html">本文:本文2</a> ／ <a href="works/pyramid-texts/part3.html">本文:本文3</a> ／ <a href="works/pyramid-texts/part4.html">本文:本文4</a> ／ <a href="https://note.com/magic_pothos3723/n/n60c672b3471c">note:その1</a> ／ <a href="https://note.com/magic_pothos3723/n/n36f6ca974714">note:その2</a> ／ <a href="https://note.com/magic_pothos3723/n/nb3c480937251">note:その3</a> ／ note全4回</li>
+<li data-date="2026-12-20T12:47:06+09:00" data-title="ピラミッド・テキスト（原典訳）" data-genre="エジプト・古代近東" data-region="エジプト・古代近東" data-era="紀元前" data-search="ピラミッド・テキスト（原典訳） pyramid texts / pyramidentexte "><strong>ピラミッド・テキスト（原典訳）</strong> <span class="meta">[エジプト・古代近東]</span> <span class="meta">2026-12-20</span> <a href="works/pyramid-texts/part1.html">本文:本文1</a> ／ <a href="works/pyramid-texts/part2.html">本文:本文2</a> ／ <a href="works/pyramid-texts/part3.html">本文:本文3</a> ／ <a href="works/pyramid-texts/part4.html">本文:本文4</a> ／ <a href="https://note.com/magic_pothos3723/n/n60c672b3471c">note:その1</a> ／ <a href="https://note.com/magic_pothos3723/n/n36f6ca974714">note:その2</a> ／ <a href="https://note.com/magic_pothos3723/n/nb3c480937251">note:その3</a> ／ note全4回</li>
 <li data-date="2026-12-20T12:35:51+09:00" data-title="セフェル・イェツィラー（ヘブライ語原典訳）" data-genre="ユダヤ・カバラ" data-region="ユダヤ" data-era="1〜5世紀" data-search="セフェル・イェツィラー（ヘブライ語原典訳） ספר יצירה (sefer yetzirah) "><strong>セフェル・イェツィラー（ヘブライ語原典訳）</strong> <span class="meta">[ユダヤ・カバラ]</span> <span class="meta">2026-12-20</span> <a href="works/sefer-yetzirah-hebrew/index.html">本文:本文</a> ／ <a href="https://note.com/magic_pothos3723/n/naa8c3ae09e6b">note:全1回</a></li>
 <li data-date="2026-12-20T12:34:04+09:00" data-title="ピコ・デッラ・ミランドラ『九百の命題』" data-genre="その他" data-region="ヨーロッパ" data-era="11〜15世紀" data-search="ピコ・デッラ・ミランドラ『九百の命題』 conclusiones nongentae publice disputandae ジョヴァンニ・ピコ・デッラ・ミランドラ"><strong>ピコ・デッラ・ミランドラ『九百の命題』</strong> <span class="meta">[その他]</span> <span class="meta">2026-12-20</span> <a href="works/pico-900-conclusions/part1.html">本文:その1</a> ／ <a href="works/pico-900-conclusions/part2.html">本文:その2</a> ／ <a href="https://note.com/magic_pothos3723/n/n4ac5b6da026f">note:その1</a> ／ <a href="https://note.com/magic_pothos3723/n/nf394255348c6">note:その2</a></li>
 <li data-date="2026-12-20T10:25:31+09:00" data-title="百の愉快な物語" data-genre="その他" data-region="ヨーロッパ" data-era="16〜18世紀" data-search="百の愉快な物語 a c. mery talys (1526) 作者不詳"><strong>百の愉快な物語</strong> <span class="meta">[その他]</span> <span class="meta">2026-12-20</span> <a href="works/hundred-merry-tales/index.html">本文:全1回</a> ／ <a href="https://note.com/magic_pothos3723/n/nd222a96d0460">note:全1回</a></li>
@@ -850,7 +848,7 @@ if(!da)return 1;
 if(!db)return -1;
 return mode==='new'?(da<db?1:da>db?-1:0):(da<db?-1:da>db?1:0);});
 items.forEach(function(li){ul.appendChild(li);});
-document.querySelector('h2').textContent='作品一覧（'+(mode==='new'?'新しい順':mode==='old'?'古い順':'名前順')+'）';}
+document.getElementById('works-heading').textContent='作品一覧（'+(mode==='new'?'新しい順':mode==='old'?'古い順':'名前順')+'）';}
 function setGenre(g){curGenre=g;
 document.querySelectorAll('.genres button').forEach(function(b){b.classList.toggle('on',b.dataset.genre===g);});
 applyFilter();}
@@ -867,4 +865,5 @@ li.style.display=ok?'':'none';if(ok)n++;});
 document.getElementById('count').textContent=n+' 件表示中';}
 setSort('new');
 applyFilter();
+(function(){try{var list=JSON.parse(localStorage.getItem('recentWorks')||'[]');if(!list.length)return;var ul=document.getElementById('recent-list');list.slice(0,5).forEach(function(x){var li=document.createElement('li');var a=document.createElement('a');a.href=x.url;a.textContent=x.title;li.appendChild(a);ul.appendChild(li);});document.getElementById('recent').style.display='';}catch(e){}})();
 </script></body></html>

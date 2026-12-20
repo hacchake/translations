@@ -238,4 +238,13 @@ document.addEventListener('DOMContentLoaded',function(){
   h.appendChild(b);
  });
 });
+</script><script>
+document.addEventListener('DOMContentLoaded',function(){try{
+var h=document.querySelector('h1');var title=h?h.textContent.trim():document.title;
+var url=location.pathname;var i=url.indexOf('/works/');if(i>=0)url=url.slice(i+1);
+var list=[];try{list=JSON.parse(localStorage.getItem('recentWorks')||'[]');}catch(e){}
+list=list.filter(function(x){return x&&x.url!==url;});
+list.unshift({title:title,url:url,at:Date.now()});
+localStorage.setItem('recentWorks',JSON.stringify(list.slice(0,20)));
+}catch(e){}});
 </script></body></html>
