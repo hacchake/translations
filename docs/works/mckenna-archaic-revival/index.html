@@ -29,7 +29,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <h1>アルカイック・リヴァイヴァル（解説）</h1><p class="meta">note版: <a href="https://note.com/magic_pothos3723/n/n16edbbecdfa2">https://note.com/magic_pothos3723/n/n16edbbecdfa2</a></p>
 <div class="controls">
 <button data-mode="parallel" onclick="setMode('parallel')">並列</button>
-<select id="tts-voice" aria-label="音読の声"><option value="mio">声: mio</option><option value="yamato">声: yamato</option></select><select id="tts-speed" aria-label="音読の速度"><option value="0.8">0.8倍</option><option value="1" selected>1倍</option><option value="1.25">1.25倍</option><option value="1.5">1.5倍</option><option value="2">2倍</option></select><button id="tts-play" onclick="ttsPlay()">音読</button><button id="tts-stop" onclick="ttsHalt()">停止</button><span id="tts-status" class="meta"></span>
+<select id="tts-voice" aria-label="音読の声"><option value="mio">声: mio</option><option value="yamato" selected>声: yamato</option></select><select id="tts-speed" aria-label="音読の速度"><option value="0.8">0.8倍</option><option value="1" selected>1倍</option><option value="1.25">1.25倍</option><option value="1.5">1.5倍</option><option value="2">2倍</option></select><button id="tts-play" onclick="ttsPlay()">音読</button><button id="tts-stop" onclick="ttsHalt()">停止</button><span id="tts-status" class="meta"></span>
 </div>
 <h2 class="blk heading sec-other">テレンス・マッケナ『The Archaic Revival（アルカイック・リヴァイヴァル）』を章ごとに読む──幻覚植物、異界の声、2012年、そして「古代の復活」は今どこにいるのか</h2>
 <p class="blk other">&lt;!-- noteから回収: https://note.com/magic_pothos3723/n/n16edbbecdfa2 （2026-12-17） --&gt;</p>
@@ -413,7 +413,7 @@ async function ttsPlay(){
    const parts=texts[i].split(/(?<=[。！？])/).filter(function(x){return x.trim();});
    for(const part of parts){
     if(ttsStop)break;
-    const v=(document.getElementById('tts-voice')||{}).value||'mio';
+    const v=(document.getElementById('tts-voice')||{}).value||'yamato';
     const spd=parseFloat((document.getElementById('tts-speed')||{}).value||'1')||1;
     const r=sp.speak(part,{voice:v,speed:spd});
     const buf=ttsCtx.createBuffer(1,r.audio.length,r.sampleRate);
