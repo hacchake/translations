@@ -111,16 +111,18 @@ async function ttsLoad(){
  ttsSpeaker=await m.load('chibi-tts');
  return ttsSpeaker;
 }
-function ttsTexts(){
- const els=document.querySelectorAll('.blk.ja, .blk.comment, .blk.other');
+function ttsTexts(fromEl){
+ let els=Array.from(document.querySelectorAll('.blk.ja, .blk.comment, .blk.other'));
+ if(fromEl)els=els.filter(function(el){return !!(fromEl.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING);});
  const out=[];
+ if(fromEl&&fromEl.dataset.ttsTitle)out.push(fromEl.dataset.ttsTitle);
  els.forEach(function(el){
    const t=el.innerText.replace(/^\s*(逐語訳|現代語訳|日本語訳|解説|語釈・解説)\s*/,'').trim();
    if(t && /[぀-ヿ一-鿿]/.test(t)) out.push(t);
  });
  return out;
 }
-async function ttsPlay(){
+async function ttsPlay(fromEl){
  const btn=document.getElementById('tts-play'),st=document.getElementById('tts-status');
  if(ttsPlaying)return;
  ttsPlaying=true;ttsStop=false;btn.disabled=true;
@@ -129,7 +131,7 @@ async function ttsPlay(){
   const sp=await ttsLoad();
   if(!ttsCtx)ttsCtx=new (window.AudioContext||window.webkitAudioContext)();
   await ttsCtx.resume();
-  const texts=ttsTexts();
+  const texts=ttsTexts(fromEl);
   for(let i=0;i<texts.length && !ttsStop;i++){
    st.textContent='音読中 '+(i+1)+' / '+texts.length;
    const parts=texts[i].split(/(?<=[。！？])/).filter(function(x){return x.trim();});
@@ -151,6 +153,7 @@ async function ttsPlay(){
  ttsPlaying=false;btn.disabled=false;
 }
 function ttsHalt(){ttsStop=true;if(ttsSource){try{ttsSource.stop();}catch(e){}}}
+function ttsPlayFrom(h){if(ttsPlaying){ttsHalt();var n=0;var iv=setInterval(function(){if(!ttsPlaying||++n>50){clearInterval(iv);if(!ttsPlaying)ttsPlay(h);}},100);}else ttsPlay(h);}
 document.addEventListener('DOMContentLoaded',function(){
  var sel=document.getElementById('tts-voice');if(!sel)return;
  try{var v=localStorage.getItem('ttsVoice');if(v==='mio'||v==='yamato')sel.value=v;}catch(e){}
@@ -158,5 +161,13 @@ document.addEventListener('DOMContentLoaded',function(){
  var spd=document.getElementById('tts-speed');if(!spd)return;
  try{var sv=localStorage.getItem('ttsSpeed');if(['0.8','1','1.25','1.5','2'].indexOf(sv)>=0)spd.value=sv;}catch(e){}
  spd.addEventListener('change',function(){try{localStorage.setItem('ttsSpeed',spd.value);}catch(e){}});
+ document.querySelectorAll('h2.blk.heading.sec-other, h3.blk.heading.sec-other').forEach(function(h){
+  h.dataset.ttsTitle=h.innerText.trim();
+  var b=document.createElement('button');
+  b.textContent='ここから音読';b.className='tts-from';
+  b.style.cssText='font-size:13px;padding:2px 10px;margin-left:10px;border:1px solid #5b2a86;background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer;vertical-align:middle';
+  b.addEventListener('click',function(){ttsPlayFrom(h);});
+  h.appendChild(b);
+ });
 });
 </script></body></html>
