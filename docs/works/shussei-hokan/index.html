@@ -463,7 +463,7 @@ setMode(m);});
 let ttsSpeaker=null,ttsPlaying=false,ttsStop=false,ttsCtx=null,ttsSource=null;
 async function ttsLoad(){
  if(ttsSpeaker)return ttsSpeaker;
- const m=await import('https://cdn.jsdelivr.net/npm/chibi-runtime@0.1.0/js/tts.mjs');
+ const m=await import('https://cdn.jsdelivr.net/npm/chibi-runtime@0.2.0/js/tts.mjs');
  ttsSpeaker=await m.load('chibi-tts');
  return ttsSpeaker;
 }
