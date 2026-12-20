@@ -29,6 +29,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <h1>エウフラテス――東方の水</h1><p class="meta">note版: <a href="https://note.com/magic_pothos3723/n/na685e1830e90">https://note.com/magic_pothos3723/n/na685e1830e90</a></p>
 <div class="controls">
 <button data-mode="parallel" onclick="setMode('parallel')">並列</button>
+<button id="tts-play" onclick="ttsPlay()">音読</button><button id="tts-stop" onclick="ttsHalt()">停止</button><span id="tts-status" class="meta"></span>
 </div>
 <p class="blk other">&lt;!-- note投稿用（エウフラテス_全訳.md から生成。画像は ![](...) の行で示す） --&gt;</p>
 <h2 class="blk heading sec-other">【全訳】トマス・ヴォーン『エウフラテス――東方の水』</h2>
@@ -143,4 +144,50 @@ try{localStorage.setItem('viewMode',m);}catch(e){}}
 document.addEventListener('DOMContentLoaded',function(){
 var m='parallel';try{m=localStorage.getItem('viewMode')||'parallel';}catch(e){}
 setMode(m);});
+
+let ttsSpeaker=null,ttsPlaying=false,ttsStop=false,ttsCtx=null,ttsSource=null;
+async function ttsLoad(){
+ if(ttsSpeaker)return ttsSpeaker;
+ const m=await import('https://cdn.jsdelivr.net/npm/chibi-runtime@0.1.0/js/tts.mjs');
+ ttsSpeaker=await m.load('chibi-tts');
+ return ttsSpeaker;
+}
+function ttsTexts(){
+ const els=document.querySelectorAll('.blk.ja, .blk.comment, .blk.other');
+ const out=[];
+ els.forEach(function(el){
+   const t=el.innerText.replace(/^\s*(逐語訳|現代語訳|日本語訳|解説|語釈・解説)\s*/,'').trim();
+   if(t && /[぀-ヿ一-鿿]/.test(t)) out.push(t);
+ });
+ return out;
+}
+async function ttsPlay(){
+ const btn=document.getElementById('tts-play'),st=document.getElementById('tts-status');
+ if(ttsPlaying)return;
+ ttsPlaying=true;ttsStop=false;btn.disabled=true;
+ try{
+  st.textContent='音声モデルを読み込み中（初回のみ約10MB）…';
+  const sp=await ttsLoad();
+  if(!ttsCtx)ttsCtx=new (window.AudioContext||window.webkitAudioContext)();
+  await ttsCtx.resume();
+  const texts=ttsTexts();
+  for(let i=0;i<texts.length && !ttsStop;i++){
+   st.textContent='音読中 '+(i+1)+' / '+texts.length;
+   const parts=texts[i].split(/(?<=[。！？])/).filter(function(x){return x.trim();});
+   for(const part of parts){
+    if(ttsStop)break;
+    const r=sp.speak(part,{voice:'mio'});
+    const buf=ttsCtx.createBuffer(1,r.audio.length,r.sampleRate);
+    buf.copyToChannel(r.audio,0);
+    await new Promise(function(res){
+      ttsSource=ttsCtx.createBufferSource();ttsSource.buffer=buf;
+      ttsSource.connect(ttsCtx.destination);ttsSource.onended=res;ttsSource.start();
+    });
+   }
+  }
+  st.textContent=ttsStop?'停止しました':'音読完了';
+ }catch(e){st.textContent='音読エラー: '+e.message;}
+ ttsPlaying=false;btn.disabled=false;
+}
+function ttsHalt(){ttsStop=true;if(ttsSource){try{ttsSource.stop();}catch(e){}}}
 </script></body></html>
