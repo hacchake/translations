@@ -35,237 +35,77 @@
 ---
 前付け
 
----
+扉
 
 原文
 CHRISTMAS-TREE LAND
-
-日本語訳
-クリスマス・ツリーの国
-
----
-
-原文
 BY MRS MOLESWORTH
-
-日本語訳
-モールズワース夫人著
-
----
-
-原文
 AUTHOR OF 'CARROTS,' 'CUCKOO CLOCK,' 'TELL ME A STORY.'
-
-日本語訳
-『キャロッツ』『カッコウ時計』『お話をして』の著者
-
----
-
-原文
 ILLUSTRATED BY WALTER CRANE
-
-日本語訳
-ウォルター・クレイン画
-
----
-
-原文
 London MACMILLAN AND CO. 1884
 
 日本語訳
+クリスマス・ツリーの国
+モールズワース夫人著
+『キャロッツ』『カッコウ時計』『お話をして』の著者
+ウォルター・クレイン画
 ロンドン、マクミラン社、1884年
 
----
-
-原文
-CONTENTS.
-
-日本語訳
 目次
 
----
-
 原文
-PAGE
+CONTENTS.（PAGE）
+CHAPTER I. THE WHITE CASTLE　1
+CHAPTER II. IN THE FIR-WOODS　18
+CHAPTER III. THE MYSTERIOUS COTTAGE　36
+CHAPTER IV. FAIRY HOUSEKEEPING　50
+CHAPTER V. THE STORY OF A KING'S DAUGHTER　70
+CHAPTER VI. THE STORY OF A KING'S DAUGHTER--(continued)　87
+CHAPTER VII. A WINDING STAIR AND A SCAMPER　113
+CHAPTER VIII. THE SQUIRREL FAMILY　137
+CHAPTER IX. A COMMITTEE OF BIRDS　157
+CHAPTER X. A SAIL IN THE AIR　170
+CHAPTER XI. THE EAGLES' EYRIE　186
+CHAPTER XII. A VISION OF CHRISTMAS TREES　203
 
 日本語訳
-ページ
+目次（ページ）
+第1章 白い城　1
+第2章 モミの森の中で　18
+第3章 不思議な小屋　36
+第4章 妖精の家事　50
+第5章 王女様の物語　70
+第6章 王女様の物語（続き）　87
+第7章 螺旋階段と駆け足　113
+第8章 リスの家族　137
+第9章 鳥たちの委員会　157
+第10章 空の航海　170
+第11章 ワシの巣　186
+第12章 クリスマス・ツリーの幻影　203
 
----
-
-原文
-CHAPTER I. THE WHITE CASTLE 1
-
-日本語訳
-第1章 白い城 1
-
----
-
-原文
-CHAPTER II. IN THE FIR-WOODS 18
-
-日本語訳
-第2章 モミの森の中で 18
-
----
-
-原文
-CHAPTER III. THE MYSTERIOUS COTTAGE 36
-
-日本語訳
-第3章 不思議な小屋 36
-
----
-
-原文
-CHAPTER IV. FAIRY HOUSEKEEPING 50
-
-日本語訳
-第4章 妖精の家事 50
-
----
-
-原文
-CHAPTER V. THE STORY OF A KING'S DAUGHTER 70
-
-日本語訳
-第5章 王女様の物語 70
-
----
-
-原文
-CHAPTER VI. THE STORY OF A KING'S DAUGHTER--(continued) 87
-
-日本語訳
-第6章 王女様の物語（続き） 87
-
----
-
-原文
-CHAPTER VII. A WINDING STAIR AND A SCAMPER 113
-
-日本語訳
-第7章 螺旋階段と駆け足 113
-
----
-
-原文
-CHAPTER VIII. THE SQUIRREL FAMILY 137
-
-日本語訳
-第8章 リスの家族 137
-
----
-
-原文
-CHAPTER IX. A COMMITTEE OF BIRDS 157
-
-日本語訳
-第9章 鳥たちの委員会 157
-
----
-
-原文
-CHAPTER X. A SAIL IN THE AIR 170
-
-日本語訳
-第10章 空の航海 170
-
----
-
-原文
-CHAPTER XI. THE EAGLES' EYRIE 186
-
-日本語訳
-第11章 ワシの巣 186
-
----
-
-原文
-CHAPTER XII. A VISION OF CHRISTMAS TREES 203
-
-日本語訳
-第12章 クリスマス・ツリーの幻影 203
-
----
-
-原文
-LIST OF ILLUSTRATIONS.
-
-日本語訳
 挿絵一覧
 
----
-
 原文
-To face page
+LIST OF ILLUSTRATIONS.（To face page）
+THE WHITE CASTLE　Vignette
+'ROLLO,' SHE EXCLAIMED, HER EYES SPARKLING, HALF WITH FEAR, HALF WITH EXCITEMENT, 'I DO BELIEVE WE'VE GOT INTO THE COTTAGE OF THE THREE BEARS'　37
+ROLLO COULD NOT HELP NOTICING THE PRETTY PICTURE THE TWO MADE　60
+'IT WAS THE PRETTIEST SIGHT IN THE WORLD TO SEE AURÉOLE IN HER BOWER EVERY MORNING'　81
+'AURÉOLE COULD NOT HELP SHIVERING AS THE FORM OF THE MONSTER CAME IN SIGHT'　108
+I DON'T THINK EVER CHILDREN BEFORE HAD SUCH FUN　149
+'ALL RIGHT--WE'RE OFF NOW,' WALDO CALLED OUT, AND AT ONCE, WITH A STEADY SWING, THE QUEER SHIP ROSE INTO THE AIR　180
+'SEE, ROLLO,' CRIED MAIA; 'SEE, THERE IS OUR CHRISTMAS TREE'　221
 
 日本語訳
-対向ページ
-
----
-
-原文
-THE WHITE CASTLE Vignette
-
-日本語訳
-白い城 （扉絵）
-
----
-
-原文
-'ROLLO,' SHE EXCLAIMED, HER EYES SPARKLING, HALF WITH FEAR, HALF WITH EXCITEMENT, 'I DO BELIEVE WE'VE GOT INTO THE COTTAGE OF THE THREE BEARS' 37
-
-日本語訳
-「ロロ」と彼女は叫んだ。その目は半分は恐怖で、半分は興奮できらきらと輝いていた。「私、きっと『三びきのくま』の小屋に入っちゃったんだと思うわ」 37
-
----
-
-原文
-ROLLO COULD NOT HELP NOTICING THE PRETTIEST PICTURE THE TWO MADE
-
-日本語訳
-ロロは二人が作り出している愛らしい光景に気づかずにはいられなかった 60
-
----
-
-原文
-'IT WAS THE PRETTIEST SIGHT IN THE WORLD TO SEE AURÉOLE IN HER BOWER EVERY MORNING' 81
-
-日本語訳
-「毎朝、四阿（あずまや）にいるオレオルを見るのは、この世でいちばん愛らしい光景だった」 81
-
----
-
-原文
-'AURÉOLE COULD NOT HELP SHIVERING AS THE FORM OF THE MONSTER CAME IN SIGHT' 108
-
-日本語訳
-「怪物の姿が見えてくると、オレオルは身震いせずにはいられなかった」 108
-
----
-
-原文
-I DON'T THINK EVER CHILDREN BEFORE HAD SUCH FUN 149
-
-日本語訳
-これまでのどんな子どもたちも、これほど楽しい思いをしたことはないだろう 149
-
----
-
-原文
-'ALL RIGHT--WE'RE OFF NOW,' WALDO CALLED OUT, AND AT ONCE, WITH A STEADY SWING, THE QUEER SHIP ROSE INTO THE AIR 180
-
-日本語訳
-「よし――出発だ」とワルドが叫ぶと、すぐさま、その奇妙な船は安定した揺れとともに空へと浮かび上がった 180
-
----
-
-原文
-'SEE, ROLLO,' CRIED MAIA; 'SEE, THERE IS OUR CHRISTMAS TREE' 221
-
-日本語訳
-「見て、ロロ」とマイアが叫んだ。「見て、あれが私たちのクリスマス・ツリーよ」 221
+挿絵一覧（対向ページ）
+白い城（扉絵）
+「ロロ」と彼女は叫んだ。その目は半分は恐怖で、半分は興奮できらきらと輝いていた。「私、きっと『三びきのくま』の小屋に入っちゃったんだと思うわ」　37
+ロロは二人が作り出している愛らしい光景に気づかずにはいられなかった　60
+「毎朝、四阿（あずまや）にいるオレオルを見るのは、この世でいちばん愛らしい光景だった」　81
+「怪物の姿が見えてくると、オレオルは身震いせずにはいられなかった」　108
+これまでのどんな子どもたちも、これほど楽しい思いをしたことはないだろう　149
+「よし――出発だ」とワルドが叫ぶと、すぐさま、その奇妙な船は安定した揺れとともに空へと浮かび上がった　180
+「見て、ロロ」とマイアが叫んだ。「見て、あれが私たちのクリスマス・ツリーよ」　221
 
 第1章 白い城
 
