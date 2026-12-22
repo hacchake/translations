@@ -1528,7 +1528,7 @@ That the most extraordinary actions take place during unconsciousness, whether f
 
 図版の扱い：テキスト版のため図版は省略し、キャプションと図版説明のみを底本の位置で訳した。巻末広告は除外した。
 
-翻訳・整形・公開：翻訳・解説はGemini、整形はClaude（Muse Spark）、hacchake が手動で公開した。
+翻訳・整形・公開：翻訳・解説はGemini、整形はミュー（Muse Spark）、hacchake が手動で公開した。
 
 翻刻・訳文・解説は人工知能によるもので、誤りを含む可能性があります。
 
