@@ -26,3 +26,4 @@
 - images/taisha-shi-k40-hakkei.jpg → 段落15
 - images/taisha-shi-k44-gensai.jpg → 段落25
 - images/taisha-shi-k47-keikyo.jpg → 段落36
+- NDLサーチ：2026-12-23に再検索して確認済み（標題の範囲で現代語訳なし）。書誌に反映。
