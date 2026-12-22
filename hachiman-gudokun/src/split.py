@@ -1,6 +1,6 @@
-import re
+import re,sys
 from pathlib import Path
-H=Path(__file__).parent; d=(H.parent/'src'/'draft1.txt').read_text(encoding='utf-8')
+H=Path(__file__).parent.parent/("part"+sys.argv[1]); d=(H.parent/'src'/'draft1.txt').read_text(encoding='utf-8')
 START,END=(H/'range.txt').read_text(encoding='utf-8').strip().split('|')
 d=re.sub(r'\n\[\d+[左右]?\]\n','\n',d); d=re.sub(r'^\[\d+[左右]?\]\n','',d)
 def loc(k,f=0):
