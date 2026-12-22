@@ -24,13 +24,14 @@ body[data-mode=orig] .blk.ja,body[data-mode=orig] .blk.en,body[data-mode=orig] .
 body[data-mode=orig] .blk.heading.sec-ja,body[data-mode=orig] .blk.heading.sec-en,
 body[data-mode=orig] .blk.heading.sec-comment{display:none}
 footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;padding-top:16px}
-</style></head><body data-mode="parallel">
+</style><meta property="og:type" content="article"><meta property="og:title" content="中論 — hacchake 翻訳アーカイブ"><meta property="og:locale" content="ja_JP"><script data-goatcounter="https://hacchake.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head><body data-mode="parallel">
 <p class="meta"><a href="../../">← トップへ</a></p>
-<h1>中論</h1><p class="meta">note版: <a href="https://note.com/magic_pothos3723/n/n338d536ba443">https://note.com/magic_pothos3723/n/n338d536ba443</a></p>
-<div class="controls">
+<main><article lang="ja"><h1>中論</h1><p class="meta">note版: <a href="https://note.com/magic_pothos3723/n/n338d536ba443">https://note.com/magic_pothos3723/n/n338d536ba443</a></p>
+<nav class="controls" aria-label="表示と音読">
 <button data-mode="ja" onclick="setMode('ja')">日本語のみ</button>
 <button data-mode="orig" onclick="setMode('orig')">原典のみ</button>
 <button data-mode="parallel" onclick="setMode('parallel')">並列</button>
+<select id="tts-voice" aria-label="音読の声"><option value="mio">声: mio</option><option value="yamato" selected>声: yamato</option></select><select id="tts-speed" aria-label="音読の速度"><option value="0.8">0.8倍</option><option value="1" selected>1倍</option><option value="1.25">1.25倍</option><option value="1.5">1.5倍</option><option value="2">2倍</option></select><button id="tts-play" onclick="ttsPlay()">音読</button><button id="tts-stop" onclick="ttsHalt()">停止</button><span id="tts-status" class="meta"></span>
 </div>
 <h2 class="blk heading sec-other">『中論』現代語訳・語釈・解説・書き下し文 第一回——八不と縁起、去る者と去るはたらき</h2>
 <p class="blk other">「不生亦不滅、不常亦不断、不一亦不異、不来亦不出」――生じもせず滅しもせず、常住でもなく断滅でもなく、一つでもなく別でもなく、来たりもせず去りもしない。『中論』はこの八つの否定、いわゆる八不の偈から始まります。</p>
@@ -4342,7 +4343,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <ul class="blk other"><li>原書：『中論』全4巻、龍樹造・青目釈・鳩摩羅什訳</li><li>底本：『大正新脩大蔵経』第30巻 No.1564。電子テキストは<a href="https://cbetaonline.dila.edu.tw/zh/T1564">CBETA（中華電子佛典協会）『中論』</a>による（<a href="https://github.com/cbeta-org/xml-p5/blob/master/T/T30/T30n1564.xml">XML原文</a>）</li><li>翻刻のしかた：底本の漢文をそのまま掲げ、書き下し文・現代語訳・語釈を付した。句読点は底本に従う。</li><li>著作権・ライセンス：原文はCBETA電子佛典資料庫のテキストを、CC BY-NC-SA 4.0（表示・非営利・継承）に基づき非営利目的で利用した。本記事の訳文・解説も同じライセンスで公開する。</li><li>訳者：人工知能（Muse Spark）</li><li>訳の性格：全文訳。要約・省略はしていない。偈頌と青目の釈文を段落ごとに分けて訳した。</li></ul>
 <p class="blk other">翻刻・訳文・解説は人工知能（Muse Spark）によるもので、誤りを含む可能性があります。</p>
 <p class="blk other">#古典 #現代語訳 #仏教 #中論 #龍樹 #空 #中観</p>
-<footer>翻訳・解説は人工知能によるもので、誤りを含む可能性があります。各記事に底本とライセンスを明記しています。</footer>
+</article></main><footer>翻訳・解説は人工知能によるもので、誤りを含む可能性があります。各記事に底本とライセンスを明記しています。</footer>
 <script>
 function setMode(m){if(m==='trans')m='ja';
 if(!document.querySelector('.controls button[data-mode="'+m+'"]'))m='parallel';
@@ -4353,4 +4354,80 @@ try{localStorage.setItem('viewMode',m);}catch(e){}}
 document.addEventListener('DOMContentLoaded',function(){
 var m='parallel';try{m=localStorage.getItem('viewMode')||'parallel';}catch(e){}
 setMode(m);});
+
+let ttsSpeaker=null,ttsPlaying=false,ttsStop=false,ttsCtx=null,ttsSource=null;
+async function ttsLoad(){
+ if(ttsSpeaker)return ttsSpeaker;
+ const m=await import('https://cdn.jsdelivr.net/npm/chibi-runtime@0.2.0/js/tts.mjs');
+ ttsSpeaker=await m.load('chibi-tts');
+ return ttsSpeaker;
+}
+function ttsTexts(fromEl){
+ let els=Array.from(document.querySelectorAll('.blk.ja, .blk.comment, .blk.other'));
+ if(fromEl)els=els.filter(function(el){return !!(fromEl.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING);});
+ const out=[];
+ if(fromEl&&fromEl.dataset.ttsTitle)out.push(fromEl.dataset.ttsTitle);
+ els.forEach(function(el){
+   const t=el.innerText.replace(/^\s*(逐語訳|現代語訳|日本語訳|解説|語釈・解説)\s*/,'').trim();
+   if(t && /[぀-ヿ一-鿿]/.test(t)) out.push(t);
+ });
+ return out;
+}
+async function ttsPlay(fromEl){
+ const btn=document.getElementById('tts-play'),st=document.getElementById('tts-status');
+ if(ttsPlaying)return;
+ ttsPlaying=true;ttsStop=false;btn.disabled=true;
+ try{
+  st.textContent='音声モデルを読み込み中（初回のみ約10MB）…';
+  const sp=await ttsLoad();
+  if(!ttsCtx)ttsCtx=new (window.AudioContext||window.webkitAudioContext)();
+  await ttsCtx.resume();
+  const texts=ttsTexts(fromEl);
+  for(let i=0;i<texts.length && !ttsStop;i++){
+   st.textContent='音読中 '+(i+1)+' / '+texts.length;
+   const parts=texts[i].split(/(?<=[。！？])/).filter(function(x){return x.trim();});
+   for(const part of parts){
+    if(ttsStop)break;
+    const v=(document.getElementById('tts-voice')||{}).value||'yamato';
+    const spd=parseFloat((document.getElementById('tts-speed')||{}).value||'1')||1;
+    const r=sp.speak(part,{voice:v,speed:spd});
+    const buf=ttsCtx.createBuffer(1,r.audio.length,r.sampleRate);
+    buf.copyToChannel(r.audio,0);
+    await new Promise(function(res){
+      ttsSource=ttsCtx.createBufferSource();ttsSource.buffer=buf;
+      ttsSource.connect(ttsCtx.destination);ttsSource.onended=res;ttsSource.start();
+    });
+   }
+  }
+  st.textContent=ttsStop?'停止しました':'音読完了';
+ }catch(e){st.textContent='音読エラー: '+e.message;}
+ ttsPlaying=false;btn.disabled=false;
+}
+function ttsHalt(){ttsStop=true;if(ttsSource){try{ttsSource.stop();}catch(e){}}}
+function ttsPlayFrom(h){if(ttsPlaying){ttsHalt();var n=0;var iv=setInterval(function(){if(!ttsPlaying||++n>50){clearInterval(iv);if(!ttsPlaying)ttsPlay(h);}},100);}else ttsPlay(h);}
+document.addEventListener('DOMContentLoaded',function(){
+ var sel=document.getElementById('tts-voice');if(!sel)return;
+ try{var v=localStorage.getItem('ttsVoice');if(v==='mio'||v==='yamato')sel.value=v;}catch(e){}
+ sel.addEventListener('change',function(){try{localStorage.setItem('ttsVoice',sel.value);}catch(e){}});
+ var spd=document.getElementById('tts-speed');if(!spd)return;
+ try{var sv=localStorage.getItem('ttsSpeed');if(['0.8','1','1.25','1.5','2'].indexOf(sv)>=0)spd.value=sv;}catch(e){}
+ spd.addEventListener('change',function(){try{localStorage.setItem('ttsSpeed',spd.value);}catch(e){}});
+ document.querySelectorAll('h2.blk.heading.sec-other, h3.blk.heading.sec-other').forEach(function(h){
+  h.dataset.ttsTitle=h.innerText.trim();
+  var b=document.createElement('button');
+  b.textContent='ここから音読';b.className='tts-from';
+  b.style.cssText='font-size:13px;padding:2px 10px;margin-left:10px;border:1px solid #5b2a86;background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer;vertical-align:middle';
+  b.addEventListener('click',function(){ttsPlayFrom(h);});
+  h.appendChild(b);
+ });
+});
+</script><script>
+document.addEventListener('DOMContentLoaded',function(){try{
+var h=document.querySelector('h1');var title=h?h.textContent.trim():document.title;
+var url=location.pathname;var i=url.indexOf('/works/');if(i>=0)url=url.slice(i+1);
+var list=[];try{list=JSON.parse(localStorage.getItem('recentWorks')||'[]');}catch(e){}
+list=list.filter(function(x){return x&&x.url!==url;});
+list.unshift({title:title,url:url,at:Date.now()});
+localStorage.setItem('recentWorks',JSON.stringify(list.slice(0,20)));
+}catch(e){}});
 </script></body></html>

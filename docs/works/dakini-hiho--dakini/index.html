@@ -24,14 +24,15 @@ body[data-mode=orig] .blk.ja,body[data-mode=orig] .blk.en,body[data-mode=orig] .
 body[data-mode=orig] .blk.heading.sec-ja,body[data-mode=orig] .blk.heading.sec-en,
 body[data-mode=orig] .blk.heading.sec-comment{display:none}
 footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;padding-top:16px}
-</style></head><body data-mode="parallel">
+</style><meta property="og:type" content="article"><meta property="og:title" content="吒枳尼天秘法 — hacchake 翻訳アーカイブ"><meta property="og:locale" content="ja_JP"><script data-goatcounter="https://hacchake.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head><body data-mode="parallel">
 <p class="meta"><a href="../../">← トップへ</a></p>
-<h1>吒枳尼天秘法</h1>
-<div class="controls">
+<main><article lang="ja"><h1>吒枳尼天秘法</h1>
+<nav class="controls" aria-label="表示と音読">
 <button data-mode="ja" onclick="setMode('ja')">日本語のみ</button>
 <button data-mode="orig" onclick="setMode('orig')">原典のみ</button>
 <button data-mode="parallel" onclick="setMode('parallel')">並列</button>
-</div>
+<select id="tts-voice" aria-label="音読の声"><option value="mio">声: mio</option><option value="yamato" selected>声: yamato</option></select><select id="tts-speed" aria-label="音読の速度"><option value="0.8">0.8倍</option><option value="1" selected>1倍</option><option value="1.25">1.25倍</option><option value="1.5">1.5倍</option><option value="2">2倍</option></select><button id="tts-play" onclick="ttsPlay()">音読</button><button id="tts-stop" onclick="ttsHalt()">停止</button><span id="tts-status" class="meta"></span>
+</nav>
 <p class="blk other">&lt;!-- note投稿用（draft から生成） --&gt;</p>
 <h2 class="blk heading sec-other">【翻刻・現代語訳】『吒枳尼天秘法・辰狐王菩薩法』　全訳</h2>
 <p class="blk other">![「吒枳尼天秘法」の始まり（底本四九二ページ下段）](images/kanto.jpg)</p>
@@ -117,7 +118,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <h3 class="blk heading sec-other">出典</h3>
 <p class="blk other">&gt; 『吒枳尼天秘法』『辰狐王菩薩法』。『修験聖典』（修験聖典編纂会、一九二七年）第五編所収。国立国会図書館デジタルコレクション、info:ndljp/pid/1177304。図版も同館の公開画像による。<br>&gt; 翻刻・訳文・解説は人工知能（Claude Opus 5.5）によるもので、誤りを含む可能性があります。お気づきの点があれば、お知らせください。</p>
 <p class="blk other">#吒枳尼天 #稲荷 #修験道 #密教 #神仏習合 #呪術 #現代語訳</p>
-<footer>翻訳・解説は人工知能によるもので、誤りを含む可能性があります。各記事に底本とライセンスを明記しています。</footer>
+</article></main><footer>翻訳・解説は人工知能によるもので、誤りを含む可能性があります。各記事に底本とライセンスを明記しています。</footer>
 <script>
 function setMode(m){if(m==='trans')m='ja';
 if(!document.querySelector('.controls button[data-mode="'+m+'"]'))m='parallel';
@@ -128,4 +129,80 @@ try{localStorage.setItem('viewMode',m);}catch(e){}}
 document.addEventListener('DOMContentLoaded',function(){
 var m='parallel';try{m=localStorage.getItem('viewMode')||'parallel';}catch(e){}
 setMode(m);});
+</script><script>
+document.addEventListener('DOMContentLoaded',function(){try{
+var h=document.querySelector('h1');var title=h?h.textContent.trim():document.title;
+var url=location.pathname;var i=url.indexOf('/works/');if(i>=0)url=url.slice(i+1);
+var list=[];try{list=JSON.parse(localStorage.getItem('recentWorks')||'[]');}catch(e){}
+list=list.filter(function(x){return x&&x.url!==url;});
+list.unshift({title:title,url:url,at:Date.now()});
+localStorage.setItem('recentWorks',JSON.stringify(list.slice(0,20)));
+}catch(e){}});
+</script><script>
+let ttsSpeaker=null,ttsPlaying=false,ttsStop=false,ttsCtx=null,ttsSource=null;
+async function ttsLoad(){
+ if(ttsSpeaker)return ttsSpeaker;
+ const m=await import('https://cdn.jsdelivr.net/npm/chibi-runtime@0.2.0/js/tts.mjs');
+ ttsSpeaker=await m.load('chibi-tts');
+ return ttsSpeaker;
+}
+function ttsTexts(fromEl){
+ let els=Array.from(document.querySelectorAll('.blk.ja, .blk.comment, .blk.other'));
+ if(fromEl)els=els.filter(function(el){return !!(fromEl.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING);});
+ const out=[];
+ if(fromEl&&fromEl.dataset.ttsTitle)out.push(fromEl.dataset.ttsTitle);
+ els.forEach(function(el){
+   const t=el.innerText.replace(/^\s*(逐語訳|現代語訳|日本語訳|解説|語釈・解説)\s*/,'').trim();
+   if(t && /[぀-ヿ一-鿿]/.test(t)) out.push(t);
+ });
+ return out;
+}
+async function ttsPlay(fromEl){
+ const btn=document.getElementById('tts-play'),st=document.getElementById('tts-status');
+ if(ttsPlaying)return;
+ ttsPlaying=true;ttsStop=false;btn.disabled=true;
+ try{
+  st.textContent='音声モデルを読み込み中（初回のみ約10MB）…';
+  const sp=await ttsLoad();
+  if(!ttsCtx)ttsCtx=new (window.AudioContext||window.webkitAudioContext)();
+  await ttsCtx.resume();
+  const texts=ttsTexts(fromEl);
+  for(let i=0;i<texts.length && !ttsStop;i++){
+   st.textContent='音読中 '+(i+1)+' / '+texts.length;
+   const parts=texts[i].split(/(?<=[。！？])/).filter(function(x){return x.trim();});
+   for(const part of parts){
+    if(ttsStop)break;
+    const v=(document.getElementById('tts-voice')||{}).value||'yamato';
+    const spd=parseFloat((document.getElementById('tts-speed')||{}).value||'1')||1;
+    const r=sp.speak(part,{voice:v,speed:spd});
+    const buf=ttsCtx.createBuffer(1,r.audio.length,r.sampleRate);
+    buf.copyToChannel(r.audio,0);
+    await new Promise(function(res){
+      ttsSource=ttsCtx.createBufferSource();ttsSource.buffer=buf;
+      ttsSource.connect(ttsCtx.destination);ttsSource.onended=res;ttsSource.start();
+    });
+   }
+  }
+  st.textContent=ttsStop?'停止しました':'音読完了';
+ }catch(e){st.textContent='音読エラー: '+e.message;}
+ ttsPlaying=false;btn.disabled=false;
+}
+function ttsHalt(){ttsStop=true;if(ttsSource){try{ttsSource.stop();}catch(e){}}}
+function ttsPlayFrom(h){if(ttsPlaying){ttsHalt();var n=0;var iv=setInterval(function(){if(!ttsPlaying||++n>50){clearInterval(iv);if(!ttsPlaying)ttsPlay(h);}},100);}else ttsPlay(h);}
+document.addEventListener('DOMContentLoaded',function(){
+ var sel=document.getElementById('tts-voice');if(!sel)return;
+ try{var v=localStorage.getItem('ttsVoice');if(v==='mio'||v==='yamato')sel.value=v;}catch(e){}
+ sel.addEventListener('change',function(){try{localStorage.setItem('ttsVoice',sel.value);}catch(e){}});
+ var spd=document.getElementById('tts-speed');if(!spd)return;
+ try{var sv=localStorage.getItem('ttsSpeed');if(['0.8','1','1.25','1.5','2'].indexOf(sv)>=0)spd.value=sv;}catch(e){}
+ spd.addEventListener('change',function(){try{localStorage.setItem('ttsSpeed',spd.value);}catch(e){}});
+ document.querySelectorAll('h2.blk.heading.sec-other, h3.blk.heading.sec-other').forEach(function(h){
+  h.dataset.ttsTitle=h.innerText.trim();
+  var b=document.createElement('button');
+  b.textContent='ここから音読';b.className='tts-from';
+  b.style.cssText='font-size:13px;padding:2px 10px;margin-left:10px;border:1px solid #5b2a86;background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer;vertical-align:middle';
+  b.addEventListener('click',function(){ttsPlayFrom(h);});
+  h.appendChild(b);
+ });
+});
 </script></body></html>
