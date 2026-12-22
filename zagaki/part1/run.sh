@@ -1,5 +1,5 @@
 N=../zagaki-note-part1.md
-py -3.12 -X utf8 split.py && py -3.12 -X utf8 build.py && py -3.12 -X utf8 check_note.py $N 45; py -3.12 -X utf8 selfcheck.py $N
+py -3.12 -X utf8 split.py && py -3.12 -X utf8 build.py && py -3.12 -X utf8 check_note.py $N 47; py -3.12 -X utf8 selfcheck.py $N
 py -3.12 -X utf8 - <<'E'
 import re
 from pathlib import Path
