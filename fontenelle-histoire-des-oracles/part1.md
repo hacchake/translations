@@ -1753,7 +1753,7 @@ Je ne veux pas oublier une bagatelle qui peut servir à marquer l’extrême app
 
 底本：Ugo Bratelli 電子版「Les classiques des sciences sociales」（Université du Québec à Chicoutimi、Marabout Université 1973年版所収のフォントネル本文からの転写、Jacques Bergier の序説は含まない）。フォントネルの本文はパブリックドメイン。
 
-訳者・公開：翻訳・解説はGemini、整形はClaude（Muse Spark）、公開はhacchakeが手動で行う。
+訳者・公開：翻訳・解説はGemini、整形はミュー（Muse Spark）、公開はhacchakeが手動で行う。
 
 翻刻・訳文・解説は人工知能によるもので、誤りを含む可能性があります。
 
