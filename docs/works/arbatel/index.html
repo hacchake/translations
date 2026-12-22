@@ -29,7 +29,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <main><article lang="ja"><h1>アルバテル――古代人の魔術について</h1><p class="meta">note版: <a href="https://note.com/magic_pothos3723/n/n22ec95701f70">https://note.com/magic_pothos3723/n/n22ec95701f70</a></p>
 <nav class="controls" aria-label="表示と音読">
 <button data-mode="parallel" onclick="setMode('parallel')">並列</button>
-<select id="tts-voice" aria-label="音読の声"><option value="mio">声: mio</option><option value="yamato" selected>声: yamato</option></select><select id="tts-speed" aria-label="音読の速度"><option value="0.8">0.8倍</option><option value="1" selected>1倍</option><option value="1.25">1.25倍</option><option value="1.5">1.5倍</option><option value="2">2倍</option></select><button id="tts-play" onclick="ttsPlay()">音読</button><button id="tts-stop" onclick="ttsHalt()">停止</button><span id="tts-status" class="meta"></span>
+<select id="tts-voice" aria-label="音読の声"><option value="mio">声: mio</option><option value="yamato" selected>声: yamato</option><option value="torano">声: torano</option></select><select id="tts-speed" aria-label="音読の速度"><option value="0.8">0.8倍</option><option value="1" selected>1倍</option><option value="1.25">1.25倍</option><option value="1.5">1.5倍</option><option value="2">2倍</option></select><button id="tts-play" onclick="ttsPlay()">音読</button><button id="tts-stop" onclick="ttsHalt()">停止</button><span id="tts-status" class="meta"></span>
 </div>
 <p class="blk other">&lt;!-- note投稿用（アルバテル_全訳.md から生成） --&gt;</p>
 <h2 class="blk heading sec-other">【全訳】『アルバテル――古代人の魔術について』（1575年、ターナー英訳1655年、オリンポスの七霊の印章つき）</h2>
@@ -266,12 +266,21 @@ document.addEventListener('DOMContentLoaded',function(){
 var m='parallel';try{m=localStorage.getItem('viewMode')||'parallel';}catch(e){}
 setMode(m);});
 
-let ttsSpeaker=null,ttsPlaying=false,ttsStop=false,ttsCtx=null,ttsSource=null;
-async function ttsLoad(){
- if(ttsSpeaker)return ttsSpeaker;
+let ttsSpeakers={},ttsPlaying=false,ttsStop=false,ttsCtx=null,ttsSource=null;
+async function ttsLoad(voice){
+ const key=(voice==='torano')?'torano':'chibi-tts';
+ if(ttsSpeakers[key])return ttsSpeakers[key];
  const m=await import('https://cdn.jsdelivr.net/npm/chibi-runtime@0.2.0/js/tts.mjs');
- ttsSpeaker=await m.load('chibi-tts');
- return ttsSpeaker;
+ if(key==='torano'){
+  // torano: tlano/chibi-tts-torano (Apache-2.0) を int4 GGUF に変換したもの。詳細は models/README.md
+  const buf=await (await fetch(new URL('../../models/chibi-tts-torano-int4.gguf',location.href))).arrayBuffer();
+  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',buf))).map(function(b){return b.toString(16).padStart(2,'0');}).join('');
+  if(hash!=='5f86f2dc53b9ebe163b2ae590744608e18d3f6c9314e8fb6df25cd95285cc81b')throw new Error('torano model hash mismatch');
+  ttsSpeakers[key]=await m.load(new Uint8Array(buf));
+ }else{
+  ttsSpeakers[key]=await m.load('chibi-tts');
+ }
+ return ttsSpeakers[key];
 }
 function ttsTexts(fromEl){
  let els=Array.from(document.querySelectorAll('.blk.ja, .blk.comment, .blk.other'));
@@ -290,7 +299,6 @@ async function ttsPlay(fromEl){
  ttsPlaying=true;ttsStop=false;btn.disabled=true;
  try{
   st.textContent='音声モデルを読み込み中（初回のみ約10MB）…';
-  const sp=await ttsLoad();
   if(!ttsCtx)ttsCtx=new (window.AudioContext||window.webkitAudioContext)();
   await ttsCtx.resume();
   const texts=ttsTexts(fromEl);
@@ -301,6 +309,8 @@ async function ttsPlay(fromEl){
     if(ttsStop)break;
     const v=(document.getElementById('tts-voice')||{}).value||'yamato';
     const spd=parseFloat((document.getElementById('tts-speed')||{}).value||'1')||1;
+    const sp=await ttsLoad(v);
+    if(ttsStop)break;
     const r=sp.speak(part,{voice:v,speed:spd});
     const buf=ttsCtx.createBuffer(1,r.audio.length,r.sampleRate);
     buf.copyToChannel(r.audio,0);
@@ -318,7 +328,7 @@ function ttsHalt(){ttsStop=true;if(ttsSource){try{ttsSource.stop();}catch(e){}}}
 function ttsPlayFrom(h){if(ttsPlaying){ttsHalt();var n=0;var iv=setInterval(function(){if(!ttsPlaying||++n>50){clearInterval(iv);if(!ttsPlaying)ttsPlay(h);}},100);}else ttsPlay(h);}
 document.addEventListener('DOMContentLoaded',function(){
  var sel=document.getElementById('tts-voice');if(!sel)return;
- try{var v=localStorage.getItem('ttsVoice');if(v==='mio'||v==='yamato')sel.value=v;}catch(e){}
+ try{var v=localStorage.getItem('ttsVoice');if(v==='mio'||v==='yamato'||v==='torano')sel.value=v;}catch(e){}
  sel.addEventListener('change',function(){try{localStorage.setItem('ttsVoice',sel.value);}catch(e){}});
  var spd=document.getElementById('tts-speed');if(!spd)return;
  try{var sv=localStorage.getItem('ttsSpeed');if(['0.8','1','1.25','1.5','2'].indexOf(sv)>=0)spd.value=sv;}catch(e){}
