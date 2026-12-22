@@ -1,10 +1,10 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>古典を、現代語で開く。— hacchake 翻訳アーカイブ</title>
-<meta name="description" content="世界各地の古典を原典から現代語訳し、解説とともに公開する翻訳アーカイブ。公開記事571本、翻訳候補684作。本文は日本語訳・英語訳・原典・解説を切り替えて読めます。">
+<meta name="description" content="世界各地の古典を原典から現代語訳し、解説とともに公開する翻訳アーカイブ。公開記事571本、翻訳候補689作。本文は日本語訳・英語訳・原典・解説を切り替えて読めます。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="古典を、現代語で開く。— hacchake 翻訳アーカイブ">
-<meta property="og:description" content="世界各地の古典を原典から現代語訳し、解説とともに公開しています。公開記事571本／翻訳候補684作。">
+<meta property="og:description" content="世界各地の古典を原典から現代語訳し、解説とともに公開しています。公開記事571本／翻訳候補689作。">
 <meta property="og:url" content="https://hacchake.github.io/translations/">
 <link rel="canonical" href="https://hacchake.github.io/translations/">
 <style>
@@ -21,6 +21,10 @@ background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer}
 body[data-mode=ja] .blk.orig,body[data-mode=ja] .blk.en,body[data-mode=ja] .blk.kana,
 body[data-mode=ja] .blk.heading.sec-orig,body[data-mode=ja] .blk.heading.sec-en,
 body[data-mode=ja] .blk.heading.sec-kana{display:none}
+body[data-mode=jaonly] .blk.orig,body[data-mode=jaonly] .blk.en,body[data-mode=jaonly] .blk.kana,
+body[data-mode=jaonly] .blk.comment,body[data-mode=jaonly] .blk.heading.sec-orig,
+body[data-mode=jaonly] .blk.heading.sec-en,body[data-mode=jaonly] .blk.heading.sec-kana,
+body[data-mode=jaonly] .blk.heading.sec-comment{display:none}
 body[data-mode=en] .blk.orig,body[data-mode=en] .blk.ja,body[data-mode=en] .blk.kana,
 body[data-mode=en] .blk.comment,body[data-mode=en] .blk.heading.sec-orig,
 body[data-mode=en] .blk.heading.sec-ja,body[data-mode=en] .blk.heading.sec-kana,
@@ -36,26 +40,26 @@ input{width:100%;padding:10px;font-size:16px;box-sizing:border-box}
 </style><script data-goatcounter="https://hacchake.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head><body>
 <h1>古典を、現代語で開く。</h1>
 <p>世界各地の古典を原典から現代語訳し、解説とともに公開しています。本文ページでは「日本語のみ」（現代語訳と解説）「現代語訳のみ」「英語のみ」「原典のみ」「並列」を切り替えて読めます。</p>
-<p class="meta">公開記事 571 本 ／ 翻訳候補 684 作 ／ 本文ページ 276 ページ</p>
+<p class="meta">公開記事 571 本 ／ 翻訳候補 689 作 ／ 本文ページ 276 ページ</p>
 <div id="recent" style="display:none"><h2>最近読んだ作品</h2><ul id="recent-list"></ul></div>
 <input id="q" type="search" placeholder="作品名・原題・著者で検索" oninput="applyFilter()">
 <div class="genres" style="margin-top:12px">
 <span class="meta">ジャンル:</span>
-<button data-genre="すべて" class="on" onclick="setGenre('すべて')">すべて</button><button data-genre="戯曲" onclick="setGenre('戯曲')">戯曲 (50)</button><button data-genre="笑い話" onclick="setGenre('笑い話')">笑い話 (52)</button><button data-genre="仏教" onclick="setGenre('仏教')">仏教 (96)</button><button data-genre="ヒンドゥー・インド" onclick="setGenre('ヒンドゥー・インド')">ヒンドゥー・インド (27)</button><button data-genre="イスラム・スーフィー" onclick="setGenre('イスラム・スーフィー')">イスラム・スーフィー (44)</button><button data-genre="ユダヤ・カバラ" onclick="setGenre('ユダヤ・カバラ')">ユダヤ・カバラ (21)</button><button data-genre="キリスト教" onclick="setGenre('キリスト教')">キリスト教 (26)</button><button data-genre="ギリシア・ローマ" onclick="setGenre('ギリシア・ローマ')">ギリシア・ローマ (41)</button><button data-genre="東アジア" onclick="setGenre('東アジア')">東アジア (59)</button><button data-genre="オカルト・秘教" onclick="setGenre('オカルト・秘教')">オカルト・秘教 (92)</button><button data-genre="エジプト・古代近東" onclick="setGenre('エジプト・古代近東')">エジプト・古代近東 (15)</button><button data-genre="昔話・神話・伝説" onclick="setGenre('昔話・神話・伝説')">昔話・神話・伝説 (93)</button><button data-genre="その他" onclick="setGenre('その他')">その他 (356)</button>
+<button data-genre="すべて" class="on" onclick="setGenre('すべて')">すべて</button><button data-genre="戯曲" onclick="setGenre('戯曲')">戯曲 (49)</button><button data-genre="笑い話" onclick="setGenre('笑い話')">笑い話 (43)</button><button data-genre="仏教" onclick="setGenre('仏教')">仏教 (93)</button><button data-genre="ヒンドゥー・インド" onclick="setGenre('ヒンドゥー・インド')">ヒンドゥー・インド (23)</button><button data-genre="イスラム・スーフィー" onclick="setGenre('イスラム・スーフィー')">イスラム・スーフィー (40)</button><button data-genre="ユダヤ・カバラ" onclick="setGenre('ユダヤ・カバラ')">ユダヤ・カバラ (19)</button><button data-genre="キリスト教" onclick="setGenre('キリスト教')">キリスト教 (23)</button><button data-genre="ギリシア・ローマ" onclick="setGenre('ギリシア・ローマ')">ギリシア・ローマ (37)</button><button data-genre="東アジア" onclick="setGenre('東アジア')">東アジア (53)</button><button data-genre="オカルト・秘教" onclick="setGenre('オカルト・秘教')">オカルト・秘教 (90)</button><button data-genre="エジプト・古代近東" onclick="setGenre('エジプト・古代近東')">エジプト・古代近東 (14)</button><button data-genre="昔話・神話・伝説" onclick="setGenre('昔話・神話・伝説')">昔話・神話・伝説 (81)</button><button data-genre="その他" onclick="setGenre('その他')">その他 (354)</button>
 </div>
 <div class="regions" style="margin-top:4px">
 <span class="meta">地域:</span>
-<button data-region="すべて" class="on" onclick="setRegion('すべて')">すべて</button><button data-region="日本" onclick="setRegion('日本')">日本 (117)</button><button data-region="中国" onclick="setRegion('中国')">中国 (65)</button><button data-region="朝鮮・韓国" onclick="setRegion('朝鮮・韓国')">朝鮮・韓国 (10)</button><button data-region="東南アジア" onclick="setRegion('東南アジア')">東南アジア (16)</button><button data-region="インド・南アジア" onclick="setRegion('インド・南アジア')">インド・南アジア (105)</button><button data-region="中央アジア" onclick="setRegion('中央アジア')">中央アジア (26)</button><button data-region="イラン・ペルシア" onclick="setRegion('イラン・ペルシア')">イラン・ペルシア (81)</button><button data-region="中東・アラブ" onclick="setRegion('中東・アラブ')">中東・アラブ (26)</button><button data-region="トルコ" onclick="setRegion('トルコ')">トルコ (6)</button><button data-region="ユダヤ" onclick="setRegion('ユダヤ')">ユダヤ (16)</button><button data-region="エジプト・古代近東" onclick="setRegion('エジプト・古代近東')">エジプト・古代近東 (16)</button><button data-region="ギリシア・ローマ" onclick="setRegion('ギリシア・ローマ')">ギリシア・ローマ (51)</button><button data-region="ヨーロッパ" onclick="setRegion('ヨーロッパ')">ヨーロッパ (343)</button><button data-region="ロシア・東欧" onclick="setRegion('ロシア・東欧')">ロシア・東欧 (20)</button><button data-region="アフリカ" onclick="setRegion('アフリカ')">アフリカ (13)</button><button data-region="アメリカ" onclick="setRegion('アメリカ')">アメリカ (46)</button><button data-region="オセアニア" onclick="setRegion('オセアニア')">オセアニア (10)</button><button data-region="シベリア・北極圏" onclick="setRegion('シベリア・北極圏')">シベリア・北極圏 (5)</button>
+<button data-region="すべて" class="on" onclick="setRegion('すべて')">すべて</button><button data-region="日本" onclick="setRegion('日本')">日本 (119)</button><button data-region="中国" onclick="setRegion('中国')">中国 (62)</button><button data-region="朝鮮・韓国" onclick="setRegion('朝鮮・韓国')">朝鮮・韓国 (10)</button><button data-region="東南アジア" onclick="setRegion('東南アジア')">東南アジア (14)</button><button data-region="インド・南アジア" onclick="setRegion('インド・南アジア')">インド・南アジア (99)</button><button data-region="中央アジア" onclick="setRegion('中央アジア')">中央アジア (25)</button><button data-region="イラン・ペルシア" onclick="setRegion('イラン・ペルシア')">イラン・ペルシア (79)</button><button data-region="中東・アラブ" onclick="setRegion('中東・アラブ')">中東・アラブ (23)</button><button data-region="トルコ" onclick="setRegion('トルコ')">トルコ (6)</button><button data-region="ユダヤ" onclick="setRegion('ユダヤ')">ユダヤ (14)</button><button data-region="エジプト・古代近東" onclick="setRegion('エジプト・古代近東')">エジプト・古代近東 (14)</button><button data-region="ギリシア・ローマ" onclick="setRegion('ギリシア・ローマ')">ギリシア・ローマ (45)</button><button data-region="ヨーロッパ" onclick="setRegion('ヨーロッパ')">ヨーロッパ (327)</button><button data-region="ロシア・東欧" onclick="setRegion('ロシア・東欧')">ロシア・東欧 (19)</button><button data-region="アフリカ" onclick="setRegion('アフリカ')">アフリカ (9)</button><button data-region="アメリカ" onclick="setRegion('アメリカ')">アメリカ (42)</button><button data-region="オセアニア" onclick="setRegion('オセアニア')">オセアニア (8)</button><button data-region="シベリア・北極圏" onclick="setRegion('シベリア・北極圏')">シベリア・北極圏 (4)</button>
 </div>
 <div class="eras" style="margin-top:4px">
 <span class="meta">年代:</span>
-<button data-era="すべて" class="on" onclick="setEra('すべて')">すべて</button><button data-era="紀元前" onclick="setEra('紀元前')">紀元前 (47)</button><button data-era="1〜5世紀" onclick="setEra('1〜5世紀')">1〜5世紀 (94)</button><button data-era="6〜10世紀" onclick="setEra('6〜10世紀')">6〜10世紀 (123)</button><button data-era="11〜15世紀" onclick="setEra('11〜15世紀')">11〜15世紀 (200)</button><button data-era="16〜18世紀" onclick="setEra('16〜18世紀')">16〜18世紀 (212)</button><button data-era="19世紀" onclick="setEra('19世紀')">19世紀 (182)</button><button data-era="20世紀以降" onclick="setEra('20世紀以降')">20世紀以降 (97)</button>
+<button data-era="すべて" class="on" onclick="setEra('すべて')">すべて</button><button data-era="紀元前" onclick="setEra('紀元前')">紀元前 (46)</button><button data-era="1〜5世紀" onclick="setEra('1〜5世紀')">1〜5世紀 (86)</button><button data-era="6〜10世紀" onclick="setEra('6〜10世紀')">6〜10世紀 (121)</button><button data-era="11〜15世紀" onclick="setEra('11〜15世紀')">11〜15世紀 (195)</button><button data-era="16〜18世紀" onclick="setEra('16〜18世紀')">16〜18世紀 (195)</button><button data-era="19世紀" onclick="setEra('19世紀')">19世紀 (170)</button><button data-era="20世紀以降" onclick="setEra('20世紀以降')">20世紀以降 (91)</button>
 </div>
 <div class="sorts" style="margin-top:4px">
 <span class="meta">並び順:</span>
 <button data-sort="new" class="on" onclick="setSort('new')">新しい順</button><button data-sort="old" onclick="setSort('old')">古い順</button><button data-sort="name" onclick="setSort('name')">名前順</button>
 </div>
-<p class="meta" id="count">972 件表示中</p>
+<p class="meta" id="count">919 件表示中</p>
 <h2 id="works-heading">作品一覧（新しい順）</h2>
 <ul id="works">
 <li data-date="2026-12-22T20:26:10+09:00" data-title="両宮深秘祓抄（日所作祓抄）" data-genre="その他" data-region="日本" data-era="17世紀" data-search="両宮深秘祓抄（日所作祓抄） 兩宮深秘祓鈔 龍熈近"><strong>両宮深秘祓抄（日所作祓抄）</strong> <span class="meta">[その他]</span> <span class="meta">2026-12-22</span> <a href="works/ryogu-shinpi-harai-sho/index.html">本文:本文</a> ／ <a href="https://note.com/magic_pothos3723/n/n2da31c7351c1">note:第1回</a> ／ <a href="https://note.com/magic_pothos3723/n/n7b9d0f5b50fe">note:第2回</a></li>
@@ -288,64 +292,6 @@ input{width:100%;padding:10px;font-size:16px;box-sizing:border-box}
 <li data-date="" data-title="仏説弥勒下生成仏経（鳩摩羅什訳）" data-genre="仏教" data-region="インド・南アジア" data-era="1〜5世紀" data-search="仏説弥勒下生成仏経（鳩摩羅什訳） 弥勒下生成仏経 鳩摩羅什訳"><strong>仏説弥勒下生成仏経（鳩摩羅什訳）</strong> <span class="meta">[仏教]</span> <a href="works/miroku-rokubukyo--gesho-jobutsu-raju/index.html">本文:本文</a></li>
 <li data-date="" data-title="吒枳尼天秘法" data-genre="その他" data-region="日本" data-era="11〜15世紀" data-search="吒枳尼天秘法 吒枳尼天秘法 修験道伝"><strong>吒枳尼天秘法</strong> <span class="meta">[その他]</span> <a href="works/dakini-hiho/index.html">本文:本文</a></li>
 <li data-date="" data-title="辰狐王菩薩法" data-genre="仏教" data-region="日本" data-era="" data-search="辰狐王菩薩法 辰狐王菩薩法 修験道伝"><strong>辰狐王菩薩法</strong> <span class="meta">[仏教]</span> <a href="works/dakini-hiho--shinko/index.html">本文:本文</a></li>
-<li data-date="" data-title="備中誌 小田郡" data-genre="その他" data-region="日本" data-era="" data-search="備中誌 小田郡 備中誌 小田郡 "><strong>備中誌 小田郡</strong> <span class="meta">[その他]</span> <a href="works/bitchushi-oda-suyama/index.html">本文:本文</a></li>
-<li data-date="" data-title="十二の鍵（バシリウス・ウァレンティヌス『実践』）" data-genre="その他" data-region="ヨーロッパ" data-era="16〜18世紀" data-search="十二の鍵（バシリウス・ウァレンティヌス『実践』） practica, with twelve keys and an appendix (basil valentine) basilius valentinus"><strong>十二の鍵（バシリウス・ウァレンティヌス『実践』）</strong> <span class="meta">[その他]</span> <a href="works/twelve-keys/index.html">本文:本文</a></li>
-<li data-date="" data-title="デーヴィー・ギーター" data-genre="ヒンドゥー・インド" data-region="インド・南アジア" data-era="11〜15世紀" data-search="デーヴィー・ギーター devi gita "><strong>デーヴィー・ギーター</strong> <span class="meta">[ヒンドゥー・インド]</span> </li>
-<li data-date="" data-title="プロクロス『プラトン神学』" data-genre="キリスト教" data-region="ギリシア・ローマ" data-era="1〜5世紀" data-search="プロクロス『プラトン神学』 platonic theology "><strong>プロクロス『プラトン神学』</strong> <span class="meta">[キリスト教]</span> </li>
-<li data-date="" data-title="セフェル・ハ＝バーヒール" data-genre="ユダヤ・カバラ" data-region="ユダヤ" data-era="11〜15世紀" data-search="セフェル・ハ＝バーヒール sefer ha-bahir "><strong>セフェル・ハ＝バーヒール</strong> <span class="meta">[ユダヤ・カバラ]</span> </li>
-<li data-date="" data-title="ニザーミー『神秘の宝庫』" data-genre="イスラム・スーフィー" data-region="イラン・ペルシア" data-era="11〜15世紀" data-search="ニザーミー『神秘の宝庫』 makhzan al-asrār "><strong>ニザーミー『神秘の宝庫』</strong> <span class="meta">[イスラム・スーフィー]</span> </li>
-<li data-date="" data-title="シャブスタリー『秘密の薔薇園』" data-genre="イスラム・スーフィー" data-region="イラン・ペルシア" data-era="11〜15世紀" data-search="シャブスタリー『秘密の薔薇園』 gulshan-i rāz "><strong>シャブスタリー『秘密の薔薇園』</strong> <span class="meta">[イスラム・スーフィー]</span> </li>
-<li data-date="" data-title="フワーリズミー『ジャブルとムカーバラの計算の書』" data-genre="イスラム・スーフィー" data-region="中央アジア" data-era="6〜10世紀" data-search="フワーリズミー『ジャブルとムカーバラの計算の書』 al-kitāb al-mukhtaṣar fī ḥisāb al-jabr "><strong>フワーリズミー『ジャブルとムカーバラの計算の書』</strong> <span class="meta">[イスラム・スーフィー]</span> </li>
-<li data-date="" data-title="ディー『モナス・ヒエログリフィカ』" data-genre="ギリシア・ローマ" data-region="ヨーロッパ" data-era="16〜18世紀" data-search="ディー『モナス・ヒエログリフィカ』 monas hieroglyphica (1564) john dee"><strong>ディー『モナス・ヒエログリフィカ』</strong> <span class="meta">[ギリシア・ローマ]</span> </li>
-<li data-date="" data-title="フラッド『両宇宙誌』（選集）" data-genre="オカルト・秘教" data-region="ヨーロッパ" data-era="16〜18世紀" data-search="フラッド『両宇宙誌』（選集） utriusque cosmi... historia (1617-1621) robert fludd"><strong>フラッド『両宇宙誌』（選集）</strong> <span class="meta">[オカルト・秘教]</span> </li>
-<li data-date="" data-title="アシュターヴァクラ・ギーター" data-genre="ヒンドゥー・インド" data-region="インド・南アジア" data-era="6〜10世紀" data-search="アシュターヴァクラ・ギーター aṣṭāvakragītā 作者不詳"><strong>アシュターヴァクラ・ギーター</strong> <span class="meta">[ヒンドゥー・インド]</span> </li>
-<li data-date="" data-title="偽ディオニュシオス『教会位階論』" data-genre="キリスト教" data-region="ギリシア・ローマ" data-era="1〜5世紀" data-search="偽ディオニュシオス『教会位階論』 περὶ τῆς ἐκκλησιαστικῆς ἱεραρχίας / de ecclesiastica hierarchia 偽ディオニュシオス・アレオパギテース"><strong>偽ディオニュシオス『教会位階論』</strong> <span class="meta">[キリスト教]</span> </li>
-<li data-date="" data-title="スパンダ・カーリカー" data-genre="その他" data-region="インド・南アジア" data-era="6〜10世紀" data-search="スパンダ・カーリカー spandakārikā ヴァスグプタ（またはバッタ・カッラタ）"><strong>スパンダ・カーリカー</strong> <span class="meta">[その他]</span> </li>
-<li data-date="" data-title="黄庭経（黄庭内景経・黄庭外景経）" data-genre="東アジア" data-region="中国" data-era="1〜5世紀" data-search="黄庭経（黄庭内景経・黄庭外景経） 太上黄庭内景玉經 / 太上黄庭外景玉經 "><strong>黄庭経（黄庭内景経・黄庭外景経）</strong> <span class="meta">[東アジア]</span> </li>
-<li data-date="" data-title="シヴァ・スートラ" data-genre="ヒンドゥー・インド" data-region="インド・南アジア" data-era="6〜10世紀" data-search="シヴァ・スートラ śivasūtra ヴァスグプタ"><strong>シヴァ・スートラ</strong> <span class="meta">[ヒンドゥー・インド]</span> </li>
-<li data-date="" data-title="ポルピュリオス『ニンフたちの洞窟について』" data-genre="ギリシア・ローマ" data-region="ギリシア・ローマ" data-era="1〜5世紀" data-search="ポルピュリオス『ニンフたちの洞窟について』 de antro nympharum ポルピュリオス"><strong>ポルピュリオス『ニンフたちの洞窟について』</strong> <span class="meta">[ギリシア・ローマ]</span> </li>
-<li data-date="" data-title="サッルスティオス『神々と宇宙について』" data-genre="その他" data-region="ギリシア・ローマ" data-era="1〜5世紀" data-search="サッルスティオス『神々と宇宙について』 περὶ θεῶν καὶ κόσμου / de diis et mundo サッルスティオス"><strong>サッルスティオス『神々と宇宙について』</strong> <span class="meta">[その他]</span> </li>
-<li data-date="" data-title="ヒエロクレス『黄金の詩句注釈』" data-genre="その他" data-region="ギリシア・ローマ" data-era="1〜5世紀" data-search="ヒエロクレス『黄金の詩句注釈』 in aureum pythagoreorum carmen commentarius アレクサンドリアのヒエロクレス"><strong>ヒエロクレス『黄金の詩句注釈』</strong> <span class="meta">[その他]</span> </li>
-<li data-date="" data-title="コルプス・ヘルメティクム（原典訳）" data-genre="ギリシア・ローマ" data-region="エジプト・古代近東" data-era="1〜5世紀" data-search="コルプス・ヘルメティクム（原典訳） corpus hermeticum 伝ヘルメス・トリスメギストス"><strong>コルプス・ヘルメティクム（原典訳）</strong> <span class="meta">[ギリシア・ローマ]</span> </li>
-<li data-date="" data-title="プロクロス『神学綱要』（原典訳）" data-genre="キリスト教" data-region="ギリシア・ローマ" data-era="1〜5世紀" data-search="プロクロス『神学綱要』（原典訳） στοιχείωσις θεολογική / elementatio theologica プロクロス"><strong>プロクロス『神学綱要』（原典訳）</strong> <span class="meta">[キリスト教]</span> </li>
-<li data-date="" data-title="フィチーノ『生について三巻』（三重の生について）" data-genre="その他" data-region="ヨーロッパ" data-era="11〜15世紀" data-search="フィチーノ『生について三巻』（三重の生について） de vita libri tres マルシリオ・フィチーノ"><strong>フィチーノ『生について三巻』（三重の生について）</strong> <span class="meta">[その他]</span> </li>
-<li data-date="" data-title="クラールナヴァ・タントラ" data-genre="ヒンドゥー・インド" data-region="インド・南アジア" data-era="11〜15世紀" data-search="クラールナヴァ・タントラ kulārṇavatantra "><strong>クラールナヴァ・タントラ</strong> <span class="meta">[ヒンドゥー・インド]</span> </li>
-<li data-date="" data-title="張伯端『悟真篇』" data-genre="東アジア" data-region="中国" data-era="11〜15世紀" data-search="張伯端『悟真篇』 悟眞篇 張伯端"><strong>張伯端『悟真篇』</strong> <span class="meta">[東アジア]</span> </li>
-<li data-date="" data-title="イブン・アラビー『叡智の台座』（原典訳）" data-genre="イスラム・スーフィー" data-region="中東・アラブ" data-era="11〜15世紀" data-search="イブン・アラビー『叡智の台座』（原典訳） fuṣūṣ al-ḥikam イブン・アラビー"><strong>イブン・アラビー『叡智の台座』（原典訳）</strong> <span class="meta">[イスラム・スーフィー]</span> </li>
-<li data-date="" data-title="死者の書（原典訳）" data-genre="エジプト・古代近東" data-region="エジプト・古代近東" data-era="紀元前" data-search="死者の書（原典訳） totenbuch / book of the dead (pr.t m hrw) "><strong>死者の書（原典訳）</strong> <span class="meta">[エジプト・古代近東]</span> </li>
-<li data-date="" data-title="パラケルスス『大いなる天文学』（選集：序文と第一巻）" data-genre="オカルト・秘教" data-region="ヨーロッパ" data-era="16〜18世紀" data-search="パラケルスス『大いなる天文学』（選集：序文と第一巻） astronomia magna oder die ganze philosophia sagax der großen und kleinen welt paracelsus"><strong>パラケルスス『大いなる天文学』（選集：序文と第一巻）</strong> <span class="meta">[オカルト・秘教]</span> </li>
-<li data-date="" data-title="マイモニデス『迷える者の導き』" data-genre="ユダヤ・カバラ" data-region="ユダヤ" data-era="11〜15世紀" data-search="マイモニデス『迷える者の導き』 dalālat al-ḥāʾirīn / moreh nevukhim マイモニデス"><strong>マイモニデス『迷える者の導き』</strong> <span class="meta">[ユダヤ・カバラ]</span> </li>
-<li data-date="" data-title="愉しき夜（全75話）" data-genre="昔話・神話・伝説" data-region="ヨーロッパ" data-era="16〜18世紀" data-search="愉しき夜（全75話） le piacevoli notti ジョヴァン・フランチェスコ・ストラパローラ（1550-53）"><strong>愉しき夜（全75話）</strong> <span class="meta">[昔話・神話・伝説]</span> </li>
-<li data-date="" data-title="ドイツ昔話集" data-genre="昔話・神話・伝説" data-region="ヨーロッパ" data-era="19世紀" data-search="ドイツ昔話集 deutsches märchenbuch ルートヴィヒ・ベヒシュタイン編（1845、1857年版）"><strong>ドイツ昔話集</strong> <span class="meta">[昔話・神話・伝説]</span> </li>
-<li data-date="" data-title="ジャーヒズ『けちんぼどもの書』" data-genre="笑い話" data-region="中東・アラブ" data-era="6〜10世紀" data-search="ジャーヒズ『けちんぼどもの書』 kitāb al-bukhalāʾ アル＝ジャーヒズ（868/869年没）"><strong>ジャーヒズ『けちんぼどもの書』</strong> <span class="meta">[笑い話]</span> </li>
-<li data-date="" data-title="『ヒカヤット・プランドゥッ・ジュナカ（マメジカの滑稽譚）』" data-genre="笑い話" data-region="東南アジア" data-era="16〜18世紀" data-search="『ヒカヤット・プランドゥッ・ジュナカ（マメジカの滑稽譚）』 hikayat pelanduk jenaka（17世紀頃伝存） 匿名（マレー語）"><strong>『ヒカヤット・プランドゥッ・ジュナカ（マメジカの滑稽譚）』</strong> <span class="meta">[笑い話]</span> </li>
-<li data-date="" data-title="スキート編『東方の森の寓話と昔話』" data-genre="昔話・神話・伝説" data-region="東南アジア" data-era="20世紀以降" data-search="スキート編『東方の森の寓話と昔話』 fables and folk-tales from an eastern forest（1901年） walter skeat 採集・英訳（マレー半島口承）"><strong>スキート編『東方の森の寓話と昔話』</strong> <span class="meta">[昔話・神話・伝説]</span> </li>
-<li data-date="" data-title="耳食録" data-genre="東アジア" data-region="中国" data-era="16〜18世紀" data-search="耳食録 耳食錄 楽鈞（清）"><strong>耳食録</strong> <span class="meta">[東アジア]</span> </li>
-<li data-date="" data-title="耳嚢（耳袋）" data-genre="東アジア" data-region="日本" data-era="16〜18世紀" data-search="耳嚢（耳袋） 耳嚢 根岸鎮衛（1784–1814年頃）"><strong>耳嚢（耳袋）</strong> <span class="meta">[東アジア]</span> </li>
-<li data-date="" data-title="ズニ民話集（コヨーテ譚含む）" data-genre="昔話・神話・伝説" data-region="アメリカ" data-era="20世紀以降" data-search="ズニ民話集（コヨーテ譚含む） zuñi folk tales (1901) frank hamilton cushing（記録・英訳）、序文 j. w. powell"><strong>ズニ民話集（コヨーテ譚含む）</strong> <span class="meta">[昔話・神話・伝説]</span> </li>
-<li data-date="" data-title="ポリネシア神話――ニュージーランド先住民の古代伝承史（マオリ神話集原典）" data-genre="昔話・神話・伝説" data-region="オセアニア" data-era="19世紀" data-search="ポリネシア神話――ニュージーランド先住民の古代伝承史（マオリ神話集原典） polynesian mythology and ancient traditional history of the new zealand race (1855) george grey（編・英訳）、実質的協力 te rangikāheke"><strong>ポリネシア神話――ニュージーランド先住民の古代伝承史（マオリ神話集原典）</strong> <span class="meta">[昔話・神話・伝説]</span> </li>
-<li data-date="" data-title="オーストラリア伝説集／続オーストラリア伝説集" data-genre="昔話・神話・伝説" data-region="オセアニア" data-era="19世紀" data-search="オーストラリア伝説集／続オーストラリア伝説集 australian legendary tales (1896) / more australian legendary tales (1898) k. langloh parker（採集）、序文 andrew lang"><strong>オーストラリア伝説集／続オーストラリア伝説集</strong> <span class="meta">[昔話・神話・伝説]</span> </li>
-<li data-date="" data-title="グリーンランド・イヌイット民話集" data-genre="昔話・神話・伝説" data-region="シベリア・北極圏" data-era="20世紀以降" data-search="グリーンランド・イヌイット民話集 eskimo folk-tales (1921) knud rasmussen（採集）、w. j. alexander worster（英訳）"><strong>グリーンランド・イヌイット民話集</strong> <span class="meta">[昔話・神話・伝説]</span> </li>
-<li data-date="" data-title="ラーレの書／シルト市民のいたずら（案）" data-genre="笑い話" data-region="ヨーロッパ" data-era="16〜18世紀" data-search="ラーレの書／シルト市民のいたずら（案） lalebuch (1597) / die schiltbürger (1598) 作者不詳（フリードリヒ・フォン・シェーンベルク説）"><strong>ラーレの書／シルト市民のいたずら（案）</strong> <span class="meta">[笑い話]</span> </li>
-<li data-date="" data-title="笑話集（ファケティアエ）（案）" data-genre="笑い話" data-region="ヨーロッパ" data-era="11〜15世紀" data-search="笑話集（ファケティアエ）（案） facetiae (1470頃刊) ポッジョ・ブラッチョリーニ"><strong>笑話集（ファケティアエ）（案）</strong> <span class="meta">[笑い話]</span> </li>
-<li data-date="" data-title="ローウェル『オカルト・ジャパン 神々の道』" data-genre="東アジア" data-region="アメリカ" data-era="19世紀" data-search="ローウェル『オカルト・ジャパン 神々の道』 occult japan, or, the way of the gods percival lowell"><strong>ローウェル『オカルト・ジャパン 神々の道』</strong> <span class="meta">[東アジア]</span> </li>
-<li data-date="" data-title="ティモネダ『食後の談話と旅人の慰め』" data-genre="笑い話" data-region="ヨーロッパ" data-era="16〜18世紀" data-search="ティモネダ『食後の談話と旅人の慰め』 sobremesa y alivio de caminantes (1563/1569) フアン・デ・ティモネダ（1583没）"><strong>ティモネダ『食後の談話と旅人の慰め』</strong> <span class="meta">[笑い話]</span> </li>
-<li data-date="" data-title="『スコッギンの笑話』" data-genre="笑い話" data-region="ヨーロッパ" data-era="16〜18世紀" data-search="『スコッギンの笑話』 scoggin's jests (1565頃) 匿名（ジョン・スコッギン帰属）"><strong>『スコッギンの笑話』</strong> <span class="meta">[笑い話]</span> </li>
-<li data-date="" data-title="デ・ブリューネ『機知の砥石』" data-genre="笑い話" data-region="ヨーロッパ" data-era="16〜18世紀" data-search="デ・ブリューネ『機知の砥石』 jok en ernst (1635) ヤン・デ・ブリューネ（子）（1649没）"><strong>デ・ブリューネ『機知の砥石』</strong> <span class="meta">[笑い話]</span> </li>
-<li data-date="" data-title="ハティーブ・バグダーディー『宴会荒らしの書』" data-genre="笑い話" data-region="中東・アラブ" data-era="11〜15世紀" data-search="ハティーブ・バグダーディー『宴会荒らしの書』 al-taṭfīl wa-ḥikāyāt al-ṭufayliyyīn (11世紀) ハティーブ・アル＝バグダーディー（1071没）"><strong>ハティーブ・バグダーディー『宴会荒らしの書』</strong> <span class="meta">[笑い話]</span> </li>
-<li data-date="" data-title="パーカー『セイロン村の民話』" data-genre="昔話・神話・伝説" data-region="インド・南アジア" data-era="20世紀以降" data-search="パーカー『セイロン村の民話』 village folk-tales of ceylon (1910-14) h. parker採集・英訳"><strong>パーカー『セイロン村の民話』</strong> <span class="meta">[昔話・神話・伝説]</span> </li>
-<li data-date="" data-title="『リーマスおじさんの歌と語り』" data-genre="笑い話" data-region="アメリカ" data-era="19世紀" data-search="『リーマスおじさんの歌と語り』 uncle remus: his songs and his sayings (1880) ジョエル・チャンドラー・ハリス（1908没）"><strong>『リーマスおじさんの歌と語り』</strong> <span class="meta">[笑い話]</span> </li>
-<li data-date="" data-title="ヒルデガルト『諸徳目の秩序』" data-genre="戯曲" data-region="ヨーロッパ" data-era="11〜15世紀" data-search="ヒルデガルト『諸徳目の秩序』 ordo virtutum ビンゲンのヒルデガルト（1179没）"><strong>ヒルデガルト『諸徳目の秩序』</strong> <span class="meta">[戯曲]</span> </li>
-<li data-date="" data-title="コペー『小さなヴォルフの木靴』" data-genre="その他" data-region="ヨーロッパ" data-era="19世紀" data-search="コペー『小さなヴォルフの木靴』 les sabots du petit wolff françois coppée"><strong>コペー『小さなヴォルフの木靴』</strong> <span class="meta">[その他]</span> </li>
-<li data-date="" data-title="ベーコン『古代人の知恵』" data-genre="ギリシア・ローマ" data-region="ヨーロッパ" data-era="16〜18世紀" data-search="ベーコン『古代人の知恵』 de sapientia veterum francis bacon"><strong>ベーコン『古代人の知恵』</strong> <span class="meta">[ギリシア・ローマ]</span> </li>
-<li data-date="" data-title="ヴォルネー『廃墟、あるいは諸帝国の変遷についての瞑想』" data-genre="仏教" data-region="ヨーロッパ" data-era="16〜18世紀" data-search="ヴォルネー『廃墟、あるいは諸帝国の変遷についての瞑想』 les ruines, ou méditation sur les révolutions des empires constantin-françois de chassebœuf, comte de volney"><strong>ヴォルネー『廃墟、あるいは諸帝国の変遷についての瞑想』</strong> <span class="meta">[仏教]</span> </li>
-<li data-date="" data-title="フィスク『神話と神話作者』" data-genre="昔話・神話・伝説" data-region="アメリカ" data-era="19世紀" data-search="フィスク『神話と神話作者』 myths and myth-makers john fiske"><strong>フィスク『神話と神話作者』</strong> <span class="meta">[昔話・神話・伝説]</span> </li>
-<li data-date="" data-title="中臣祓垂加伝（山崎闇斎）" data-genre="東アジア" data-region="日本" data-era="16〜18世紀" data-search="中臣祓垂加伝（山崎闇斎） 中臣祓垂加傳 山崎闇斎（1619-1682）伝、岡田正利（礒波翁）写"><strong>中臣祓垂加伝（山崎闇斎）</strong> <span class="meta">[東アジア]</span> </li>
-<li data-date="" data-title="抜参夢物語（是道子）" data-genre="その他" data-region="日本" data-era="16〜18世紀" data-search="抜参夢物語（是道子） 抜参夢物語 是道子"><strong>抜参夢物語（是道子）</strong> <span class="meta">[その他]</span> </li>
-<li data-date="" data-title="吉崎願慶寺嫁威面略縁起" data-genre="仏教" data-region="日本" data-era="19世紀" data-search="吉崎願慶寺嫁威面略縁起 吉﨑 願慶寺嫁威面略縁起 不詳（願慶寺）"><strong>吉崎願慶寺嫁威面略縁起</strong> <span class="meta">[仏教]</span> </li>
-<li data-date="" data-title="太神宮心御柱記" data-genre="東アジア" data-region="日本" data-era="鎌倉時代" data-search="太神宮心御柱記 太神宮心御柱記 度会行忠"><strong>太神宮心御柱記</strong> <span class="meta">[東アジア]</span> </li>
-<li data-date="" data-title="信州高井郡小菅山元隆寺略縁起" data-genre="仏教" data-region="日本" data-era="16〜18世紀" data-search="信州高井郡小菅山元隆寺略縁起 信州高井郡小菅山元隆寺略縁起 恵我（編）"><strong>信州高井郡小菅山元隆寺略縁起</strong> <span class="meta">[仏教]</span> </li>
-<li data-date="" data-title="出雲国孝養伝" data-genre="東アジア" data-region="日本" data-era="19世紀" data-search="出雲国孝養伝 出雲國孝養傳 無味庵常有"><strong>出雲国孝養伝</strong> <span class="meta">[東アジア]</span> </li>
 </ul>
 <h2>翻訳候補</h2>
 <ul id="candidates">
@@ -838,7 +784,6 @@ input{width:100%;padding:10px;font-size:16px;box-sizing:border-box}
 <li data-genre="笑い話" data-region="イラン・ペルシア" data-era="16〜18世紀" data-search="サフィー『諸階層の機知』 laṭāʾif al-ṭawāʾif (16世紀) ファフルッディーン・アリー・サフィー（1532没）">サフィー『諸階層の機知』 <span class="meta">[笑い話]</span></li>
 <li data-genre="笑い話" data-region="ユダヤ" data-era="20世紀以降" data-search="ドゥルヤーノフ『笑話と機知の書』 sefer ha-bedihah veha-ḥidud (1922) アルテル・ドゥルヤーノフ（1938没）">ドゥルヤーノフ『笑話と機知の書』 <span class="meta">[笑い話]</span></li>
 <li data-genre="笑い話" data-region="ユダヤ" data-era="19世紀" data-search="ハーシェレ・オストロポレル笑話集 hershele ostropoler（イディッシュ語本1892/1901） 民間伝承">ハーシェレ・オストロポレル笑話集 <span class="meta">[笑い話]</span></li>
-<li data-genre="昔話・神話・伝説" data-region="ロシア・東欧" data-era="19世紀" data-search="グルジア民話（ウォードロップ英訳） georgian folk tales (1894) マージョリー・ウォードロップ訳編（1911没）">グルジア民話（ウォードロップ英訳） <span class="meta">[昔話・神話・伝説]</span></li>
 <li data-genre="笑い話" data-region="中央アジア" data-era="" data-search="アルダル・コセ笑話集 aldar köse 民間伝承">アルダル・コセ笑話集 <span class="meta">[笑い話]</span></li>
 <li data-genre="笑い話" data-region="インド・南アジア" data-era="16〜18世紀" data-search="テナーリ・ラーマ笑話集 tenali rama tales 民間伝承（16世紀宮廷詩人帰属）">テナーリ・ラーマ笑話集 <span class="meta">[笑い話]</span></li>
 <li data-genre="笑い話" data-region="インド・南アジア" data-era="16〜18世紀" data-search="アクバルとビールバル笑話集 akbar-birbal tales 民間伝承">アクバルとビールバル笑話集 <span class="meta">[笑い話]</span></li>
@@ -853,7 +798,6 @@ input{width:100%;padding:10px;font-size:16px;box-sizing:border-box}
 <li data-genre="ヒンドゥー・インド" data-region="東南アジア" data-era="" data-search="『ナン・タントライの対話』 nang tantrai 匿名（タイ版パンチャタントラ）">『ナン・タントライの対話』 <span class="meta">[ヒンドゥー・インド]</span></li>
 <li data-genre="笑い話" data-region="東南アジア" data-era="20世紀以降" data-search="『アブー・ナワース物語』 hikayat abu nawas 匿名（マレー語）">『アブー・ナワース物語』 <span class="meta">[笑い話]</span></li>
 <li data-genre="笑い話" data-region="東南アジア" data-era="" data-search="『シ・カバヤン笑話』 si kabayan 民間伝承（スンダ）">『シ・カバヤン笑話』 <span class="meta">[笑い話]</span></li>
-<li data-genre="その他" data-region="アフリカ" data-era="19世紀" data-search="スティア『スワヒリ物語』 swahili tales, as told by natives of zanzibar (1870) エドワード・スティア編訳（1882没）">スティア『スワヒリ物語』 <span class="meta">[その他]</span></li>
 <li data-genre="昔話・神話・伝説" data-region="アフリカ" data-era="20世紀以降" data-search="ラットレイ『ハウサ民話集』 hausa folk-lore: customs, proverbs, etc. (1913) r. s. rattray編">ラットレイ『ハウサ民話集』 <span class="meta">[昔話・神話・伝説]</span></li>
 <li data-genre="笑い話" data-region="アメリカ" data-era="19世紀" data-search="『デイヴィー・クロケット年鑑』トールテール crockett almanacs (1835-1856) 匿名編">『デイヴィー・クロケット年鑑』トールテール <span class="meta">[笑い話]</span></li>
 <li data-genre="笑い話" data-region="アメリカ" data-era="19世紀" data-search="『アーティマス・ウォードの本』 artemus ward: his book (1862) チャールズ・ファーラー・ブラウン（1867没）">『アーティマス・ウォードの本』 <span class="meta">[笑い話]</span></li>
@@ -936,9 +880,6 @@ input{width:100%;padding:10px;font-size:16px;box-sizing:border-box}
 <li data-genre="その他" data-region="トルコ" data-era="11〜15世紀" data-search="『バットゥール・ナーメ（バッタル・ガーズィー物語）』 baṭṭālnāme 不詳">『バットゥール・ナーメ（バッタル・ガーズィー物語）』 <span class="meta">[その他]</span></li>
 <li data-genre="その他" data-region="中東・アラブ" data-era="6〜10世紀" data-search="アブー・アル＝ファラジュ『歌の書』 kitāb al-aghānī abū al-faraj al-iṣfahānī">アブー・アル＝ファラジュ『歌の書』 <span class="meta">[その他]</span></li>
 <li data-genre="その他" data-region="アフリカ" data-era="19世紀" data-search="『イボニア』 ibonia 不詳（マダガスカル口承叙事詩）">『イボニア』 <span class="meta">[その他]</span></li>
-<li data-genre="昔話・神話・伝説" data-region="アフリカ" data-era="19世紀" data-search="シャトラン編『アンゴラ民話集』 folk-tales of angola héli chatelain編">シャトラン編『アンゴラ民話集』 <span class="meta">[昔話・神話・伝説]</span></li>
-<li data-genre="昔話・神話・伝説" data-region="アフリカ" data-era="20世紀以降" data-search="バーカー＆シンクレア編『西アフリカ民話集』 west african folk-tales w. h. barker &amp; cecilia sinclair編">バーカー＆シンクレア編『西アフリカ民話集』 <span class="meta">[昔話・神話・伝説]</span></li>
-<li data-genre="昔話・神話・伝説" data-region="アフリカ" data-era="20世紀以降" data-search="デイレル『南部ナイジェリア民話集』 folk stories from southern nigeria elphinstone dayrell">デイレル『南部ナイジェリア民話集』 <span class="meta">[昔話・神話・伝説]</span></li>
 <li data-genre="エジプト・古代近東" data-region="エジプト・古代近東" data-era="紀元前" data-search="マスペロ編『古代エジプト民話集』 popular stories of ancient egypt gaston maspero編訳">マスペロ編『古代エジプト民話集』 <span class="meta">[エジプト・古代近東]</span></li>
 <li data-genre="ギリシア・ローマ" data-region="ギリシア・ローマ" data-era="1〜5世紀" data-search="ウァレリウス・フラックス『アルゴナウティカ』 argonautica gaius valerius flaccus">ウァレリウス・フラックス『アルゴナウティカ』 <span class="meta">[ギリシア・ローマ]</span></li>
 <li data-genre="その他" data-region="ギリシア・ローマ" data-era="1〜5世紀" data-search="クラウディアヌス『プロセルピナの略奪』 de raptu proserpinae claudius claudianus">クラウディアヌス『プロセルピナの略奪』 <span class="meta">[その他]</span></li>
@@ -1033,6 +974,16 @@ input{width:100%;padding:10px;font-size:16px;box-sizing:border-box}
 <li data-genre="その他" data-region="ヨーロッパ" data-era="19世紀" data-search="ウーゼナー『神々の名――宗教的概念形成論の試み』 götternamen: versuch einer lehre von der religiösen begriffsbildung hermann usener">ウーゼナー『神々の名――宗教的概念形成論の試み』 <span class="meta">[その他]</span></li>
 <li data-genre="その他" data-region="ヨーロッパ" data-era="20世紀以降" data-search="ポッドモア『近代心霊主義――その歴史と批判』 modern spiritualism: a history and a criticism frank podmore">ポッドモア『近代心霊主義――その歴史と批判』 <span class="meta">[その他]</span></li>
 <li data-genre="キリスト教" data-region="ヨーロッパ" data-era="20世紀以降" data-search="ロバートソン『異教のキリストたち』 pagan christs: studies in comparative hierology j. m. robertson">ロバートソン『異教のキリストたち』 <span class="meta">[キリスト教]</span></li>
+<li data-genre="その他" data-region="日本" data-era="11〜15世紀" data-search="八幡愚童訓 八幡愚童訓 ">八幡愚童訓 <span class="meta">[その他]</span></li>
+<li data-genre="その他" data-region="日本" data-era="11〜15世紀" data-search="中臣祓抄 中臣祓抄 ">中臣祓抄 <span class="meta">[その他]</span></li>
+<li data-genre="その他" data-region="日本" data-era="11〜15世紀" data-search="住吉大神宮年中行事 住吉大神宮年中行事 ">住吉大神宮年中行事 <span class="meta">[その他]</span></li>
+<li data-genre="その他" data-region="日本" data-era="6〜10世紀" data-search="十七条憲法并法明抄 十七条憲法并法明抄 ">十七条憲法并法明抄 <span class="meta">[その他]</span></li>
+<li data-genre="東アジア" data-region="日本" data-era="6〜10世紀" data-search="秘府略 巻八百六十四（百穀部中） 秘府略 巻八百六十四（百穀部中） 滋野貞主ら編">秘府略 巻八百六十四（百穀部中） <span class="meta">[東アジア]</span></li>
+<li data-genre="その他" data-region="日本" data-era="11〜15世紀" data-search="等持院八講仮名記（わくらはの御のり） 等持院八講仮名記（わくらはの御のり） ">等持院八講仮名記（わくらはの御のり） <span class="meta">[その他]</span></li>
+<li data-genre="その他" data-region="日本" data-era="11〜15世紀" data-search="雲図抄 雲図抄 ">雲図抄 <span class="meta">[その他]</span></li>
+<li data-genre="東アジア" data-region="日本" data-era="11〜15世紀" data-search="都遷次第并国名風土記 都遷次第并国名風土記 ">都遷次第并国名風土記 <span class="meta">[東アジア]</span></li>
+<li data-genre="その他" data-region="日本" data-era="11〜15世紀" data-search="崇徳院御託宣記 崇徳院御託宣記 ">崇徳院御託宣記 <span class="meta">[その他]</span></li>
+<li data-genre="昔話・神話・伝説" data-region="日本" data-era="6〜10世紀" data-search="漢武故事 漢武故事 ">漢武故事 <span class="meta">[昔話・神話・伝説]</span></li>
 </ul>
 <footer>翻訳・解説は人工知能によるもので、誤りを含む可能性があります。各記事に底本とライセンスを明記しています。</footer>
 <script>
