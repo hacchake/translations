@@ -20,6 +20,10 @@ background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer}
 body[data-mode=ja] .blk.orig,body[data-mode=ja] .blk.en,body[data-mode=ja] .blk.kana,
 body[data-mode=ja] .blk.heading.sec-orig,body[data-mode=ja] .blk.heading.sec-en,
 body[data-mode=ja] .blk.heading.sec-kana{display:none}
+body[data-mode=jaonly] .blk.orig,body[data-mode=jaonly] .blk.en,body[data-mode=jaonly] .blk.kana,
+body[data-mode=jaonly] .blk.comment,body[data-mode=jaonly] .blk.heading.sec-orig,
+body[data-mode=jaonly] .blk.heading.sec-en,body[data-mode=jaonly] .blk.heading.sec-kana,
+body[data-mode=jaonly] .blk.heading.sec-comment{display:none}
 body[data-mode=en] .blk.orig,body[data-mode=en] .blk.ja,body[data-mode=en] .blk.kana,
 body[data-mode=en] .blk.comment,body[data-mode=en] .blk.heading.sec-orig,
 body[data-mode=en] .blk.heading.sec-ja,body[data-mode=en] .blk.heading.sec-kana,
@@ -34,6 +38,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <h1>トウェイン『サンタクロースからの手紙』</h1><p class="meta">note版: <a href="https://note.com/magic_pothos3723/n/ndd6975f861ef">https://note.com/magic_pothos3723/n/ndd6975f861ef</a></p>
 <nav class="controls" aria-label="表示と音読">
 <button data-mode="ja" onclick="setMode('ja')">日本語のみ</button>
+<button data-mode="jaonly" onclick="setMode('jaonly')">現代語訳のみ</button>
 <button data-mode="en" onclick="setMode('en')">英語のみ</button>
 <button data-mode="orig" onclick="setMode('orig')">原典のみ</button>
 <button data-mode="parallel" onclick="setMode('parallel')">並列</button>
@@ -137,7 +142,7 @@ async function ttsLoad(voice){
  return ttsSpeakers[key];
 }
 function ttsTexts(fromEl){
- let els=Array.from(document.querySelectorAll('.blk.ja, .blk.comment, .blk.other'));
+ let els=Array.from(document.querySelectorAll('.blk.ja, .blk.comment, .blk.other')).filter(function(el){return getComputedStyle(el).display!=='none';});
  if(fromEl)els=els.filter(function(el){return !!(fromEl.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING);});
  const out=[];
  if(fromEl&&fromEl.dataset.ttsTitle)out.push(fromEl.dataset.ttsTitle);
