@@ -1099,7 +1099,7 @@ Alfeus fluuius Aretusam nimpham amauit; quam cum sequeretur, in fontem conuersa 
 原作：Fabius Planciades Fulgentius『Mitologiarum libri tres』（5世紀後半〜6世紀初頭、ラテン語、全3巻50章）
 底本：R. Helm (ed.), Fabii Planciadis Fulgentii V.C. Opera（Leipzig: Teubner, 1898）所収の Mitologiarum libri tres ラテン語テキスト（The Latin Library 転記：https://www.thelatinlibrary.com/fulgentius.html ）
 著作権・底本について：原典および底本（Helm 1898年版）はいずれもパブリックドメインである。なお、権利の残る現代語訳（L. G. Whitbreadによる1971年英訳を含む）は底本・参照対象として用いていない。
-訳者・公開：翻訳・解説はGemini、整形はClaude（Muse Spark）、hacchake が手動で公開した。
+訳者・公開：翻訳・解説はGemini、整形はミュー（Muse Spark）、hacchake が手動で公開した。
 翻刻・訳文・解説は人工知能によるもので、誤りを含む可能性があります。
 
 #フルゲンティウス #神話集 #ギリシア神話 #ローマ神話 #寓意 #語源解釈 #中世思想 #古典翻訳
