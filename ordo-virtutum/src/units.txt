@@ -1,0 +1,381 @@
+@S 場面1　序——族長と預言者たちが諸徳目を見る
+@U 族長と預言者たち|Patriarchae et Prophetae
+Qui sunt hi qui ut nubes [volant, et quasi columbae ad fenestras suas?]
+=
+雲のように［飛び来る］この者たちは誰か。［巣の窓へ帰る鳩のように。］
+@U 諸徳目|Virtutes
+O antiqui sancti, quid admiramini in nobis? Verbum Dei clarescit in forma hominis, et ideo fulgemus cum illo, aedificantes membra sui pulchri corporis.
+=
+おお、いにしえの聖なる方々よ、私たちの何に驚いておられるのですか。神の言葉が、人の姿をとって明るく輝き出ています。だから私たちもその方とともに光を放ち、その方の美しいからだの肢体を築いているのです。
+@U 族長と預言者たち|ピトラ版では前の発話の続き
+Nos sumus radices et vos rami; fructus viventis oculi, et nos umbra in illo fuimus.
+=
+我らは根、あなたがたは枝、生ける眼の結ぶ実である。そして我らは、その方のうちにあって影であった。
+@S 場面2　肉体に置かれた魂たちの嘆きと、幸いな魂
+@U 肉体に置かれた魂たちの嘆き|Querelae animarum in carne positarum
+O nos peregrinae sumus. Quid fecimus, ad peccata deviantes? Filiae regni esse debuimus, sed in umbram peccatorum cecidimus. O vivens sol, porta nos in humeris tuis in justissimam haereditatem, quam in Adam perdidimus. O rex regum, in tuo praelio pugnamus.
+=
+おお、私たちは異郷をさまよう者です。
+罪へと道をそれて、私たちは何ということをしたのでしょう。
+御国の娘であるはずだったのに、罪の影の中へ落ちてしまいました。
+おお、生ける太陽よ、あなたの肩に私たちを担い、アダムにおいて失った、あの正しい相続の地へと運んでください。
+おお、王の中の王よ、私たちはあなたの戦いを戦っています。
+@U 幸いな魂|Felix anima
+O dulcis Divinitas, et o suavis vita, in qua perferam vestem praeclaram, illud accipiens quod perdidi in prima apparitione, ad te suspiro, et omnes virtutes invoco.
+=
+おお、甘美なる神性よ、おお、快い命よ。そのうちで私は輝かしい衣をまとい通し、はじめにこの世へ現れたときに失ったものを受け取るのです。あなたを慕って私はため息をつき、すべての徳に呼びかけます。
+@U 諸徳目|Virtutes
+O felix anima, et o dulcis creatura Dei, quae edificata es in profunda altitudine sapientiae Dei, multum amas.
+=
+おお、幸いな魂よ、おお、神の愛らしい被造物よ。神の知恵の、底知れぬ高みのうちに築かれたあなたは、多くを愛しています。
+@U 幸いな魂|Felix anima
+O libenter veniam ad vos, ut praebeatis mihi osculum cordis.
+=
+おお、喜んであなたがたのもとへ参ります。どうか私に、心の口づけを与えてくださいますように。
+@U 諸徳目|Virtutes
+Nos debemus militare tecum, o filia regis.
+=
+私たちはあなたとともに戦わねばなりません、おお、王の娘よ。
+@S 場面3　重荷を負った魂が、衣を脱ぎ捨てる
+@U しかし重荷を負った魂は嘆く|Sed gravata anima conqueritur
+O gravis labor, et o durum pondus quod habeo, in veste hujus vitae, quia nimis grave mihi est contra carnem pugnare.
+=
+おお、重い労苦よ。おお、この命の衣をまとって私が負う、つらい重荷よ。肉に逆らって戦うのは、私にはあまりに重すぎるのです。
+@U 諸徳目、その魂に|Virtutes ad animam illam
+O anima, voluntate Dei constituta, et o felix instrumentum, quare tam debilis es contra hoc quod Deus contrivit in virginea natura? Tu debes in nobis superare Diabolum.
+=
+おお、神の意志によって立てられた魂よ、おお、幸いな楽器よ。神が処女の本性において打ち砕かれたものに対して、なぜあなたはそれほど弱いのですか。
+あなたは私たちのうちにあって、悪魔に打ち勝たねばなりません。
+@N 「楽器」と訳した instrumentum は「道具」の意味にもなる。写本は「弱い（debilis）」を「涙にくれる（flebilis）」と書くという。
+@U その魂|Anima illa
+Succurrite mihi adjuvando, ut possim stare:
+=
+駆け寄って私を助けてください、立っていられるように。
+@U 神の知識、その魂に|Scientia Dei ad animam illam
+Vide quid illud sit quo es induta, filia salvationis, et esto stabilis, et numquam cades.
+=
+あなたが身にまとっているものが何であるかを見なさい、救いの娘よ。揺るがずにいなさい。そうすれば、決して倒れることはありません。
+@U 不幸な魂|Infelix anima
+O nescio quid faciam, aut ubi fugiam. O vae mihi non possum perficere hoc quo sum induta. Certe illud volo abjicere.
+=
+おお、どうすればよいのか、どこへ逃げればよいのか、私には分かりません。
+おお、災いなるかな。まとわされたこの衣を、私は全うすることができません。
+そうだ、こんなものは脱ぎ捨ててしまいたい。
+@U 諸徳目|Virtutes
+O infelix conscientia, o misera anima, quare abscondis faciem tuam coram Creatore tuo?
+=
+おお、不幸な良心よ、おお、哀れな魂よ。なぜあなたは、自分の造り主の前で顔を隠すのですか。
+@U 神の知識|Scientia Dei
+Tu nescis, nec vides, nec sapis illum qui te constituit.
+=
+あなたは、自分を立ててくださった方を知らず、見もせず、味わいもしない。
+@U その魂|Anima illa
+Deus creavit mundum, non facio illi injuriam, sed volo uti illo.
+=
+世界は神が造ったものです。私は神に不正をはたらくのではなく、ただ世界を使いたいだけなのです。
+@U その魂に向けた悪魔のわめき声|Strepitus Diaboli ad animam illam
+Fatue! fatue! quid prodest tibi laborare? Respice mundum, et amplectetur te magno honore.
+=
+愚か者、愚か者め。苦労して何の得がある。世界のほうを振り向いてみろ。大いなる栄誉で、お前を抱きしめてくれるぞ。
+@S 場面4　諸徳目の嘆き、悪魔の挑発、謙遜の名乗り
+@U 諸徳目|Virtutes
+O plangens vox est haec maximi doloris. Ach! Ach! quaedam mirabilis victoria in mirabili desiderio Dei surrexit, in qua delectatio carnis se latenter abscondit. Heu! heu! ubi voluntas crimina nescivit, et ubi desiderium hominis lasciviam fugit? Euge! euge ergo in his, innocentia, quae in pudore bono integritatem non amisisti, et quae avaritiam gutturis antiqui serpentis ibi non devorasti.
+=
+おお、これは最も大きな悲しみに泣く声です。ああ、ああ。神への驚くべき憧れのうちに、ある驚くべき勝利が立ち上がっていました。けれどもそこには、肉の喜びがひそかに身を隠していたのです。悲しいかな、悲しいかな。意志が罪を知らず、人の望みが放縦を逃れていた、あの場所はどこにあるのでしょう。それゆえ、これらのことのうちにあって、よくぞ、よくぞ、無垢よ。あなたは良い恥じらいのうちに純潔を失わず、いにしえの蛇の喉の貪りを、そこで飲み込むことがありませんでした。
+@N 「よくぞ（euge）」はピトラの読み。写本は「嘆け、嘆け（luge, luge）」と書くという。前の悲嘆からの流れには、写本の読みのほうがよく合う。
+@U 悪魔|Diabolus
+Quae est haec potestas, quod nullus sit praeter Dominum? Ego autem dico: Qui voluerit me et voluntatem meam sequi, dabo illi omnia. Tu vero tuis sequacibus nihil habes quod dare possis, quia etiam vos omnes nescitis quid sitis.
+=
+主のほかに誰もいないとは、いったいどんな権力だ。俺はこう言おう。俺と俺の意志に従いたい者がいれば、そいつにすべてを与えてやる。だがお前は、つき従う者たちに与えられるものを何ひとつ持っていない。そもそもお前たちは全員、自分が何者なのかさえ知らないのだからな。
+@U 謙遜|Humilitas
+Ego cum meis sodalibus bene scio quod tu es ille antiquus draco, qui super summum volare voluisti; sed ipse Deus in abyssum projecit te.
+=
+私も、私の仲間たちも、よく知っています。お前があのいにしえの竜であることを。お前は至高の方よりも高く飛ぼうとした。しかし神ご自身が、お前を深淵へ投げ落とされたのです。
+@U 諸徳目|Virtutes
+Nos autem omnes in excelsis habitamus.
+=
+けれども私たちは皆、高いところに住んでいます。
+@S 場面5　謙遜のもとに集う——慈愛から貞潔まで
+@U 謙遜|Humilitas
+Ego humilitas, regina virtutum, dico: Venite ad me, virtutes, et enutriam vos ad requirendam perditam dragmam, et ad coronandum in perseverantia felicem.
+=
+私は謙遜、諸徳目の女王。私は言います。私のもとへ来なさい、徳たちよ。私はあなたがたを養い育てましょう。失われた銀貨を探し出し、耐え抜いた幸いな者に冠を授けるために。
+@U 諸徳目|Virtutes
+O gloriosa regina, et o suavissima mediatrix, libenter venimus.
+=
+おお、栄光の女王よ、おお、この上なく優しい仲立ちの方よ、喜んで参ります。
+@U 謙遜|Humilitas
+Ideo, dilectissimae filiae, teneo vos in regali thalamo.
+=
+それゆえ、最愛の娘たちよ、私はあなたがたを王の婚礼の間に迎え入れておくのです。
+@U 慈愛|Charitas
+Ego charitas, flos amabilis, venite ad me, virtutes, et perducam vos in candidam lucem floris virgae.
+=
+私は慈愛、愛すべき花。私のもとへ来なさい、徳たちよ。若枝に咲く花の、白く輝く光の中へ、あなたがたを導きましょう。
+@U 諸徳目|Virtutes
+O dilectissime flos, ardenti desiderio currimus ad te.
+=
+おお、最愛の花よ、燃える憧れをもって、私たちはあなたのもとへ走ります。
+@U 神への畏れ|Timor Dei
+Ego timor Dei, vos felicissimas filias praeparo, ut inspiciatis in Deum vivum, et non pereatis.
+=
+私は神への畏れ。この上なく幸いな娘たちよ、あなたがたが生ける神をまっすぐに見つめ、しかも滅びることのないように、私が支度を整えます。
+@U 諸徳目|Virtutes
+O timor, valide utilis es nobis: habemus enim perfectum studium nunquam a te separari.
+=
+おお、畏れよ、あなたは私たちにとって大きな助けです。私たちは、決してあなたから離れまいと、ひたすらに願っているのですから。
+@U 悪魔|Diabolus
+Euge! euge! quis est tantus timor? Et quis est tantus amor? Ubi est pugnator? Et ubi est remunerator? Vos nescitis quid colitis.
+=
+結構、結構。それほどの畏れとは何だ。
+それほどの愛とは何だ。
+戦う者はどこにいる。
+報いを与える者はどこにいる。
+お前たちは、自分が何を拝んでいるのかも知らないのだ。
+@U 諸徳目|Virtutes
+Tu autem exterritus es per summum judicem, quia inflatus superbia morsus es in gehennam.
+=
+お前こそ、至高の裁き手の前に震え上がったではないか。高慢に膨れ上がり、地獄へ沈められたのだから。
+@N ピトラの morsus es（噛まれた）では「地獄へ」につながらない。写本にあるという mersus es（沈められた）で訳した。
+@U 従順|Obedientia
+Ego lucida obedientia, venite ad me, pulcherrimae filiae, et reducam vos ad patriam et ad osculum regis.
+=
+私は光り輝く従順。私のもとへ来なさい、この上なく美しい娘たちよ。あなたがたを故郷へ、王の口づけへと連れ帰りましょう。
+@U 諸徳目|Virtutes
+O dulcissima vocatrix, nos decet in magno studio pervenire ad te.
+=
+おお、この上なく甘美な声で呼ぶ方よ、大いなる熱意をもってあなたのもとに至ることこそ、私たちにふさわしいのです。
+@U 信仰|Fides
+Ego fides, speculum vitae: venerabiles filiae, venite ad me, et ostendo vobis fontem salientem.
+=
+私は信仰、命の鏡。敬うべき娘たちよ、私のもとへ来なさい。ほとばしる泉を、あなたがたに示しましょう。
+@U 諸徳目|Virtutes
+O serena speculata, habemus fiduciam pervenire ad verum fontem per te.
+=
+おお、澄みわたる鏡の方よ、あなたを通して、まことの泉へたどり着けると、私たちは信じています。
+@U 希望|Spes
+Ego sum dulcis conspectrix viventis oculi, quam fallax torpor non decipit: unde vos, o tenebrae, non potestis me obnubilare.
+=
+私は、生ける眼を見つめる甘美な者。人を欺くけだるさも、私を惑わすことはありません。だから、おお、闇よ、お前たちは私を曇らせることができない。
+@U 諸徳目|Virtutes
+O vivens vita, et o suavis consolatrix, tu mortifera mortis vincis, et vidente oculo, clausuram coeli aperis.
+=
+おお、生ける命よ、おお、優しく慰める方よ。あなたは死のもたらす死の力に打ち勝ち、見る眼をもって、天の閉ざされた扉を開きます。
+@U 貞潔|Castitas
+O virginitas, in regali thalamo stas. O quam dulciter ardes in amplexibus regis, cum te sol perfulget, ita quod nobilis flos tuus nunquam cadet. O virgo nobilis te nunquam inveniet umbra in cadente flore.
+=
+おお、処女性よ、あなたは王の婚礼の間に立っています。おお、太陽があなたをくまなく照らすとき、あなたは王の腕に抱かれて、なんと甘やかに燃えることでしょう。だからこそ、あなたの気高い花は決して散ることがありません。おお、気高いおとめよ、影が、花の散ったあなたを見いだすことは決してないのです。
+@U 諸徳目|Virtutes
+Flos campi cadit vento, pluvia spargit eum. O virginitas, tu permanes in symphoniis supernorum civium: unde es suavis flos qui nunquam aresces.
+=
+野の花は風に落ち、雨に散らされます。おお、処女性よ、あなたは天上の市民たちの響き合う歌の中にとどまり続けます。だからあなたは、決して枯れることのない、香り優しい花なのです。
+@S 場面6　徳たちの行進——無垢から忍耐まで
+@U 無垢|Innocentia
+Fugite, oves, spurcitias Diaboli.
+=
+逃れなさい、羊たちよ、悪魔の汚れから。
+@U 諸徳目|Virtutes
+Has te succurrente fugiemus.
+=
+あなたの助けがあれば、私たちはそれを逃れます。
+@U 世への軽蔑|Contemptus mundi
+Ego contemptus mundi sum, candor vitae. O misera terrae peregrinatio, in multis laboribus te dimitto. O virtutes, venite ad me, et ascendamus ad fontem vitae.
+=
+私は世への軽蔑、命の白い輝き。おお、みじめな地上の旅路よ、多くの労苦のうちに、私はお前を手放す。おお、徳たちよ、私のもとへ来なさい。ともに命の泉へ登りましょう。
+@U 諸徳目|Virtutes
+O gloriosa domina, tu semper habes certamina Christi. O magna virtus, quae mundum conculcas, unde etiam victoriose in coelo habitas.
+=
+おお、栄光の女主人よ、あなたはいつもキリストの戦いを戦っています。おお、世界を踏みしだく大いなる徳よ、だからこそあなたは、勝利者として天に住んでいるのです。
+@U 天の愛|Amor coelestis
+Ego aurea porta, in coelo fixa sum: qui per me transit, nunquam amaram petulantiam in mente sua gustabit.
+=
+私は黄金の門、天に据えられている。私を通って行く者が、その心に放埒の苦さを味わうことは決してありません。
+@U 諸徳目|Virtutes
+O filia regis, tu semper es in amplexibus quos mundus fugit. O quam suavis est tua dilectio in summo Deo.
+=
+おお、王の娘よ、あなたはいつも、世が避けて逃げる抱擁のうちにいます。おお、至高の神のうちにあるあなたの愛は、なんと快いことでしょう。
+@U 貞潔〔話者名は写本では消えているという〕|Castitas
+Ego sum amatrix simplicium morum, qui turpia opera nesciunt; sed semper in rege regum aspicio, et amplector eum in honore altissimo.
+=
+私は、恥ずべき行いを知らない、素朴な生き方を愛する者。私はいつも王の中の王を見つめ、この上なく高い誉れのうちに、その方を抱きしめます。
+@N ピトラはここに「貞潔」と補った。写本では話者名が削り取られており、「ある徳」としか言えないという。「規律（Disciplina）」と考える人もいる。
+@U 諸徳目|Virtutes
+O tu, angelica socia, tu es valde ornata in regalibus nuptiis.
+=
+おお、天使たちの友よ、あなたは王の婚礼にあって、まことに美しく装っています。
+@U 慎み|Verecundia
+Ego obtenebro et fugo atque conculco omnes spurcitias Diaboli.
+=
+私は、悪魔のあらゆる汚れを闇に沈め、追い払い、踏みにじる。
+@U 諸徳目|Virtutes
+Tu es in aedificatione coelestis Jerusalem, florens in candidis liliis.
+=
+あなたは天のエルサレムを築くものの中にいて、白く輝く百合に囲まれて咲いています。
+@U 憐れみ|Misericordia
+O quam amara est illa duritia, quae non cedit in mentibus, misericorditer dolori succurrens! ego autem omnibus dolentibus manum porrigere volo.
+=
+おお、心の中で和らぐことなく、憐れみをもって痛みに駆け寄ろうともしない、あのかたくなさは、なんと苦いことか。けれども私は、苦しむすべての人に手を差し伸べたい。
+@U 諸徳目|Virtutes
+O laudabilis mater peregrinorum, tu semper erigis illos, atque ungis pauperes et debiles.
+=
+おお、異郷をさまよう者たちの、讃えられるべき母よ。あなたはいつも彼らを助け起こし、貧しい者と弱い者に油を塗って癒やします。
+@U 勝利|Victoria
+Ego victoria, velox et fortis pugnatrix sum, in lapide pugnans, serpentem antiquum conculco.
+=
+私は勝利、速く、強い女戦士。石をもって戦い、いにしえの蛇を踏みにじる。
+@N ピトラは脚注で、写本の pugna を pugnans に直したことを示し、ダビデが石でゴリアテを倒す場面（サムエル記上17章49節）を参照させている。
+@U 諸徳目|Virtutes
+O dulcissima bellatrix, in torrente fonte qui absorbuit lupum rapacem. O gloriosa coronata, nos libenter militamus tecum contra illusorem hunc.
+=
+おお、この上なく甘美な女戦士よ、貪る狼を飲み込んだ、ほとばしる泉の中に立つ方よ。おお、栄光の冠を戴く方よ、私たちは喜んであなたとともに、この欺く者と戦います。
+@U 分別|Discretio
+Ego discretio sum, lux et dispensatrix omnium creaturarum in differentia Dei, quam Adam a se fugavit per lasciviam morum.
+=
+私は分別、神による区別のうちに、すべての被造物を照らし、それぞれの分を配る者。アダムは放縦な生き方によって、これを自分のもとから追い払ったのです。
+@U 諸徳目|Virtutes
+O pulcherrima mater quam dulcis, et quam suavis es, quia nemo confunditur in te.
+=
+おお、この上なく美しい母よ、あなたはなんと甘美で、なんと優しいことでしょう。あなたのうちにあって、恥を受ける者は誰もいないのですから。
+@U 忍耐|Patientia
+Ego sum columna quae molliri non potest, quia fundamentum meum in Deo est.
+=
+私は柱、軟らかくされることのない柱。私の土台は神のうちにあるのだから。
+@U 諸徳目|Virtutes
+O firma quae stas in caverna petrae, et o gloriosa bellatrix quae suffers omnia.
+=
+おお、岩の洞に立つ、揺るがぬ方よ、おお、すべてを耐え忍ぶ、栄光の女戦士よ。
+@U 謙遜|Humilitas
+O filiae Israel, sub arbore suscitavit vos Deus; unde in hoc tempore recordamini plantationis suae; gaudete ergo, filiae Sion.
+=
+おお、イスラエルの娘たちよ、神は木の下であなたがたを目覚めさせた。だから今この時、神が植えられたことを思い起こしなさい。喜びなさい、シオンの娘たちよ。
+@S 場面7　傷だらけの魂が帰ってくる
+@U 諸徳目|Virtutes
+Heu! heu! nos virtutes, plangamus et lugeamus, quia ovis Domini fugit vitam.
+=
+悲しいかな、悲しいかな。私たち徳は、嘆き、悼みましょう。主の羊が、命から逃げてしまったのですから。
+@U 悔い改め、諸徳目を呼ぶ魂の嘆き|Querela animae poenitentis et virtutes invocantis
+O vos regales virtutes, quam speciosae et quam fulgentes estis in summo sole, [et quam dulcis est vestra mansio, et ideo o vae mihi, quia a vobis fugi.
+=
+おお、王なる徳たちよ、至高の太陽のうちにあって、あなたがたはなんと美しく、なんと輝いていることでしょう。［あなたがたの住まいは、なんと甘美なことでしょう。だからこそ、おお、災いなるかな、私はあなたがたのもとから逃げたのです。
+@N 角括弧はピトラ版にあるもの。閉じる括弧は印刷されていない。
+@U 諸徳目|Virtutes
+O fugitive, veni, veni ad nos, et Deus suscipiet te.
+=
+おお、逃げた者よ、来なさい、私たちのもとへ来なさい。神があなたを受け入れてくださいます。
+@U その魂|Anima illa
+Ach! Ach! fervens dulcedo absorbuit me in peccatis, et ideo non ausa sum intrare.
+=
+ああ、ああ。煮えたつ甘さが、罪の中で私を飲み込みました。だから私には、入っていく勇気がなかったのです。
+@U 諸徳目|Virtutes
+Noli timere, nec fugere, quia pastor bonus quaerit in te perditam ovem suam.
+=
+恐れてはいけません、逃げてはいけません。善い羊飼いは、あなたのうちに、失われた自分の羊を探しておられるのですから。
+@U その魂|Anima illa
+Nunc est mihi necesse ut suscipiatis me, quoniam in vulneribus feteo, quibus antiquus serpens me contaminavit.
+=
+今、私はあなたがたに受け入れてもらわねばなりません。いにしえの蛇が私を汚した、その傷が、腐って臭っているのです。
+@U 諸徳目|Virtutes
+Curre ad nos, et sequere vestigia illa, in quibus nunquam cades in societate nostra, et Deus curabit te.
+=
+私たちのもとへ走っていらっしゃい。あの足跡をたどりなさい。その上を行くかぎり、私たちの仲間のうちにあって、あなたが倒れることは決してありません。そして神が、あなたを癒やしてくださるでしょう。
+@U 悔い改めた魂、諸徳目に|Ad virtutes poenitens anima
+Ego peccator, qui fugi vitam, plenus ulceribus, veniam ad vos, ut praebeatis mihi scutum redemptionis. O tu omnis militiae regina, et o vos, candida lilia ipsius, cum rosea purpura, inclinate vos ad me, quia peregrina a vobis exulavi, et adjuvate me, ut in sanguine filii Dei possim surgere.
+=
+私は罪びと、命から逃げた者。膿んだ傷に覆われたまま、あなたがたのもとへ参ります。どうか私に、贖いの盾を与えてくださいますように。おお、全軍の女王よ、おお、薔薇色の緋をまとう、女王の白く輝く百合たちよ、私のほうへ身をかがめてください。私は異郷の者となって、あなたがたのもとを離れ、さすらっていました。私を助けてください、神の子の血によって、立ち上がることができるように。
+@N 「全軍の女王（omnis militiae regina）」はピトラの修正。写本は omnis militia regine で、「女王の全軍よ」と、諸徳目全体への呼びかけになる。
+@U 諸徳目|Virtutes
+O anima fugitiva, esto robusta et indue te arma lucis.
+=
+おお、逃げていた魂よ、強くありなさい。光の武具を身にまといなさい。
+@U その魂|Anima illa
+Et o vera medicina, humilitas, praebe mihi auxilium, quia superbia in multis vitiis fregit me, multas cicatrices mihi imponens: nunc fugio ad te, et ideo suscipe me.
+=
+そして、おお、まことの薬よ、謙遜よ、私に助けを与えてください。高慢が、数々の悪徳のうちに私を打ち砕き、多くの傷跡を負わせました。今、私はあなたのもとへ逃げて行きます。だから、私を受け入れてください。
+@U 謙遜|Humilitas
+O omnes virtutes, suscipite lugentem peccatorem, in suis cicatricibus, propter vulnera Christi, et perducite eum ad me.
+=
+おお、すべての徳たちよ、嘆くこの罪びとを、傷跡のあるまま、キリストの傷のゆえに受け入れなさい。そして、私のもとへ連れて来なさい。
+@U 諸徳目|Virtutes
+Volumus te reducere, et nolumus te deserere, et omnis celestis militia gaudet super te: ergo decet nos in symphonia sonare.
+=
+私たちはあなたを連れ帰りたい。あなたを見捨てたくはありません。天の全軍が、あなたのことで喜んでいます。だから私たちは、響きを合わせて歌うのがふさわしいのです。
+@U 謙遜|Humilitas
+O misera filia, volo te amplecti, quia magnus medicus dura et amara vulnera propter te passus est.
+=
+おお、哀れな娘よ、私はあなたを抱きしめたい。大いなる医者が、あなたのために、むごく苦い傷を受けてくださったのだから。
+@U 諸徳目|Virtutes
+O vivens fons, quam magna est suavitas tua, qui faciem istorum in te non amisisti, sed acute praevidisti quomodo eos de angelico casu abstraheres, qui se aestimabant illud habere quod non licet sic stare: unde gaude, filia Sion, quia Deus tibi multos reddit, quos serpens de te abscidere voluit, qui nunc in majori luce fulgent quam prius illorum causa fuisset.
+=
+おお、生ける泉よ、あなたの優しさはなんと大きいことでしょう。あなたは、この者たちの顔を、ご自身のうちから失うことがありませんでした。それどころか、どのようにして彼らを天使の堕落から引き離すかを、鋭く見通しておられました。彼らは、そのように立つことを許されないものを、自分が持っていると思い込んでいたのです。だから喜びなさい、シオンの娘よ。蛇があなたから切り離そうとした多くの者を、神はあなたに返してくださる。彼らは今、かつての身の上よりも、さらに大きな光の中で輝いているのです。
+@S 場面8　悪魔が縛られる
+@U 悪魔|Diabolus
+Quae es, aut unde venis? tu amplexata es me, et ego foras eduxi te. Sed nunc in reversione tua confundis me; ego autem pugna mea dejiciam te.
+=
+お前は誰だ、どこから来た。お前は俺を抱きしめ、俺はお前を外へ連れ出してやった。それなのに今、引き返して俺に恥をかかせる。だが俺は、戦ってお前を打ち倒してやる。
+@U 悔い改めた魂|Poenitens anima
+Ego omnes vias meas malas esse cognovi, et ideo fugi a te; modo autem, o illusor, pugno contra te.
+=
+私は、自分の歩いた道がすべて悪い道であったと知りました。だからお前のもとから逃げたのです。けれども今は、おお、欺く者よ、私はお前と戦う。
+@U その魂|Anima illa
+Inde tu, o regina humilitas, tuo medicamine adjuva me.
+=
+ですから、おお、女王である謙遜よ、あなたの薬で私を助けてください。
+@U 謙遜、勝利に|Humilitas ad Victoriam
+O victoria, quae istum in coelo superasti, curre cum militibus tuis, et omnes ligate diabolum hunc.
+=
+おお、天でこの者を打ち負かした勝利よ、あなたの兵士たちとともに走りなさい。そして皆で、この悪魔を縛り上げなさい。
+@U 勝利、諸徳目に|Victoria ad virtutes
+O fortissimi et gloriosissimi milites, venite et adjuvate me istum fallacem vincere.
+=
+おお、この上なく強く、栄えある兵士たちよ、来なさい。この嘘つきを打ち破るために、私に力を貸しなさい。
+@U 諸徳目|Virtutes
+O dulcissima bellatrix... (v. supra pag. 462)
+=
+おお、この上なく甘美な女戦士よ……（上の462ページを見よ）
+@N 冒頭の言葉だけを記し、場面6で勝利に答えた歌をここでもう一度歌うことを示す。歌の全文は次のとおり。「おお、この上なく甘美な女戦士よ、貪る狼を飲み込んだ、ほとばしる泉の中に立つ方よ。おお、栄光の冠を戴く方よ、私たちは喜んであなたとともに、この欺く者と戦います。」
+@U 謙遜|Humilitas
+Ligate ergo istum, o virtutes praeclarae.
+=
+さあ、この者を縛りなさい、おお、輝かしい徳たちよ。
+@U 諸徳目|Virtutes
+O regina nostra, tibi parebimus, et praecepta tua in omnibus adimplebimus.
+=
+おお、私たちの女王よ、あなたに従います。あなたの命じることを、すべてにおいて成し遂げます。
+@U 勝利|Victoria
+Gaudete, o socii, quia antiquus serpens ligatus est.
+=
+喜びなさい、おお、仲間たちよ。いにしえの蛇は縛られた。
+@U 諸徳目|Virtutes
+Laus tibi, Christe, rex angelorum.
+=
+あなたに讃美を、キリストよ、天使たちの王よ。
+@S 場面9　貞潔と悪魔の最後の論争
+@U 貞潔|Castitas
+In mente altissimi, o Satana, caput tuum conculcavi, et in virginea forma, dulce miraculum colui, ubi Filius Dei venit in mundum: unde dejectus es in omnibus spoliis tuis, et nunc gaudeant omnes qui habitant in coelis, quia venter tuus confusus est.
+=
+至高の方の御心のうちで、おお、サタンよ、私はお前の頭を踏み砕いた。そして処女の姿のうちに、甘美な奇跡をはぐくんだ。そこで神の子が世に来られたのだ。だからお前は、奪い取ったすべてのものもろとも打ち倒された。今こそ、天に住むすべての者が喜ぶがよい。お前の腹は辱められたのだから。
+@U 悪魔|Diabolus
+Tu nescis quid colis, quia venter tuus vacuus est; pulchra forma de viro sumpta est. Ubi transis praeceptum quod Deus in suavi copula praecepit? unde nescis quid sis.
+=
+お前は、自分が何をはぐくんでいるのかも知らない。お前の腹は空っぽなのだからな。美しい姿は男から取られるものだ。神が快い交わりについて命じた掟を、お前はどこで踏み越えているのか。だからお前は、自分が何者なのかも知らないのだ。
+@N 写本には sumpta のあとの est がないという。その場合は「お前の腹には、男から受け取る美しい姿がない」とつながり、子を宿していないことへの嘲りになる。
+@U 貞潔|Castitas
+Quomodo posset me hoc tangere, quod tua suggestio polluit per immunditiam incestus? Unum virum protuli, qui genus humanum ad se congregat contra te per nativitatem suam.
+=
+お前のそそのかしが、汚れた不貞によって穢したものが、どうして私に触れることができよう。私はひとりの男を世に送り出した。その方は、自らの誕生によって、お前に抗して、人類をご自分のもとに集めるのだ。
+@S 場面10　讃歌と、緑の力の終曲
+@U 諸徳目|Virtutes
+O Deus, quis es tu, qui in temetipso hoc magnum consilium habuisti, quod destruxit infernalem haustum in publicanis et peccatoribus, qui nunc lucent in superna bonitate? Unde, o rex, laus sit tibi!
+=
+おお、神よ、あなたはどのような方なのでしょう。ご自身のうちに、この大いなる計らいを抱いておられたとは。その計らいは、徴税人や罪びとたちが飲んだ地獄の一口を打ち消し、彼らは今、天上の善さのうちに輝いています。それゆえ、おお、王よ、あなたに讃美がありますように。
+@N ピトラは脚注で、「一口（haustum）」を「敵（hostem）」の誤記と疑うには及ばないとしている。
+@U 〔諸徳目〕|[Virtutes.]
+O pater omnipotens, ex te fluit fons in igneo amore: perduc filios tuos in rectum ventum velorum aquarum, ita ut et nos eos hoc modo perducamus in coelestem Jerusalem.
+=
+おお、全能の父よ、火のような愛のうちに、あなたから泉が流れ出ます。あなたの子らを、水の上の帆を押す、まっすぐな風の中へ導いてください。私たちもまた、そのようにして彼らを、天のエルサレムへ導くことができるように。
+@U 〔神の子か〕|[Filius Dei?]
+In principio omnes creaturae viruerunt, in medio flores floruerunt; postea viriditas descendit, et istud vir praeliator vidit, et dixit: Hoc [tempus] scio, sed aureus numerus nondum est plenus. Tu ergo, Paternum speculum, aspice; in corpore meo fatigationem sustineo, parvuli etiam mei deficiunt. Nunc memor esto quod plenitudo quae in primo facta est, arescere non debuit, et tunc in te habuisti quod oculus tuus nunquam cederet, usque dum corpus meum videres plenum gemmarum. Nam me fatigat quod omnia membra mea in irrisionem vadunt. Pater, vide, vulnera mea tibi ostendo. Ergo nunc, omnes homines, genua vestra ad patrem vestrum flectite, ut vobis manum suam porrigat.
+=
+はじめに、すべての被造物は緑に萌えた。中ごろに、花々が咲いた。そのあと、緑の力は衰えていった。戦う男はそれを見て、言った。「この［時］を私は知っている。だが、黄金の数はまだ満ちていない。だから、父の鏡よ、ご覧ください。私はこのからだに疲れを負い、私の幼い者たちも力尽きていきます。今、思い起こしてください。はじめに造られた満ちあふれるものは、枯れるはずではなかったことを。あのときあなたは、宝石に満ちた私のからだを見る日まで、決して目をそらすまいと、ご自身のうちに定めておられたことを。私のからだのすべての肢体が嘲りにさらされていることが、私を疲れさせるのです。父よ、ご覧ください、私の傷をあなたにお見せします。」
+だから今、すべての人よ、あなたがたの父に向かって膝を折りなさい。父があなたがたに手を差し伸べてくださるように。
+@N 写本には話者名がなく、「神の子か」はピトラの推測。「時（tempus）」もピトラの補いである。訳文のかぎ括弧は訳者が付けた。
