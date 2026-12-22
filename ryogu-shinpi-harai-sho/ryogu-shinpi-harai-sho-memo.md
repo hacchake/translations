@@ -24,3 +24,4 @@
   - 『日所作祓鈔』との前後は、題下の注から改稿と推定。確証はない。
   - 図版：images/ryogu-shinpi-harai-sho-k15-kanto.jpg、images/ryogu-shinpi-harai-sho-k22-okugaki.jpg →「全回の目次」の後。
 - 残り：なし（全2回完成）。公開待ち。
+- 追記（2026-12-22）：NDLサーチ「両宮深秘祓」を確認。現代語訳は見当たらず。題名行の#を外し、書誌に「確認の範囲」を加えた。

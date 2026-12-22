@@ -15,3 +15,4 @@
 - 既訳：Web検索では翻刻・現代語訳とも確認できず。『信濃史料』『飯山市誌』などに翻刻がある可能性は未確認。NDLサーチは未検索（アクセス制限）。
 - 図版：images/kosugesan-ganryuji-ryakuengi-k04-kanto.jpg（本文の始まり）、images/kosugesan-ganryuji-ryakuengi-k09-hashiramatsu.jpg（柱松の丁）→「主な登場人物と用語」の末尾。noteへの画像アップが必要。
 - check_note.py は、底本がかな交じりのため、原文と訳の順序の判定方法を変えてある。
+- 追記（2026-12-22）：NDLサーチ「小菅山　縁起」を確認。現代語訳は見当たらず。題名行の#を外し、書誌に「確認の範囲」を加えた。

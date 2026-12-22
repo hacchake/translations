@@ -17,3 +17,4 @@
 - 既訳：Web検索では翻刻・現代語訳とも確認できず。NDLサーチは未検索（アクセス制限が続いていたため）。公開前に確認する。
 - 図版：images/nukemairi-yume-monogatari-k07.jpg（7コマ左）→「主な登場人物と用語」の末尾。images/nukemairi-yume-monogatari-k32.jpg（32コマ右）→「全体のまとめ」の直前。どちらもnoteへの画像アップが必要。
 - 組み立て：src/draft.txt → mkorig.py → orig.txt、訳と合わせた units.txt → build.py。以後の直しは units.txt にする。
+- 追記（2026-12-22）：NDLサーチ「抜参夢物語」を確認。現代語訳は見当たらず。題名行の#を外し、書誌に「確認の範囲」を加えた。
