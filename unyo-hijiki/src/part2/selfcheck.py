@@ -26,7 +26,7 @@ def check(s):
                 if w and w not in body: r.append(f'人物・用語欄の「{w}」が本文に無い')
         # 本文の「誰々：」型の話者が欄にあるか
         for w in set(re.findall(r'^\**([^\s：*「」]{1,12})\**：「?',body,re.M)):
-            if w not in m[1] and not re.search(r'〈(欄外|朱|傍|訓|割注)',w) and '【ルビ' not in w and not re.match('（?(注|図版)',w): r.append(f'話者「{w}」が欄に無い')
+            if w not in m[1] and not re.search(r'〈(欄外|朱|傍|訓|割注|別筆)',w) and '【ルビ' not in w and not re.match('（?(注|図版)',w): r.append(f'話者「{w}」が欄に無い')
     for u in re.split(r'^### (?=段落)',s,flags=re.M)[1:]:
         q=u.split('\n### 解説')[0]; n=q.count('読み不確か')
         ps=[x for x in q.split('\n\n')[1:] if x.strip()]
