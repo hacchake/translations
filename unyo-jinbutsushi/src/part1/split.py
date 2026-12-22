@@ -1,7 +1,7 @@
 import re
 from pathlib import Path
 H=Path(__file__).parent; d=(H/'draft.txt').read_text(encoding='utf-8')
-d=re.sub(r'^###.*\n','',d).replace('[29右]（白）\n','')
+d=re.sub(r'^###.*\n','',d)
 JOIN=[]
 for j in JOIN: assert f'\n[{j}]\n' in d,j; d=d.replace(f'\n[{j}]\n','')
 d=re.sub(r'\n\[\d+[左右]?\]\n','\n',d); d=re.sub(r'^\[\d+[左右]?\]\n','',d)
