@@ -9,3 +9,4 @@
 - 図版：段落1＝hachiman-c04-kanto.jpg、段落15＝hachiman-c10-isora.jpg、段落39＝hachiman-c21-tanjo.jpg（第1回）
 - 第2回：37段落。訳・解説・まとめ・照合（24左〜40右を開き直して照合、30右「恠實」の1か所を訂正）まで完成。図版：段落10＝hachiman-c29-choujo.jpg、段落23＝hachiman-c34-yaawase.jpg、段落37＝hachiman-c40-jokan-matsu.jpg
 - 第3・4回の境目：62右「サテモ一條院ノ御時」（鷹ハトヤの話）から第4回。
+- 第3回：39段落。訳・解説・まとめ・照合（43左〜62右を開き直して照合、44左「絑」を訂正、45右「蓬」・45左「苦」・50左「ケ」に不確かの印）まで完成。図版：段落1＝hachiman-c43-gekan-kanto.jpg、段落13＝hachiman-c49-yauchi.jpg、段落23＝hachiman-c54-ookaze.jpg
