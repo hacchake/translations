@@ -1,6 +1,6 @@
 # 訳の置き換え：fixt.py 表（旧TAB新）。part1/t*.txt と head/tail を通して、ちょうど1か所だけ直す
 import sys,glob
-F=sorted(glob.glob('part1/*.txt')+glob.glob('part1/*.md'));F=[f for f in F if 'units' not in f]
+F=sorted(glob.glob("part1/*.txt")+glob.glob("part1/*.md")+glob.glob("part1/conf.json"));F=[f for f in F if "units" not in f]
 T={f:open(f,encoding='utf-8').read() for f in F}
 for l in open(sys.argv[1],encoding='utf-8'):
     l=l.rstrip('\n')
