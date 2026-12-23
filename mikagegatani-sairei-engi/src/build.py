@@ -5,9 +5,9 @@ n=sys.argv[1]; R=Path(__file__).parent.parent; H=R/f'part{n}'; rd=lambda x:(H/x)
 c=json.loads(rd('conf.json')); K=lambda x:dict(l.split('|',1) for l in rd(x).strip().split('\n'))
 parts,sok,fig=K('parts.txt'),K('sokatsu.txt'),K('figs.txt')
 bib=(R/'src'/'biblio-common.md').read_text(encoding='utf-8')
-figs='底本の画像から計%d点（4・5・8コマ）。'%len(fig)
+figs='底本の画像から計%d点（2・3・4・6コマ）。'%len(fig)
 for k,v in {'RANGE':c['range'],'FIGS':figs,'NOTE':c['note'],'CHECK':c['check'],'TAGS':c['tags']}.items(): bib=bib.replace(f'@@{k}@@',v)
-out=[rd('head.md').rstrip()+'\n']; tr=[f'埴生八幡宮縁起大略の翻刻（京都大学附属図書館所蔵 谷村文庫 RB00009150、{c["koma"]}）','']
+out=[rd('head.md').rstrip()+'\n']; tr=[f'御影像谷祭礼縁起の翻刻（京都大学附属図書館所蔵 平松文庫 RB00006118、{c["koma"]}）','']
 us=re.split(r'^@@',rd('units.txt'),flags=re.M)[1:]; allo=''
 for u in us:
     h,b=u.split('\n',1); i,t,k=h.split('|'); o,b=b.split('\n==訳\n'); y,e=b.split('\n==解\n'); allo+=o
