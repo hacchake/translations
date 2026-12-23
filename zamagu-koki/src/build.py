@@ -12,7 +12,7 @@ us=re.split(r'^@@',rd('units.txt'),flags=re.M)[1:]; allo=''
 for u in us:
     h,b=u.split('\n',1); i,t,k=h.split('|'); o,b=b.split('\n==訳\n'); y,e=b.split('\n==解\n'); allo+=o
     q=o.count('読み不確か')
-    if q: y=y.strip()+f'\n〔この段の原文には、読みの確かでない字が{q}か所ある〕'
+    if q: y=y.strip()+f'\n〔この段の原文には、読みの確かでない所が{q}か所ある〕'
     if i in parts: out+=['## '+parts[i]+'\n']
     if i in fig: cap,f=fig[i].split('|'); out+=[f'（図版：{cap}。国立公文書館所蔵。画像ファイル zamagu-{f}.jpg）\n']
     out+=[f'### 段落{i}　{t}\n',o.strip()+'\n',y.strip()+'\n','### 解説\n',e.strip()+'\n','---\n']
