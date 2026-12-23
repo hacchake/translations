@@ -19,7 +19,7 @@ for u in us:
     tr+=[f'[{i} {t}／{k}コマ]',o.strip(),'']
     if i in sok: out+=['### この部の総括\n',sok[i]+'\n','---\n']
 q=allo.count('読み不確か'); a=len(re.sub(r'〔.*?〕|\s','',allo)); assert q,'読み不確か0件の時は書誌の文を変える'
-out.append(rd('tail0.md').rstrip()+'\n\n'+bib.rstrip()+'\n')
+out.append(rd('tail0.md').rstrip()+'\n\n'+bib.strip()+'\n')
 s='\n'.join(out).replace('@@Q@@',str(q)).replace('@@P@@',f'{q/a:.2%}'.replace('%','パーセント')); assert '@@' not in s
 (R/'sumiyoshi-kiko-note.md').write_text(s,encoding='utf-8',newline='\n')
 (R/'sumiyoshi-kiko-transcription.txt').write_text('\n'.join(tr),encoding='utf-8',newline='\n')
