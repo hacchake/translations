@@ -7,7 +7,7 @@ parts,sok,fig=K('parts.txt'),K('sokatsu.txt'),K('figs.txt')
 bib=(R/'src'/'biblio-common.md').read_text(encoding='utf-8')
 figs='底本の画像から計%d点（%sコマ）。'%(len(fig),'、'.join(str(int(re.search(r'c(\d+)-',v)[1])) for v in fig.values()))
 for k,v in {'RANGE':c['range'],'FIGS':figs,'NOTE':c['note'],'CHECK':c['check'],'TAGS':c['tags']}.items(): bib=bib.replace(f'@@{k}@@',v)
-out=[rd('head.md').rstrip()+'\n']; tr=[f'有馬山温泉記の翻刻（国立公文書館所蔵 218-0038-0053、{c["koma"]}）','']
+out=[rd('head.md').rstrip()+'\n']; tr=[f'住吉太神宮諸神事之次第記録の翻刻（国立公文書館所蔵 218-0038、{c["koma"]}）','']
 us=re.split(r'^@@',rd('units.txt'),flags=re.M)[1:]; allo=''
 for u in us:
     h,b=u.split('\n',1); i,t,k=h.split('|'); o,b=b.split('\n==訳\n'); y,e=b.split('\n==解\n'); allo+=o
