@@ -5,9 +5,9 @@ n=sys.argv[1]; R=Path(__file__).parent.parent; H=R/f'part{n}'; rd=lambda x:(H/x)
 c=json.loads(rd('conf.json')); K=lambda x:dict(l.split('|',1) for l in rd(x).strip().split('\n'))
 parts,sok,fig=K('parts.txt'),K('sokatsu.txt'),K('figs.txt')
 bib=(R/'src'/'biblio-common.md').read_text(encoding='utf-8')
-figs='底本の画像から計%d点（3・6・8・15コマ）。'%len(fig)
+figs='底本の画像から計%d点（1・3・4コマ）。'%len(fig)
 for k,v in {'RANGE':c['range'],'FIGS':figs,'NOTE':c['note'],'CHECK':c['check'],'TAGS':c['tags']}.items(): bib=bib.replace(f'@@{k}@@',v)
-out=[rd('head.md').rstrip()+'\n']; tr=[f'難波旧地考の翻刻（国立公文書館所蔵 218-0038-0042、{c["koma"]}）','']
+out=[rd('head.md').rstrip()+'\n']; tr=[f'円珠庵契沖阿闍梨行実の翻刻（国立公文書館所蔵 218-0038-0070、{c["koma"]}）','']
 us=re.split(r'^@@',rd('units.txt'),flags=re.M)[1:]; allo=''
 for u in us:
     h,b=u.split('\n',1); i,t,k=h.split('|'); o,b=b.split('\n==訳\n'); y,e=b.split('\n==解\n'); allo+=o
@@ -18,7 +18,7 @@ for u in us:
     out+=[f'### 段落{i}　{t}\n',o.strip()+'\n',y.strip()+'\n','### 解説\n',e.strip()+'\n','---\n']
     tr+=[f'[{i} {t}／{k}コマ]',o.strip(),'']
     if i in sok: out+=['### この部の総括\n',sok[i]+'\n','---\n']
-q=allo.count('読み不確か'); a=len(re.sub(r'〔.*?〕|\s','',allo))
+q=allo.count('読み不確か'); a=len(re.sub(r'〔.*?〕|\s','',allo)); assert q==0
 out.append(rd('tail0.md').rstrip()+'\n\n'+bib.strip()+'\n')
 s='\n'.join(out).replace('@@Q@@',str(q)).replace('@@P@@',f'{q/a:.2%}'.replace('%','パーセント')); assert '@@' not in s
 (R/'keichu-gyojitsu-note.md').write_text(s,encoding='utf-8',newline='\n')
