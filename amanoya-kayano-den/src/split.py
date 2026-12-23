@@ -2,7 +2,7 @@ import re,sys
 from pathlib import Path
 H=Path(__file__).parent.parent/("part"+sys.argv[1]); d=(H.parent/'src'/'draft.txt').read_text(encoding='utf-8')
 START,END=(H/'range.txt').read_text(encoding='utf-8').strip().split('|')
-d=re.sub(r'\n\[\d+[左右]?\]\n','\n',d); d=re.sub(r'^\[\d+[左右]?\]\n','',d)
+d=re.sub(r'\n\[[AB]\d+[左右]\]\n','\n',d); d=re.sub(r'^\[[AB]\d+[左右]\]\n','',d)
 def loc(k,f=0):
     m=re.compile(r'\n?'.join(map(re.escape,k))).search(d,f); assert m,k; return m.start()
 a=loc(START); z=loc(END,a) if END else len(d); d=d[a:z]
