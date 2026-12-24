@@ -31,7 +31,7 @@
 [x] ryosha-sankei-nikki/ryosha-sankei-nikki-note-1.md → 新版 ryosha-sankei-nikki/ryosha-sankei-nikki-note-1-otona.md
 [x] mikagegatani-sairei-engi/mikagegatani-sairei-engi-note.md → 新版 mikagegatani-sairei-engi/mikagegatani-sairei-engi-note-otona.md
 [x] hanyu-hachiman-engi/hanyu-hachiman-engi-note.md → 新版 hanyu-hachiman-engi/hanyu-hachiman-engi-note-otona.md
-[ ] saisei-kiko-kiso/saisei-kiko-kiso-note.md
+[x] saisei-kiko-kiso/saisei-kiko-kiso-note.md → 新版 saisei-kiko-kiso/saisei-kiko-kiso-note-otona.md
 [ ] keichu-gyojitsu/keichu-gyojitsu-note.md
 [ ] naniwa-kyuchi-ko/naniwa-kyuchi-ko-note.md
 [ ] amanoya-kayano-den/amanoya-kayano-den-note.md
