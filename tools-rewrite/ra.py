@@ -81,7 +81,7 @@ def main():
             assert v and not re.search(r'^(#|---|@@|==|\d+\.)',v,re.M),(k,'使えない行頭')
             if y=='T':
                 z=re.search(r'〔この段の[^〕]*〕',old)
-                if z and '〔この段の' not in v: v+='\n\n'+re.sub('、','',z[0])
+                if z and '〔この段の' not in v: v+='\n'+re.sub('、','',z[0])
                 for r,z in ((r'〔[^〕]*〕','注記'),(r'\d{3,4}年','年')):
                     o=re.findall(r,old); w=re.findall(r,v)
                     if len(o)!=len(w): print('  注意',k,n,z,o,'→',w)
