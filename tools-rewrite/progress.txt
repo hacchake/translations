@@ -2,7 +2,7 @@
 基準: 21日以前の文体。一文50〜80字、読点100字に2〜4個、比較・背景・概念で論を運ぶ。翻刻と訳は変えない。
 手順: rw.py show → 新しい文を書く → rw.py apply → 作品の点検 → コミット。公開済みの3作品は対象外。
 
-[ ] honrenji-yuraiki/honrenji-yuraiki-note-1.md
+[x] honrenji-yuraiki/honrenji-yuraiki-note-1.md
 [ ] gion-gozu-engi/gion-gozu-engi-note-1.md
 [ ] asakusa-kanzeon-ryakuki/asakusa-kanzeon-ryakuki-note-2.md
 [ ] asakusa-kanzeon-ryakuki/asakusa-kanzeon-ryakuki-note-1.md
