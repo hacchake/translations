@@ -56,7 +56,7 @@
 [x] unshu-tachibana-no-maki/unshu-tachibana-no-maki-note.md → 新版 unshu-tachibana-no-maki/unshu-tachibana-no-maki-note-otona.md
 [x] shinju-mondo-kyuso/shinju-mondo-kyuso-note.md → 新版 shinju-mondo-kyuso/shinju-mondo-kyuso-note-otona.md
 [x] kyoko-shinron/kyoko-shinron-note-part3.md → 新版 kyoko-shinron/kyoko-shinron-note-part3-otona.md
-[ ] kyoko-shinron/kyoko-shinron-note-part2.md
+[x] kyoko-shinron/kyoko-shinron-note-part2.md → 新版 kyoko-shinron/kyoko-shinron-note-part2-otona.md
 [ ] kyoko-shinron/kyoko-shinron-note-part1.md
 [ ] unyo-hijiki/unyo-hijiki-note-part3.md
 [ ] unyo-hijiki/unyo-hijiki-note-part2.md
@@ -83,4 +83,3 @@
 [ ] coppee-sabots-petit-wolff/coppee-sabots-petit-wolff-note.md
 [ ] ordo-virtutum/ordo-virtutum-note.md
 
-(作業中) 恐惶神論第2回 @@1-56 は new/kyoko2-a.txt に保存済み。次は @@57 から kyoko2-b.txt へ
