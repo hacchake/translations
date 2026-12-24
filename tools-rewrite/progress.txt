@@ -70,7 +70,7 @@
 [x] mitsudomoe-yakumo-katakiuchi/mitsudomoe-yakumo-katakiuchi-note.md → 新版 mitsudomoe-yakumo-katakiuchi/mitsudomoe-yakumo-katakiuchi-note-otona.md
 [x] okinokuni-sanbutsu-ezu/okinokuni-sanbutsu-ezu-note.md → 新版 okinokuni-sanbutsu-ezu/okinokuni-sanbutsu-ezu-note-otona.md
 [x] taisha-zakki/taisha-zakki-note.md → 新版 taisha-zakki/taisha-zakki-note-otona.md
-[ ] izumo-koyoden/izumo-koyoden-note-part5.md
+[x] izumo-koyoden/izumo-koyoden-note-part5.md → 新版 izumo-koyoden/izumo-koyoden-note-part5-otona.md
 [ ] izumo-koyoden/izumo-koyoden-note-part4.md
 [ ] izumo-koyoden/izumo-koyoden-note-part3.md
 [ ] izumo-koyoden/izumo-koyoden-note-part2.md
@@ -83,4 +83,3 @@
 [ ] coppee-sabots-petit-wolff/coppee-sabots-petit-wolff-note.md
 [ ] ordo-virtutum/ordo-virtutum-note.md
 
-(作業中) 出雲孝養伝5 @@1-48 は new/koyo5-a.txt、次は @@49(段落22)から koyo5-b.txt へ
