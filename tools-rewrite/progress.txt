@@ -50,8 +50,8 @@
 [x] hachiman-gudokun/hachiman-gudokun-note-part1.md → 新版 hachiman-gudokun/hachiman-gudokun-note-part1-otona.md
 [x] katsuoji-engi/katsuoji-engi-note.md → 新版 katsuoji-engi/katsuoji-engi-note-otona.md
 [x] sumiyoshi-nenchu-gyoji/sumiyoshi-nenchu-gyoji-note.md → 新版 sumiyoshi-nenchu-gyoji/sumiyoshi-nenchu-gyoji-note-otona.md
-[ ] zagaki/zagaki-note-part2.md
-[ ] zagaki/zagaki-note-part1.md
+[x] zagaki/zagaki-note-part2.md → 新版 zagaki/zagaki-note-part2-otona.md
+[x] zagaki/zagaki-note-part1.md → 新版 zagaki/zagaki-note-part1-otona.md
 [ ] izumoji-nikki/izumoji-nikki-note.md
 [ ] unshu-tachibana-no-maki/unshu-tachibana-no-maki-note.md
 [ ] shinju-mondo-kyuso/shinju-mondo-kyuso-note.md
