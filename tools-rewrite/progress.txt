@@ -60,7 +60,7 @@
 [x] kyoko-shinron/kyoko-shinron-note-part1.md → 新版 kyoko-shinron/kyoko-shinron-note-part1-otona.md
 [x] unyo-hijiki/unyo-hijiki-note-part3.md → 新版 unyo-hijiki/unyo-hijiki-note-part3-otona.md
 [x] unyo-hijiki/unyo-hijiki-note-part2.md → 新版 unyo-hijiki/unyo-hijiki-note-part2-otona.md
-[ ] unyo-hijiki/unyo-hijiki-note-part1.md
+[x] unyo-hijiki/unyo-hijiki-note-part1.md → 新版 unyo-hijiki/unyo-hijiki-note-part1-otona.md
 [ ] unyo-jinbutsushi/unyo-jinbutsushi-note-part2.md
 [ ] unyo-jinbutsushi/unyo-jinbutsushi-note-part1.md
 [ ] taisha-shi/taisha-shi-note-part3.md
@@ -83,4 +83,3 @@
 [ ] coppee-sabots-petit-wolff/coppee-sabots-petit-wolff-note.md
 [ ] ordo-virtutum/ordo-virtutum-note.md
 
-(作業中) 雲陽秘事記第1回 @@1-34 は new/unyo1-a.txt に保存済み。次は @@35(段落15)から unyo1-b.txt へ。全部できたら cat で unyo1.txt
