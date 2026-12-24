@@ -82,3 +82,5 @@
 [ ] nakatomi-harae-suikaden/nakatomi-harae-suikaden-note.md
 [ ] coppee-sabots-petit-wolff/coppee-sabots-petit-wolff-note.md
 [ ] ordo-virtutum/ordo-virtutum-note.md
+
+(作業中) 神儒問答 @@1-71 は new/shinju-a.txt,shinju-b.txt に保存済み。次は @@72 から shinju-c.txt へ
