@@ -62,7 +62,7 @@
 [x] unyo-hijiki/unyo-hijiki-note-part2.md → 新版 unyo-hijiki/unyo-hijiki-note-part2-otona.md
 [x] unyo-hijiki/unyo-hijiki-note-part1.md → 新版 unyo-hijiki/unyo-hijiki-note-part1-otona.md
 [x] unyo-jinbutsushi/unyo-jinbutsushi-note-part2.md → 新版 unyo-jinbutsushi/unyo-jinbutsushi-note-part2-otona.md
-[ ] unyo-jinbutsushi/unyo-jinbutsushi-note-part1.md
+[x] unyo-jinbutsushi/unyo-jinbutsushi-note-part1.md → 新版 unyo-jinbutsushi/unyo-jinbutsushi-note-part1-otona.md
 [ ] taisha-shi/taisha-shi-note-part3.md
 [ ] taisha-shi/taisha-shi-note-part2.md
 [ ] taisha-shi/taisha-shi-note-part1.md

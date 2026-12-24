@@ -103,4 +103,4 @@ def main():
         p.write_text(out,encoding='utf-8',newline='\n')
         print('差し替え',len(new),'/',len(E),'題',len(H)-len(hm),'題が無い',hm,'→',p)
         sys.argv=['',"stat",f]; main()
-main()
+if __name__=="__main__": main()
