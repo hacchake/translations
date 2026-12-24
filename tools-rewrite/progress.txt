@@ -38,7 +38,7 @@
 [x] kojima-wakasa-osaka-monogatari/kojima-wakasa-osaka-monogatari-note.md → 新版 kojima-wakasa-osaka-monogatari/kojima-wakasa-osaka-monogatari-note-otona.md
 [x] nakayamadera-raiyuki/nakayamadera-raiyuki-note.md → 新版 nakayamadera-raiyuki/nakayamadera-raiyuki-note-otona.md
 [x] sumiyoshi-kiko/sumiyoshi-kiko-note.md → 新版 sumiyoshi-kiko/sumiyoshi-kiko-note-otona.md
-[ ] kinai-chika-ki/kinai-chika-ki-note.md
+[x] kinai-chika-ki/kinai-chika-ki-note.md → 新版 kinai-chika-ki/kinai-chika-ki-note-otona.md
 [ ] yu-naniwa-ki/yu-naniwa-ki-note.md
 [ ] zamagu-koki/zamagu-koki-note.md
 [ ] setsuyo-ochiboshu/setsuyo-ochiboshu-note.md
