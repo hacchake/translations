@@ -22,7 +22,7 @@
 [x] chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-5.md → 新版 chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-5-otona.md
 [x] chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-4.md → 新版 chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-4-otona.md
 [x] chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-3.md → 新版 chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-3-otona.md
-[ ] chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-2.md
+[x] chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-2.md → 新版 chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-2-otona.md
 [ ] chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-1.md
 [ ] tokugan-kidan/tokugan-kidan-note-4.md
 [ ] tokugan-kidan/tokugan-kidan-note-3.md
