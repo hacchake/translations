@@ -2,10 +2,10 @@
 基準: 21日以前の文体。一文50〜80字、読点100字に2〜4個、比較・背景・概念で論を運ぶ。翻刻と訳は変えない。
 手順: rw.py show → 新しい文を書く → rw.py apply → 作品の点検 → コミット。公開済みの3作品は対象外。
 
-[x] honrenji-yuraiki/honrenji-yuraiki-note-1.md
-[x] gion-gozu-engi/gion-gozu-engi-note-1.md
-[x] asakusa-kanzeon-ryakuki/asakusa-kanzeon-ryakuki-note-2.md
-[x] asakusa-kanzeon-ryakuki/asakusa-kanzeon-ryakuki-note-1.md
+[x] honrenji-yuraiki/honrenji-yuraiki-note-1.md → 新版 honrenji-yuraiki/honrenji-yuraiki-note-1-otona.md
+[x] gion-gozu-engi/gion-gozu-engi-note-1.md → 新版 gion-gozu-engi/gion-gozu-engi-note-1-otona.md
+[x] asakusa-kanzeon-ryakuki/asakusa-kanzeon-ryakuki-note-2.md → 新版 asakusa-kanzeon-ryakuki/asakusa-kanzeon-ryakuki-note-2-otona.md
+[x] asakusa-kanzeon-ryakuki/asakusa-kanzeon-ryakuki-note-1.md → 新版 asakusa-kanzeon-ryakuki/asakusa-kanzeon-ryakuki-note-1-otona.md
 [ ] tenkawa-benzaiten-engi/tenkawa-benzaiten-engi-note-1.md
 [ ] horaiji-ryakuengi/horaiji-ryakuengi-note-2.md
 [ ] horaiji-ryakuengi/horaiji-ryakuengi-note-1.md
