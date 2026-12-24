@@ -75,7 +75,7 @@
 [x] izumo-koyoden/izumo-koyoden-note-part3.md → 新版 izumo-koyoden/izumo-koyoden-note-part3-otona.md
 [x] izumo-koyoden/izumo-koyoden-note-part2.md → 新版 izumo-koyoden/izumo-koyoden-note-part2-otona.md
 [x] izumo-koyoden/izumo-koyoden-note-part1.md → 新版 izumo-koyoden/izumo-koyoden-note-part1-otona.md
-[ ] kosugesan-ganryuji-ryakuengi/kosugesan-ganryuji-ryakuengi-note.md
+[x] kosugesan-ganryuji-ryakuengi/kosugesan-ganryuji-ryakuengi-note.md → 新版 kosugesan-ganryuji-ryakuengi/kosugesan-ganryuji-ryakuengi-note-otona.md
 [ ] daijingu-shin-no-mihashira-ki/daijingu-shin-no-mihashira-ki-note.md
 [ ] yoshizaki-yomeodoshi-engi/yoshizaki-yomeodoshi-engi-note.md
 [ ] nukemairi-yume-monogatari/nukemairi-yume-monogatari-note.md
