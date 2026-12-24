@@ -46,7 +46,7 @@
 [x] arimayama-onsenki/arimayama-onsenki-note.md → 新版 arimayama-onsenki/arimayama-onsenki-note-otona.md
 [x] hachiman-gudokun/hachiman-gudokun-note-part4.md → 新版 hachiman-gudokun/hachiman-gudokun-note-part4-otona.md
 [x] hachiman-gudokun/hachiman-gudokun-note-part3.md → 新版 hachiman-gudokun/hachiman-gudokun-note-part3-otona.md
-[ ] hachiman-gudokun/hachiman-gudokun-note-part2.md
+[x] hachiman-gudokun/hachiman-gudokun-note-part2.md → 新版 hachiman-gudokun/hachiman-gudokun-note-part2-otona.md
 [ ] hachiman-gudokun/hachiman-gudokun-note-part1.md
 [ ] katsuoji-engi/katsuoji-engi-note.md
 [ ] sumiyoshi-nenchu-gyoji/sumiyoshi-nenchu-gyoji-note.md
