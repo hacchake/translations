@@ -21,7 +21,7 @@ for u in us:
 q=allo.count('読み不確か'); a=len(re.sub(r'〔.*?〕|\s','',allo))
 out.append(rd('tail0.md').rstrip()+'\n\n'+bib.strip()+'\n')
 s='\n'.join(out).replace('@@Q@@',str(q)).replace('@@P@@',f'{q/a:.2%}'.replace('%','パーセント')); assert '@@' not in s
-(R/f'guzu-engi-homotsu-note-1.md').write_text(s,encoding='utf-8',newline='\n')
+(R/f'guzu-engi-homotsu-note-{n}.md').write_text(s,encoding='utf-8',newline='\n')
 (R/f'guzu-engi-homotsu-transcription-{n}.txt').write_text('\n'.join(tr),encoding='utf-8',newline='\n')
 print('単位',len(us),'原文字数',a,'読み不確か',q,f'{q/a:.2%}','字数',len(re.sub(r'\s','',s)))
 m=s.split('## 全体のまとめ')[1].split('## 書誌')[0]
