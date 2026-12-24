@@ -1,6 +1,6 @@
 # 会話の記録(jsonl)の usage から、書き直しに使ったトークン数を作品ごとに集計する
 # 使い方: py -3.12 -X utf8 tools-rewrite/tokens.py 記録.jsonl
-# 区切り: 「rw.py apply 記事.md」を実行した応答まで(その応答を含む)を、その記事の分とする
+# 区切り: 「r[wa].py apply 記事.md」を実行した応答まで(その応答を含む)を、その記事の分とする
 import json,sys,re,datetime
 rows={};order=[];start=None
 for l in open(sys.argv[1],encoding='utf-8'):
@@ -25,8 +25,9 @@ segs=[];cur=[0]*4;tot=[0]*4;n=0
 for k in order:
     r=rows[k];add(cur,r['u']);add(tot,r['u']);n+=1
     a=None
-    if 'rw.py apply' in r['cmd']:
-        a=re.search(r'([\w-]+-note-\d+)\.md',r['cmd'][r['cmd'].index('@@1'):] if '@@1' in r['cmd'] else r['cmd'])
+    m1=re.search(r'(?:rw|ra)\.py apply',r['cmd'])
+    if m1:
+        a=re.search(r'([\w-]+-note(?:-part)?-?\d*)(?:-otona)?\.md',r['cmd'][m1.start():]) or re.search(r'([\w-]+-note(?:-part)?-?\d*)(?:-otona)?\.md',r['cmd'])
     if a: segs.append((a[1],n,cur));cur=[0]*4;n=0
 if n:segs.append(('(作業中・まだ差し替えていない分)',n,cur))
 J=lambda t:(datetime.datetime.fromisoformat(t.replace('Z','+00:00'))+datetime.timedelta(hours=9)).strftime('%Y-%m-%d %H:%M')
