@@ -12,8 +12,8 @@
 [x] sango-hakajo/sango-hakajo-note-2.md → 新版 sango-hakajo/sango-hakajo-note-2-otona.md
 [x] sango-hakajo/sango-hakajo-note-1.md → 新版 sango-hakajo/sango-hakajo-note-1-otona.md
 [x] angoji-engi/angoji-engi-note-1.md → 新版 angoji-engi/angoji-engi-note-1-otona.md
-[ ] tosen-kidan/tosen-kidan-note-5.md
-[ ] tosen-kidan/tosen-kidan-note-4.md
+[x] tosen-kidan/tosen-kidan-note-5.md → 新版 tosen-kidan/tosen-kidan-note-5-otona.md
+[x] tosen-kidan/tosen-kidan-note-4.md → 新版 tosen-kidan/tosen-kidan-note-4-otona.md
 [ ] tosen-kidan/tosen-kidan-note-3.md
 [ ] tosen-kidan/tosen-kidan-note-2.md
 [ ] tosen-kidan/tosen-kidan-note-1.md
