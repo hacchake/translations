@@ -33,7 +33,7 @@
 [x] hanyu-hachiman-engi/hanyu-hachiman-engi-note.md → 新版 hanyu-hachiman-engi/hanyu-hachiman-engi-note-otona.md
 [x] saisei-kiko-kiso/saisei-kiko-kiso-note.md → 新版 saisei-kiko-kiso/saisei-kiko-kiso-note-otona.md
 [x] keichu-gyojitsu/keichu-gyojitsu-note.md → 新版 keichu-gyojitsu/keichu-gyojitsu-note-otona.md
-[ ] naniwa-kyuchi-ko/naniwa-kyuchi-ko-note.md
+[x] naniwa-kyuchi-ko/naniwa-kyuchi-ko-note.md → 新版 naniwa-kyuchi-ko/naniwa-kyuchi-ko-note-otona.md
 [ ] amanoya-kayano-den/amanoya-kayano-den-note.md
 [ ] kojima-wakasa-osaka-monogatari/kojima-wakasa-osaka-monogatari-note.md
 [ ] nakayamadera-raiyuki/nakayamadera-raiyuki-note.md
