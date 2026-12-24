@@ -80,6 +80,6 @@
 [x] yoshizaki-yomeodoshi-engi/yoshizaki-yomeodoshi-engi-note.md → 新版 yoshizaki-yomeodoshi-engi/yoshizaki-yomeodoshi-engi-note-otona.md
 [x] nukemairi-yume-monogatari/nukemairi-yume-monogatari-note.md → 新版 nukemairi-yume-monogatari/nukemairi-yume-monogatari-note-otona.md
 [x] nakatomi-harae-suikaden/nakatomi-harae-suikaden-note.md → 新版 nakatomi-harae-suikaden/nakatomi-harae-suikaden-note-otona.md
-[ ] coppee-sabots-petit-wolff/coppee-sabots-petit-wolff-note.md
+[x] coppee-sabots-petit-wolff/coppee-sabots-petit-wolff-note.md → 新版 coppee-sabots-petit-wolff/coppee-sabots-petit-wolff-note-otona.md
 [ ] ordo-virtutum/ordo-virtutum-note.md
 
