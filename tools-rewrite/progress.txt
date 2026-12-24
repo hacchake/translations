@@ -78,9 +78,8 @@
 [x] kosugesan-ganryuji-ryakuengi/kosugesan-ganryuji-ryakuengi-note.md → 新版 kosugesan-ganryuji-ryakuengi/kosugesan-ganryuji-ryakuengi-note-otona.md
 [x] daijingu-shin-no-mihashira-ki/daijingu-shin-no-mihashira-ki-note.md → 新版 daijingu-shin-no-mihashira-ki/daijingu-shin-no-mihashira-ki-note-otona.md
 [x] yoshizaki-yomeodoshi-engi/yoshizaki-yomeodoshi-engi-note.md → 新版 yoshizaki-yomeodoshi-engi/yoshizaki-yomeodoshi-engi-note-otona.md
-[ ] nukemairi-yume-monogatari/nukemairi-yume-monogatari-note.md
+[x] nukemairi-yume-monogatari/nukemairi-yume-monogatari-note.md → 新版 nukemairi-yume-monogatari/nukemairi-yume-monogatari-note-otona.md
 [ ] nakatomi-harae-suikaden/nakatomi-harae-suikaden-note.md
 [ ] coppee-sabots-petit-wolff/coppee-sabots-petit-wolff-note.md
 [ ] ordo-virtutum/ordo-virtutum-note.md
 
-(作業中) 抜参夢物語: nuke-a.txt に <<1>>〜<<64>>。残り <<65>>〜
