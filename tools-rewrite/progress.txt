@@ -29,7 +29,7 @@
 [x] tokugan-kidan/tokugan-kidan-note-2.md → 新版 tokugan-kidan/tokugan-kidan-note-2-otona.md
 [x] tokugan-kidan/tokugan-kidan-note-1.md → 新版 tokugan-kidan/tokugan-kidan-note-1-otona.md
 [x] ryosha-sankei-nikki/ryosha-sankei-nikki-note-1.md → 新版 ryosha-sankei-nikki/ryosha-sankei-nikki-note-1-otona.md
-[ ] mikagegatani-sairei-engi/mikagegatani-sairei-engi-note.md
+[x] mikagegatani-sairei-engi/mikagegatani-sairei-engi-note.md → 新版 mikagegatani-sairei-engi/mikagegatani-sairei-engi-note-otona.md
 [ ] hanyu-hachiman-engi/hanyu-hachiman-engi-note.md
 [ ] saisei-kiko-kiso/saisei-kiko-kiso-note.md
 [ ] keichu-gyojitsu/keichu-gyojitsu-note.md
