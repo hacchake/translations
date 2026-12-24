@@ -83,3 +83,4 @@
 [ ] coppee-sabots-petit-wolff/coppee-sabots-petit-wolff-note.md
 [ ] ordo-virtutum/ordo-virtutum-note.md
 
+(作業中) 雲陽秘事記第2回 @@1-63 は new/unyo2-a.txt に保存済み。次は @@64(段落28の解説)から unyo2-b.txt へ。全部できたら cat で unyo2.txt
