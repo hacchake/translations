@@ -88,8 +88,10 @@ def main():
             for l,r in ('（）','「」','『』','〔〕'):
                 if v.count(l)!=v.count(r): print('  注意 括弧',k,n,l)
             out=out[:a]+v+out[b:]
-        k0=lambda s:[sq(s[a:b]) for y,n,a,b in units(s,S) if y not in 'KT']
-        assert k0(out)==k0(t),'翻刻・書誌など対象外の文が変わった'
+        pos=0
+        for y,n,x,z in U:  # 対象外の文が、すべて元の順のまま残っているか
+            if y in 'KT': continue
+            i=out.find(t[x:z],pos); assert i>=0,('翻刻・書誌など対象外の文が変わった',n); pos=i+len(t[x:z])
         hm=[]
         for o,w in H:
             o=o.strip(); w=w.strip()
