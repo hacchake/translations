@@ -54,7 +54,7 @@
 [x] zagaki/zagaki-note-part1.md → 新版 zagaki/zagaki-note-part1-otona.md
 [x] izumoji-nikki/izumoji-nikki-note.md → 新版 izumoji-nikki/izumoji-nikki-note-otona.md
 [x] unshu-tachibana-no-maki/unshu-tachibana-no-maki-note.md → 新版 unshu-tachibana-no-maki/unshu-tachibana-no-maki-note-otona.md
-[ ] shinju-mondo-kyuso/shinju-mondo-kyuso-note.md
+[x] shinju-mondo-kyuso/shinju-mondo-kyuso-note.md → 新版 shinju-mondo-kyuso/shinju-mondo-kyuso-note-otona.md
 [ ] kyoko-shinron/kyoko-shinron-note-part3.md
 [ ] kyoko-shinron/kyoko-shinron-note-part2.md
 [ ] kyoko-shinron/kyoko-shinron-note-part1.md
@@ -83,4 +83,3 @@
 [ ] coppee-sabots-petit-wolff/coppee-sabots-petit-wolff-note.md
 [ ] ordo-virtutum/ordo-virtutum-note.md
 
-(作業中) 神儒問答 @@1-71 は new/shinju-a.txt,shinju-b.txt に保存済み。次は @@72 から shinju-c.txt へ
