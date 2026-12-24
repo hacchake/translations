@@ -3,7 +3,7 @@
 手順: rw.py show → 新しい文を書く → rw.py apply → 作品の点検 → コミット。公開済みの3作品は対象外。
 
 [x] honrenji-yuraiki/honrenji-yuraiki-note-1.md
-[ ] gion-gozu-engi/gion-gozu-engi-note-1.md
+[x] gion-gozu-engi/gion-gozu-engi-note-1.md
 [ ] asakusa-kanzeon-ryakuki/asakusa-kanzeon-ryakuki-note-2.md
 [ ] asakusa-kanzeon-ryakuki/asakusa-kanzeon-ryakuki-note-1.md
 [ ] tenkawa-benzaiten-engi/tenkawa-benzaiten-engi-note-1.md
