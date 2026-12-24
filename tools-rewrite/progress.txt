@@ -52,7 +52,7 @@
 [x] sumiyoshi-nenchu-gyoji/sumiyoshi-nenchu-gyoji-note.md → 新版 sumiyoshi-nenchu-gyoji/sumiyoshi-nenchu-gyoji-note-otona.md
 [x] zagaki/zagaki-note-part2.md → 新版 zagaki/zagaki-note-part2-otona.md
 [x] zagaki/zagaki-note-part1.md → 新版 zagaki/zagaki-note-part1-otona.md
-[ ] izumoji-nikki/izumoji-nikki-note.md
+[x] izumoji-nikki/izumoji-nikki-note.md → 新版 izumoji-nikki/izumoji-nikki-note-otona.md
 [ ] unshu-tachibana-no-maki/unshu-tachibana-no-maki-note.md
 [ ] shinju-mondo-kyuso/shinju-mondo-kyuso-note.md
 [ ] kyoko-shinron/kyoko-shinron-note-part3.md
