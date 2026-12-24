@@ -40,7 +40,7 @@
 [x] sumiyoshi-kiko/sumiyoshi-kiko-note.md → 新版 sumiyoshi-kiko/sumiyoshi-kiko-note-otona.md
 [x] kinai-chika-ki/kinai-chika-ki-note.md → 新版 kinai-chika-ki/kinai-chika-ki-note-otona.md
 [x] yu-naniwa-ki/yu-naniwa-ki-note.md → 新版 yu-naniwa-ki/yu-naniwa-ki-note-otona.md
-[ ] zamagu-koki/zamagu-koki-note.md
+[x] zamagu-koki/zamagu-koki-note.md → 新版 zamagu-koki/zamagu-koki-note-otona.md
 [ ] setsuyo-ochiboshu/setsuyo-ochiboshu-note.md
 [ ] sumiyoshi-shoshinji-shidai/sumiyoshi-shoshinji-shidai-note.md
 [ ] arimayama-onsenki/arimayama-onsenki-note.md
