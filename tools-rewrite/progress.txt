@@ -18,7 +18,7 @@
 [x] tosen-kidan/tosen-kidan-note-2.md → 新版 tosen-kidan/tosen-kidan-note-2-otona.md
 [x] tosen-kidan/tosen-kidan-note-1.md → 新版 tosen-kidan/tosen-kidan-note-1-otona.md
 [x] chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-7.md → 新版 chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-7-otona.md
-[ ] chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-6.md
+[x] chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-6.md → 新版 chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-6-otona.md
 [ ] chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-5.md
 [ ] chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-4.md
 [ ] chintaku-reifu-engi-shusetsu/chintaku-reifu-engi-shusetsu-note-3.md
