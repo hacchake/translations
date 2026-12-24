@@ -69,7 +69,7 @@
 [x] shirakata-tenmangu-yuisho/shirakata-tenmangu-yuisho-note.md → 新版 shirakata-tenmangu-yuisho/shirakata-tenmangu-yuisho-note-otona.md
 [x] mitsudomoe-yakumo-katakiuchi/mitsudomoe-yakumo-katakiuchi-note.md → 新版 mitsudomoe-yakumo-katakiuchi/mitsudomoe-yakumo-katakiuchi-note-otona.md
 [x] okinokuni-sanbutsu-ezu/okinokuni-sanbutsu-ezu-note.md → 新版 okinokuni-sanbutsu-ezu/okinokuni-sanbutsu-ezu-note-otona.md
-[ ] taisha-zakki/taisha-zakki-note.md
+[x] taisha-zakki/taisha-zakki-note.md → 新版 taisha-zakki/taisha-zakki-note-otona.md
 [ ] izumo-koyoden/izumo-koyoden-note-part5.md
 [ ] izumo-koyoden/izumo-koyoden-note-part4.md
 [ ] izumo-koyoden/izumo-koyoden-note-part3.md
@@ -83,4 +83,3 @@
 [ ] coppee-sabots-petit-wolff/coppee-sabots-petit-wolff-note.md
 [ ] ordo-virtutum/ordo-virtutum-note.md
 
-(作業中) 大社雑記 @@1-58 は new/zakki-a.txt、次は @@59(段落27)から zakki-b.txt へ
