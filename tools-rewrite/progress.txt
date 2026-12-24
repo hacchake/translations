@@ -83,4 +83,4 @@
 [ ] coppee-sabots-petit-wolff/coppee-sabots-petit-wolff-note.md
 [ ] ordo-virtutum/ordo-virtutum-note.md
 
-(作業中) 雲陽秘事記第3回 @@1-72 は new/unyo3-a.txt, -b.txt, -c.txt に保存済み。次は @@73(段落33)から unyo3-d.txt へ。全部できたら cat で unyo3.txt
+(作業中) 雲陽秘事記第3回 @@1-87 は new/unyo3-a.txt〜-d.txt に保存済み。次は @@88(段落40 三弥堂)から unyo3-e.txt へ。全部できたら cat で unyo3.txt
