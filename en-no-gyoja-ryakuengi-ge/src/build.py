@@ -5,9 +5,9 @@ n=sys.argv[1]; R=Path(__file__).parent.parent; H=R/f'part{n}'; rd=lambda x:(H/x)
 c=json.loads(rd('conf.json')); K=lambda x:dict(l.split('|',1) for l in rd(x).strip().split('\n'))
 parts,sok,fig=K('parts.txt'),K('sokatsu.txt'),K('figs.txt')
 bib=(R/'src'/'biblio-common.md').read_text(encoding='utf-8')
-figs='底本の画像から計%d点（2・3・4・6コマ）。'%len(fig)
+figs=c['figs']
 for k,v in {'RANGE':c['range'],'FIGS':figs,'NOTE':c['note'],'CHECK':c['check'],'TAGS':c['tags']}.items(): bib=bib.replace(f'@@{k}@@',v)
-out=[rd('head.md').rstrip()+'\n']; tr=[f'御影像谷祭礼縁起の翻刻（京都大学附属図書館所蔵 平松文庫 RB00006118、{c["koma"]}）','']
+out=[rd('head.md').rstrip()+'\n']; tr=[f'役行者略縁起 下の翻刻（京都大学附属図書館所蔵 蔵経書院文庫 RB00017829、{c["koma"]}）','']
 us=re.split(r'^@@',rd('units.txt'),flags=re.M)[1:]; allo=''
 for u in us:
     h,b=u.split('\n',1); i,t,k=h.split('|'); o,b=b.split('\n==訳\n'); y,e=b.split('\n==解\n'); allo+=o
@@ -21,8 +21,8 @@ for u in us:
 q=allo.count('読み不確か'); a=len(re.sub(r'〔.*?〕|\s','',allo))
 out.append(rd('tail0.md').rstrip()+'\n\n'+bib.strip()+'\n')
 s='\n'.join(out).replace('@@Q@@',str(q)).replace('@@P@@',f'{q/a:.2%}'.replace('%','パーセント')); assert '@@' not in s
-(R/'en-no-gyoja-ryakuengi-ge-note.md').write_text(s,encoding='utf-8',newline='\n')
-(R/'en-no-gyoja-ryakuengi-ge-transcription.txt').write_text('\n'.join(tr),encoding='utf-8',newline='\n')
+(R/'en-no-gyoja-ryakuengi-ge-note-'+n+'.md').write_text(s,encoding='utf-8',newline='\n')
+(R/'en-no-gyoja-ryakuengi-ge-transcription-'+n+'.txt').write_text('\n'.join(tr),encoding='utf-8',newline='\n')
 print('単位',len(us),'原文字数',a,'読み不確か',q,f'{q/a:.2%}','字数',len(re.sub(r'\s','',s)))
 m=s.split('## 全体のまとめ')[1].split('## 書誌')[0]
 print([(x[:6].strip(),len(re.sub(r'\s','',x))) for x in re.split(r'^### ',m,flags=re.M)])
