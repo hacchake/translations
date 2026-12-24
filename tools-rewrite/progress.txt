@@ -58,7 +58,7 @@
 [x] kyoko-shinron/kyoko-shinron-note-part3.md → 新版 kyoko-shinron/kyoko-shinron-note-part3-otona.md
 [x] kyoko-shinron/kyoko-shinron-note-part2.md → 新版 kyoko-shinron/kyoko-shinron-note-part2-otona.md
 [x] kyoko-shinron/kyoko-shinron-note-part1.md → 新版 kyoko-shinron/kyoko-shinron-note-part1-otona.md
-[ ] unyo-hijiki/unyo-hijiki-note-part3.md
+[x] unyo-hijiki/unyo-hijiki-note-part3.md → 新版 unyo-hijiki/unyo-hijiki-note-part3-otona.md
 [ ] unyo-hijiki/unyo-hijiki-note-part2.md
 [ ] unyo-hijiki/unyo-hijiki-note-part1.md
 [ ] unyo-jinbutsushi/unyo-jinbutsushi-note-part2.md
@@ -83,4 +83,3 @@
 [ ] coppee-sabots-petit-wolff/coppee-sabots-petit-wolff-note.md
 [ ] ordo-virtutum/ordo-virtutum-note.md
 
-(作業中) 雲陽秘事記第3回 @@1-87 は new/unyo3-a.txt〜-d.txt に保存済み。次は @@88(段落40 三弥堂)から unyo3-e.txt へ。全部できたら cat で unyo3.txt
