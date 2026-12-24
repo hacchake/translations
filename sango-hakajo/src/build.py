@@ -7,7 +7,7 @@ parts,sok,fig=K('parts.txt'),K('sokatsu.txt'),K('figs.txt')
 bib=(R/'src'/'biblio-common.md').read_text(encoding='utf-8')
 figs=c['figs']
 for k,v in {'RANGE':c['range'],'FIGS':figs,'NOTE':c['note'],'CHECK':c['check'],'TAGS':c['tags']}.items(): bib=bib.replace(f'@@{k}@@',v)
-out=[rd('head.md').rstrip()+'\n']; tr=[f'安居寺観世音の縁起・倶利迦羅山不動尊略縁起の翻刻（京都大学附属図書館所蔵 谷村文庫 RB00009207、{c["koma"]}）','']
+out=[rd('head.md').rstrip()+'\n']; tr=[f'三業破ヶ条ほか三業惑乱の文書の翻刻（京都大学附属図書館所蔵 谷村文庫 RB00009207、{c["koma"]}）','']
 us=re.split(r"^@@",rd('units.txt'),flags=re.M)[1:]; allo=''
 for u in us:
     h,b=u.split('\n',1); i,t,k=h.split('|'); o,b=b.split('\n==訳\n'); y,e=b.split('\n==解\n'); allo+=o
