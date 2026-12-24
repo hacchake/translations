@@ -83,4 +83,4 @@
 [ ] coppee-sabots-petit-wolff/coppee-sabots-petit-wolff-note.md
 [ ] ordo-virtutum/ordo-virtutum-note.md
 
-(作業中) 大社志第2回 @@1-41 は new/tai2-a.txt に保存済み。次は @@42(段落19)から tai2-b.txt へ
+(作業中) 大社志第1回 @@1-36 は new/tai1-a.txt に保存済み。次は @@37(段落16)から tai1-b.txt へ。段落18・20は訳に番号なし→yakufix
