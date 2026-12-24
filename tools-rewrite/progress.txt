@@ -6,7 +6,7 @@
 [x] gion-gozu-engi/gion-gozu-engi-note-1.md → 新版 gion-gozu-engi/gion-gozu-engi-note-1-otona.md
 [x] asakusa-kanzeon-ryakuki/asakusa-kanzeon-ryakuki-note-2.md → 新版 asakusa-kanzeon-ryakuki/asakusa-kanzeon-ryakuki-note-2-otona.md
 [x] asakusa-kanzeon-ryakuki/asakusa-kanzeon-ryakuki-note-1.md → 新版 asakusa-kanzeon-ryakuki/asakusa-kanzeon-ryakuki-note-1-otona.md
-[ ] tenkawa-benzaiten-engi/tenkawa-benzaiten-engi-note-1.md
+[x] tenkawa-benzaiten-engi/tenkawa-benzaiten-engi-note-1.md → 新版 tenkawa-benzaiten-engi/tenkawa-benzaiten-engi-note-1-otona.md
 [ ] horaiji-ryakuengi/horaiji-ryakuengi-note-2.md
 [ ] horaiji-ryakuengi/horaiji-ryakuengi-note-1.md
 [ ] sango-hakajo/sango-hakajo-note-2.md
