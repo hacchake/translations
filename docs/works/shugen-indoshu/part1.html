@@ -1,0 +1,271 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>修験引導集 — hacchake 翻訳アーカイブ</title>
+<meta name="description" content="修験引導集。日本語訳・英語訳・原典・解説を切り替えて読めます。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="修験引導集">
+<meta property="og:description" content="修験引導集の現代語訳・解説。">
+<meta property="og:locale" content="ja_JP">
+<style>
+body{font-family:sans-serif;max-width:900px;margin:auto;padding:20px;line-height:1.8;color:#222}
+a{color:#5b2a86;text-decoration:none}a:hover{text-decoration:underline}
+.meta{color:#666;font-size:14px}.lab{display:inline-block;font-size:12px;color:#fff;background:#5b2a86;
+border-radius:3px;padding:0 6px;margin-right:8px;vertical-align:2px}
+.blk.orig{color:#333}.blk.en{color:#333}.blk.kana{color:#777;font-size:15px}.blk.ja{font-size:17px}
+.blk.comment{background:#f7f3fc;border-left:3px solid #b79ce0;padding:8px 14px}
+.controls{position:sticky;top:0;background:#fff;padding:10px 0;border-bottom:1px solid #ddd;z-index:5}
+.controls button{font-size:15px;padding:6px 14px;margin-right:8px;border:1px solid #5b2a86;
+background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer}
+.controls button.on{background:#5b2a86;color:#fff}
+body[data-mode=ja] .blk.orig,body[data-mode=ja] .blk.en,body[data-mode=ja] .blk.kana,
+body[data-mode=ja] .blk.heading.sec-orig,body[data-mode=ja] .blk.heading.sec-en,
+body[data-mode=ja] .blk.heading.sec-kana{display:none}
+body[data-mode=jaonly] .blk.orig,body[data-mode=jaonly] .blk.en,body[data-mode=jaonly] .blk.kana,
+body[data-mode=jaonly] .blk.comment,body[data-mode=jaonly] .blk.heading.sec-orig,
+body[data-mode=jaonly] .blk.heading.sec-en,body[data-mode=jaonly] .blk.heading.sec-kana,
+body[data-mode=jaonly] .blk.heading.sec-comment{display:none}
+body[data-mode=en] .blk.orig,body[data-mode=en] .blk.ja,body[data-mode=en] .blk.kana,
+body[data-mode=en] .blk.comment,body[data-mode=en] .blk.heading.sec-orig,
+body[data-mode=en] .blk.heading.sec-ja,body[data-mode=en] .blk.heading.sec-kana,
+body[data-mode=en] .blk.heading.sec-comment{display:none}
+body[data-mode=orig] .blk.ja,body[data-mode=orig] .blk.en,body[data-mode=orig] .blk.comment,
+body[data-mode=orig] .blk.heading.sec-ja,body[data-mode=orig] .blk.heading.sec-en,
+body[data-mode=orig] .blk.heading.sec-comment{display:none}
+footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;padding-top:16px}
+</style><script data-goatcounter="https://hacchake.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head><body data-mode="parallel">
+<header><p class="meta"><a href="../../">← トップへ</a></p></header>
+<main><article lang="ja">
+<h1>修験引導集</h1><p class="meta">note版: <a href="https://note.com/magic_pothos3723/n/nf6deeadacb8e">https://note.com/magic_pothos3723/n/nf6deeadacb8e</a></p>
+<nav class="controls" aria-label="表示と音読">
+<button data-mode="ja" onclick="setMode('ja')">日本語のみ</button>
+<button data-mode="jaonly" onclick="setMode('jaonly')">現代語訳のみ</button>
+<button data-mode="orig" onclick="setMode('orig')">原典のみ</button>
+<button data-mode="parallel" onclick="setMode('parallel')">並列</button>
+<select id="tts-voice" aria-label="音読の声"><option value="mio">声: mio</option><option value="yamato" selected>声: yamato</option><option value="torano">声: torano</option></select><select id="tts-speed" aria-label="音読の速度"><option value="0.8">0.8倍</option><option value="1" selected>1倍</option><option value="1.25">1.25倍</option><option value="1.5">1.5倍</option><option value="2">2倍</option></select><button id="tts-play" onclick="ttsPlay()">音読</button><button id="tts-stop" onclick="ttsHalt()">停止</button><span id="tts-status" class="meta"></span>
+</nav>
+<p class="blk other">『修験引導集』（内題『山伏道葬送行列次第』）全訳――火葬・土葬の儀礼から入峯回数別の位牌書式・六大霊供作法まで、山伏独自の密教葬送儀礼の全貌</p>
+<h3 class="blk heading sec-other">はじめに</h3>
+<p class="blk other">山岳抖擻（とそう）の厳しい修行によって即身成仏を目指す修験道（山伏）の世界では、修行者の「死」もまた、通常の仏教葬儀とは異なる独自の密教的宇宙論のもとで執り行われました。本書『修験引導集』（内題『山伏道葬送行列次第』）は、山伏の葬送行列の編成から、火葬・土葬の作法、先達（せんだつ）による壮麗な引導文、入峯修行の回数に応じた位牌の厳密な書式、さらには霊供（りょうぐ）・茶湯（ちゃとう）の秘法に至るまでを簡潔かつ実践的にまとめた江戸時代の木版儀軌書です。</p>
+<p class="blk other">本書の魅力は、死と葬送を「冥途へ旅立つ悲劇」としてではなく、「五大・六大から成る肉身が本来の大日如来（法界宮・阿字本仏の土）へと還帰する成仏の儀式」として徹底的に構造化している点にあります。葬列の先頭を進む前火（さきび）と左右の法螺貝に始まり、火屋（ひや）での順行道、固打木（こうちぎ）・射比（しゃび）・黒白小木といった修験独特の法具を用いた結界と投擲、そして「自身は全く遮那（大日如来）なれば、分ちて能引の師なし。己体は即ち浄土なれば、別に詣づる所の土なし」と宣言する圧巻の引導文へと続きます。</p>
+<p class="blk other">さらに史料価値が高いのが、後半に収められた「修験道位牌」の書式一覧です。大峯入峯十九度以上の「伝燈正大先達金剛位」から、四度〜九度の正先達、結先達、二峯衆、三峯已満衆、優婆塞雄峯、優婆塞童に至るまで、修行の階梯に応じて位牌の頭に冠する梵字（阿字か鑁字か）と称号が厳格に規定されており、近世修験道の位階制と死生観を鮮やかに映し出しています。末尾の「霊供作法」では、一膳の霊飯を大日如来の五輪塔婆・六大法身へと観想し、箸で梵字を書き、香煙で順逆三度ずつ薫じて供養する精緻な所作が、口伝・面授の注記とともに記されます。</p>
+<p class="blk other">本記事では、京都大学附属図書館所蔵・島田文庫の木版刊本『修験引導集』（全十一コマ、オープンアクセス資料）を底本に、全文を画像から翻刻し、現代語訳と解説・深掘り五編を付しました。なお、底本の見返しには「本書ハ行孝ノ著ナル由書籍目録ニ出デタリ」という旧蔵者の墨書があります。</p>
+<h3 class="blk heading sec-other">主な登場人物と用語</h3>
+<ul class="blk other"><li><strong>導師先達（どうしせんだつ）・脇先達（わきせんだつ）</strong>：葬送儀礼を主宰する山伏の最高指導者（導師先達）と、これを補佐して般若心経の唱和や二燈手続の点火を担う副導師（脇先達）。</li></ul>
+<ul class="blk other"><li><strong>遺弟（ゆいてい）・孝子（こうし）・眷属（けんぞく）</strong>：亡くなった山伏の弟子、喪主（孝子）、および一族・縁者。火葬の際には二人の弟子・孝子が棺へ火を点じる役を務める。</li></ul>
+<ul class="blk other"><li><strong>金剛杖（こんごうづえ）・檜杖（ひづえ）</strong>：山伏の修行を象徴する杖。葬列では金剛杖を「押位牌（おしいはい）」として用い、導師先達は檜杖を携えて土葬の際に棺へ三度土を掛ける。</li></ul>
+<ul class="blk other"><li><strong>固打木（こうちぎ）・射比（しゃび）・黒白小木（こくびゃくのこぎ）</strong>：修験葬送に特有の法具。固打木は拍子木のように打ち鳴らして読経の合図とし、黒白の小木は左右へ投じて結界・祓除を行う。</li></ul>
+<ul class="blk other"><li><strong>五字明（ごじみょう）</strong>：「阿・尾・羅・吽・欠（ア・ビ・ラ・ウン・ケン）」の五字真言。胎蔵界大日如来を象徴し、地・水・火・風・空の五大を貫く。本書では順唱（アビラウンケン）と逆唱（ケンウンラビア）の両方が用いられる。</li></ul>
+<ul class="blk other"><li><strong>鑁字（ばんじ）・阿字（あじ）</strong>：密教の根本梵字。鑁字は金剛界大日如来（三昧の火・法界塔婆）、阿字は胎蔵界大日如来（本不生・本仏の土）を象徴する。</li></ul>
+<ul class="blk other"><li><strong>八句頌（はっくのじゅ）</strong>：「帰命本覚心法身…」で始まる密教・修験道で重んじられる八句の讃偈。本来具足の三身徳と心城の三十七尊を讃える。</li></ul>
+<ul class="blk other"><li><strong>九条錫杖（くじょうしゃくじょう）</strong>：修験道・密教の勤行で錫杖を振り鳴らしながら唱える九か条の経文。</li></ul>
+<ul class="blk other"><li><strong>六大（ろくだい）・依正一体（えしょういったい）</strong>：地・水・火・風・空の五大に識大（意識）を加えた密教の宇宙構成要素。供養する側（能供）と供養される側（所供）、環境（依報）と主体（正報）がすべて六大において一体であると観ずる。</li></ul>
+<hr>
+<h4 class="blk heading sec-other">単位1：山伏道葬送行列次第（f02左〜f03右）</h4>
+<p class="blk other">（図版：島田文庫本『修験引導集』巻頭部分。内題「山伏道葬送行列次第」と、前火・法螺・洒水・金剛杖・香炉・燭台・花瓶・茶湯・本尊・持経・手続・幡・衆僧の葬列編成を記す。底本第2コマ左。京都大学附属図書館所蔵・島田文庫『修験引導集』［RB00008971］を切り出し、縮小した）</p>
+<h4 class="blk heading sec-orig">翻刻原文</h4>
+<p class="blk orig">山伏道葬送行列次第<br>前火（サキビ）　次法螺（ホラ）左右　次洒水（サイスイ）<br>水瓶納水（スイヒンナウスイ）　〔墨滅〕<br>次金剛杖（コンガウヂヤウ）押位牌（ヲシイハイ）也　次行器（ホカイ）<br>次香炉（カウロ）　次燭台（シヨクダイ）　次花瓶（クワヒン）<br>次茶湯（チヤタウ）　次本尊（ホンゾン）　次持経（ヂキヤウ）<br>次左右手続（サユウテソク／テツギ）　次左右幡（サユウノハタ）　次衆僧（シユソウ）<br>次黒白小木（コクビヤクノコギ）二束　次肩合（ケンガウ）射比（シヤビ）固打木（コウチギ）納之也<br>次導師先達（ダウシセンダチ）持檜杖（ヒヅエ）　次馬（ウマ）<br>次捧物（ササゲモノ）　次左右行燈（サユウアンドウ）　次棺（クワン／ヒツギ）<br>次天蓋（ガイ）　次笠（カサ）　次遺弟（ユイテイ）或孝子（カウシ）眷属（ケンゾク）等</p>
+<h4 class="blk heading sec-ja">現代語訳</h4>
+<p class="blk ja">山伏道（修験道）の葬送行列の次第</p>
+<p class="blk ja">先頭に「前火（さきび＝先導の松明）」。次に「法螺貝」を左右に配し、次に「洒水（さいすい＝清めの香水）」。水瓶に水を納める〔底本に二字墨滅あり〕。</p>
+<p class="blk ja">次に「金剛杖」（これが押位牌［おしいはい］にあたる）。次に「行器（ほかい＝供物を納める蓋付きの器）」。次に「香炉」、次に「燭台」、次に「花瓶」。次に「茶湯（ちゃとう）」、次に「本尊」、次に「持経（じきょう＝故人が所持していた経典）」。</p>
+<p class="blk ja">次に左右の「手続（てそく／てつぎ＝松明・灯火）」、次に左右の「幡（はた）」、次に「衆僧（参列の修験者たち）」。次に「黒白の小木（こぎ）」二束。次に「肩合（けんごう＝法具入れ。これに射比［しゃび］と固打木［こうちぎ］を納める）」。</p>
+<p class="blk ja">次に「導師先達」（檜杖［ひづえ］を持つ）。次に「馬（引き馬）」。次に「捧物（ささげもの）」、次に左右の「行燈（あんどう）」、次に「棺（ひつぎ）」。次に「天蓋（てんがい）」、次に「笠（かさ）」、最後に「遺弟（あるいは孝子・眷属ら）」が続く。</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">冒頭の葬送行列次第は、宗教儀礼学・民俗学の観点から見て、山伏の生前の入峯行列（峰入り）をそのまま死出の旅路へ反転・昇華させた見事な空間構成です。先頭に前火と左右の法螺貝を据えて邪気を祓い清め、山伏の魂ともいうべき金剛杖を「押位牌」として掲げる点に、修験道ならではの身体性・道具観が表れています。さらに導師先達が檜杖を携えて棺の前を進み、棺の後ろを天蓋・笠・遺弟が固める配置は、亡き行者を単なる遺骸ではなく、成仏して法界宮へ帰還する「尊霊（即身仏）」として荘厳する行列構造を示しています。</p>
+<hr>
+<h4 class="blk heading sec-other">単位2：火葬作法と引導文・八句頌（f03右〜f05左）</h4>
+<p class="blk other">（図版：島田文庫本『修験引導集』の火葬引導文。「夫以諸行無常者如来金言」に始まり、「葬送肉身於鑁字三昧之火、還帰損体於阿字本仏之土」と梵字（鑁・阿）を交えて即身成仏の理を説く。底本第4コマ。京都大学附属図書館所蔵・島田文庫『修験引導集』［RB00008971］を切り出し、縮小した）</p>
+<h4 class="blk heading sec-orig">翻刻原文</h4>
+<p class="blk orig">火葬作法（クワサウノサホフ）<br>次火屋（ヒヤ）順行道（ジユンギヤウドウ）了後。先達到高卓（カウシヨク）前焼香。<br>次固打木（コウチギ）二丁精之始五字明。諸衆同音誦之。<br>次先達持射比固打木到棺前。折踞跪作床堅（シヨウリツ）。<br>次吹固打木打棺鑰（クワンノヤクラ）。諸衆聞之各息五字明。<br>次先達置射比固打木金剛合掌。<br>次退取黒白小木起立投左右。次取射比固打木還高卓所取霊供供之如常（此所ニテ引導之法行之面授）。<br>次阿字門回向。</p>
+<p class="blk orig">夫以諸行無常者如来金言。寂滅為楽者長舌誠説也。爰新円寂（入某官位名号其年数也）。生縁既尽。大夢頓醒。葬送肉身於〔梵字：鑁〕字三昧之火。還帰損体於〔梵字：阿〕字本仏之土。自身全遮那。分無能引師。己体即浄土。別無所詣土。本有五大遮那。生死風波不動。万徳一心月輪。無明雲霧無陰。然則今日幽霊尊霊。不假引汲法爾入阿字門。不待回向自然帰法界宮。伏乞三世十方仏陀。任本誓悉智証明給。</p>
+<p class="blk orig">次先達以右手取二燈手続以両手心前擎持誦小木文（如常）。<br>次以右手一円相振之投左右。<br>次固打木一丁精之。<br>次脇先達可始般若心経。諸衆同音。<br>次脇先達取二燈手続付火伝二人（弟子孝子）。孝子請取之。二人共到棺所可如差火。<br>次九条錫杖。<br>次慈救明（嚢莫三曼多没駄赦）。<br>次先達焼香。　次小木文一度。<br>四大和合身　骨肉及手足<br>如薪尽火滅　皆共入仏地（以下同）<br>次八句頌一度。<br>帰命本覚心法身　常住妙法心蓮台<br>本来具足三身徳　三十七尊住心城<br>普門塵数諸三昧　遠離因果法然具<br>無辺徳海本円満　還我頂礼心諸仏<br>次法螺三音。　次諸衆退散。</p>
+<h4 class="blk heading sec-ja">現代語訳</h4>
+<p class="blk ja">火葬作法</p>
+<p class="blk ja">火屋（ひや＝火葬場）の周囲を右回りに巡る「順行道（じゅんぎょうどう）」が終わったのち、先達は高卓（こうしょく＝祭壇）の前へ進み焼香する。次に固打木二丁を打ち鳴らして五字明（アビラウンケン）を唱え始め、参列の諸衆も同音でこれを唱える。</p>
+<p class="blk ja">次に先達は射比（しゃび）と固打木を持って棺の前へ進み、膝を折って跪き「床堅（しょうりつ＝場の鎮め）」を行う。次に固打木を吹き（息を吹きかけ）、棺の鑰（やくら＝棺の蓋・枠）を打つ。諸衆はこの音を聞いて、それぞれ五字明の読誦を止める。次に先達は射比と固打木を置いて金剛合掌する。</p>
+<p class="blk ja">次に一歩退いて黒白の小木を取り、立ち上がって左右へ投げ放つ。次に再び射比と固打木を取って高卓の所へ戻り、霊供（りょうぐ）を取って常のとおり供える（この箇所で引導の法を行う。これは面授［口伝］である）。次に「阿字門回向」を行う。</p>
+<p class="blk ja">【引導文】<br>そもそも思うに、「諸行無常」とは如来の金言であり、「寂滅為楽」とは広長舌の誠の教えである。ここにおいて新たに円寂した某（官位・名号・享年を入れる）は、現世の生の縁がすでに尽き、人生の大夢からたちまち覚醒した。いま肉身を「鑁（ばん）」字三昧の火をもって葬送し、損なわれた肉体を「阿（あ）」字本仏の浄土へと還帰させる。わが身そのものがことごとく毘盧遮那仏（大日如来）であるから、別に導き手（能引の師）を分かつ必要もない。わが体そのものがそのまま浄土であるから、別に赴くべき浄土もない。本来具わる五大の遮那仏は生死の風波にも微動だにせず、万徳を具えた一心の月輪には無明の雲霧も影を落とさない。そうであれば今日の幽霊・尊霊は、他者の引導を借りずとも法爾（自然の道理）として阿字門に入り、回向を待たずともおのずから法界宮へと帰還する。伏して乞い願わくは、三世十方の諸仏よ、本誓に任せてことごとく照覧・証明したまえ。</p>
+<p class="blk ja">次に先達は右手で二燈の手続（松明）を取り、両手で胸の前に捧げ持って「小木文」を常のとおり唱える。次に右手で空中に一つの円相を描くように振り回して左右へ投げる。次に固打木一丁を打ち鳴らす。</p>
+<p class="blk ja">次に脇先達が『般若心経』を唱え始め、諸衆が同音で唱和する。次に脇先達は二燈の手続を取って火を点じ、二人の者（弟子・孝子）へ手渡す。孝子らはこれを受け取り、二人そろって棺の所へ進み、常のとおり火を差し入れる。次に『九条錫杖』を唱え、次に不動明王の「慈救明（のうまくさんまんだばざらだん…）」を唱える。次に先達が焼香し、「小木文」を一度唱える。<br>地水火風の四大が和合した身、骨肉および手足は、<br>薪が尽きて火が滅するように、みなともに仏地へと入る（以下同）。</p>
+<p class="blk ja">次に「八句頌」を一度唱える。<br>本覚の心・法身仏に帰命し奉る、常住なる妙法の心蓮台よ。<br>本来、法報応の三身の徳を具足し、金剛界の三十七尊はわが心の城に住したまう。<br>普門・塵数の諸々の三昧は、因果を遠く離れて法爾として自然に具わっている。<br>無辺なる功徳の海はもとより円満である、わが心のうちなる諸仏を頂礼し奉る。</p>
+<p class="blk ja">次に法螺貝を三音吹き鳴らし、参列の諸衆は退散する。</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">本単位の中核をなす引導文は、密教哲学（本覚思想・即身成仏論）の精髄をわずか百余字の四六駢儷体（対句）に結晶させた名文です。宗教学・死生学の観点から圧巻なのは、「自身は全く遮那（大日如来）なれば、分ちて能引の師なし。己体は即ち浄土なれば、別に詣づる所の土なし」という一節です。葬儀の導師（引導師）自身が「故人は本来そのまま大日如来であり浄土なのだから、実は他人の引導すら不要なのだ」と逆説的に宣言し、火葬の炎を「鑁字三昧の火（智火）」、遺骨の帰る先を「阿字本仏の土」と観想転換します。音響（法螺・固打木・錫杖・同音読経）と身体動作（一円相の松明投擲）が密教哲学と完全に一体化した儀礼空間が立ち上がります。</p>
+<hr>
+<h4 class="blk heading sec-other">単位3：土葬次第と修験道位牌（f06右〜f07右）</h4>
+<p class="blk other">（図版：島田文庫本『修験引導集』の土葬次第および「修験道位牌」書式。入峯十九度以上の正先達から四度〜九度、結先達、二峯衆、三峯已満衆に至るまで、梵字（阿・鑁）と金剛位の称号が階梯別に規定される。底本第6コマ。京都大学附属図書館所蔵・島田文庫『修験引導集』［RB00008971］を切り出し、縮小した）</p>
+<h4 class="blk heading sec-orig">翻刻原文</h4>
+<p class="blk orig">土葬次第（ドサウノシダイ）<br>土葬時阿字門回向之後。先達到棺前以檜杖向棺埴土三度。<br>次誦我本不生等五句文（右手檜杖、左手按腰）。<br>帰命本覚心（二十一度）。<br>次脇先達可始般若心経諸衆同音。<br>次先達還高卓所。　次九条錫杖以下同前。</p>
+<p class="blk orig">修験道位牌（シユケンダウイハイ）<br>十九度以来正先達衆<br>〔梵字：阿〕伝燈正大先達金剛位<br>四度以来九度以前正先達衆<br>〔梵字：阿〕同云々<br>第四度結先達<br>〔梵字：鑁〕先達金剛位一弔霊<br>初度結先達<br>〔梵字：鑁〕先達度金剛位云々<br>二峯衆<br>〔梵字：鑁〕因果満金剛位云々<br>三峯已満衆<br>〔梵字：鑁〕三峯都法金剛位云々<br>〔梵字：鑁〕従因至果金剛位云々<br>〔梵字：鑁〕優婆塞雄峯不生霊<br>〔梵字：鑁〕優婆塞童芳霊位</p>
+<h4 class="blk heading sec-ja">現代語訳</h4>
+<p class="blk ja">土葬次第</p>
+<p class="blk ja">土葬の場合は、阿字門回向ののち、先達が棺の前へ進み、檜杖をもって棺に向かって土を三度掛け（埴土三度）、次に「我本不生」などの五句の文を唱える（右手に檜杖を持ち、左手は腰に当てる）。続いて「帰命本覚心」を二十一度唱える。次に脇先達が『般若心経』を唱え始め、諸衆が同音で唱和する。次に先達は高卓の所へ戻り、『九条錫杖』以下は火葬作法と同じである。</p>
+<p class="blk ja">修験道位牌（入峯階梯別の書式）</p>
+<ul class="blk ja"><li>十九度以上入峯の正先達衆：〔梵字：阿〕伝燈正大先達金剛位</li></ul>
+<ul class="blk ja"><li>四度以上九度以前の正先達衆：〔梵字：阿〕同上（伝燈正大先達金剛位）云々</li></ul>
+<ul class="blk ja"><li>第四度・結先達（けちせんだつ）：〔梵字：鑁〕先達金剛位一弔霊</li></ul>
+<ul class="blk ja"><li>初度・結先達：〔梵字：鑁〕先達度金剛位 云々</li></ul>
+<ul class="blk ja"><li>二峯衆（二度の入峯修行者）：〔梵字：鑁〕因果満金剛位 云々</li></ul>
+<ul class="blk ja"><li>三峯已満衆（三度の入峯を満了した者）：〔梵字：鑁〕三峯都法金剛位 云々</li></ul>
+<ul class="blk ja"><li>（同・一般修験位階）：〔梵字：鑁〕従因至果金剛位 云々</li></ul>
+<ul class="blk ja"><li>（在家修験・優婆塞）：〔梵字：鑁〕優婆塞雄峯不生霊</li></ul>
+<ul class="blk ja"><li>（童子・年少修験者）：〔梵字：鑁〕優婆塞童芳霊位</li></ul>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">本単位の後半「修験道位牌」は、歴史社会学・日本仏教史の観点から極めて貴重な組織史料です。一般的な寺院の戒名（院号・居士・信士など）が寄進額や社会的身分と結びつきやすかったのに対し、修験道の位牌は徹底して「大峯入峯の回数（初度・二峯・三峯・四度・九度・十九度以上）」という修行実績（メリットクラシー）によって序列化されています。しかも最上位の正先達衆には胎蔵界の根本種子である「阿（ア）」字を冠し、それ以下の階梯には金剛界の「鑁（バン）」字を冠するという明確な記号的区別がなされており、生涯の山岳修行の累積がそのまま死後の霊位として刻印される山伏社会の倫理が読み取れます。</p>
+<hr>
+<h4 class="blk heading sec-other">単位4：霊供作法と茶湯次第（f07左〜f10右）</h4>
+<h4 class="blk heading sec-orig">翻刻原文</h4>
+<p class="blk orig">霊供作法（リヤウグノサホフ）<br>先至霊壇前奉焼香三度。<br>次備霊供対霊牌可成法界五輪観。<br>次以右手取箸移左手。以右手風指当双箸中可書〔梵字：阿・鑁・羅・欠・吽〕（口伝）。<br>次又右手持箸舒左手按腰。当霊飯正頭〔梵字：鑁〕如此書。至円点箸竪双霊飯頂上可立之也。<br>次霊膳六大観（面授）。<br>次予仏。<br>舒左手按腰開舒右手五指覆香煙。<br>大日覚体法界〔梵字：鑁〕字塔婆（一度）。<br>次頌文。<br>阿尾羅吽欠（順三度薫香煙）。<br>見吽羅尾阿（逆三度薫香煙）。<br>次即仏偈。<br>五大塔婆即法身　我今香煙弔如来<br>依此印仏功徳力　今日聖霊帰命〔梵字：鑁〕<br>次取霊供三度可薫香煙。<br>次弔契虚合掌。　次真言一返。<br>唵阿婆娑賀（オンアハソハカ）。<br>次供養偈頌文三度。<br>能供所供　二倶六大<br>依正一体　供養聖霊</p>
+<p class="blk orig">茶湯次第（チヤタウノシダイ）<br>先焼香。　次頌文一度。<br>我今所供　普施十方<br>恒沙餓鬼　平等飽満<br>次般若心経。　次九条錫杖。<br>次五字明二十一度（阿尾羅吽欠）。<br>次光明真言七度。<br>唵阿謨賀毘盧舎那摩訶穆陀羅摩尼婆頭摩蘇婆羅婆羅婆唎陀耶吽。<br>次八句文（帰命本覚心法身等）。<br>願以此功徳　普及於一切<br>我等与衆生　皆共成仏道<br>次焼香。　次直箸（三角推折置之、口伝）。<br>次衆僧退散。</p>
+<p class="blk orig">山伏道葬送行列次第終</p>
+<h4 class="blk heading sec-ja">現代語訳</h4>
+<p class="blk ja">霊供作法（霊前への供膳の作法）</p>
+<p class="blk ja">まず霊壇の前へ至り、三度焼香する。次に霊供（霊膳）を備え、位牌に向かって「法界五輪観（位牌と霊供を宇宙の五大・五輪塔婆と観想すること）」をなす。次に右手で箸を取って左手へ移し、右手の風指（人差し指）を二本の箸の中央に当てて、五字の梵字〔阿・鑁・羅・欠・吽〕を書く（これは口伝である）。</p>
+<p class="blk ja">次にまた右手で箸を持ち、左手を伸ばして腰に当て、霊飯（れいはん＝枕飯・供飯）の真上に梵字の「鑁（ばん）」字を書く。最後の円点（空点）に至ったところで、二本の箸を揃えて霊飯の頂上に真っ直ぐ立てる。次に「霊膳六大観」（これは面授である）。次に「予仏（よぶつ）」を行う。</p>
+<p class="blk ja">左手を伸ばして腰に当て、右手の五指を開き伸ばして香煙の上を覆い、「大日覚体・法界鑁字塔婆」と一度唱える。次に頌文を唱える。<br>「阿・尾・羅・吽・欠（ア・ビ・ラ・ウン・ケン）」（順唱三度、香煙で薫ずる）。<br>「見・吽・羅・尾・阿（ケン・ウン・ラ・ビ・ア）」（逆唱三度、香煙で薫ずる）。</p>
+<p class="blk ja">次に「即仏偈」を唱える。<br>五大の塔婆はすなわち法身仏である。私はいま香煙をもって如来を弔い奉る。<br>この印仏の功徳力によって、今日の聖霊は「鑁」字（大日如来）へと帰命する。</p>
+<p class="blk ja">次に霊供を取って三度香煙で薫ずる。次に「弔契（ちょうけい）」の虚心合掌をなし、真言「唵阿婆娑賀（オン・ア・ハ・ソワカ）」を一返唱える。次に供養偈の頌文を三度唱える。<br>供養する者（能供）も供養される者（所供）も、二つながらともに六大であり、<br>環境（依報）も主体（正報）も一体となって、聖霊を供養し奉る。</p>
+<p class="blk ja">茶湯次第（お茶・湯の供養作法）</p>
+<p class="blk ja">まず焼香し、次に頌文を一度唱える。<br>私がいま供えるところのものを、あまねく十方の<br>ガンジス河の砂の数ほど無数の餓鬼に施し、みな平等に飽満せしめん。</p>
+<p class="blk ja">次に『般若心経』、次に『九条錫杖』、次に「五字明（アビラウンケン）」を二十一度、次に「光明真言（オン・アボキャ・ベイロシャノウ・マカボダラ・マニ・ハンドマ・ジンバラ・ハラバリタヤ・ウン）」を七度、次に「八句文（帰命本覚心法身等）」を唱え、最後に回向文を唱える。<br>願わくはこの功徳をもって、あまねく一切に及ぼし、<br>われらと衆生と、みなともに仏道を成ぜんことを。</p>
+<p class="blk ja">次に焼香し、次に「直箸（じきちょ＝立てた箸を直し、三角に押し折って置く。口伝）」を行う。次に参列の諸衆は退散する。</p>
+<p class="blk ja">山伏道葬送行列次第　終わり</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">終章の「霊供作法」は、日本の葬送民俗における「枕飯（まくらめし）に箸を真っ直ぐ立てる」という広く知られた習俗に、密教・修験道がいかなる深い神学的意味を与えていたかを明かす驚きのテキストです。文化人類学・儀礼研究の観点から見ると、霊飯の上に箸で梵字の「鑁（バン）」を書き、最後の円点の位置に箸を垂直に立てる動作は、一杯の飯をそのまま「大日覚体・法界鑁字塔婆（五輪塔）」へと変成させる聖化の儀式（トランスフォーメーション）にほかなりません。さらに五字明を順逆三度ずつ唱えて香煙で薫じ、最後に「能供所供、二倶六大、依正一体」と唱え、箸を三角に折って納めるまで、一挙手一投足が宇宙論的な意味で満たされています。</p>
+<hr>
+<h3 class="blk heading sec-other">まとめ</h3>
+<p class="blk other">江戸時代刊行の木版儀軌書『修験引導集』（内題『山伏道葬送行列次第』）は、わずか十一コマの簡潔な小冊子でありながら、山伏（修験道）における葬送儀礼の開始から終了まで――行列編成、火葬作法、引導文、土葬作法、位階別位牌書式、霊供作法、茶湯次第――を余すところなく体系化した実践マニュアルです。</p>
+<p class="blk other">本書を通じて浮かび上がる修験道葬送の最大の特徴は、死者を哀れみの対象や穢れの源として遠ざけるのではなく、「生涯の山岳修行によってすでに大日如来と一体化した尊霊が、本来の法界宮へ還帰する凱旋の儀式」として位置づけている点にあります。葬列の先頭を法螺貝と前火が切り開き、山伏の象徴である金剛杖を押位牌として掲げ、導師先達が「自身は全く遮那なれば、分ちて能引の師なし」と即身成仏の理を堂々と宣明する構造は、他力本願的な浄土教の葬送観とは対照的な、密教的・修験道的な自力本覚の死生観を鮮烈に示しています。</p>
+<p class="blk other">また、民俗学・宗教史の資料としても価値が高い箇所が随所にあります。入峯回数（初度・二峯・三峯・四度・九度・十九度以上）によって位牌の梵字（阿字・鑁字）と称号（金剛位）を厳密に分ける「修験道位牌」の制度は、近世修験教団の内部構造を具体的に伝えています。さらに、日本の一般的な葬儀民俗として今日まで残る「枕飯の立て箸」に対し、箸の中央に五字梵字を書き、飯の頂上に鑁字の円点として箸を立て、最後に三角に押し折るという精緻な密教的解釈と所作（口伝）が記録されている点も、見逃せない文化史的発見です。</p>
+<hr>
+<h3 class="blk heading sec-other">深掘り</h3>
+<h4 class="blk heading sec-other">深掘り1 「能引の師なし」の逆説――修験道引導文における本覚思想と即身成仏</h4>
+<p class="blk other">単位2に収められた引導文は、修験道の死生観を最も凝縮した名文です。冒頭で『涅槃経』の「諸行無常・寂滅為楽」を引いたのち、直ちに密教の核心へと踏み込みます。「葬送肉身於鑁字三昧之火、還帰損体於阿字本仏之土。自身全遮那、分無能引師。己体即浄土、別無所詣土。」</p>
+<p class="blk other">仏教学・宗教学の視点から読むと、ここには葬送儀礼そのものの根底を揺さぶる鮮やかな逆説が仕掛けられています。一般に「引導を渡す」とは、導師（能引の師）が迷える死者（所引の霊）を極楽浄土へと導き渡す行為を意味します。ところが修験道の引導文は、「故人自身が丸ごと毘盧遮那仏（大日如来）なのだから、導く師など別に存在しない。故人の肉体そのものが浄土なのだから、どこか遠くへ赴く浄土も別にない。引導を借りずとも自然（法爾）に阿字門に入り、回向を待たずとも法界宮へ帰るのだ」と宣言するのです。</p>
+<p class="blk other">これは、平安後期から中世にかけて日本仏教の底流を形成した「本覚思想（すべての存在は本来すでに悟っている）」と、空海以来の「即身成仏・六大無礙」の教えを、葬送の現場へそのまま適用したものです。火葬の炎すら単なる遺体の焼却ではなく、煩悩を焼き尽くす金剛界大日如来の「鑁字三昧の火」として観想し直すことで、死の恐怖と肉体の崩壊を、絶対的な肯定と宇宙的帰還へと反転させているのです。</p>
+<h4 class="blk heading sec-other">深掘り2 枕飯の「立て箸」の密教的起源――霊飯を五輪塔婆に変える霊供作法</h4>
+<p class="blk other">日本の葬送習俗において、亡くなった人の枕元に供える飯（枕飯・一膳飯）に箸を真っ直ぐ突き立てる行為は、日常の食卓では厳しく忌み嫌われる「立て箸（仏箸）」として現代でも広く知られています。しかし、なぜ箸を飯の頂上に垂直に立てるのかという本来の意味は、一般にはほとんど忘れ去られています。</p>
+<p class="blk other">単位4の「霊供作法」は、この習俗の背後にある密教的・修験道的な儀礼構造を驚くほど具体的に示しています。導師はまず位牌と霊供に向かって「法界五輪観」を行い、右手の人差し指（風指）で二本の箸の中央に五字の梵字（阿・鑁・羅・欠・吽）を書き入れます。次にその箸で霊飯の真上に梵字の「鑁（バン）」を書き、最後の円点（空点＝塔婆の頂点）に至ったところで、二本の箸を揃えて霊飯の頂上に垂直に突き立てるのです。</p>
+<p class="blk other">民俗学・図像学の観点から見れば、これは山盛りにした白い飯を「五輪塔婆（大日如来の法身）」に見立て、頂上に立てた箸を塔婆の相輪・空点として完成させる建築的・宇宙論的な所作です。だからこそ直後に「大日覚体法界鑁字塔婆」「五大塔婆即法身」と唱え、香煙で五字明を順逆三度ずつ薫ずるのです。そして儀式の最後（茶湯次第の末尾）には、立てた箸をそのままにせず「三角に押し折って置く（直箸・口伝）」ことで、日常世界との境界を確実に閉じます。身近な民俗の奥底に、これほど精緻な密教観想が息づいていたことを教えてくれる貴重な記録です。</p>
+<h4 class="blk heading sec-other">深掘り3 「十九度以来正先達」の位階社会――修験道位牌に見る修行の序列化</h4>
+<p class="blk other">単位3の「修験道位牌」には、九段階にわたる詳細な位牌書式が列挙されています。最上位は「十九度以来正先達衆」で、梵字「阿」の下に「伝燈正大先達金剛位」と記されます。以下、四度〜九度の正先達、第四度結先達、初度結先達、二峯衆（因果満金剛位）、三峯已満衆（三峯都法金剛位）、従因至果金剛位、優婆塞雄峯不生霊、優婆塞童芳霊位と続きます。</p>
+<p class="blk other">歴史社会学の観点から注目すべきは、この序列が「血統」や「資産」ではなく、ひたすら「大峯山など霊山への入峯（峰入り）修行を何度成し遂げたか」という身体的実践の累積に基づいている点です。修験道において峰入りは、山中を胎蔵界・金剛界の曼荼羅に見立てて擬死再生を繰り返す「十界修行」であり、一度の入峯ごとに修行者の霊的位階が段階的に引き上げられます。</p>
+<p class="blk other">とりわけ興味深いのは、四度以上の「正先達衆」と、それ以下の「結先達・二峯衆・三峯衆・優婆塞」とのあいだに、位牌の頭字として「阿（胎蔵界・本不生）」と「鑁（金剛界・智法身）」という明確な境界線が引かれていることです。死後に与えられる位牌の書式は、生前の過酷な山岳抖擻の履歴書であると同時に、本山派・当山派など近世修験教団が全国の山伏たちを厳格な階梯秩序のもとで統率していた制度的実態を鮮やかに物語っています。</p>
+<h4 class="blk heading sec-other">深掘り4 音と火と結界の演出――法螺貝・固打木・黒白小木・順逆五字明の身体技法</h4>
+<p class="blk other">『修験引導集』を儀礼の台本（スコア）として通読すると、視覚・聴覚・嗅覚・身体運動を総動員した極めて緻密な演出設計に驚かされます。</p>
+<p class="blk other">第一に「音響」の設計です。葬列では左右の法螺貝が場を清め、火屋では固打木（こうちぎ）の打音が読経の開始と停止を制御します。先達が固打木に息を吹きかけて棺の枠（鑰）を打つと、諸衆は一斉に五字明の唱和を止め、静寂の中で引導の秘法が行われます。やがて般若心経・九条錫杖の金属音・慈救明へと音が高まり、最後は法螺貝の三音で締めくくられます。</p>
+<p class="blk other">第二に「火と空間」の設計です。先達は二燈の手続（松明）を胸前に捧げ、右手で空中に「一円相（完全なる円環）」を描いて左右へ投げ、黒白の小木（陰陽・迷悟の象徴）も左右へ投げ払って結界を張ります。さらに霊供作法では、五字明を「ア・ビ・ラ・ウン・ケン（順）」で三度、「ケン・ウン・ラ・ビ・ア（逆）」で三度唱えながら香煙で霊供を薫じます。順唱は宇宙の展開（生・流転）、逆唱は根源への帰還（死・還滅）を象徴します。宗教学・パフォーマンス研究の視点から見れば、これらは単なる形式的手順ではなく、遺族や参列者の五感に「死者が宇宙の循環へ確かに還った」ことを身体的に納得させるための、高度に洗練されたグリーフケア（悲嘆の儀礼化）の技法と言えます。</p>
+<h4 class="blk heading sec-other">深掘り5 施餓鬼と普回向――山伏の個人葬から宇宙大の救済へ</h4>
+<p class="blk other">本書の最後を飾る「茶湯次第」（単位4後半）には、修験道葬送の持つ意外なほどの普遍性と包摂力が表れています。亡くなった特定の山伏（聖霊）への霊供作法を終えた直後、お茶と湯を供える段において唱えられる頌文は、「我今所供、普施十方、恒沙餓鬼、平等飽満（いま供えるものを十方のガンジス河の砂ほど無数の餓鬼へあまねく施し、みな平等に満たさん）」という施餓鬼（せがき）の偈なのです。</p>
+<p class="blk other">さらにその後に『般若心経』『九条錫杖』、五字明二十一度、光明真言七度、八句文と重ねたうえで、最後は法華経由来の有名な普回向文「願以此功徳、普及於一切、我等与衆生、皆共成仏道」で全儀礼を結びます。</p>
+<p class="blk other">宗教社会学の観点から見ると、ここには日本の中世・近世葬送文化が培った「無縁の霊（餓鬼・有縁無縁の諸精霊）を排除せず、ともに供養の輪へ招き入れる」という深い鎮魂の倫理が息づいています。厳しい入峯階梯を誇る孤高の山伏の葬儀であっても、その最終幕においては「能供所供、二倶六大、依正一体」という非二元の視座から、十方世界のあらゆる餓鬼と一切衆生へ功徳を分かち合うことで完結する――そこに、厳しい修行道と民衆への慈悲を兼ね備えた修験道の懐の深さが見て取れます。</p>
+<hr>
+<h3 class="blk heading sec-other">書誌・出典</h3>
+<ul class="blk other"><li><strong>原書</strong>：『修験引導集』（内題『山伏道葬送行列次第』、江戸期木版刊本。底本見返しの旧蔵者墨書に「本書ハ行孝ノ著ナル由書籍目録ニ出デタリ」とある）</li></ul>
+<ul class="blk other"><li><strong>底本</strong>：京都大学附属図書館所蔵・島田文庫（南郵文庫旧蔵）『修験引導集』（一冊、木版刊本、請求記号：島田文庫/5-6、書誌ID：RB00008971、全11コマ、うち本文は第2コマ左〜第10コマ右）</li></ul>
+<ul class="blk other"><li>底本URL：https://rmda.kulib.kyoto-u.ac.jp/item/rb00008971</li></ul>
+<ul class="blk other"><li><strong>翻刻のしかた</strong>：京都大学貴重資料デジタルアーカイブ公開のIIIF高精細画像（全11コマ）を1コマずつ目視で翻刻し、全本文（第2〜第10コマ）を画像と照合した。旧字・異体字は意味の変わらない範囲で現行の常用漢字に改め、修験道特有の語彙の読み（底本の振仮名）は初出を中心に括弧内に併記した。底本に刻まれた梵字（悉曇文字）は「〔梵字：鑁〕」「〔梵字：阿〕」のように音写漢字を明記して示した。裏表紙の墨書は判読が確実でないため翻刻対象外とし、作業メモに記録した。一般ウェブ検索の範囲では、本書の商業出版による現代語全訳および活字翻刻は確認できなかった。</li></ul>
+<ul class="blk other"><li><strong>著作権・利用条件</strong>：京都大学貴重資料デジタルアーカイブ（京都大学附属図書館所蔵）の「コンテンツの二次利用について」（自由利用・著作権保護期間満了／パブリックドメイン相当、free-license）に基づき、出典を明記して翻刻・訳出および図版転載を行った。底本に挿絵はないが、書誌・儀礼史的価値の高い巻頭・引導文（梵字入り）・修験道位牌書式の計3点を本文図版として収録し（別途ヘッダー用に表紙1点を作成）、いずれも底本画像を切り出して縮小した。</li></ul>
+<ul class="blk other"><li><strong>訳者</strong>：翻刻・現代語訳・解説はAntigravity（Gemini Neon (Medium)）、noteへの公開はhacchakeが手動で行った。</li></ul>
+<ul class="blk other"><li><strong>訳の性格</strong>：原典木版刊本画像からの全文翻刻・現代語全訳。</li></ul>
+<ul class="blk other"><li><strong>免責</strong>：翻刻・訳文・解説は人工知能によるもので、誤りを含む可能性があります。</li></ul>
+<p class="blk other">#修験道 #山伏 #密教 #葬送儀礼 #日本古典翻刻</p>
+</article></main>
+<footer>翻訳・解説は人工知能によるもので、誤りを含む可能性があります。各記事に底本とライセンスを明記しています。</footer>
+<script>
+function setMode(m){if(m==='trans')m='ja';
+if(!document.querySelector('.controls button[data-mode="'+m+'"]'))m='parallel';
+document.body.dataset.mode=m;
+document.querySelectorAll('.controls button').forEach(function(b){
+b.classList.toggle('on',b.dataset.mode===m);});
+try{localStorage.setItem('viewMode',m);}catch(e){}}
+document.addEventListener('DOMContentLoaded',function(){
+var m='parallel';try{m=localStorage.getItem('viewMode')||'parallel';}catch(e){}
+setMode(m);});
+
+document.addEventListener('DOMContentLoaded',function(){try{
+var h=document.querySelector('h1');var title=h?h.textContent.trim():document.title;
+var url=location.pathname;var i=url.indexOf('/works/');if(i>=0)url=url.slice(i+1);
+var list=[];try{list=JSON.parse(localStorage.getItem('recentWorks')||'[]');}catch(e){}
+list=list.filter(function(x){return x&&x.url!==url;});
+list.unshift({title:title,url:url,at:Date.now()});
+localStorage.setItem('recentWorks',JSON.stringify(list.slice(0,20)));
+}catch(e){}});
+
+let ttsSpeakers={},ttsPlaying=false,ttsStop=false,ttsCtx=null,ttsSource=null;
+async function ttsLoad(voice){
+ const key=(voice==='torano')?'torano':'chibi-tts';
+ if(ttsSpeakers[key])return ttsSpeakers[key];
+ const m=await import('https://cdn.jsdelivr.net/npm/chibi-runtime@0.2.0/js/tts.mjs');
+ if(key==='torano'){
+  // torano: tlano/chibi-tts-torano (Apache-2.0) を int4 GGUF に変換したもの。詳細は models/README.md
+  const buf=await (await fetch(new URL('../../models/chibi-tts-torano-int4.gguf',location.href))).arrayBuffer();
+  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',buf))).map(function(b){return b.toString(16).padStart(2,'0');}).join('');
+  if(hash!=='5f86f2dc53b9ebe163b2ae590744608e18d3f6c9314e8fb6df25cd95285cc81b')throw new Error('torano model hash mismatch');
+  ttsSpeakers[key]=await m.load(new Uint8Array(buf));
+ }else{
+  ttsSpeakers[key]=await m.load('chibi-tts');
+ }
+ return ttsSpeakers[key];
+}
+function ttsTexts(fromEl){
+ let els=Array.from(document.querySelectorAll('.blk.ja, .blk.comment, .blk.other')).filter(function(el){return getComputedStyle(el).display!=='none';});
+ if(fromEl)els=els.filter(function(el){return !!(fromEl.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING);});
+ const out=[];
+ if(fromEl&&fromEl.dataset.ttsTitle)out.push(fromEl.dataset.ttsTitle);
+ els.forEach(function(el){
+   const t=el.innerText.replace(/^\s*(逐語訳|現代語訳|日本語訳|解説|語釈・解説)\s*/,'').trim();
+   if(t && /[぀-ヿ一-鿿]/.test(t)) out.push(t);
+ });
+ return out;
+}
+async function ttsPlay(fromEl){
+ const btn=document.getElementById('tts-play'),st=document.getElementById('tts-status');
+ if(ttsPlaying)return;
+ ttsPlaying=true;ttsStop=false;btn.disabled=true;
+ try{
+  st.textContent='音声モデルを読み込み中（初回のみ約10MB）…';
+  if(!ttsCtx)ttsCtx=new (window.AudioContext||window.webkitAudioContext)();
+  await ttsCtx.resume();
+  const texts=ttsTexts(fromEl);
+  for(let i=0;i<texts.length && !ttsStop;i++){
+   st.textContent='音読中 '+(i+1)+' / '+texts.length;
+   const parts=texts[i].split(/(?<=[。！？])/).filter(function(x){return x.trim();});
+   for(const part of parts){
+    if(ttsStop)break;
+    const v=(document.getElementById('tts-voice')||{}).value||'yamato';
+    const spd=parseFloat((document.getElementById('tts-speed')||{}).value||'1')||1;
+    const sp=await ttsLoad(v);
+    if(ttsStop)break;
+    const r=sp.speak(part,{voice:v,speed:spd});
+    const buf=ttsCtx.createBuffer(1,r.audio.length,r.sampleRate);
+    buf.copyToChannel(r.audio,0);
+    await new Promise(function(res){
+      ttsSource=ttsCtx.createBufferSource();ttsSource.buffer=buf;
+      ttsSource.connect(ttsCtx.destination);ttsSource.onended=res;ttsSource.start();
+    });
+   }
+  }
+  st.textContent=ttsStop?'停止しました':'音読完了';
+ }catch(e){st.textContent='音読エラー: '+e.message;}
+ ttsPlaying=false;btn.disabled=false;
+}
+function ttsHalt(){ttsStop=true;if(ttsSource){try{ttsSource.stop();}catch(e){}}}
+function ttsPlayFrom(h){if(ttsPlaying){ttsHalt();var n=0;var iv=setInterval(function(){if(!ttsPlaying||++n>50){clearInterval(iv);if(!ttsPlaying)ttsPlay(h);}},100);}else ttsPlay(h);}
+document.addEventListener('DOMContentLoaded',function(){
+ var sel=document.getElementById('tts-voice');if(!sel)return;
+ try{var v=localStorage.getItem('ttsVoice');if(v==='mio'||v==='yamato'||v==='torano')sel.value=v;}catch(e){}
+ sel.addEventListener('change',function(){try{localStorage.setItem('ttsVoice',sel.value);}catch(e){}});
+ var spd=document.getElementById('tts-speed');if(!spd)return;
+ try{var sv=localStorage.getItem('ttsSpeed');if(['0.8','1','1.25','1.5','2'].indexOf(sv)>=0)spd.value=sv;}catch(e){}
+ spd.addEventListener('change',function(){try{localStorage.setItem('ttsSpeed',spd.value);}catch(e){}});
+ document.querySelectorAll('h2.blk.heading.sec-other, h3.blk.heading.sec-other').forEach(function(h){
+  h.dataset.ttsTitle=h.innerText.trim();
+  var b=document.createElement('button');
+  b.textContent='ここから音読';b.className='tts-from';
+  b.style.cssText='font-size:13px;padding:2px 10px;margin-left:10px;border:1px solid #5b2a86;background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer;vertical-align:middle';
+  b.addEventListener('click',function(){ttsPlayFrom(h);});
+  h.appendChild(b);
+ });
+});
+</script></body></html>
