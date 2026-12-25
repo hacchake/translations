@@ -16,6 +16,10 @@ background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer}
 body[data-mode=ja] .blk.orig,body[data-mode=ja] .blk.en,body[data-mode=ja] .blk.kana,
 body[data-mode=ja] .blk.heading.sec-orig,body[data-mode=ja] .blk.heading.sec-en,
 body[data-mode=ja] .blk.heading.sec-kana{display:none}
+body[data-mode=jaonly] .blk.orig,body[data-mode=jaonly] .blk.en,body[data-mode=jaonly] .blk.kana,
+body[data-mode=jaonly] .blk.comment,body[data-mode=jaonly] .blk.heading.sec-orig,
+body[data-mode=jaonly] .blk.heading.sec-en,body[data-mode=jaonly] .blk.heading.sec-kana,
+body[data-mode=jaonly] .blk.heading.sec-comment{display:none}
 body[data-mode=en] .blk.orig,body[data-mode=en] .blk.ja,body[data-mode=en] .blk.kana,
 body[data-mode=en] .blk.comment,body[data-mode=en] .blk.heading.sec-orig,
 body[data-mode=en] .blk.heading.sec-ja,body[data-mode=en] .blk.heading.sec-kana,
@@ -31,7 +35,7 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <button data-mode="ja" onclick="setMode('ja')">日本語のみ</button>
 <button data-mode="orig" onclick="setMode('orig')">原典のみ</button>
 <button data-mode="parallel" onclick="setMode('parallel')">並列</button>
-<select id="tts-voice" aria-label="音読の声"><option value="mio">声: mio</option><option value="yamato" selected>声: yamato</option></select><select id="tts-speed" aria-label="音読の速度"><option value="0.8">0.8倍</option><option value="1" selected>1倍</option><option value="1.25">1.25倍</option><option value="1.5">1.5倍</option><option value="2">2倍</option></select><button id="tts-play" onclick="ttsPlay()">音読</button><button id="tts-stop" onclick="ttsHalt()">停止</button><span id="tts-status" class="meta"></span>
+<select id="tts-voice" aria-label="音読の声"><option value="mio">声: mio</option><option value="yamato" selected>声: yamato</option><option value="torano">声: torano</option></select><select id="tts-speed" aria-label="音読の速度"><option value="0.8">0.8倍</option><option value="1" selected>1倍</option><option value="1.25">1.25倍</option><option value="1.5">1.5倍</option><option value="2">2倍</option></select><button id="tts-play" onclick="ttsPlay()">音読</button><button id="tts-stop" onclick="ttsHalt()">停止</button><span id="tts-status" class="meta"></span>
 </div>
 <h2 class="blk heading sec-other">伝空海筆『崔子玉座右銘』――「座右の銘」の語源となった百文字の教えを、原文・書き下し文・現代語訳・語釈・解説で読み解く</h2>
 <p class="blk other">&lt;!-- noteから回収: https://note.com/magic_pothos3723/n/n3508a3d31b18 （2026-12-17） --&gt;</p>
@@ -48,8 +52,8 @@ footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;paddi
 <p class="blk other">※本文は『文選』巻五十六所収の定本を基準とし、伝空海筆の重要文化財断簡に現存する代表的な箇所には注記を付しています。</p>
 <h4 class="blk heading sec-orig">原文（白文）</h4>
 <p class="blk orig">&gt; 無道人之短 無説己之長<br>&gt;<br>&gt; 施人慎勿念 受施慎勿忘<br>&gt;<br>&gt; 世譽不足慕 唯仁為紀綱<br>&gt;<br>&gt; 隱心而後動 謗議庸何傷<br>&gt;<br>&gt; 無使名過實 守愚聖所臧<br>&gt;<br>&gt; 在涅貴不緇 曖曖內含光<br>&gt;<br>&gt; 柔弱生之徒 老氏誡剛強<br>&gt;<br>&gt; 行行鄙夫志 悠悠故難量<br>&gt;<br>&gt; 慎言節飲食 知足勝不祥<br>&gt;<br>&gt; 行之苟有恒 久久自芬芳</p>
-<h4 class="blk heading sec-ja">書き下し文</h4>
-<p class="blk ja">&gt; 人の短を道（い）ふこと無かれ、己の長を説くこと無かれ。<br>&gt;<br>&gt; 人に施しては慎みて念（おも）ふこと勿（なか）れ、施しを受けては慎みて忘るること勿れ。<br>&gt;<br>&gt; 世の誉れは慕ふに足らず、唯だ仁のみ紀綱と為せ。<br>&gt;<br>&gt; 心に隠（はか）りて而（しか）る後に動く、謗議（ぼうぎ）庸（いづく）んぞ何ぞ傷（やぶ）らん。<br>&gt;<br>&gt; 名をして実に過ぎしむること無かれ、愚を守るは聖の臧（よみ）する所なり。<br>&gt;<br>&gt; 涅（でつ）に在るも緇（くろ）まざるを貴び、曖曖（あいあい）として内に光を含む。<br>&gt;<br>&gt; 柔弱は生の徒なり、老氏は剛強を誡（いま）しむ。<br>&gt;<br>&gt; 行行（こうこう）たるは鄙夫（ひふ）の志なり、悠悠として故（もと）より量り難し。<br>&gt;<br>&gt; 言を慎み飲食を節し、足るを知りて不祥に勝つ。<br>&gt;<br>&gt; 之を行ひて苟（まこと）に恒有らば、久久にして自づから芬芳（ふんぽう）あらん。</p>
+<h4 class="blk heading sec-orig">書き下し文</h4>
+<p class="blk orig">&gt; 人の短を道（い）ふこと無かれ、己の長を説くこと無かれ。<br>&gt;<br>&gt; 人に施しては慎みて念（おも）ふこと勿（なか）れ、施しを受けては慎みて忘るること勿れ。<br>&gt;<br>&gt; 世の誉れは慕ふに足らず、唯だ仁のみ紀綱と為せ。<br>&gt;<br>&gt; 心に隠（はか）りて而（しか）る後に動く、謗議（ぼうぎ）庸（いづく）んぞ何ぞ傷（やぶ）らん。<br>&gt;<br>&gt; 名をして実に過ぎしむること無かれ、愚を守るは聖の臧（よみ）する所なり。<br>&gt;<br>&gt; 涅（でつ）に在るも緇（くろ）まざるを貴び、曖曖（あいあい）として内に光を含む。<br>&gt;<br>&gt; 柔弱は生の徒なり、老氏は剛強を誡（いま）しむ。<br>&gt;<br>&gt; 行行（こうこう）たるは鄙夫（ひふ）の志なり、悠悠として故（もと）より量り難し。<br>&gt;<br>&gt; 言を慎み飲食を節し、足るを知りて不祥に勝つ。<br>&gt;<br>&gt; 之を行ひて苟（まこと）に恒有らば、久久にして自づから芬芳（ふんぽう）あらん。</p>
 <hr>
 <h3 class="blk heading sec-other">全十連・完全対訳（原文・書き下し文・現代語訳・語釈）</h3>
 <p class="blk other">ここからは、五言二十句を対句ごとの全十連に分け、一字も省略せずに読み解いていきます。</p>
@@ -194,15 +198,24 @@ document.addEventListener('DOMContentLoaded',function(){
 var m='parallel';try{m=localStorage.getItem('viewMode')||'parallel';}catch(e){}
 setMode(m);});
 
-let ttsSpeaker=null,ttsPlaying=false,ttsStop=false,ttsCtx=null,ttsSource=null;
-async function ttsLoad(){
- if(ttsSpeaker)return ttsSpeaker;
+let ttsSpeakers={},ttsPlaying=false,ttsStop=false,ttsCtx=null,ttsSource=null;
+async function ttsLoad(voice){
+ const key=(voice==='torano')?'torano':'chibi-tts';
+ if(ttsSpeakers[key])return ttsSpeakers[key];
  const m=await import('https://cdn.jsdelivr.net/npm/chibi-runtime@0.2.0/js/tts.mjs');
- ttsSpeaker=await m.load('chibi-tts');
- return ttsSpeaker;
+ if(key==='torano'){
+  // torano: tlano/chibi-tts-torano (Apache-2.0) を int4 GGUF に変換したもの。詳細は models/README.md
+  const buf=await (await fetch(new URL('../../models/chibi-tts-torano-int4.gguf',location.href))).arrayBuffer();
+  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',buf))).map(function(b){return b.toString(16).padStart(2,'0');}).join('');
+  if(hash!=='5f86f2dc53b9ebe163b2ae590744608e18d3f6c9314e8fb6df25cd95285cc81b')throw new Error('torano model hash mismatch');
+  ttsSpeakers[key]=await m.load(new Uint8Array(buf));
+ }else{
+  ttsSpeakers[key]=await m.load('chibi-tts');
+ }
+ return ttsSpeakers[key];
 }
 function ttsTexts(fromEl){
- let els=Array.from(document.querySelectorAll('.blk.ja, .blk.comment, .blk.other'));
+ let els=Array.from(document.querySelectorAll('.blk.ja, .blk.comment, .blk.other')).filter(function(el){return getComputedStyle(el).display!=='none';});
  if(fromEl)els=els.filter(function(el){return !!(fromEl.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING);});
  const out=[];
  if(fromEl&&fromEl.dataset.ttsTitle)out.push(fromEl.dataset.ttsTitle);
@@ -218,7 +231,6 @@ async function ttsPlay(fromEl){
  ttsPlaying=true;ttsStop=false;btn.disabled=true;
  try{
   st.textContent='音声モデルを読み込み中（初回のみ約10MB）…';
-  const sp=await ttsLoad();
   if(!ttsCtx)ttsCtx=new (window.AudioContext||window.webkitAudioContext)();
   await ttsCtx.resume();
   const texts=ttsTexts(fromEl);
@@ -229,6 +241,8 @@ async function ttsPlay(fromEl){
     if(ttsStop)break;
     const v=(document.getElementById('tts-voice')||{}).value||'yamato';
     const spd=parseFloat((document.getElementById('tts-speed')||{}).value||'1')||1;
+    const sp=await ttsLoad(v);
+    if(ttsStop)break;
     const r=sp.speak(part,{voice:v,speed:spd});
     const buf=ttsCtx.createBuffer(1,r.audio.length,r.sampleRate);
     buf.copyToChannel(r.audio,0);
@@ -246,7 +260,7 @@ function ttsHalt(){ttsStop=true;if(ttsSource){try{ttsSource.stop();}catch(e){}}}
 function ttsPlayFrom(h){if(ttsPlaying){ttsHalt();var n=0;var iv=setInterval(function(){if(!ttsPlaying||++n>50){clearInterval(iv);if(!ttsPlaying)ttsPlay(h);}},100);}else ttsPlay(h);}
 document.addEventListener('DOMContentLoaded',function(){
  var sel=document.getElementById('tts-voice');if(!sel)return;
- try{var v=localStorage.getItem('ttsVoice');if(v==='mio'||v==='yamato')sel.value=v;}catch(e){}
+ try{var v=localStorage.getItem('ttsVoice');if(v==='mio'||v==='yamato'||v==='torano')sel.value=v;}catch(e){}
  sel.addEventListener('change',function(){try{localStorage.setItem('ttsVoice',sel.value);}catch(e){}});
  var spd=document.getElementById('tts-speed');if(!spd)return;
  try{var sv=localStorage.getItem('ttsSpeed');if(['0.8','1','1.25','1.5','2'].indexOf(sv)>=0)spd.value=sv;}catch(e){}
