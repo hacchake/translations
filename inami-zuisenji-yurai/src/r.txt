@@ -1,3 +1,8 @@
-inami-zuisenji-yurai/src/draft.txt|秋本山梨〔?「本山梨」か〕之|秋五ケ山村之
-inami-zuisenji-yurai/src/draft.txt|其子本山〔?「本山」か〕ニ住し梨市助〔?「梨市助」か〕与名乗御一流之節より本山を支配ス|其子五ケ山ニ住し村市助と名乗御一流之節より五ケ山を支配ス
-inami-zuisenji-yurai/part3/t3.txt|文禄二年の秋、高田市助〔原文は前の字の読みが確かでない〕を召し連れて|文禄二年の秋、五ケ山村の高田市助を召し連れて
+inami-zuisenji-yurai/part4/tail0.md|過去の復元ではなかったのである。|過去の復元ではなかったのである。三千軒の町がそのまま戻ることはなく、二つに分かれた小さな井波が、六十年余りをかけて一つの町に育っていく。
+inami-zuisenji-yurai/part4/tail0.md|粘り強さがある。|粘り強さがある。五箇山の谷に逃れて以来の年月が、力に頼らない交渉の仕方を身につけさせたのかもしれない。
+inami-zuisenji-yurai/part4/tail0.md|切り離すことはできなかった。|切り離すことはできなかった。
+inami-zuisenji-yurai/part4/tail0.md|しまっておくものでもあった。|しまっておくものでもあったらしい。
+inami-zuisenji-yurai/part4/tail0.md|劣らず大きかった。|劣らず大きかったといえるだろう。
+inami-zuisenji-yurai/part4/tail0.md|といってよい。|といってよい。もっとも、残ったのは寺に宛てられた文書だけで、藤橋村の人々が替え地に満足したかどうかまでは伝わらない。
+inami-zuisenji-yurai/part4/tail0.md|証拠にもなった。|証拠にもなった。竿一本の測り直しが、長くこじれた隣人どうしの争いを終わらせている。
+inami-zuisenji-yurai/part4/tail0.md|ないだろうか。|ないだろうか。撞くたびに、名も記されなかった大勢の寄進者の志が、砺波の野に広がっていったことになる。
