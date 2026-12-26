@@ -48,12 +48,26 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hirata_Atsutane_Jigazo.jpg"
  },
+ "among-the-gnomes": {
+  "caption": "『小人たちのあいだで』1895年版扉",
+  "credit": "Franz Hartmann / Internet Archive",
+  "file": "among-the-gnomes.jpg",
+  "license": "Public domain",
+  "source_url": "https://archive.org/details/among-the-gnomes-1"
+ },
  "aradia": {
   "caption": "山羊に乗る魔女（アルブレヒト・デューラー）",
   "credit": "Albrecht Dürer",
   "file": "aradia.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Witch_Riding_on_a_Goat,_c._1500-1501,_NGA_6674.jpg"
+ },
+ "arbatel": {
+  "caption": "魔法円のある洞窟（1728年エッチング）",
+  "credit": "Wellcome Collection",
+  "file": "arbatel.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/pmb34gyg"
  },
  "arene-saint-antoine-tentation": {
   "caption": "聖アントワーヌの誘惑（マティアス・グリューネヴァルト）",
@@ -90,6 +104,27 @@
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/397333"
  },
+ "beloved-of-hathor": {
+  "caption": "ハトホル女神に供物を捧げるトラヤヌス帝の壁面浮彫",
+  "credit": "Carole Reeves / Wellcome Collection",
+  "file": "beloved-of-hathor.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://wellcomecollection.org/works/dzpz7sac"
+ },
+ "beloved-of-hathor--beloved": {
+  "caption": "アブ・シンベルのハトホル神殿（ネフェルタリ神殿）",
+  "credit": "Wellcome Collection",
+  "file": "beloved-of-hathor--beloved.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/g6y7mmpa"
+ },
+ "beloved-of-hathor--golden-hawk": {
+  "caption": "ホルス神の隼像",
+  "credit": "Cleveland Museum of Art",
+  "file": "beloved-of-hathor--golden-hawk.jpg",
+  "license": "CC0",
+  "source_url": "https://clevelandart.org/art/1940.615"
+ },
  "benbokusho": {
   "caption": "伊勢神宮外宮の風宮",
   "credit": "MaedaAkihiko",
@@ -104,12 +139,40 @@
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/74875"
  },
+ "bennett-wisdom-aryas": {
+  "caption": "セイロンの仏教寺院（カラニ）",
+  "credit": "Scowen & Co. (British, active Ceylon, 1876–1895) / Cleveland Museum of Art",
+  "file": "bennett-wisdom-aryas.jpg",
+  "license": "CC0",
+  "source_url": "https://clevelandart.org/art/2018.38"
+ },
  "book-of-alze": {
   "caption": "『無言の書（ムートゥス・リベル）』1677年版扉絵",
   "credit": "Isaac Baulot",
   "file": "book-of-alze.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Mutus_liber_1677_1.jpg"
+ },
+ "butler-machines": {
+  "caption": "多気筒蒸気機関（1861年頃の銅版画）",
+  "credit": "Wellcome Collection",
+  "file": "butler-machines.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/vwzsjhs9"
+ },
+ "butler-machines--darwin": {
+  "caption": "51歳のチャールズ・ダーウィン",
+  "credit": "Wellcome Collection",
+  "file": "butler-machines--darwin.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://wellcomecollection.org/works/w2w94u9k"
+ },
+ "butler-machines--lucubratio": {
+  "caption": "酒場で陽気に飲む四人の紳士（メゾチント）",
+  "credit": "Wellcome Collection",
+  "file": "butler-machines--lucubratio.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/nnvjsmdm"
  },
  "chaldean-oracles": {
   "caption": "ゾロアスター像（19世紀、ムンバイ）",
@@ -265,6 +328,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Laurence_Dunbar_1903.png"
  },
+ "egyptian-magic": {
+  "caption": "アメンホテプのパピルス（『死者の書』）",
+  "credit": "Unknown / The Metropolitan Museum of Art",
+  "file": "egyptian-magic.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/554676"
+ },
  "en-no-gyoja-engi": {
   "caption": "八眷属を従える役行者像（南北朝・室町期）",
   "credit": "作者不詳（南北朝・室町期）",
@@ -279,6 +349,13 @@
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/44852"
  },
+ "esoteric-orders": {
+  "caption": "フリーメイソンのロッジで秘儀を行う会員たち（エッチング）",
+  "credit": "Wellcome Collection",
+  "file": "esoteric-orders.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/bjk3uxke"
+ },
  "farr-enochian-experiments": {
   "caption": "ジョン・ディーの日記に記されたエノク文字（1583年）",
   "credit": "John Dee / British Library",
@@ -292,6 +369,55 @@
   "file": "fontenelle-histoire-des-oracles.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Bernard_de_Fontenelle,_PA01940.jpg"
+ },
+ "fortune-love-marriage": {
+  "caption": "月と青衣の女王、太陽と赤衣の王（錬金術の二原理）",
+  "credit": "Wellcome Collection",
+  "file": "fortune-love-marriage.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/fkh7h75r"
+ },
+ "fourth-book": {
+  "caption": "ハインリヒ・コルネリウス・アグリッパ（木版画）",
+  "credit": "Wellcome Collection",
+  "file": "fourth-book.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/xrwv9hyc"
+ },
+ "fourth-book--agrippa-4th": {
+  "caption": "『ソロモンの鍵』写本のペンタクル図",
+  "credit": "Wellcome Collection",
+  "file": "fourth-book--agrippa-4th.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://wellcomecollection.org/works/zpvhnbcs"
+ },
+ "fourth-book--astronomical-geomancy": {
+  "caption": "アストロラーベの円盤",
+  "credit": "Wellcome Collection",
+  "file": "fourth-book--astronomical-geomancy.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://wellcomecollection.org/works/wv893kcx"
+ },
+ "fourth-book--geomancy": {
+  "caption": "アラビアのジオマンシー記号と黄道輪（銅版画）",
+  "credit": "Wellcome Collection",
+  "file": "fourth-book--geomancy.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/eqys4z6s"
+ },
+ "fourth-book--isagoge": {
+  "caption": "鏡から悪魔を呼び出す魔術師（エッチング）",
+  "credit": "Wellcome Collection",
+  "file": "fourth-book--isagoge.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/wzwt8xx4"
+ },
+ "frazer-psyche": {
+  "caption": "クピドとプシュケーの婚礼の宴（ラファエロ原画、ドリニー銅版）",
+  "credit": "Wellcome Collection",
+  "file": "frazer-psyche.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/uwn9g6az"
  },
  "freeman-christmas-jenny": {
   "caption": "メアリー・E・ウィルキンズ・フリーマン",
@@ -446,6 +572,20 @@
   "file": "heraclitus-paradoxographus-de-incredibilibus.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hercules_and_Cerberus-_Hercules_grasps_the_collar_of_Cerberus,_two_demons_appear_at_left,_from_the_series_%27The_Labors_of_Hercules%27_MET_DP832522.jpg"
+ },
+ "hermetic-arcanum": {
+  "caption": "ヘルメス・トリスメギストスとしてのメルクリウス（エッチング）",
+  "credit": "Wellcome Collection",
+  "file": "hermetic-arcanum.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/evfcqpvb"
+ },
+ "hermetic-art": {
+  "caption": "錬金術師の実験室（テニールス風）",
+  "credit": "Wellcome Collection",
+  "file": "hermetic-art.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/kx33g6x5"
  },
  "hikosan-raireki-ryakki": {
   "caption": "英彦山の天狗と問答する小早川隆景",
@@ -804,12 +944,40 @@
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Andrew_Lang_by_Alvin_Langdon_Coburn,_August_27,_1904,_photogravure,_from_the_National_Portrait_Gallery_-_NPG-S-NPG_87_288_c.jpg"
  },
+ "lead-enochian-walks": {
+  "caption": "雲上のエノク（エッチング）",
+  "credit": "Wellcome Collection",
+  "file": "lead-enochian-walks.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/tprfp26m"
+ },
  "leskov-the-beast": {
   "caption": "熊狩りのための習作（1639年頃、フランドル）",
   "credit": "Peter Paul Rubens (Flemish, 1577–1640)",
   "file": "leskov-the-beast.jpg",
   "license": "CC0",
   "source_url": "https://clevelandart.org/art/1983.69"
+ },
+ "levi-paradoxes": {
+  "caption": "オイディプスとスフィンクス（アングル原画、1867年）",
+  "credit": "Claude-Ferdinand Gaillard / The Metropolitan Museum of Art",
+  "file": "levi-paradoxes.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/399576"
+ },
+ "levi-splendeurs": {
+  "caption": "至高天（タロッキA組「宇宙の天球」第50図）",
+  "credit": "Master of the E-Series Tarocchi (Italian, active 1460s) / Cleveland Museum of Art",
+  "file": "levi-splendeurs.jpg",
+  "license": "CC0",
+  "source_url": "https://clevelandart.org/art/1924.432.50"
+ },
+ "macaria": {
+  "caption": "理想のルネサンス都市の舞台装置デザイン（1550〜60年頃）",
+  "credit": "Anonymous, Italian, 16th century / The Metropolitan Museum of Art",
+  "file": "macaria.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/752033"
  },
  "maier-subtle-allegory": {
   "caption": "マイアー『逃げるアタランタ』エンブレム2",
@@ -818,12 +986,33 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Maier_Atalanta_Fugiens_Emblem_02.jpeg"
  },
+ "mathers-tarot": {
+  "caption": "タロッキ（タロット札）",
+  "credit": "Master of the E-Series Tarocchi (Italian, active 1460s) / Cleveland Museum of Art",
+  "file": "mathers-tarot.jpg",
+  "license": "CC0",
+  "source_url": "https://clevelandart.org/art/1924.432"
+ },
  "mckenna-archaic-revival": {
   "caption": "ミナミシビレタケ（Psilocybe cubensis）",
   "credit": "Alex Abair",
   "file": "mckenna-archaic-revival.jpg",
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Psilocybe_cubensis_348326265.jpg"
+ },
+ "mctaggart-existence": {
+  "caption": "ケンブリッジ大学トリニティ・カレッジ",
+  "credit": "Sydney R. Jones (British, 1881–1966) / Cleveland Museum of Art",
+  "file": "mctaggart-existence.jpg",
+  "license": "CC0",
+  "source_url": "https://clevelandart.org/art/2014.221"
+ },
+ "mctaggart-immortality": {
+  "caption": "ソクラテスの死（1787年）",
+  "credit": "Jacques Louis David / The Metropolitan Museum of Art",
+  "file": "mctaggart-immortality.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/436105"
  },
  "merrie-tales-mad-men-gotham": {
   "caption": "道化と女道化（ゼーバルト・ベーハム、16世紀）",
@@ -972,6 +1161,13 @@
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/206049"
  },
+ "neville-isle-of-pines": {
+  "caption": "難破（1638〜41年頃）",
+  "credit": "Claude Lorrain (Claude Gellée) / The Metropolitan Museum of Art",
+  "file": "neville-isle-of-pines.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/384340"
+ },
  "new-chemical-light": {
   "caption": "ミハウ・センヂヴォイ（センディヴォギウス）の肖像",
   "credit": "Łuszczkiewicz",
@@ -1000,6 +1196,13 @@
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/55184"
  },
+ "occult-medicine": {
+  "caption": "惑星と黄道十二宮が人体に及ぼす影響（銅版画）",
+  "credit": "Wellcome Collection",
+  "file": "occult-medicine.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/ze65gc7m"
+ },
  "odyssey": {
   "caption": "アルノルト・ベックリン画「オデュッセウスとポリュペーモス」",
   "credit": "Arnold Böcklin",
@@ -1027,6 +1230,13 @@
   "file": "palaephatus-de-incredibilibus.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Terracotta_threatening_centaur_Staatliche_Antikensammlungen.jpg"
+ },
+ "paracelsus-aurora": {
+  "caption": "パラケルスス（1666年銅版画）",
+  "credit": "Wellcome Collection",
+  "file": "paracelsus-aurora.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/v8vkgzd4"
  },
  "paracelsus-coelum": {
   "caption": "パラケルススの肖像",
@@ -1119,6 +1329,13 @@
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Albertus_Magnus._Philosphia_naturalis_Wellcome_L0006599.jpg"
  },
+ "philalethes-open-entrance": {
+  "caption": "王冠を戴く錬金術フラスコの中の若い王",
+  "credit": "Wellcome Collection",
+  "file": "philalethes-open-entrance.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/t9q54x63"
+ },
  "philalethes-three-treatises": {
   "caption": "金属の変成を論じる三論文集の扉",
   "credit": "Eirenaeus Philalethes a.k.a. George Starkey (1628-1665)",
@@ -1160,6 +1377,13 @@
   "file": "pirandello-sogno-natale.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Luigi_Pirandello_1932.jpg"
+ },
+ "pronaos": {
+  "caption": "真の薔薇十字団員と偽の薔薇十字団員の象徴図",
+  "credit": "Wellcome Collection",
+  "file": "pronaos.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/jzb66a56"
  },
  "psychic-self-defense": {
   "caption": "著者ダイアン・フォーチュン（ヴァイオレット・ファース）",
@@ -1244,6 +1468,20 @@
   "file": "sakunatari-jinja-ki.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Takebe_Taisha_20200919_01.jpg"
+ },
+ "sanctum-regnum": {
+  "caption": "魔女のサバトの準備（1610年頃）",
+  "credit": "Andries Stock / The Metropolitan Museum of Art",
+  "file": "sanctum-regnum.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/336411"
+ },
+ "sane-occultism": {
+  "caption": "大釜のそばの魔女（ヤン・ファン・デ・フェルデ2世、1626年エッチング）",
+  "credit": "Wellcome Collection",
+  "file": "sane-occultism.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://wellcomecollection.org/works/d58w36vg"
  },
  "sanron-shinnyo-engi": {
   "caption": "奈良・東大寺の大仏殿",
@@ -1574,6 +1812,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hesiod_and_the_Muse.jpg"
  },
+ "through-the-gates-of-death": {
+  "caption": "死の舞踏（リトグラフ）",
+  "credit": "Wellcome Collection",
+  "file": "through-the-gates-of-death.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/hmu2dcxu"
+ },
  "toboki-nukigaki": {
   "caption": "京都・東寺",
   "credit": "Nakai_Chan",
@@ -1601,6 +1846,13 @@
   "file": "tract-great-price.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Splendor_Solis_09_hermaphrodite_with_egg.jpg"
+ },
+ "training-initiate": {
+  "caption": "ペルセポネの帰還（1890〜91年頃）",
+  "credit": "Frederic, Lord Leighton / The Metropolitan Museum of Art",
+  "file": "training-initiate.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/847023"
  },
  "trollope-christmas-thompson-hall": {
   "caption": "クリスマス・ツリーを囲む家族（1858年の版画）",
@@ -1700,12 +1952,33 @@
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Mahatmas_Outdone!_presented_by_Maskelyne_and_Cooke_at_the_Egyptian_Hall,_1891_-_British_Library_Evanion_Collection_-024-000000269-331.jpg"
  },
+ "westcott-alchymy": {
+  "caption": "賢者の石への道を表すエンブレム（1768年エッチング）",
+  "credit": "Wellcome Collection",
+  "file": "westcott-alchymy.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/hpguyfvm"
+ },
  "westcott-isiac": {
   "caption": "ベンボのイシス表（キルヒャー『エジプトのオイディプス』）",
   "credit": "Athanasius Kircher (1602-1680)",
   "file": "westcott-isiac.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Bembine_Table_of_Isis.png"
+ },
+ "westcott-kabalah": {
+  "caption": "マザーズ訳『カバラの開示』図版",
+  "credit": "Wellcome Collection",
+  "file": "westcott-kabalah.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/ay9qnc33"
+ },
+ "westcott-numbers": {
+  "caption": "ピュタゴラス（木版画）",
+  "credit": "Wellcome Collection",
+  "file": "westcott-numbers.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/ef8g3dz7"
  },
  "westcott-suicide": {
   "caption": "デューラー『メレンコリアI』（1514年）",
@@ -1720,6 +1993,13 @@
   "file": "weyer-praestigiis.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Johann_Weyer.png"
+ },
+ "with-the-adepts": {
+  "caption": "16〜17世紀の薔薇十字団の象徴図",
+  "credit": "Wellcome Collection",
+  "file": "with-the-adepts.jpg",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/paerxp8c"
  },
  "works-and-days": {
   "caption": "『仕事と日』ギリシア語写本（ハウトン図書館蔵）",
