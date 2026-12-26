@@ -83,12 +83,26 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hortus_deliciarum_Bastard_folio_10.jpg"
  },
+ "bardon-initiation-hermetics": {
+  "caption": "錬金術の諸作業（1540〜1550年頃）",
+  "credit": "Domenico Beccafumi",
+  "file": "bardon-initiation-hermetics.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/397333"
+ },
  "benbokusho": {
   "caption": "伊勢神宮外宮の風宮",
   "credit": "MaedaAkihiko",
   "file": "benbokusho.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Ise-Shrine_Geku-Kazenomiya.jpg"
+ },
+ "benchuhenron": {
+  "caption": "貝葉の仏教写本（14世紀、ネパール）",
+  "credit": "The Metropolitan Museum of Art",
+  "file": "benchuhenron.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/74875"
  },
  "book-of-alze": {
   "caption": "『無言の書（ムートゥス・リベル）』1677年版扉絵",
@@ -117,6 +131,13 @@
   "file": "chomyoji-reiho-mokuroku.jpg",
   "license": "CC BY 2.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Korean_gilt-bronze_Buddha,_Tokyo_National_Museum.jpg"
+ },
+ "churon": {
+  "caption": "龍樹と仏教の師（14世紀頃、ネパール）",
+  "credit": "The Cleveland Museum of Art",
+  "file": "churon.jpg",
+  "license": "CC0",
+  "source_url": "https://clevelandart.org/art/1985.186"
  },
  "conon-narrations": {
   "caption": "総主教フォティオス（マドリード・スキュリツェス写本の細密画）",
@@ -166,6 +187,20 @@
   "file": "daijoe-shiki.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Kujigiroku_-_Daijoe_Tatsunohi_Sojushi_no_zu.jpg"
+ },
+ "daijoe-yuki-byobu": {
+  "caption": "農家の十二か月屏風（17世紀末〜18世紀初め）",
+  "credit": "The Metropolitan Museum of Art",
+  "file": "daijoe-yuki-byobu.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/44674"
+ },
+ "daijoshogonkyoron": {
+  "caption": "仏教写本の表紙板（11〜12世紀、ネパール）",
+  "credit": "The Metropolitan Museum of Art",
+  "file": "daijoshogonkyoron.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/37792"
  },
  "dakini-hiho": {
   "caption": "胎蔵界曼荼羅（仁和寺版）の荼枳尼",
@@ -236,6 +271,13 @@
   "file": "en-no-gyoja-engi.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:En_no_Gyoja_with_Eight_Attendants.jpg"
+ },
+ "enkomon-ekotoba": {
+  "caption": "法然上人絵伝（1310〜1320年頃）",
+  "credit": "The Metropolitan Museum of Art",
+  "file": "enkomon-ekotoba.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/44852"
  },
  "farr-enochian-experiments": {
   "caption": "ジョン・ディーの日記に記されたエノク文字（1583年）",
@@ -342,6 +384,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Kasuga_Deer_Mandala_(Nara_National_Museum).jpg"
  },
+ "gosokui-yoshihobei": {
+  "caption": "熊野曼荼羅（14世紀初め）",
+  "credit": "The Metropolitan Museum of Art",
+  "file": "gosokui-yoshihobei.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/73370"
+ },
  "goyuigo-25": {
   "caption": "高野山奥之院の空海廟（1912年の絵葉書）",
   "credit": "作者不詳",
@@ -384,6 +433,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Bret_Harte_by_Napoleon_Sarony.jpg"
  },
+ "hasshoin-ise-hobei": {
+  "caption": "二見ヶ浦の眺め（1854年、木版画）",
+  "credit": "Utagawa Kuniyoshi (Japanese, 1797–1861)",
+  "file": "hasshoin-ise-hobei.jpg",
+  "license": "CC0",
+  "source_url": "https://clevelandart.org/art/1943.10"
+ },
  "heraclitus-paradoxographus-de-incredibilibus": {
   "caption": "アントニオ・テンペスタ画「ヘーラクレースとケルベロス」",
   "credit": "Antonio Tempesta",
@@ -418,6 +474,13 @@
   "file": "hokyosho.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Kongokai.jpg"
+ },
+ "honganji-500ki-teigi": {
+  "caption": "親鸞聖人絵伝（17〜18世紀）",
+  "credit": "Unidentified artist",
+  "file": "honganji-500ki-teigi.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/76115"
  },
  "honzan-shugen-jishin-indo": {
   "caption": "七宝瀧寺での修験道の火祭り（護摩）の様子",
@@ -489,6 +552,13 @@
   "license": "CC BY 3.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Ritratto_di_plotino,_da_ostia,_terme_del_filosofo,_250-300_ca._(museo_arch._ostia).JPG"
  },
+ "ibn-taymiyya-jinn-treatise": {
+  "caption": "マムルーク朝のコーラン写本葉（14世紀、エジプト）",
+  "credit": "The Cleveland Museum of Art",
+  "file": "ibn-taymiyya-jinn-treatise.jpg",
+  "license": "CC0",
+  "source_url": "https://clevelandart.org/art/1933.480"
+ },
  "ihachi-shonin-gyojoki": {
   "caption": "阿弥陀如来と聖衆の来迎図（平安時代）",
   "credit": "作者不詳、京都国立博物館資料（Buddhist Art and Amida Raigo Triads）",
@@ -558,6 +628,20 @@
   "file": "joe-millers-jests.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Benefit_Ticket_for_Joe_Miller_MET_DP825648.jpg"
+ },
+ "jokyo-daijoe-shidai": {
+  "caption": "平安神宮の大極殿（1895〜1900年頃、京都）",
+  "credit": "The Metropolitan Museum of Art",
+  "file": "jokyo-daijoe-shidai.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/54464"
+ },
+ "joseph-carpenter-history": {
+  "caption": "聖ヨセフ像（16世紀末、彩色木彫）",
+  "credit": "The Metropolitan Museum of Art",
+  "file": "joseph-carpenter-history.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/202335"
  },
  "kakyo": {
   "caption": "能「序の舞」（山川秀峰）",
@@ -636,6 +720,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Houghton_Typ_905R.06.195_(A)_-_Arthur_Rackham,_Peter_Pan_-_The_fairies_sit_round.png"
  },
+ "kishinron": {
+  "caption": "金銀泥の法華経写本（1340年頃、高麗）",
+  "credit": "Unidentified artist",
+  "file": "kishinron.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/36451"
+ },
  "kobo-zenshu-13": {
   "caption": "弘法大師（空海）像",
   "credit": "作者不詳",
@@ -671,12 +762,33 @@
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Danj%C3%B4-garan_(Wakayama_K%C5%8Dyasan)_Temple_hdsr_S5_st03.jpg"
  },
+ "kongochokyo": {
+  "caption": "大日如来の灌頂札（15世紀初め、チベット）",
+  "credit": "The Metropolitan Museum of Art",
+  "file": "kongochokyo.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/61706"
+ },
+ "kongohannyaharamitsukyoron": {
+  "caption": "木版の金剛経（中国）",
+  "credit": "Unidentified artist",
+  "file": "kongohannyaharamitsukyoron.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/51753"
+ },
  "kosugeyama-genryuji-ryakuengi": {
   "caption": "信州・戸隠神社の拝殿と森に囲まれた石畳の参道",
   "credit": "lumoplank（Flickr）",
   "file": "kosugeyama-genryuji-ryakuengi.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Togakushi_-_Togakushi13.jpg"
+ },
+ "kukyo-ichijo-hoshoren": {
+  "caption": "蓮華座の仏像（7〜8世紀、朝鮮半島）",
+  "credit": "The Metropolitan Museum of Art",
+  "file": "kukyo-ichijo-hoshoren.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/57576"
  },
  "kyo-meisho-annaiki": {
   "caption": "『都名所図会』より三条大橋（1786年）",
@@ -691,6 +803,13 @@
   "file": "lang-modern-mythology.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Andrew_Lang_by_Alvin_Langdon_Coburn,_August_27,_1904,_photogravure,_from_the_National_Portrait_Gallery_-_NPG-S-NPG_87_288_c.jpg"
+ },
+ "leskov-the-beast": {
+  "caption": "熊狩りのための習作（1639年頃、フランドル）",
+  "credit": "Peter Paul Rubens (Flemish, 1577–1640)",
+  "file": "leskov-the-beast.jpg",
+  "license": "CC0",
+  "source_url": "https://clevelandart.org/art/1983.69"
  },
  "maier-subtle-allegory": {
   "caption": "マイアー『逃げるアタランタ』エンブレム2",
@@ -748,6 +867,34 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Maitreya_Yachuji.JPG"
  },
+ "miroku-rokubukyo--daiseibutsu-kyo": {
+  "caption": "弥勒菩薩像（11世紀、ネパール）",
+  "credit": "The Metropolitan Museum of Art",
+  "file": "miroku-rokubukyo--daiseibutsu-kyo.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/38328"
+ },
+ "miroku-rokubukyo--gesho-jobutsu-gijo": {
+  "caption": "法相曼荼羅（16世紀、日本）",
+  "credit": "The Metropolitan Museum of Art",
+  "file": "miroku-rokubukyo--gesho-jobutsu-gijo.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/57172"
+ },
+ "miroku-rokubukyo--gesho-jobutsu-raju": {
+  "caption": "交脚の弥勒菩薩像（470〜480年頃、中国）",
+  "credit": "The Metropolitan Museum of Art",
+  "file": "miroku-rokubukyo--gesho-jobutsu-raju.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/42711"
+ },
+ "miroku-rokubukyo--gesho-kyo": {
+  "caption": "弥勒菩薩像（3世紀頃、ガンダーラ）",
+  "credit": "The Cleveland Museum of Art",
+  "file": "miroku-rokubukyo--gesho-kyo.jpg",
+  "license": "CC0",
+  "source_url": "https://clevelandart.org/art/1969.61"
+ },
  "miroku-rokubukyo--josho-kyo": {
   "caption": "広隆寺・宝冠弥勒半跏思惟像（土門拳撮影）",
   "credit": "Ken Domon",
@@ -761,6 +908,13 @@
   "file": "miroku-rokubukyo--raiji-kyo.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Boshisattva_Maitreya,_India,_Gandharan_period,_200s-300s_AD,_gray_schist_-_Dallas_Museum_of_Art_-_DSC05023.jpg"
+ },
+ "miroku-sanbukyo": {
+  "caption": "釈迦と弥勒の石碑（北斉、570年代、中国）",
+  "credit": "The Cleveland Museum of Art",
+  "file": "miroku-sanbukyo.jpg",
+  "license": "CC0",
+  "source_url": "https://clevelandart.org/art/1993.108"
  },
  "miroku-shutsugen-jojukyo": {
   "caption": "弥勒菩薩像（12世紀後半、慈尊院蔵）",
@@ -811,6 +965,13 @@
   "license": "CC BY 3.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hattori-Sumiyoshi_shrine.jpg"
  },
+ "nasreddin-hoca-letaif": {
+  "caption": "コーヒーを飲むトルコの夫婦（1775〜1780年頃）",
+  "credit": "Nymphenburg Porcelain Manufactory",
+  "file": "nasreddin-hoca-letaif.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/206049"
+ },
  "new-chemical-light": {
   "caption": "ミハウ・センヂヴォイ（センディヴォギウス）の肖像",
   "credit": "Łuszczkiewicz",
@@ -824,6 +985,20 @@
   "file": "nichizo-bosatsu-tokugyoki.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:%E3%80%8A%E6%97%A5%E5%83%8F%E6%9B%BC%E8%8D%BC%E7%BE%85%E6%9C%AC%E5%B0%8A%E3%80%8B14%E4%B8%96%E7%B4%80%E3%80%81%E5%A6%99%E9%A1%95%E5%AF%BA%E3%80%81%E4%BA%AC%E9%83%BD.jpg"
+ },
+ "niinamesai-shidai": {
+  "caption": "秋の収穫祭を描く屏風（1763年頃）",
+  "credit": "Ike no Taiga",
+  "file": "niinamesai-shidai.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/53456"
+ },
+ "niinamesai-toyoakari": {
+  "caption": "女官たちの中の天皇（1880年頃、木版画）",
+  "credit": "Yōshū (Hashimoto) Chikanobu",
+  "file": "niinamesai-toyoakari.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/55184"
  },
  "odyssey": {
   "caption": "アルノルト・ベックリン画「オデュッセウスとポリュペーモス」",
@@ -993,6 +1168,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Violet_Mary_Firthova_(1890_1946).jpg"
  },
+ "pyramid-texts": {
+  "caption": "カフラー王のピラミッド（1849年撮影）",
+  "credit": "Maxime Du Camp",
+  "file": "pyramid-texts.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/263214"
+ },
  "raphael-talismanic-magic": {
   "caption": "ソロモンの魔術的印章（19世紀の護符魔術写本より）",
   "credit": "Wellcome Collection",
@@ -1000,12 +1182,33 @@
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:A_magical_seal_of_Solomon,_19th_C_Wellcome_L0037444.jpg"
  },
+ "rattray-akan-ashanti": {
+  "caption": "サンゴファ鳥の金衡り（18〜19世紀、アカン）",
+  "credit": "Akan artist",
+  "file": "rattray-akan-ashanti.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/317688"
+ },
  "rekirin-mondoshu": {
   "caption": "1867年の日本の暦の彩色木版画",
   "credit": "作者不詳（1867年）",
   "file": "rekirin-mondoshu.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Japanese-Calendar-Color-Woodcut-1867.png"
+ },
+ "rigveda": {
+  "caption": "火神アグニ像（1000年頃、インド）",
+  "credit": "The Cleveland Museum of Art",
+  "file": "rigveda.jpg",
+  "license": "CC0",
+  "source_url": "https://clevelandart.org/art/1955.51"
+ },
+ "rishukyo": {
+  "caption": "般若波羅蜜菩薩像（9世紀、インドネシア）",
+  "credit": "The Metropolitan Museum of Art",
+  "file": "rishukyo.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/39038"
  },
  "rokoshiki": {
   "caption": "善通寺誕生院の中庭（空海誕生の地）",
@@ -1027,6 +1230,13 @@
   "file": "ryuju-gomyoron.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Nagarjuna_Conqueror_of_the_Serpent.jpg"
+ },
+ "saishigyoku-zayumei": {
+  "caption": "行草書の掛軸（清代、1660〜1709年頃、中国）",
+  "credit": "Yueshan Daozong (Chinese, 1629–1709)",
+  "file": "saishigyoku-zayumei.jpg",
+  "license": "CC0",
+  "source_url": "https://clevelandart.org/art/2003.353"
  },
  "sakunatari-jinja-ki": {
   "caption": "近江国一之宮・建部大社",
@@ -1111,6 +1321,20 @@
   "file": "sepher-yetzirah.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Kircher_Tree_of_Life.png"
+ },
+ "shakushi-nijushiko": {
+  "caption": "二十四孝図（19世紀半ば、日本）",
+  "credit": "Utagawa Kuniyoshi",
+  "file": "shakushi-nijushiko.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/45005"
+ },
+ "shan-folk-lore-griggs": {
+  "caption": "ビルマの坐仏（12世紀頃）",
+  "credit": "The Cleveland Museum of Art",
+  "file": "shan-folk-lore-griggs.jpg",
+  "license": "CC0",
+  "source_url": "https://clevelandart.org/art/2011.149"
  },
  "shield-of-heracles": {
   "caption": "ネメアの獅子と戦うヘーラクレース（古代ギリシアの壺絵、ルーヴル美術館）",
@@ -1266,12 +1490,26 @@
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Seimei-jinja_(Kamigyo-ku,_Kyoto)_Shrine_hdsr_S5_04.jpg"
  },
+ "shussei-hokan": {
+  "caption": "布袋和尚像（17〜18世紀、中国・徳化窯）",
+  "credit": "The Metropolitan Museum of Art",
+  "file": "shussei-hokan.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/42545"
+ },
  "simon-buche-de-noel": {
   "caption": "ユール・ログ（クリスマスの薪）を囲む夕べの挿絵",
   "credit": "Round the Yule Log挿絵",
   "file": "simon-buche-de-noel.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Round_the_Yule_Log_-_p272.png"
+ },
+ "son-o-osho-gyojo": {
+  "caption": "黄檗宗の禅僧・木庵性瑫の肖像（1674年）",
+  "credit": "Kita Genki",
+  "file": "son-o-osho-gyojo.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/78155"
  },
  "sophic-hydrolith": {
   "caption": "『賢者たちの水石（ヒュドロリトゥス・ソピクス）』1625年版扉絵",
@@ -1287,6 +1525,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Spee_Cautio_1631.JPG"
  },
+ "survantsyants-armenian-tales": {
+  "caption": "アルメニア語写本の見開き（15世紀）",
+  "credit": "Illuminator Minas (?)",
+  "file": "survantsyants-armenian-tales.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/662941"
+ },
  "susanoo-kaijo-shinkyo": {
   "caption": "素盞嗚尊と八岐大蛇（豊原周延）",
   "credit": "豊原周延",
@@ -1300,6 +1545,13 @@
   "file": "tachibanake-hikime-kudenhi.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Zushi_Yabusame_2010_11.jpg"
+ },
+ "tansho-kasho": {
+  "caption": "道教の仙人（老子とみられる）像（10世紀、中国）",
+  "credit": "The Metropolitan Museum of Art",
+  "file": "tansho-kasho.jpg",
+  "license": "CC0",
+  "source_url": "https://www.metmuseum.org/art/collection/search/53201"
  },
  "tengu-meigiko": {
   "caption": "天狗の王と牛若丸（歌川広重）",
@@ -1489,6 +1741,13 @@
   "file": "yoshida-kanemi-jingi.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Yoshida-jinja_(Kyoto),_Daigengu,_shaden.jpg"
+ },
+ "yugashijiron-digest": {
+  "caption": "弥勒と脇侍の石碑（500年、北魏）",
+  "credit": "The Cleveland Museum of Art",
+  "file": "yugashijiron-digest.jpg",
+  "license": "CC0",
+  "source_url": "https://clevelandart.org/art/1959.130"
  },
  "yuiitsu-shinto-meigen-hiden": {
   "caption": "弓矢ゆかりの箭弓稲荷神社",
