@@ -6,6 +6,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Abe_Seimei_and_Ashiya_Doman_Hokusaimanga.jpg"
  },
+ "abu-dawud-kitab-al-mahdi": {
+  "caption": "『スナン・アビー・ダーウード』写本（13世紀、アンダルスとされる）",
+  "credit": "Christies.com",
+  "file": "abu-dawud-kitab-al-mahdi.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Abu_Da%27ud_al-Sijistani_(d._889_AD);_Kitab_al-sunan,_probably_Andalusia,_13th_century.jpg"
+ },
  "achad-qbl": {
   "caption": "『カバラ・デヌダータ』のセフィロート図",
   "credit": "Rosenroth",
@@ -34,12 +41,26 @@
   "license": "CC BY 3.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Mt.Bandai_10.jpg"
  },
+ "alarcon-nochebuena-poeta": {
+  "caption": "ペドロ・アントニオ・デ・アラルコン",
+  "credit": "Various",
+  "file": "alarcon-nochebuena-poeta.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pedro_Antonio_de_Alarc%C3%B3n.png"
+ },
  "alchemical-catechism": {
   "caption": "実験室の錬金術師（テニールス派の絵画）",
   "credit": "Follower of David Teniers the Younger / Wellcome Collection",
   "file": "alchemical-catechism.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:An_alchemist_in_his_laboratory._Wellcome_L0051290.jpg"
+ },
+ "alcuin-de-rhetorica-et-virtutibus": {
+  "caption": "フラバヌス・マウルスとアルクィン（中世写本挿絵）",
+  "credit": "Fulda",
+  "file": "alcuin-de-rhetorica-et-virtutibus.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Raban-Maur_Alcuin_Otgar.jpg"
  },
  "allen-new-years-eve-mummies": {
   "caption": "エジプトのミイラと石棺の蓋",
@@ -61,6 +82,20 @@
   "file": "among-the-gnomes.jpg",
   "license": "Public domain",
   "source_url": "https://archive.org/details/among-the-gnomes-1"
+ },
+ "apocalypse-of-abraham": {
+  "caption": "グエルチーノ「ハガルを追放するアブラハム」",
+  "credit": "Guercino",
+  "file": "apocalypse-of-abraham.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Guercino_Abramo_ripudia_Agar_(cropped_2).jpg"
+ },
+ "apuleius-de-deo-socratis": {
+  "caption": "トリーアの天井画の古代哲学者（アプレイウスとされる）",
+  "credit": "Unknown authorUnknown author",
+  "file": "apuleius-de-deo-socratis.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_philosopher_(probably_Apuleius_or_Lactantius)_on_late_antique_ceiling_painting_from_Trier.jpg"
  },
  "aradia": {
   "caption": "アラディア、あるいは魔女の福音（原稿フォルダのヘッダー画像：aradia/images/cover-1899.jpg）",
@@ -96,6 +131,13 @@
   "file": "asbjornsen-old-fashioned-christmas-eve.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:En_gammeldags_Juleaften.jpg"
+ },
+ "augustine-adversus-judaeos": {
+  "caption": "書斎の聖アウグスティヌス",
+  "credit": "Philippe de Champaigne",
+  "file": "augustine-adversus-judaeos.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg"
  },
  "auto-de-los-reyes-magos": {
   "caption": "三博士の物語。『悦楽の園』（12世紀）に基づく図版",
@@ -181,6 +223,13 @@
   "license": "PDM",
   "source_url": "https://github.com/hacchake/translations/tree/main/book-of-alze"
  },
+ "bruni-laudatio-florentinae-urbis": {
+  "caption": "レオナルド・ブルーニ肖像",
+  "credit": "Wikimedia Commons",
+  "file": "bruni-laudatio-florentinae-urbis.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Walker_Art_Gallery,_Leonard_Bruni.jpg"
+ },
  "butler-machines": {
   "caption": "多気筒蒸気機関（1861年頃の銅版画）",
   "credit": "Wellcome Collection",
@@ -215,6 +264,13 @@
   "file": "chaldean-oracles-greek.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Papyri_Graecae_Magicae_121.jpg"
+ },
+ "chester-nativity-shepherds": {
+  "caption": "チェスター神秘劇の上演",
+  "credit": "David Gee",
+  "file": "chester-nativity-shepherds.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:ChesterMysteryPlay_300dpi.jpg"
  },
  "chintaku-reifu-engi-shusetsu": {
   "caption": "『鎮宅霊符縁起集説』巻上のはじめ（底本6コマ左丁）",
@@ -384,6 +440,13 @@
   "license": "PDM",
   "source_url": "https://github.com/hacchake/translations/tree/main/egyptian-magic"
  },
+ "elckerlijc": {
+  "caption": "『エルケルレイク』系の道徳劇『ヘカストゥス』上演図（1681年）",
+  "credit": "Wikimedia Commons",
+  "file": "elckerlijc.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hecastus_Goeteborg_1681.jpg"
+ },
  "en-no-gyoja-engi": {
   "caption": "八眷属を従える役行者像（南北朝・室町期）",
   "credit": "作者不詳（南北朝・室町期）",
@@ -425,6 +488,13 @@
   "file": "esoteric-orders.jpg",
   "license": "Public domain",
   "source_url": "https://wellcomecollection.org/works/bjk3uxke"
+ },
+ "excerpta-vaticana-de-incredibilibus": {
+  "caption": "メロッツォ・ダ・フォルリ「ヴァチカン図書館を創設するシクストゥス4世」",
+  "credit": "Melozzo da Forlì",
+  "file": "excerpta-vaticana-de-incredibilibus.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Melozzo_da_Forl%C3%AC_001.jpg"
  },
  "farr-enochian-experiments": {
   "caption": "ジョン・ディーの日記に記されたエノク文字（1583年）",
@@ -495,6 +565,13 @@
   "file": "freeman-christmas-jenny.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Mary_Wilkins_Freeman_LCCN2014715788.jpg"
+ },
+ "fugen-shomei-kyo": {
+  "caption": "普賢菩薩像",
+  "credit": "anonymous",
+  "file": "fugen-shomei-kyo.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fugen_Bosatsu.jpg"
  },
  "fulgentius-mythologies": {
   "caption": "雲の上の神々の集い（コルネリス・ファン・プーレンブルフ）",
@@ -615,6 +692,20 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E7%94%B0%E7%AF%A4%E8%83%A4%E8%82%96%E5%83%8F%E7%94%BB.jpg"
  },
+ "gozzi-tre-melarance": {
+  "caption": "カルロ・ゴッツィ肖像",
+  "credit": "Antonio Bertoldi",
+  "file": "gozzi-tre-melarance.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Portret_van_Carlo_Gozzi,_RP-P-1909-5993_(cropped)_(cropped).jpg"
+ },
+ "guang-xiaofu": {
+  "caption": "梁楷「六祖斫竹図」（南宋）",
+  "credit": "Liang Kai",
+  "file": "guang-xiaofu.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Huineng_Cut_Bamboo.jpg"
+ },
  "hachimanzan-meisho-kyuseki": {
   "caption": "八幡山上山下名所旧跡之ケ所書（原稿フォルダのヘッダー画像：hachimanzan-meisho-kyuseki/hachimanzan-meisho-kyuseki-header.jpg）",
   "credit": "京都大学貴重資料デジタルアーカイブ（平松文庫 RB00006147） https://rmda.kulib.kyoto-u.ac.jp/item/rb00006147",
@@ -663,6 +754,13 @@
   "file": "hermetic-art.jpg",
   "license": "PDM",
   "source_url": "https://github.com/hacchake/translations/tree/main/hermetic-art"
+ },
+ "hervarar-saga": {
+  "caption": "ペーター・ニコライ・アルボ「フン族に挑むギズル」",
+  "credit": "Peter Nicolai Arbo",
+  "file": "hervarar-saga.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Nicolai_Arbo_%E2%80%93_Gizur_challenges_the_Huns.png"
  },
  "hikosan-raireki-ryakki": {
   "caption": "英彦山の天狗と問答する小早川隆景",
@@ -853,6 +951,13 @@
   "license": "CC BY 2.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Bandana_and_black_flag.jpg"
  },
+ "issai-chi-komyo-sennin-kyo": {
+  "caption": "弥勒菩薩立像",
+  "credit": "Metropolitan Museum of Art, New York (Public Domain)",
+  "file": "issai-chi-komyo-sennin-kyo.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Standing_Bodhisattva_Maitreya_(Buddha_of_the_Future).jpg"
+ },
  "izumo-jinja-junpaiki": {
   "caption": "出雲大社ほとほと祭（歌川広重『六十余州名所図会』）",
   "credit": "歌川広重",
@@ -866,6 +971,13 @@
   "file": "james-immortality.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:William_James_in_1890s.jpg"
+ },
+ "jeu-dadam": {
+  "caption": "アダムとエヴァ（中世写本挿絵）",
+  "credit": "AnonymousUnknown author",
+  "file": "jeu-dadam.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jeu_d%27Adam.jpg"
  },
  "jeu-de-saint-nicolas": {
   "caption": "聖ニコラのイコン（14世紀、レバノン）",
@@ -895,12 +1007,26 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:ItsukushimaAltar7433.jpg"
  },
+ "jishi-bosatsu-to-kan-yu-kyo": {
+  "caption": "広隆寺の弥勒菩薩半跏思惟像",
+  "credit": "小川晴暘",
+  "file": "jishi-bosatsu-to-kan-yu-kyo.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Maitreya_Koryuji.JPG"
+ },
  "joe-millers-jests": {
   "caption": "ジョー・ミラーのための興行チケット（ホガース原案）",
   "credit": "William Hogarth原案 / Metropolitan Museum of Art",
   "file": "joe-millers-jests.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Benefit_Ticket_for_Joe_Miller_MET_DP825648.jpg"
+ },
+ "jokei-miroku-koshiki": {
+  "caption": "春日大社中門（貞慶ゆかりの春日）",
+  "credit": "Saigen Jiro",
+  "file": "jokei-miroku-koshiki.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Kasuga-taisha,_chumon-1.jpg"
  },
  "jokyo-daijoe-shidai": {
   "caption": "貞享大嘗会次第（原稿フォルダのヘッダー画像：jokyo-daijoe-shidai/jokyo-daijoe-shidai-header.jpg）",
@@ -923,6 +1049,13 @@
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/912998"
  },
+ "julian-hymn-mother-of-gods": {
+  "caption": "座るキュベレ像（神々の母）",
+  "credit": "J. Paul Getty Museum",
+  "file": "julian-hymn-mother-of-gods.jpg",
+  "license": "No restrictions",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Unknown_-_Statue_of_a_Seated_Cybele_with_the_Portrait_Head_of_her_Priestess_-_57.AA.19.jpg"
+ },
  "kakyo": {
   "caption": "能「序の舞」（山川秀峰）",
   "credit": "山川秀峰",
@@ -936,6 +1069,13 @@
   "file": "kan-miroku-geshokyo.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Descent_of_Maitreya_Sutra_Illustration_(Chion-in).jpg"
+ },
+ "karagoz-yazici": {
+  "caption": "オスマン朝の祝祭図（『スルナーメ』細密画、18世紀）",
+  "credit": "Levni",
+  "file": "karagoz-yazici.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Surname_51b.jpg"
  },
  "keiran-dakini": {
   "caption": "比叡山延暦寺の阿弥陀堂",
@@ -992,6 +1132,13 @@
   "file": "kintosho.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Zeami%27s_Stone_Bench_in_Sy%C5%8Db%C5%8D-ji_Temple.JPG"
+ },
+ "kircher-oedipus-aegyptiacus": {
+  "caption": "キルヒャー『エジプトのオイディプス』扉絵（1652–54年）",
+  "credit": "Rijksmuseum",
+  "file": "kircher-oedipus-aegyptiacus.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Oedipus_lost_het_raadsel_op_Titelpagina_voor_A._Kircher,_Oedipus_Aegyptiacus,_Rome_1652-1654,_RP-P-BI-1459.jpg"
  },
  "kirk-secret-commonwealth": {
   "caption": "妖精たちの輪。アーサー・ラッカムの挿絵（1906年）",
@@ -1153,6 +1300,13 @@
   "file": "maier-subtle-allegory.jpg",
   "license": "PDM",
   "source_url": "https://github.com/hacchake/translations/tree/main/maier-subtle-allegory"
+ },
+ "maimonides-hilchot-melachim-11-12": {
+  "caption": "マイモニデス肖像（18世紀銅版画）",
+  "credit": "Blaisio Ugolino",
+  "file": "maimonides-hilchot-melachim-11-12.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Moses_Maimonides_in_Thesaurus_antiquitatum_sacrarum.tif"
  },
  "mathers-tarot": {
   "caption": "タロッキ（タロット札）",
@@ -2273,6 +2427,13 @@
   "file": "weyer-praestigiis.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Johann_Weyer.png"
+ },
+ "wilkins-wind-rose-bush": {
+  "caption": "メアリー・E・ウィルキンズ・フリーマン",
+  "credit": "Published by Harber and Brothers, NY, 1899",
+  "file": "wilkins-wind-rose-bush.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mary_E_Wilkins_Freeman_2.jpg"
  },
  "with-the-adepts": {
   "caption": "16〜17世紀の薔薇十字団の象徴図",
