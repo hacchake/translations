@@ -1,142 +1,429 @@
 {
-  "chomyoji-reiho-mokuroku": {
-    "caption": "百済の金銅仏三尊像（法隆寺献納宝物143号、東京国立博物館蔵）",
-    "credit": "shibainu（Flickr）／東京国立博物館蔵",
-    "file": "chomyoji-reiho-mokuroku.jpg",
-    "license": "CC BY 2.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Korean_gilt-bronze_Buddha,_Tokyo_National_Museum.jpg"
-  },
-  "dogen-irohauta-sho": {
-    "caption": "道元開創の曹洞宗大本山・永平寺（福井県）の伽藍",
-    "credit": "雷太（Flickr）",
-    "file": "dogen-irohauta-sho.jpg",
-    "license": "CC BY 2.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Eihei-ji_Temple,_Fukui_Prefecture;_September_2019_(08).jpg"
-  },
-  "honzan-shugen-jishin-indo": {
-    "caption": "七宝瀧寺での修験道の火祭り（護摩）の様子",
-    "credit": "Kuroshiononeko",
-    "file": "honzan-shugen-jishin-indo.jpg",
-    "license": "CC0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Shipporyuji_-_Shugendo_fire_ritual_pen.jpg"
-  },
-  "ihachi-shonin-gyojoki": {
-    "caption": "阿弥陀如来と聖衆の来迎図（平安時代）",
-    "credit": "作者不詳、京都国立博物館資料（Buddhist Art and Amida Raigo Triads）",
-    "file": "ihachi-shonin-gyojoki.jpg",
-    "license": "Public domain",
-    "source_url": "https://commons.wikimedia.org/wiki/File:AmidaRaigo.jpg"
-  },
-  "jindai-zukai": {
-    "caption": "伊邪那岐命と伊邪那美命（西川祐信、1700〜1750年頃）",
-    "credit": "西川祐信（Nishikawa Sukenobu）、メトロポリタン美術館蔵（2015.300.115）",
-    "file": "jindai-zukai.jpg",
-    "license": "Public domain",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Nishikawa_Sukenobu_-_The_God_Izanagi_and_Goddess_Izanami_-_2015.300.115_-_Metropolitan_Museum_of_Art.jpg"
-  },
-  "jingi-bukki-ryo": {
-    "caption": "神職（男性）の祭祀服制を等級別に示した図表",
-    "credit": "Qwicahkrj",
-    "file": "jingi-bukki-ryo.jpg",
-    "license": "CC0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Tables_of_Shinto_male_priest_attire.jpg"
-  },
-  "kosugeyama-genryuji-ryakuengi": {
-    "caption": "信州・戸隠神社の拝殿と森に囲まれた石畳の参道",
-    "credit": "lumoplank（Flickr）",
-    "file": "kosugeyama-genryuji-ryakuengi.jpg",
-    "license": "CC0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Togakushi_-_Togakushi13.jpg"
-  },
-  "kyo-meisho-annaiki": {
-    "caption": "『都名所図会』より三条大橋（1786年）",
-    "credit": "竹原春朝斎『都名所図会』（国際日本文化研究センター）",
-    "file": "kyo-meisho-annaiki.jpg",
-    "license": "Public domain",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Miyakomeishozue_Sanjo_Ohashi.jpg"
-  },
-  "mitama-no-tane": {
-    "caption": "神事の案（台）の上に置かれた玉串",
-    "credit": "Urashimataro撮影（Own work、2009年夏）",
-    "file": "mitama-no-tane.jpg",
-    "license": "Public domain",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Tamagushi_on_an_an.jpg"
-  },
-  "nichizo-bosatsu-tokugyoki": {
-    "caption": "日像曼荼羅本尊（14世紀、紙本金泥・掛軸、京都・妙顕寺蔵）",
-    "credit": "作者不詳、京都・妙顕寺蔵（『日本美術全集』11巻、小学館、2013年）",
-    "file": "nichizo-bosatsu-tokugyoki.jpg",
-    "license": "Public domain",
-    "source_url": "https://commons.wikimedia.org/wiki/File:%E3%80%8A%E6%97%A5%E5%83%8F%E6%9B%BC%E8%8D%BC%E7%BE%85%E6%9C%AC%E5%B0%8A%E3%80%8B14%E4%B8%96%E7%B4%80%E3%80%81%E5%A6%99%E9%A1%95%E5%AF%BA%E3%80%81%E4%BA%AC%E9%83%BD.jpg"
-  },
-  "sekija-manpitsu": {
-    "caption": "長崎の役人の前でキリスト教の聖像を踏む絵踏みの図（シーボルト『Nippon』、1832〜1852年）",
-    "credit": "Philipp Franz von Siebold『Nippon. Archiv zur Beschreibung von Japan』（Leiden、1832〜1852年）所収図版",
-    "file": "sekija-manpitsu.jpg",
-    "license": "Public domain",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Nippon_2_Efumi.jpg"
-  },
-  "shingaku-taigi": {
-    "caption": "天照大神の岩戸隠れに由来する岩戸神楽の起源を描く歌川国貞の三枚続き浮世絵",
-    "credit": "歌川国貞（三代豊国、1844年頃）",
-    "file": "shingaku-taigi.png",
-    "license": "Public domain",
-    "source_url": "https://commons.wikimedia.org/wiki/File:The_Origin_of_Iwato_Kagura_Triptych_(Amaterasu)_by_Utagawa_Kunisada_c1844.png"
-  },
-  "shingyo-shiteisen": {
-    "caption": "白隠慧鶴「隻履達磨図」（18世紀）、片履を提げた達磨の禅画",
-    "credit": "白隠慧鶴（18世紀）／龍嶽寺（長野）所蔵",
-    "file": "shingyo-shiteisen.jpg",
-    "license": "Public domain",
-    "source_url": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E9%9A%A0%E6%85%A7%E9%B6%B4%E3%80%8A%E9%9A%BB%E5%B1%A5%E9%81%94%E7%A3%A8%E5%9B%B3%E3%80%8B18%E4%B8%96%E7%B4%80%E3%80%81%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3%E3%80%81%E9%BE%8D%E5%B6%BD%E5%AF%BA%E3%80%81%E9%95%B7%E9%87%8E.jpg"
-  },
-  "shinkoku-ishiusu-uta": {
-    "caption": "曙の国・伊勢二見浦の岩を描いた浮世絵（1835年頃）",
-    "credit": "歌川国貞、メトロポリタン美術館所蔵",
-    "file": "shinkoku-ishiusu-uta.jpg",
-    "license": "CC0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Futami-ga-ura_akebono-no_kuni-Futami-ga-ura_Rocks_at_Ise,_Land_of_Dawn_MET_DP124454.jpg"
-  },
-  "shinmei-hiden-mondo": {
-    "caption": "伊勢神宮を参拝する明治天皇を描いた浮世絵（1869年）",
-    "credit": "歌川貞秀（1869年）",
-    "file": "shinmei-hiden-mondo.png",
-    "license": "Public domain",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Ise-Grand-Shrine-Emperor-Meiji-Sadahide-Utagawa-1869.png"
-  },
-  "shinto-ichimai-kisho": {
-    "caption": "伊勢神宮の神楽殿",
-    "credit": "Zairon（2023年撮影）",
-    "file": "shinto-ichimai-kisho.jpg",
-    "license": "CC BY 4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Ise_Ise-jingu_Kagura-den_01.jpg"
-  },
-  "shinto-taii-yomon": {
-    "caption": "両部曼荼羅のうち金剛界曼荼羅（15世紀、掛軸）",
-    "credit": "作者不詳（15世紀）／チェスター・ビーティー図書館（J 1216.1）",
-    "file": "shinto-taii-yomon.jpg",
-    "license": "Public domain",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Diamond_World_from_Mandala_of_the_Two_Worlds_(Kong%C5%8Dkai_Taiz%C5%8Dkai_mandala)_(CBL_J_1216.1).jpg"
-  },
-  "shugen-gakusoku": {
-    "caption": "修験道の山伏の装束と道具の名称図（1928年刊）",
-    "credit": "中島宗陽（1928年刊、Wikimedia Commons）",
-    "file": "shugen-gakusoku.jpg",
-    "license": "Public domain",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Appearance-of-Yamabushi-rm.jpg"
-  },
-  "tofuku-shoichi-kokushi-hogo": {
-    "caption": "紅葉に囲まれた東福寺の通天橋と本堂",
-    "credit": "lumoplank（Flickr経由、Wikimedia Commons）",
-    "file": "tofuku-shoichi-kokushi-hogo.jpg",
-    "license": "CC0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Tofuku-ji,_Kyoto_-_Tofukuji6592.jpg"
-  },
-  "tsutsushimigusa": {
-    "caption": "雪の亀戸天満宮境内を描く歌川広重の浮世絵「東都名所 亀戸天満宮境内雪」",
-    "credit": "歌川広重（1833–43年頃）／メトロポリタン美術館",
-    "file": "tsutsushimigusa.jpg",
-    "license": "CC0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Kameido_Tenmangu_keidai_no_yuki-%E6%9D%B1%E9%83%BD%E5%90%8D%E6%89%80_%E4%BA%80%E6%88%B8%E5%A4%A9%E6%BA%80%E5%AE%AE%E5%A2%83%E5%86%85%E9%9B%AA-Tenmang%C5%AB_Shrine_at_Kameido_in_Snow_MET_DP123255.jpg"
-  }
+ "abe-no-seimei-monogatari": {
+  "caption": "安倍晴明と蘆屋道満（『北斎漫画』）",
+  "credit": "葛飾北斎",
+  "file": "abe-no-seimei-monogatari.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Abe_Seimei_and_Ashiya_Doman_Hokusaimanga.jpg"
+ },
+ "chomyoji-reiho-mokuroku": {
+  "caption": "百済の金銅仏三尊像（法隆寺献納宝物143号、東京国立博物館蔵）",
+  "credit": "shibainu（Flickr）／東京国立博物館蔵",
+  "file": "chomyoji-reiho-mokuroku.jpg",
+  "license": "CC BY 2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Korean_gilt-bronze_Buddha,_Tokyo_National_Museum.jpg"
+ },
+ "dakini-hiho": {
+  "caption": "胎蔵界曼荼羅（仁和寺版）の荼枳尼",
+  "credit": "作者不詳",
+  "file": "dakini-hiho.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E8%8D%BC%E6%9E%B3%E5%B0%BC%EF%BC%88%E5%A4%A7%E6%82%B2%E8%83%8E%E8%97%8F%E5%A4%A7%E6%9B%BC%E8%8D%BC%E7%BE%85_%E4%BB%81%E5%92%8C%E5%AF%BA%E7%89%88%EF%BC%89_-_Dakinis_(Ninna-ji_Taiz%C5%8D_Mandala).png"
+ },
+ "dakini-hiho--dakini": {
+  "caption": "稲荷の狛狐",
+  "credit": "nobu3withfoxy",
+  "file": "dakini-hiho--dakini.jpg",
+  "license": "CC BY 2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E7%8B%9B%E7%8B%90_(19853874408).jpg"
+ },
+ "dakini-hiho--shinko": {
+  "caption": "伏見稲荷大社の狐像",
+  "credit": "Jakub Hałun",
+  "file": "dakini-hiho--shinko.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Inari_fox_statue,_Fushimi_Inari,_Kyoto,_20240818_1356_4464.jpg"
+ },
+ "dogen-irohauta-sho": {
+  "caption": "道元開創の曹洞宗大本山・永平寺（福井県）の伽藍",
+  "credit": "雷太（Flickr）",
+  "file": "dogen-irohauta-sho.jpg",
+  "license": "CC BY 2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Eihei-ji_Temple,_Fukui_Prefecture;_September_2019_(08).jpg"
+ },
+ "en-no-gyoja-engi": {
+  "caption": "八眷属を従える役行者像（南北朝・室町期）",
+  "credit": "作者不詳（南北朝・室町期）",
+  "file": "en-no-gyoja-engi.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:En_no_Gyoja_with_Eight_Attendants.jpg"
+ },
+ "fushikaden": {
+  "caption": "能面「小面」（東京国立博物館蔵）",
+  "credit": "東京国立博物館",
+  "file": "fushikaden.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ko-omote_(Noh_mask),_Tokyo_National_Museum_C-1551.jpg"
+ },
+ "fushinjo": {
+  "caption": "空海筆『風信帖』（東寺蔵）",
+  "credit": "Hachiro Onoue",
+  "file": "fushinjo.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Huushincho_1.jpg"
+ },
+ "genshi-danpisho": {
+  "caption": "高野山での護摩の儀式",
+  "credit": "WolfgangMichel",
+  "file": "genshi-danpisho.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Koyasan_Goma_Ritual.jpg"
+ },
+ "gogaku-shingyo-zushu": {
+  "caption": "五嶽真形図（高濂）",
+  "credit": "高濂",
+  "file": "gogaku-shingyo-zushu.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wuyue_zhenxing_tu.jpg"
+ },
+ "goyuigo-25": {
+  "caption": "高野山奥之院の空海廟（1912年の絵葉書）",
+  "credit": "作者不詳",
+  "file": "goyuigo-25.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Koyasan-Mausoleum-Kobodashi-Kukai-1912.jpg"
+ },
+ "gozu-tenno-rekijinben": {
+  "caption": "稲田姫を救うため竜を退治する牛頭天王（歌川国輝）",
+  "credit": "歌川国輝",
+  "file": "gozu-tenno-rekijinben.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Kuniteru_Gozu_dragon.jpg"
+ },
+ "gozu-tenno-rekijinben--amano": {
+  "caption": "月下の祇園祭の山鉾（池大雅）",
+  "credit": "池大雅",
+  "file": "gozu-tenno-rekijinben--amano.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ike_Taiga_-_Gion_Festival_Float_under_Moon_-_2015.79.131_-_Minneapolis_Institute_of_Art.jpg"
+ },
+ "gozu-tenno-rekijinben--hirata": {
+  "caption": "平田篤胤肖像画",
+  "credit": "小野崎通亮・讃",
+  "file": "gozu-tenno-rekijinben--hirata.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E7%94%B0%E7%AF%A4%E8%83%A4%E8%82%96%E5%83%8F%E7%94%BB.jpg"
+ },
+ "hoki-naiden": {
+  "caption": "牛頭天王像",
+  "credit": "作者不詳",
+  "file": "hoki-naiden.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Gozu-Tenno.jpg"
+ },
+ "hokyosho": {
+  "caption": "金剛界曼荼羅（平安時代）",
+  "credit": "作者不詳（平安時代）",
+  "file": "hokyosho.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Kongokai.jpg"
+ },
+ "honzan-shugen-jishin-indo": {
+  "caption": "七宝瀧寺での修験道の火祭り（護摩）の様子",
+  "credit": "Kuroshiononeko",
+  "file": "honzan-shugen-jishin-indo.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Shipporyuji_-_Shugendo_fire_ritual_pen.jpg"
+ },
+ "horyu-kirigami": {
+  "caption": "東寺講堂の降三世明王像",
+  "credit": "文化財保護委員会",
+  "file": "horyu-kirigami.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Gozanze_Myoo_Toji_Kodo.jpg"
+ },
+ "ihachi-shonin-gyojoki": {
+  "caption": "阿弥陀如来と聖衆の来迎図（平安時代）",
+  "credit": "作者不詳、京都国立博物館資料（Buddhist Art and Amida Raigo Triads）",
+  "file": "ihachi-shonin-gyojoki.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:AmidaRaigo.jpg"
+ },
+ "ikyo-biboroku": {
+  "caption": "百鬼夜行絵巻の付喪神たち",
+  "credit": "作者不詳",
+  "file": "ikyo-biboroku.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hyakki-Yagyo-Emaki_Tsukumogami_1.jpg"
+ },
+ "jindai-zukai": {
+  "caption": "伊邪那岐命と伊邪那美命（西川祐信、1700〜1750年頃）",
+  "credit": "西川祐信（Nishikawa Sukenobu）、メトロポリタン美術館蔵（2015.300.115）",
+  "file": "jindai-zukai.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Nishikawa_Sukenobu_-_The_God_Izanagi_and_Goddess_Izanami_-_2015.300.115_-_Metropolitan_Museum_of_Art.jpg"
+ },
+ "jingi-bukki-ryo": {
+  "caption": "神職（男性）の祭祀服制を等級別に示した図表",
+  "credit": "Qwicahkrj",
+  "file": "jingi-bukki-ryo.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tables_of_Shinto_male_priest_attire.jpg"
+ },
+ "kakyo": {
+  "caption": "能「序の舞」（山川秀峰）",
+  "credit": "山川秀峰",
+  "file": "kakyo.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jo-no-Mai_by_Yamakawa_Sh%C5%ABh%C5%8D.jpg"
+ },
+ "kan-miroku-geshokyo": {
+  "caption": "弥勒下生経絵（知恩院蔵、高麗時代）",
+  "credit": "作者不詳（高麗時代）",
+  "file": "kan-miroku-geshokyo.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Descent_of_Maitreya_Sutra_Illustration_(Chion-in).jpg"
+ },
+ "keiran-dakini": {
+  "caption": "比叡山延暦寺の阿弥陀堂",
+  "credit": "Zairon",
+  "file": "keiran-dakini.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Otsu_Enryaku-ji_Amidado_Exterior_1.jpg"
+ },
+ "kibi-oni-suyama": {
+  "caption": "吉備の鬼ノ城・西門",
+  "credit": "小池隆",
+  "file": "kibi-oni-suyama.jpg",
+  "license": "CC BY 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E9%AC%BC%E3%83%8E%E5%9F%8E%E8%A5%BF%E9%96%80.jpg"
+ },
+ "kibi-oni-suyama--bitchu-fushi": {
+  "caption": "備中松山城天守",
+  "credit": "高梁浩洋",
+  "file": "kibi-oni-suyama--bitchu-fushi.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E5%82%99%E4%B8%AD%E6%9D%BE%E5%B1%B1%E5%9F%8E%E5%A4%A9%E5%AE%88.jpg"
+ },
+ "kibi-oni-suyama--bitchu-ryakushi": {
+  "caption": "備中松山城（高梁市）",
+  "credit": "User: (WT-shared) ChubbyWimbus at wts wikivoyage",
+  "file": "kibi-oni-suyama--bitchu-ryakushi.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bitchu_Matsuyama_Castle,_Takahashi.jpg"
+ },
+ "kibi-oni-suyama--kibitsuhiko": {
+  "caption": "吉備津彦命（歌川国芳『日本百将伝』）",
+  "credit": "歌川国芳",
+  "file": "kibi-oni-suyama--kibitsuhiko.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E5%90%89%E5%82%99%E6%B4%A5%E5%BD%A6_Kibitsuhiko_%E6%97%A5%E6%9C%AC%E7%99%BE%E5%B0%86%E4%BC%9D.jpg"
+ },
+ "kibi-oni-suyama--kinojo": {
+  "caption": "鬼ノ城の遠景",
+  "credit": "Saigen Jiro",
+  "file": "kibi-oni-suyama--kinojo.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Kinojo,_enkei-2.jpg"
+ },
+ "kintosho": {
+  "caption": "佐渡・正法寺の世阿弥の石の腰掛け",
+  "credit": "Wakuwaku99",
+  "file": "kintosho.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Zeami%27s_Stone_Bench_in_Sy%C5%8Db%C5%8D-ji_Temple.JPG"
+ },
+ "kobo-zenshu-13": {
+  "caption": "弘法大師（空海）像",
+  "credit": "作者不詳",
+  "file": "kobo-zenshu-13.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Portrait_of_Kobo_Daishi_(Kukai)_-_1960.40_-_Art_Institute_of_Chicago.jpg"
+ },
+ "kobo-zenshu-14": {
+  "caption": "東寺観智院の弘法大師を祀る祠",
+  "credit": "Daderot",
+  "file": "kobo-zenshu-14.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Kobo_Daishi_Kukai_(%E7%A9%BA%E6%B5%B7)_shrine_-_Kanchi-in_-_Toji_-_Kyoto,_Japan_-_DSC07103.jpg"
+ },
+ "kokon-youmikou": {
+  "caption": "鰐口の妖怪（江戸時代）",
+  "credit": "作者不詳（江戸時代）",
+  "file": "kokon-youmikou.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E9%B0%90%E5%8F%A3%E3%81%AE%E5%A6%96%E6%80%AA.jpg"
+ },
+ "kongo-hannyakyo-kaidai": {
+  "caption": "金剛般若経（868年、敦煌本）の巻頭絵と本文",
+  "credit": "作者不詳（868年）／大英図書館蔵",
+  "file": "kongo-hannyakyo-kaidai.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Diamond_Sutra_of_868_AD_-_The_Diamond_Sutra_(868),_frontispiece_and_text_-_BL_Or._8210-P.2_(cropped).jpg"
+ },
+ "kongobuji-engi": {
+  "caption": "高野山壇上伽藍・西塔",
+  "credit": "Hyppolyte de Saint-Rambert",
+  "file": "kongobuji-engi.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Danj%C3%B4-garan_(Wakayama_K%C5%8Dyasan)_Temple_hdsr_S5_st03.jpg"
+ },
+ "kosugeyama-genryuji-ryakuengi": {
+  "caption": "信州・戸隠神社の拝殿と森に囲まれた石畳の参道",
+  "credit": "lumoplank（Flickr）",
+  "file": "kosugeyama-genryuji-ryakuengi.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Togakushi_-_Togakushi13.jpg"
+ },
+ "kyo-meisho-annaiki": {
+  "caption": "『都名所図会』より三条大橋（1786年）",
+  "credit": "竹原春朝斎『都名所図会』（国際日本文化研究センター）",
+  "file": "kyo-meisho-annaiki.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Miyakomeishozue_Sanjo_Ohashi.jpg"
+ },
+ "minakata-kumagusu": {
+  "caption": "十二支図（岸駒、18世紀末〜19世紀初）",
+  "credit": "岸駒",
+  "file": "minakata-kumagusu.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%27Twelve_Zodiac_Animals%27_by_Ganku_Kishi,_late_18th-early_19th_century,_Dayton_Art_Institute.JPG"
+ },
+ "miroku-shutsugen-jojukyo": {
+  "caption": "弥勒菩薩像（12世紀後半、慈尊院蔵）",
+  "credit": "作者不詳",
+  "file": "miroku-shutsugen-jojukyo.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E3%80%8A%E5%BC%A5%E5%8B%92%E8%8F%A9%E8%96%A9%E5%83%8F%E3%80%8B12%E4%B8%96%E7%B4%80%E5%BE%8C%E5%8D%8A%E3%80%81%E6%85%88%E5%B0%8A%E9%99%A2%E3%80%81%E5%92%8C%E6%AD%8C%E5%B1%B1.jpg"
+ },
+ "mitama-no-tane": {
+  "caption": "神事の案（台）の上に置かれた玉串",
+  "credit": "Urashimataro撮影（Own work、2009年夏）",
+  "file": "mitama-no-tane.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tamagushi_on_an_an.jpg"
+ },
+ "miwa-monogatari": {
+  "caption": "大和国一宮・大神神社の拝殿（三輪山）",
+  "credit": "Ocdp",
+  "file": "miwa-monogatari.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Omiwa-jinja_Haiden_001.jpg"
+ },
+ "nichizo-bosatsu-tokugyoki": {
+  "caption": "日像曼荼羅本尊（14世紀、紙本金泥・掛軸、京都・妙顕寺蔵）",
+  "credit": "作者不詳、京都・妙顕寺蔵（『日本美術全集』11巻、小学館、2013年）",
+  "file": "nichizo-bosatsu-tokugyoki.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E3%80%8A%E6%97%A5%E5%83%8F%E6%9B%BC%E8%8D%BC%E7%BE%85%E6%9C%AC%E5%B0%8A%E3%80%8B14%E4%B8%96%E7%B4%80%E3%80%81%E5%A6%99%E9%A1%95%E5%AF%BA%E3%80%81%E4%BA%AC%E9%83%BD.jpg"
+ },
+ "rekirin-mondoshu": {
+  "caption": "1867年の日本の暦の彩色木版画",
+  "credit": "作者不詳（1867年）",
+  "file": "rekirin-mondoshu.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Japanese-Calendar-Color-Woodcut-1867.png"
+ },
+ "rokoshiki": {
+  "caption": "善通寺誕生院の中庭（空海誕生の地）",
+  "credit": "Zairon",
+  "file": "rokoshiki.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Zentsuji_Zentsu-ji_Tanjo-in_Courtyard_1.jpg"
+ },
+ "sekija-manpitsu": {
+  "caption": "長崎の役人の前でキリスト教の聖像を踏む絵踏みの図（シーボルト『Nippon』、1832〜1852年）",
+  "credit": "Philipp Franz von Siebold『Nippon. Archiv zur Beschreibung von Japan』（Leiden、1832〜1852年）所収図版",
+  "file": "sekija-manpitsu.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Nippon_2_Efumi.jpg"
+ },
+ "shikado": {
+  "caption": "大山祇神社の能舞台",
+  "credit": "Indiana jo",
+  "file": "shikado.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%B1%B1%E7%A5%87%E7%A5%9E%E7%A4%BE%E8%83%BD%E8%88%9E%E5%8F%B0.jpg"
+ },
+ "shingaku-taigi": {
+  "caption": "天照大神の岩戸隠れに由来する岩戸神楽の起源を描く歌川国貞の三枚続き浮世絵",
+  "credit": "歌川国貞（三代豊国、1844年頃）",
+  "file": "shingaku-taigi.png",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:The_Origin_of_Iwato_Kagura_Triptych_(Amaterasu)_by_Utagawa_Kunisada_c1844.png"
+ },
+ "shingon-shichisozo-san": {
+  "caption": "真言七祖・龍猛像（東寺蔵）",
+  "credit": "空海",
+  "file": "shingon-shichisozo-san.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:N%C4%81g%C4%81rjuna_-_Toji.jpg"
+ },
+ "shingyo-shiteisen": {
+  "caption": "白隠慧鶴「隻履達磨図」（18世紀）、片履を提げた達磨の禅画",
+  "credit": "白隠慧鶴（18世紀）／龍嶽寺（長野）所蔵",
+  "file": "shingyo-shiteisen.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E9%9A%A0%E6%85%A7%E9%B6%B4%E3%80%8A%E9%9A%BB%E5%B1%A5%E9%81%94%E7%A3%A8%E5%9B%B3%E3%80%8B18%E4%B8%96%E7%B4%80%E3%80%81%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3%E3%80%81%E9%BE%8D%E5%B6%BD%E5%AF%BA%E3%80%81%E9%95%B7%E9%87%8E.jpg"
+ },
+ "shinkoku-ishiusu-uta": {
+  "caption": "曙の国・伊勢二見浦の岩を描いた浮世絵（1835年頃）",
+  "credit": "歌川国貞、メトロポリタン美術館所蔵",
+  "file": "shinkoku-ishiusu-uta.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Futami-ga-ura_akebono-no_kuni-Futami-ga-ura_Rocks_at_Ise,_Land_of_Dawn_MET_DP124454.jpg"
+ },
+ "shinmei-hiden-mondo": {
+  "caption": "伊勢神宮を参拝する明治天皇を描いた浮世絵（1869年）",
+  "credit": "歌川貞秀（1869年）",
+  "file": "shinmei-hiden-mondo.png",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ise-Grand-Shrine-Emperor-Meiji-Sadahide-Utagawa-1869.png"
+ },
+ "shinto-ichimai-kisho": {
+  "caption": "伊勢神宮の神楽殿",
+  "credit": "Zairon（2023年撮影）",
+  "file": "shinto-ichimai-kisho.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ise_Ise-jingu_Kagura-den_01.jpg"
+ },
+ "shinto-taii-yomon": {
+  "caption": "両部曼荼羅のうち金剛界曼荼羅（15世紀、掛軸）",
+  "credit": "作者不詳（15世紀）／チェスター・ビーティー図書館（J 1216.1）",
+  "file": "shinto-taii-yomon.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Diamond_World_from_Mandala_of_the_Two_Worlds_(Kong%C5%8Dkai_Taiz%C5%8Dkai_mandala)_(CBL_J_1216.1).jpg"
+ },
+ "shugen-gakusoku": {
+  "caption": "修験道の山伏の装束と道具の名称図（1928年刊）",
+  "credit": "中島宗陽（1928年刊、Wikimedia Commons）",
+  "file": "shugen-gakusoku.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Appearance-of-Yamabushi-rm.jpg"
+ },
+ "susanoo-kaijo-shinkyo": {
+  "caption": "素盞嗚尊と八岐大蛇（豊原周延）",
+  "credit": "豊原周延",
+  "file": "susanoo-kaijo-shinkyo.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:YamataNoOrochi.jpg"
+ },
+ "tengu-meigiko": {
+  "caption": "天狗の王と牛若丸（歌川広重）",
+  "credit": "歌川広重",
+  "file": "tengu-meigiko.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:King_of_the_tengu_with_Ushiwakamaru.jpg"
+ },
+ "toboki-nukigaki": {
+  "caption": "京都・東寺",
+  "credit": "Nakai_Chan",
+  "file": "toboki-nukigaki.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Kyoto-Toji_Temple-xl.jpg"
+ },
+ "tofuku-shoichi-kokushi-hogo": {
+  "caption": "紅葉に囲まれた東福寺の通天橋と本堂",
+  "credit": "lumoplank（Flickr経由、Wikimedia Commons）",
+  "file": "tofuku-shoichi-kokushi-hogo.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tofuku-ji,_Kyoto_-_Tofukuji6592.jpg"
+ },
+ "tsutsushimigusa": {
+  "caption": "雪の亀戸天満宮境内を描く歌川広重の浮世絵「東都名所 亀戸天満宮境内雪」",
+  "credit": "歌川広重（1833–43年頃）／メトロポリタン美術館",
+  "file": "tsutsushimigusa.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Kameido_Tenmangu_keidai_no_yuki-%E6%9D%B1%E9%83%BD%E5%90%8D%E6%89%80_%E4%BA%80%E6%88%B8%E5%A4%A9%E6%BA%80%E5%AE%AE%E5%A2%83%E5%86%85%E9%9B%AA-Tenmang%C5%AB_Shrine_at_Kameido_in_Snow_MET_DP123255.jpg"
+ }
 }
