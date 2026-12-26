@@ -6,6 +6,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Abe_Seimei_and_Ashiya_Doman_Hokusaimanga.jpg"
  },
+ "achad-qbl": {
+  "caption": "『カバラ・デヌダータ』のセフィロート図",
+  "credit": "Rosenroth",
+  "file": "achad-qbl.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Kabbala_denudata_sefirot.jpg"
+ },
  "agrippa-occult-philosophy": {
   "caption": "五芒星と人体。アグリッパ『オカルト哲学三書』より",
   "credit": "Heinrich Cornelius Agrippa",
@@ -90,12 +97,40 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Mutus_liber_1677_1.jpg"
  },
+ "chaldean-oracles": {
+  "caption": "ゾロアスター像（19世紀、ムンバイ）",
+  "credit": "Unknown author",
+  "file": "chaldean-oracles.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Zoroaster_1.jpg"
+ },
+ "chaldean-oracles-greek": {
+  "caption": "ギリシア語魔術パピルス（パピリ・グラエカエ・マギカエ）",
+  "credit": "Unknown author",
+  "file": "chaldean-oracles-greek.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Papyri_Graecae_Magicae_121.jpg"
+ },
  "chomyoji-reiho-mokuroku": {
   "caption": "百済の金銅仏三尊像（法隆寺献納宝物143号、東京国立博物館蔵）",
   "credit": "shibainu（Flickr）／東京国立博物館蔵",
   "file": "chomyoji-reiho-mokuroku.jpg",
   "license": "CC BY 2.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Korean_gilt-bronze_Buddha,_Tokyo_National_Museum.jpg"
+ },
+ "conon-narrations": {
+  "caption": "総主教フォティオス（マドリード・スキュリツェス写本の細密画）",
+  "credit": "Madrid Skylitzes",
+  "file": "conon-narrations.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Patriarch_Photius,_Madrid_Skylitzes.jpg"
+ },
+ "cosmic-consciousness": {
+  "caption": "渦巻銀河NGC 4414（ハッブル宇宙望遠鏡撮影）",
+  "credit": "The Hubble Heritage Team (AURA/STScI/NASA)",
+  "file": "cosmic-consciousness.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:NGC_4414_(NASA-med).jpg"
  },
  "daemonologie": {
   "caption": "ジェームズ6世『悪魔学』扉",
@@ -153,6 +188,13 @@
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Inari_fox_statue,_Fushimi_Inari,_Kyoto,_20240818_1356_4464.jpg"
  },
+ "dead-sea-scrolls": {
+  "caption": "死海文書『大イザヤ書巻物』第53章",
+  "credit": "Ardon Bar Hama",
+  "file": "dead-sea-scrolls.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg"
+ },
  "deledda-dono-natale": {
   "caption": "グラツィア・デレッダの肖像（プリニオ・ノメリーニ、1914年）",
   "credit": "Plinio Nomellini",
@@ -181,6 +223,13 @@
   "license": "CC BY 2.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Eihei-ji_Temple,_Fukui_Prefecture;_September_2019_(08).jpg"
  },
+ "dunbar-speakin-o-christmas": {
+  "caption": "ポール・ローレンス・ダンバー（1903年）",
+  "credit": "Baker, photographer",
+  "file": "dunbar-speakin-o-christmas.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Laurence_Dunbar_1903.png"
+ },
  "en-no-gyoja-engi": {
   "caption": "八眷属を従える役行者像（南北朝・室町期）",
   "credit": "作者不詳（南北朝・室町期）",
@@ -201,6 +250,13 @@
   "file": "fontenelle-histoire-des-oracles.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Bernard_de_Fontenelle,_PA01940.jpg"
+ },
+ "freeman-christmas-jenny": {
+  "caption": "メアリー・E・ウィルキンズ・フリーマン",
+  "credit": "Bain News Service, publisher",
+  "file": "freeman-christmas-jenny.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mary_Wilkins_Freeman_LCCN2014715788.jpg"
  },
  "fulgentius-mythologies": {
   "caption": "雲の上の神々の集い（コルネリス・ファン・プーレンブルフ）",
@@ -321,6 +377,20 @@
   "license": "CC BY 2.5",
   "source_url": "https://commons.wikimedia.org/wiki/File:Iwashimizu_hachimangu04s3200.jpg"
  },
+ "harte-christmas-gift-rupert": {
+  "caption": "ブレット・ハート（ナポレオン・サロニー撮影）",
+  "credit": "Napoleon Sarony / Adam Cuerden",
+  "file": "harte-christmas-gift-rupert.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bret_Harte_by_Napoleon_Sarony.jpg"
+ },
+ "heraclitus-paradoxographus-de-incredibilibus": {
+  "caption": "アントニオ・テンペスタ画「ヘーラクレースとケルベロス」",
+  "credit": "Antonio Tempesta",
+  "file": "heraclitus-paradoxographus-de-incredibilibus.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hercules_and_Cerberus-_Hercules_grasps_the_collar_of_Cerberus,_two_demons_appear_at_left,_from_the_series_%27The_Labors_of_Hercules%27_MET_DP832522.jpg"
+ },
  "hikosan-raireki-ryakki": {
   "caption": "英彦山の天狗と問答する小早川隆景",
   "credit": "Tsukioka Yoshitoshi (Japan, 1839-1892)",
@@ -370,12 +440,54 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Gozanze_Myoo_Toji_Kodo.jpg"
  },
+ "howells-christmas-every-day": {
+  "caption": "ウィリアム・ディーン・ハウエルズ（1892年）",
+  "credit": "Valerian Gribayedoff",
+  "file": "howells-christmas-every-day.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:William_Dean_Howells_by_Valerian_Gribay%C3%A9doff,_1892.jpg"
+ },
  "hundred-merry-tales": {
   "caption": "ヘンリー8世の宮廷道化ウィル・ソマーズ",
   "credit": "Francis Delaram",
   "file": "hundred-merry-tales.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:WillSommers_engraving_300dpi.jpg"
+ },
+ "hymn-to-aphrodite": {
+  "caption": "クニドスのアプロディーテー像（ルーヴル美術館）",
+  "credit": "Gary Todd from Xinzheng, China",
+  "file": "hymn-to-aphrodite.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Aphrodite_of_Cnide_(Louvre,_Ma_2595)_(28230471291).jpg"
+ },
+ "hymn-to-apollo": {
+  "caption": "ベルヴェデーレのアポローン像（ヴァチカン美術館）",
+  "credit": "Marie-Lan Nguyen",
+  "file": "hymn-to-apollo.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Belvedere_Apollo_Pio-Clementino_Inv1015.jpg"
+ },
+ "hymn-to-demeter": {
+  "caption": "デーメーテールの大理石像",
+  "credit": "Raymond.ellis",
+  "file": "hymn-to-demeter.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Marble_Statue_of_Demeter.jpg"
+ },
+ "hymn-to-hermes": {
+  "caption": "幼子ディオニューソスを抱くヘルメースの浮彫",
+  "credit": "Mark Landon",
+  "file": "hymn-to-hermes.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Relief_of_Hermes_carrying_the_infant_Dionysos_(Harvard,_Sackler_Mus_1970.25).jpg"
+ },
+ "iamblichus-mysteries": {
+  "caption": "新プラトン主義の祖プローティーノスの肖像（オスティア出土）",
+  "credit": "Sailko",
+  "file": "iamblichus-mysteries.jpg",
+  "license": "CC BY 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ritratto_di_plotino,_da_ostia,_terme_del_filosofo,_250-300_ca._(museo_arch._ostia).JPG"
  },
  "ihachi-shonin-gyojoki": {
   "caption": "阿弥陀如来と聖衆の来迎図（平安時代）",
@@ -390,6 +502,27 @@
   "file": "ikyo-biboroku.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hyakki-Yagyo-Emaki_Tsukumogami_1.jpg"
+ },
+ "iliad": {
+  "caption": "ヘクトールの遺体を引きずるアキレウス（銅版画）",
+  "credit": "Rijksmuseum",
+  "file": "iliad.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Achilles_sleept_het_lijk_van_Hector_achter_zijn_wagen_Achilles_in_exanimem_Hectora_saevit_Achilles_vents_his_rage_on_Hector_(titel_op_object),_RP-P-OB-70.521.jpg"
+ },
+ "immediatism": {
+  "caption": "黒旗を掲げるアナキスト",
+  "credit": "Roscoe Myrick",
+  "file": "immediatism.jpg",
+  "license": "CC BY 2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bandana_and_black_flag.jpg"
+ },
+ "james-immortality": {
+  "caption": "ウィリアム・ジェイムズ（1890年代）",
+  "credit": "Sarah Choate Sears (1858-1935)",
+  "file": "james-immortality.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:William_James_in_1890s.jpg"
  },
  "jeu-de-saint-nicolas": {
   "caption": "聖ニコラのイコン（14世紀、レバノン）",
@@ -566,6 +699,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Maier_Atalanta_Fugiens_Emblem_02.jpeg"
  },
+ "mckenna-archaic-revival": {
+  "caption": "ミナミシビレタケ（Psilocybe cubensis）",
+  "credit": "Alex Abair",
+  "file": "mckenna-archaic-revival.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Psilocybe_cubensis_348326265.jpg"
+ },
  "merrie-tales-mad-men-gotham": {
   "caption": "道化と女道化（ゼーバルト・ベーハム、16世紀）",
   "credit": "Hans Sebald Beham",
@@ -593,6 +733,34 @@
   "file": "minobusan-ki.jpg",
   "license": "CC BY 3.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:%E8%BA%AB%E5%BB%B6%E5%B1%B1%E4%B9%85%E9%81%A0%E5%AF%BA_-_panoramio.jpg"
+ },
+ "minor-homeric-hymns": {
+  "caption": "牧神パーンの大理石像",
+  "credit": "Gary Todd from Xinzheng, China",
+  "file": "minor-homeric-hymns.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Pentelic_Marble_Table_Support_Statue_of_Pan,_2nd_C._AD_Copy_of_4th_C._BC_Work.jpg"
+ },
+ "miroku-rokubukyo": {
+  "caption": "弥勒菩薩像",
+  "credit": "OGAWA SEIYOU",
+  "file": "miroku-rokubukyo.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Maitreya_Yachuji.JPG"
+ },
+ "miroku-rokubukyo--josho-kyo": {
+  "caption": "広隆寺・宝冠弥勒半跏思惟像（土門拳撮影）",
+  "credit": "Ken Domon",
+  "file": "miroku-rokubukyo--josho-kyo.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ken_Domon_-_Miroku_Bosatsu_(Maitreya_Bodhisattva)_K%C5%8Dry%C5%AB-ji.jpg"
+ },
+ "miroku-rokubukyo--raiji-kyo": {
+  "caption": "ガンダーラの弥勒菩薩像（3〜4世紀、ダラス美術館）",
+  "credit": "Daderot",
+  "file": "miroku-rokubukyo--raiji-kyo.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Boshisattva_Maitreya,_India,_Gandharan_period,_200s-300s_AD,_gray_schist_-_Dallas_Museum_of_Art_-_DSC05023.jpg"
  },
  "miroku-shutsugen-jojukyo": {
   "caption": "弥勒菩薩像（12世紀後半、慈尊院蔵）",
@@ -657,6 +825,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:%E3%80%8A%E6%97%A5%E5%83%8F%E6%9B%BC%E8%8D%BC%E7%BE%85%E6%9C%AC%E5%B0%8A%E3%80%8B14%E4%B8%96%E7%B4%80%E3%80%81%E5%A6%99%E9%A1%95%E5%AF%BA%E3%80%81%E4%BA%AC%E9%83%BD.jpg"
  },
+ "odyssey": {
+  "caption": "アルノルト・ベックリン画「オデュッセウスとポリュペーモス」",
+  "credit": "Arnold Böcklin",
+  "file": "odyssey.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Odysseus_and_Polyphemus.jpg"
+ },
  "only-true-way": {
   "caption": "マイアー『逃げるアタランタ』エンブレム21",
   "credit": "Michael Maier",
@@ -670,6 +845,13 @@
   "file": "palacio-valdes-pajaro-nieve.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Snow,_France,_20_January_1917_Art.IWMART1625032.jpg"
+ },
+ "palaephatus-de-incredibilibus": {
+  "caption": "ケンタウロスのテラコッタ像（古代ギリシア）",
+  "credit": "Unknown author",
+  "file": "palaephatus-de-incredibilibus.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Terracotta_threatening_centaur_Staatliche_Antikensammlungen.jpg"
  },
  "paracelsus-coelum": {
   "caption": "パラケルススの肖像",
@@ -839,6 +1021,13 @@
   "license": "CC BY 2.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Nature_landscape_snowing_mountains_village_Austria_(8279714859).jpg"
  },
+ "ryuju-gomyoron": {
+  "caption": "ニコライ・リョーリフ画「龍を征する龍樹（ナーガールジュナ）」",
+  "credit": "Nicholas Roerich",
+  "file": "ryuju-gomyoron.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Nagarjuna_Conqueror_of_the_Serpent.jpg"
+ },
  "sakunatari-jinja-ki": {
   "caption": "近江国一之宮・建部大社",
   "credit": "先従隗始",
@@ -867,6 +1056,34 @@
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Nara_Kasuga-taisha_Lanterns_%26_Deer_05.jpg"
  },
+ "scipio-pythagoras": {
+  "caption": "大スキピオの青銅胸像（ナポリ国立考古学博物館）",
+  "credit": "Rijksmuseum",
+  "file": "scipio-pythagoras.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Buste_van_Publius_Cornelius_Scipio_Africanus_Maior_Kop_van_Cornelius_Scipio_Africanus._Brons_uit_het_Nationaal_Museum_te_Napels._(titel_op_object),_RP-F-00-4170.jpg"
+ },
+ "scipio-pythagoras--golden-verses": {
+  "caption": "ピュタゴラスの肖像（『ピュタゴラスの旅』挿絵）",
+  "credit": "Dambrun / Maréchal",
+  "file": "scipio-pythagoras--golden-verses.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Illustrations_de_Voyages_de_Pythagore_-_Mar%C3%A9chal,_dess.;_Dambrun,_grav._;_Pythagoras,_aut._du_texte_-_btv1b2300661b_(1_of_7).jpg"
+ },
+ "scipio-pythagoras--somnium-scipionis": {
+  "caption": "マクロビウス『スキピオの夢注解』1560年版",
+  "credit": "Macrobious, Ambrosius Aurelius Theodosius",
+  "file": "scipio-pythagoras--somnium-scipionis.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Macrobii_scipionis_saturnalorium_ludguni_paganum_1560_(cropped).jpg"
+ },
+ "scipio-pythagoras--symbols": {
+  "caption": "テトラクテュス（聖なる四つ組）の図",
+  "credit": "AnonMoos",
+  "file": "scipio-pythagoras--symbols.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tetragrammaton-Tetractys.png"
+ },
  "scot-discoverie": {
   "caption": "魔女のサバトの準備（ジャック・アリアメ版画、テニールス原画）",
   "credit": "Jacques Aliamet / Wellcome Collection",
@@ -874,12 +1091,33 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Preparation_for_the_witches%27_sabbath._Engraving_by_J._Aliame_Wellcome_L0020438.jpg"
  },
+ "sefer-yetzirah-hebrew": {
+  "caption": "『セフェル・イェツィラー』マントヴァ版（1562年）扉",
+  "credit": "Ya'akov ben Naphtali Gazolo",
+  "file": "sefer-yetzirah-hebrew.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sepher_yetzirah_mantua_1562.jpg"
+ },
  "sekija-manpitsu": {
   "caption": "長崎の役人の前でキリスト教の聖像を踏む絵踏みの図（シーボルト『Nippon』、1832〜1852年）",
   "credit": "Philipp Franz von Siebold『Nippon. Archiv zur Beschreibung von Japan』（Leiden、1832〜1852年）所収図版",
   "file": "sekija-manpitsu.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Nippon_2_Efumi.jpg"
+ },
+ "sepher-yetzirah": {
+  "caption": "キルヒャー『エジプトのオイディプス』の生命の樹",
+  "credit": "Athanasius Kircher",
+  "file": "sepher-yetzirah.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Kircher_Tree_of_Life.png"
+ },
+ "shield-of-heracles": {
+  "caption": "ネメアの獅子と戦うヘーラクレース（古代ギリシアの壺絵、ルーヴル美術館）",
+  "credit": "Group of Louvre F 166",
+  "file": "shield-of-heracles.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Herakles_Nemean_Lion_Louvre_F167.jpg"
  },
  "shikado": {
   "caption": "大山祇神社の能舞台",
@@ -1077,6 +1315,13 @@
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:An_alchemist_using_bellows_on_a_small_furnace_to_heat_a_conc_Wellcome_V0011641.jpg"
  },
+ "theogony": {
+  "caption": "ギュスターヴ・モロー画「ヘーシオドスとムーサ」",
+  "credit": "Gustave Moreau",
+  "file": "theogony.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hesiod_and_the_Muse.jpg"
+ },
  "toboki-nukigaki": {
   "caption": "京都・東寺",
   "credit": "Nakai_Chan",
@@ -1118,6 +1363,13 @@
   "file": "tsutsushimigusa.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Kameido_Tenmangu_keidai_no_yuki-%E6%9D%B1%E9%83%BD%E5%90%8D%E6%89%80_%E4%BA%80%E6%88%B8%E5%A4%A9%E6%BA%80%E5%AE%AE%E5%A2%83%E5%86%85%E9%9B%AA-Tenmang%C5%AB_Shrine_at_Kameido_in_Snow_MET_DP123255.jpg"
+ },
+ "twain-letter-from-santa-claus": {
+  "caption": "トマス・ナスト画「陣営のサンタクロース」（1863年）",
+  "credit": "Thomas Nast",
+  "file": "twain-letter-from-santa-claus.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Claus_in_Camp_(published_in_Harper%27s_Weekly,_January_3,_1863)_MET_DP831803.jpg"
  },
  "vaughan-anima-magica": {
   "caption": "世界霊魂アニマ・ムンディ（フラッド『両宇宙誌』）",
@@ -1216,6 +1468,13 @@
   "file": "weyer-praestigiis.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Johann_Weyer.png"
+ },
+ "works-and-days": {
+  "caption": "『仕事と日』ギリシア語写本（ハウトン図書館蔵）",
+  "credit": "Hesiod / John Tzetzes",
+  "file": "works-and-days.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Houghton_MS_Gr_20_-_Works_and_Days,_10.jpg"
  },
  "yamabushi-nijigi": {
   "caption": "大峯奥駈道を行く山伏（吉野）",
