@@ -6,6 +6,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Abe_Seimei_and_Ashiya_Doman_Hokusaimanga.jpg"
  },
+ "agrippa-occult-philosophy": {
+  "caption": "五芒星と人体。アグリッパ『オカルト哲学三書』より",
+  "credit": "Heinrich Cornelius Agrippa",
+  "file": "agrippa-occult-philosophy.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pentagram_and_human_body_(Agrippa).jpg"
+ },
  "aizu-fudoki": {
   "caption": "会津磐梯山",
   "credit": "Σ64",
@@ -20,6 +27,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:An_alchemist_in_his_laboratory._Wellcome_L0051290.jpg"
  },
+ "allen-new-years-eve-mummies": {
+  "caption": "エジプトのミイラと石棺の蓋",
+  "credit": "Gary Todd",
+  "file": "allen-new-years-eve-mummies.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Egyptian_Mummy_%26_Sarcophagus_Lid_(48464764551).jpg"
+ },
  "amatsunorito-ko": {
   "caption": "平田篤胤自筆等身面部図（天保11年、65歳）",
   "credit": "Hirata Atsutane",
@@ -33,6 +47,34 @@
   "file": "aradia.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Witch_Riding_on_a_Goat,_c._1500-1501,_NGA_6674.jpg"
+ },
+ "arene-saint-antoine-tentation": {
+  "caption": "聖アントワーヌの誘惑（マティアス・グリューネヴァルト）",
+  "credit": "Matthias Grünewald",
+  "file": "arene-saint-antoine-tentation.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Matthias_Gr%C3%BCnewald_-_Visit_of_St_Anthony_to_St_Paul_and_Temptation_of_St_Anthony_-_WGA10771.jpg"
+ },
+ "arlotto-motti-facezie": {
+  "caption": "ピオヴァーノ・アルロットの悪戯（バルダッサーレ・フランチェスキーニ作）",
+  "credit": "Baldassarre Franceschini",
+  "file": "arlotto-motti-facezie.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Baldassarre_Franceschini_-_One_of_Father_Arlotto%27s_Tricks_-_WGA08091.jpg"
+ },
+ "asbjornsen-old-fashioned-christmas-eve": {
+  "caption": "『昔ながらのクリスマス・イブ』の挿絵（ヴィンセント・ストルテンベルグ・レルケ）",
+  "credit": "Vincent Stoltenberg Lerche",
+  "file": "asbjornsen-old-fashioned-christmas-eve.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:En_gammeldags_Juleaften.jpg"
+ },
+ "auto-de-los-reyes-magos": {
+  "caption": "三博士の物語。『悦楽の園』（12世紀）に基づく図版",
+  "credit": "Herrad of Landsberg原作 / Gallica",
+  "file": "auto-de-los-reyes-magos.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hortus_deliciarum_Bastard_folio_10.jpg"
  },
  "benbokusho": {
   "caption": "伊勢神宮外宮の風宮",
@@ -111,6 +153,13 @@
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Inari_fox_statue,_Fushimi_Inari,_Kyoto,_20240818_1356_4464.jpg"
  },
+ "deledda-dono-natale": {
+  "caption": "グラツィア・デレッダの肖像（プリニオ・ノメリーニ、1914年）",
+  "credit": "Plinio Nomellini",
+  "file": "deledda-dono-natale.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Grazia_Deledda_by_Plinio_Nomellini,_1914.jpg"
+ },
  "demonstration-of-nature": {
   "caption": "『薔薇物語』写本の細密画",
   "credit": "Guillaume de Lorris",
@@ -139,6 +188,27 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:En_no_Gyoja_with_Eight_Attendants.jpg"
  },
+ "farr-enochian-experiments": {
+  "caption": "ジョン・ディーの日記に記されたエノク文字（1583年）",
+  "credit": "John Dee / British Library",
+  "file": "farr-enochian-experiments.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Enochian_letters_(1583_manuscript).png"
+ },
+ "fontenelle-histoire-des-oracles": {
+  "caption": "フォントネルの肖像（イアサント・リゴー原画）",
+  "credit": "Hyacinthe Rigaud",
+  "file": "fontenelle-histoire-des-oracles.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bernard_de_Fontenelle,_PA01940.jpg"
+ },
+ "fulgentius-mythologies": {
+  "caption": "雲の上の神々の集い（コルネリス・ファン・プーレンブルフ）",
+  "credit": "Cornelius van Poelenburgh",
+  "file": "fulgentius-mythologies.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Meeting_Gods_In_The_Clouds_by_Cornelis_van_Poelenburch.jpg"
+ },
  "fushikaden": {
   "caption": "能面「小面」（東京国立博物館蔵）",
   "credit": "東京国立博物館",
@@ -152,6 +222,20 @@
   "file": "fushinjo.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Huushincho_1.jpg"
+ },
+ "galdos-mula-y-buey": {
+  "caption": "幼子イエスの前にひざまずくロバと牛",
+  "credit": "Wellcome Collection",
+  "file": "galdos-mula-y-buey.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mary,_Joseph,_the_ass_and_the_ox_genuflect_before_the_infant_Wellcome_V0034623.jpg"
+ },
+ "garcon-et-aveugle": {
+  "caption": "中世ファルス『パトラン先生』の図版",
+  "credit": "Gallica / Bibliothèque nationale de France",
+  "file": "garcon-et-aveugle.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_Moyen_%C3%82ge_-_La_farce_de_ma%C3%AEtre_Patelin.jpg"
  },
  "genshi-danpisho": {
   "caption": "高野山での護摩の儀式",
@@ -286,6 +370,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Gozanze_Myoo_Toji_Kodo.jpg"
  },
+ "hundred-merry-tales": {
+  "caption": "ヘンリー8世の宮廷道化ウィル・ソマーズ",
+  "credit": "Francis Delaram",
+  "file": "hundred-merry-tales.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:WillSommers_engraving_300dpi.jpg"
+ },
  "ihachi-shonin-gyojoki": {
   "caption": "阿弥陀如来と聖衆の来迎図（平安時代）",
   "credit": "作者不詳、京都国立博物館資料（Buddhist Art and Amida Raigo Triads）",
@@ -299,6 +390,13 @@
   "file": "ikyo-biboroku.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hyakki-Yagyo-Emaki_Tsukumogami_1.jpg"
+ },
+ "jeu-de-saint-nicolas": {
+  "caption": "聖ニコラのイコン（14世紀、レバノン）",
+  "credit": "作者不詳 / Institut du monde arabe",
+  "file": "jeu-de-saint-nicolas.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Nicholas_icon,_Lebanon_(14th_Century).jpg"
  },
  "jindai-zukai": {
   "caption": "伊邪那岐命と伊邪那美命（西川祐信、1700〜1750年頃）",
@@ -321,6 +419,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:ItsukushimaAltar7433.jpg"
  },
+ "joe-millers-jests": {
+  "caption": "ジョー・ミラーのための興行チケット（ホガース原案）",
+  "credit": "William Hogarth原案 / Metropolitan Museum of Art",
+  "file": "joe-millers-jests.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Benefit_Ticket_for_Joe_Miller_MET_DP825648.jpg"
+ },
  "kakyo": {
   "caption": "能「序の舞」（山川秀峰）",
   "credit": "山川秀峰",
@@ -341,6 +446,13 @@
   "file": "keiran-dakini.jpg",
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Otsu_Enryaku-ji_Amidado_Exterior_1.jpg"
+ },
+ "kelly-alchemical-writings": {
+  "caption": "死者の霊を呼び出すエドワード・ケリー（18世紀末の銅版画）",
+  "credit": "Ebenezer Sibly",
+  "file": "kelly-alchemical-writings.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Edward_Kelley_%E2%80%93_Totenbeschw%C3%B6rung.jpg"
  },
  "kibi-oni-suyama": {
   "caption": "吉備の鬼ノ城・西門",
@@ -383,6 +495,13 @@
   "file": "kintosho.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Zeami%27s_Stone_Bench_in_Sy%C5%8Db%C5%8D-ji_Temple.JPG"
+ },
+ "kirk-secret-commonwealth": {
+  "caption": "妖精たちの輪。アーサー・ラッカムの挿絵（1906年）",
+  "credit": "Arthur Rackham / Houghton Library",
+  "file": "kirk-secret-commonwealth.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Houghton_Typ_905R.06.195_(A)_-_Arthur_Rackham,_Peter_Pan_-_The_fairies_sit_round.png"
  },
  "kobo-zenshu-13": {
   "caption": "弘法大師（空海）像",
@@ -433,12 +552,33 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Miyakomeishozue_Sanjo_Ohashi.jpg"
  },
+ "lang-modern-mythology": {
+  "caption": "アンドルー・ラング（アルヴィン・ラングドン・コバーン撮影、1904年）",
+  "credit": "Alvin Langdon Coburn / National Portrait Gallery",
+  "file": "lang-modern-mythology.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Andrew_Lang_by_Alvin_Langdon_Coburn,_August_27,_1904,_photogravure,_from_the_National_Portrait_Gallery_-_NPG-S-NPG_87_288_c.jpg"
+ },
  "maier-subtle-allegory": {
   "caption": "マイアー『逃げるアタランタ』エンブレム2",
   "credit": "Michael Maier",
   "file": "maier-subtle-allegory.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Maier_Atalanta_Fugiens_Emblem_02.jpeg"
+ },
+ "merrie-tales-mad-men-gotham": {
+  "caption": "道化と女道化（ゼーバルト・ベーハム、16世紀）",
+  "credit": "Hans Sebald Beham",
+  "file": "merrie-tales-mad-men-gotham.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:The_Fool_and_the_Lady_Fool.jpg"
+ },
+ "mescal": {
+  "caption": "ペヨーテ（メスカル・サボテン）",
+  "credit": "Wikimedia Commons",
+  "file": "mescal.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Peyote_Cactus.jpg"
  },
  "minakata-kumagusu": {
   "caption": "十二支図（岸駒、18世紀末〜19世紀初）",
@@ -474,6 +614,13 @@
   "file": "miwa-monogatari.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Omiwa-jinja_Haiden_001.jpg"
+ },
+ "molesworth-christmas-tree-land": {
+  "caption": "扉の向こうのクリスマス・ツリーをのぞく子供たち（ジョージ・ヴァリアン、1899年）",
+  "credit": "George Varian",
+  "file": "molesworth-christmas-tree-land.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Children_looking_through_doorway_for_Christmas_tree_-_George_Varian_-_1899.jpg"
  },
  "mubi-no-setsu": {
   "caption": "歌川国芳筆「夢浮橋」",
@@ -516,6 +663,13 @@
   "file": "only-true-way.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Maier_Atalanta_Fugiens_Emblem_21.jpeg"
+ },
+ "palacio-valdes-pajaro-nieve": {
+  "caption": "雪の中のコマドリ（1917年、ウィリアム・マクドゥーガル・アンダーソン画）",
+  "credit": "William McDougall Anderson / Imperial War Museum",
+  "file": "palacio-valdes-pajaro-nieve.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Snow,_France,_20_January_1917_Art.IWMART1625032.jpg"
  },
  "paracelsus-coelum": {
   "caption": "パラケルススの肖像",
@@ -636,6 +790,34 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Lion_eating_Sun_Rosarium_philosophorum.jpg"
  },
+ "pico-900-conclusions": {
+  "caption": "ピコ・デッラ・ミランドラの肖像（クリストファノ・デッラルティッシモ作）",
+  "credit": "Cristofano dell'Altissimo",
+  "file": "pico-900-conclusions.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pico1.jpg"
+ },
+ "pirandello-sogno-natale": {
+  "caption": "ルイジ・ピランデッロ（1932年）",
+  "credit": "Agence de presse Meurisse / Bibliothèque nationale de France",
+  "file": "pirandello-sogno-natale.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Luigi_Pirandello_1932.jpg"
+ },
+ "psychic-self-defense": {
+  "caption": "著者ダイアン・フォーチュン（ヴァイオレット・ファース）",
+  "credit": "撮影者不詳 / Wikimedia Commons",
+  "file": "psychic-self-defense.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Violet_Mary_Firthova_(1890_1946).jpg"
+ },
+ "raphael-talismanic-magic": {
+  "caption": "ソロモンの魔術的印章（19世紀の護符魔術写本より）",
+  "credit": "Wellcome Collection",
+  "file": "raphael-talismanic-magic.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:A_magical_seal_of_Solomon,_19th_C_Wellcome_L0037444.jpg"
+ },
  "rekirin-mondoshu": {
   "caption": "1867年の日本の暦の彩色木版画",
   "credit": "作者不詳（1867年）",
@@ -649,6 +831,13 @@
   "file": "rokoshiki.jpg",
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Zentsuji_Zentsu-ji_Tanjo-in_Courtyard_1.jpg"
+ },
+ "rosegger-christtagsfreude": {
+  "caption": "雪に降るオーストリアの山村",
+  "credit": "Valerii Tkachenko",
+  "file": "rosegger-christtagsfreude.jpg",
+  "license": "CC BY 2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Nature_landscape_snowing_mountains_village_Austria_(8279714859).jpg"
  },
  "sakunatari-jinja-ki": {
   "caption": "近江国一之宮・建部大社",
@@ -677,6 +866,13 @@
   "file": "sansha-takusen-sho.jpg",
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Nara_Kasuga-taisha_Lanterns_%26_Deer_05.jpg"
+ },
+ "scot-discoverie": {
+  "caption": "魔女のサバトの準備（ジャック・アリアメ版画、テニールス原画）",
+  "credit": "Jacques Aliamet / Wellcome Collection",
+  "file": "scot-discoverie.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Preparation_for_the_witches%27_sabbath._Engraving_by_J._Aliame_Wellcome_L0020438.jpg"
  },
  "sekija-manpitsu": {
   "caption": "長崎の役人の前でキリスト教の聖像を踏む絵踏みの図（シーボルト『Nippon』、1832〜1852年）",
@@ -832,12 +1028,26 @@
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Seimei-jinja_(Kamigyo-ku,_Kyoto)_Shrine_hdsr_S5_04.jpg"
  },
+ "simon-buche-de-noel": {
+  "caption": "ユール・ログ（クリスマスの薪）を囲む夕べの挿絵",
+  "credit": "Round the Yule Log挿絵",
+  "file": "simon-buche-de-noel.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Round_the_Yule_Log_-_p272.png"
+ },
  "sophic-hydrolith": {
   "caption": "『賢者たちの水石（ヒュドロリトゥス・ソピクス）』1625年版扉絵",
   "credit": "Wellcome Collection / Wikimedia Commons",
   "file": "sophic-hydrolith.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Fotothek_df_tg_0006144_Theosophie_%5E_Alchemie.jpg"
+ },
+ "spee-cautio-criminalis": {
+  "caption": "フリードリヒ・シュペー『犯罪への警告』1631年版",
+  "credit": "Wikimedia Commons",
+  "file": "spee-cautio-criminalis.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Spee_Cautio_1631.JPG"
  },
  "susanoo-kaijo-shinkyo": {
   "caption": "素盞嗚尊と八岐大蛇（豊原周延）",
@@ -895,6 +1105,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Splendor_Solis_09_hermaphrodite_with_egg.jpg"
  },
+ "trollope-christmas-thompson-hall": {
+  "caption": "クリスマス・ツリーを囲む家族（1858年の版画）",
+  "credit": "The Illustrated London News",
+  "file": "trollope-christmas-thompson-hall.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_tree_1858.jpg"
+ },
  "tsutsushimigusa": {
   "caption": "雪の亀戸天満宮境内を描く歌川広重の浮世絵「東都名所 亀戸天満宮境内雪」",
   "credit": "歌川広重（1833–43年頃）／メトロポリタン美術館",
@@ -916,12 +1133,40 @@
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:R._Fludd,_Utriusque_cosmi...metaphysica;_microcosm_Wellcome_L0005902.jpg"
  },
+ "vaughan-aula-lucis": {
+  "caption": "実験室の錬金術師（トーマス・ワイク作）",
+  "credit": "Wellcome Collection",
+  "file": "vaughan-aula-lucis.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Alchemist_in_his_laboratory,_by_Thomas_Wyck._Wellcome_L0010421.jpg"
+ },
  "vaughan-coelum-terrae": {
   "caption": "創造以前の虚空（フラッド『両宇宙誌』）",
   "credit": "Robert Fludd",
   "file": "vaughan-coelum-terrae.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Fludd_Utriusque_Cosmi_Tract1_Lib1_p26.jpg"
+ },
+ "vaughan-euphrates": {
+  "caption": "ユーフラテス川の流れを変えるキュロス王の物語を描いたタペストリー（16世紀）",
+  "credit": "Michiel Coxie原案 / Art Institute of Chicago",
+  "file": "vaughan-euphrates.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:The_Diversion_of_the_Euphrates,_from_The_Story_of_Cyrus.jpg"
+ },
+ "vaughan-fraternity": {
+  "caption": "薔薇十字の神殿。『薔薇十字の知恵の鏡』（1618年）より",
+  "credit": "Theophilus Schweighardt",
+  "file": "vaughan-fraternity.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Templeofrosycross_highres.png"
+ },
+ "vaughan-lumen": {
+  "caption": "フラスコを持つ哲学者。錬金術写本『太陽の輝き』（Splendor Solis）より",
+  "credit": "Splendor Solis / Kupferstichkabinett Berlin",
+  "file": "vaughan-lumen.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Splendor_Solis_02_philosopher_with_flask.jpg"
  },
  "vaughan-magia-adamica": {
   "caption": "動物に名づけるアダム（サーンルダム版画）",
@@ -930,12 +1175,47 @@
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Pietersz_Saenredam_after_Abraham_Bloemaert,_Adam_Naming_the_Animals,_1604,_NGA_90145.jpg"
  },
+ "vicente-barca-inferno": {
+  "caption": "地獄の渡し守カロン。ギュスターヴ・ドレ『神曲』挿絵",
+  "credit": "Gustave Doré",
+  "file": "vicente-barca-inferno.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_Dante_Alighieri_-_Inferno_-_Plate_9_(Canto_III_-_Charon).jpg"
+ },
+ "volney-ruins": {
+  "caption": "パルミラの廃墟（シャルル＝ルイ・クレリソー）",
+  "credit": "Charles-Louis Clérisseau / Art UK",
+  "file": "volney-ruins.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Charles_Louis_Cl%C3%A9risseau_(1722-1820)_(after)_-_Ruins_at_Palmyra_-_12P_-_Paxton_House.jpg"
+ },
+ "weatherly-maskelyne-supernatural": {
+  "caption": "マスケライン一座『マハトマを出し抜く！』興行ポスター（1891年）",
+  "credit": "British Library Evanion Collection",
+  "file": "weatherly-maskelyne-supernatural.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mahatmas_Outdone!_presented_by_Maskelyne_and_Cooke_at_the_Egyptian_Hall,_1891_-_British_Library_Evanion_Collection_-024-000000269-331.jpg"
+ },
  "westcott-isiac": {
   "caption": "ベンボのイシス表（キルヒャー『エジプトのオイディプス』）",
   "credit": "Athanasius Kircher (1602-1680)",
   "file": "westcott-isiac.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Bembine_Table_of_Isis.png"
+ },
+ "westcott-suicide": {
+  "caption": "デューラー『メレンコリアI』（1514年）",
+  "credit": "Albrecht Dürer",
+  "file": "westcott-suicide.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Melencolia_I_-_Google_Art_Project_(427760).jpg"
+ },
+ "weyer-praestigiis": {
+  "caption": "ヨハン・ヴァイヤーの肖像",
+  "credit": "Wellcome Collection",
+  "file": "weyer-praestigiis.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Johann_Weyer.png"
  },
  "yamabushi-nijigi": {
   "caption": "大峯奥駈道を行く山伏（吉野）",
