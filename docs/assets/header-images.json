@@ -14,11 +14,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Kabbala_denudata_sefirot.jpg"
  },
  "agrippa-occult-philosophy": {
-  "caption": "五芒星と人体。アグリッパ『オカルト哲学三書』より",
-  "credit": "Heinrich Cornelius Agrippa",
+  "caption": "オカルト哲学三書（原稿フォルダのヘッダー画像：agrippa-occult-philosophy/images/cover_1533.jpg）",
+  "credit": "アグリッパ『オカルト哲学三書』（De occulta philosophia libri tres、1533年。J. F. 英訳1651年を底本に1533年ラテン語版と照合、図版つき）",
   "file": "agrippa-occult-philosophy.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Pentagram_and_human_body_(Agrippa).jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/agrippa-occult-philosophy"
  },
  "aizu-fudoki": {
   "caption": "会津磐梯山",
@@ -42,11 +42,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Egyptian_Mummy_%26_Sarcophagus_Lid_(48464764551).jpg"
  },
  "amatsunorito-ko": {
-  "caption": "平田篤胤自筆等身面部図（天保11年、65歳）",
-  "credit": "Hirata Atsutane",
+  "caption": "大祓太詔刀考（天津祝詞考）（原稿フォルダのヘッダー画像：amatsunorito-ko/amatsunorito-ko-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（谷村文庫 RB00009129）https://rmda.kulib.kyoto-u.ac.jp/item/rb00009129",
   "file": "amatsunorito-ko.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Hirata_Atsutane_Jigazo.jpg"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ自由利用）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00009129"
  },
  "among-the-gnomes": {
   "caption": "『小人たちのあいだで』1895年版扉",
@@ -56,11 +56,11 @@
   "source_url": "https://archive.org/details/among-the-gnomes-1"
  },
  "aradia": {
-  "caption": "山羊に乗る魔女（アルブレヒト・デューラー）",
-  "credit": "Albrecht Dürer",
+  "caption": "アラディア、あるいは魔女の福音（原稿フォルダのヘッダー画像：aradia/images/cover-1899.jpg）",
+  "credit": "Charles G. Leland『Aradia, or the Gospel of the Witches』（1899年。扉つき）",
   "file": "aradia.jpg",
-  "license": "CC0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Witch_Riding_on_a_Goat,_c._1500-1501,_NGA_6674.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/aradia"
  },
  "arbatel": {
   "caption": "魔法円のある洞窟（1728年エッチング）",
@@ -105,32 +105,32 @@
   "source_url": "https://www.metmuseum.org/art/collection/search/397333"
  },
  "beloved-of-hathor": {
-  "caption": "ハトホル女神に供物を捧げるトラヤヌス帝の壁面浮彫",
-  "credit": "Carole Reeves / Wellcome Collection",
+  "caption": "ハトホルの愛でし者／金の鷹の祠（原稿フォルダのヘッダー画像：beloved-of-hathor/images/00_cover.jpg）",
+  "credit": "Florence Farr & O. Shakespear『The Beloved of Hathor / The Shrine of the Golden Hawk』（1902年ごろ）",
   "file": "beloved-of-hathor.jpg",
-  "license": "CC BY 4.0",
-  "source_url": "https://wellcomecollection.org/works/dzpz7sac"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/beloved-of-hathor"
  },
  "beloved-of-hathor--beloved": {
-  "caption": "アブ・シンベルのハトホル神殿（ネフェルタリ神殿）",
-  "credit": "Wellcome Collection",
+  "caption": "ハトホルの愛し子（原稿フォルダのヘッダー画像：beloved-of-hathor/images/00_cover.jpg）",
+  "credit": "beloved-of-hathor",
   "file": "beloved-of-hathor--beloved.jpg",
-  "license": "Public domain",
-  "source_url": "https://wellcomecollection.org/works/g6y7mmpa"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/beloved-of-hathor"
  },
  "beloved-of-hathor--golden-hawk": {
-  "caption": "ホルス神の隼像",
-  "credit": "Cleveland Museum of Art",
+  "caption": "黄金の鷹の神殿（原稿フォルダのヘッダー画像：beloved-of-hathor/images/00_cover.jpg）",
+  "credit": "beloved-of-hathor",
   "file": "beloved-of-hathor--golden-hawk.jpg",
-  "license": "CC0",
-  "source_url": "https://clevelandart.org/art/1940.615"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/beloved-of-hathor"
  },
  "benbokusho": {
-  "caption": "伊勢神宮外宮の風宮",
-  "credit": "MaedaAkihiko",
+  "caption": "辨卜抄（原稿フォルダのヘッダー画像：benbokusho/benbokusho-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（大惣本 RB00036525）https://rmda.kulib.kyoto-u.ac.jp/item/rb00036525",
   "file": "benbokusho.jpg",
-  "license": "CC0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Ise-Shrine_Geku-Kazenomiya.jpg"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ自由利用）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00036525"
  },
  "benchuhenron": {
   "caption": "貝葉の仏教写本（14世紀、ネパール）",
@@ -147,11 +147,11 @@
   "source_url": "https://www.metmuseum.org/art/collection/search/853237"
  },
  "bennett-wisdom-aryas": {
-  "caption": "セイロンの仏教寺院（カラニ）",
-  "credit": "Scowen & Co. (British, active Ceylon, 1876–1895) / Cleveland Museum of Art",
+  "caption": "アーリア人の知恵（原稿フォルダのヘッダー画像：bennett-wisdom-aryas/images/title-1923.jpg）",
+  "credit": "Allan Bennett（Ananda M.）『The Wisdom of the Aryas』（1923年。初版扉つき）",
   "file": "bennett-wisdom-aryas.jpg",
-  "license": "CC0",
-  "source_url": "https://clevelandart.org/art/2018.38"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/bennett-wisdom-aryas"
  },
  "bonji-shittan-jimo": {
   "caption": "梵字阿弥陀三尊",
@@ -168,11 +168,11 @@
   "source_url": "https://www.metmuseum.org/art/collection/search/42586"
  },
  "book-of-alze": {
-  "caption": "『無言の書（ムートゥス・リベル）』1677年版扉絵",
-  "credit": "Isaac Baulot",
+  "caption": "アルゼの書（原稿フォルダのヘッダー画像：book-of-alze/images/title-1893.jpg）",
+  "credit": "ドイツの無名の賢者『The Book of Alze』（『ヘルメス博物館』1678年、A. E. Waite 英訳1893年。扉と VITRIOL の紋章つき）",
   "file": "book-of-alze.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Mutus_liber_1677_1.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/book-of-alze"
  },
  "butler-machines": {
   "caption": "多気筒蒸気機関（1861年頃の銅版画）",
@@ -217,11 +217,11 @@
   "source_url": "https://www.metmuseum.org/art/collection/search/45818"
  },
  "chomyoji-reiho-mokuroku": {
-  "caption": "百済の金銅仏三尊像（法隆寺献納宝物143号、東京国立博物館蔵）",
-  "credit": "shibainu（Flickr）／東京国立博物館蔵",
+  "caption": "帝都聞法山頂妙寺霊宝目録（原稿フォルダのヘッダー画像：chomyoji-reiho-mokuroku/chomyoji-reiho-mokuroku-header.jpg）",
+  "credit": "画像のみ: 京都大学貴重資料デジタルアーカイブ（谷村文庫） https://rmda.kulib.kyoto-u.ac.jp/item/rb00009259",
   "file": "chomyoji-reiho-mokuroku.jpg",
-  "license": "CC BY 2.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Korean_gilt-bronze_Buddha,_Tokyo_National_Museum.jpg"
+  "license": "パブリックドメイン（free-license）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00009259"
  },
  "churon": {
   "caption": "龍樹と仏教の師（14世紀頃、ネパール）",
@@ -245,46 +245,46 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:NGC_4414_(NASA-med).jpg"
  },
  "daemonologie": {
-  "caption": "ジェームズ6世『悪魔学』扉",
-  "credit": "Wellcome Collection / Wikimedia Commons",
+  "caption": "悪魔学（原稿フォルダのヘッダー画像：daemonologie/images/title-1597.jpg）",
+  "credit": "James VI（James I）『Daemonologie, In Forme of a Dialogue』（1597年）と付録『Newes from Scotland』（1591年）（扉と木版画4点つき）",
   "file": "daemonologie.jpg",
-  "license": "CC BY 4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:James_I;_Daemonologie,_in_forme_of_a_dialogue._Title_page._Wellcome_M0014280.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/daemonologie"
  },
  "daemonologie--main": {
-  "caption": "『悪魔学』の魔女の挿絵",
-  "credit": "James I",
+  "caption": "悪魔学（原稿フォルダのヘッダー画像：daemonologie/images/title-1597.jpg）",
+  "credit": "daemonologie",
   "file": "daemonologie--main.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Daemonologie_Witches.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/daemonologie"
  },
  "daemonologie--newes-from-scotland": {
-  "caption": "『スコットランドからの知らせ』の木版画",
-  "credit": "Unknown authorUnknown author",
+  "caption": "スコットランドからの知らせ（原稿フォルダのヘッダー画像：daemonologie/images/title-1597.jpg）",
+  "credit": "daemonologie",
   "file": "daemonologie--newes-from-scotland.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Facsimile_woodcut_Newes_from_Scotland.png"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/daemonologie"
  },
  "daianji-engi": {
-  "caption": "奈良・大安寺",
-  "credit": "Brakeet",
+  "caption": "大安寺縁起（原稿フォルダのヘッダー画像：daianji-engi/daianji-engi-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（平松文庫 RB00006176、全8コマ、漢文写本画像）",
   "file": "daianji-engi.jpg",
-  "license": "CC0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Daian-ji_Nara_026.jpg"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ・二次利用自由）",
+  "source_url": "https://github.com/hacchake/translations/tree/main/daianji-engi"
  },
  "daijoe-shiki": {
-  "caption": "『公事録』附図「大嘗会辰日 奏寿詞之図」",
-  "credit": "北小路随光・樋口守保",
+  "caption": "大嘗会式（原稿フォルダのヘッダー画像：daijoe-shiki/daijoe-shiki-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（平松文庫 RB00006136） https://rmda.kulib.kyoto-u.ac.jp/item/rb00006136",
   "file": "daijoe-shiki.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Kujigiroku_-_Daijoe_Tatsunohi_Sojushi_no_zu.jpg"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ二次利用自由）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00006136"
  },
  "daijoe-yuki-byobu": {
-  "caption": "農家の十二か月屏風（17世紀末〜18世紀初め）",
-  "credit": "The Metropolitan Museum of Art",
+  "caption": "大嘗会悠紀御屏風本文（原稿フォルダのヘッダー画像：daijoe-yuki-byobu/daijoe-yuki-byobu-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（平松文庫 RB00006139・全10コマ・画像のみ・free-license）",
   "file": "daijoe-yuki-byobu.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/44674"
+  "license": "原稿フォルダの記録参照",
+  "source_url": "https://github.com/hacchake/translations/tree/main/daijoe-yuki-byobu"
  },
  "daijoshogonkyoron": {
   "caption": "仏教写本の表紙板（11〜12世紀、ネパール）",
@@ -343,25 +343,25 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Grazia_Deledda_by_Plinio_Nomellini,_1914.jpg"
  },
  "demonstration-of-nature": {
-  "caption": "『薔薇物語』写本の細密画",
-  "credit": "Guillaume de Lorris",
+  "caption": "迷える錬金術師への自然の論証（原稿フォルダのヘッダー画像：demonstration-of-nature/images/title-1893.jpg）",
+  "credit": "伝 Jean de Meun（John A. Mehung）『A Demonstration of Nature』（『ヘルメス博物館』1678年、A. E. Waite 英訳1893年。扉つき）",
   "file": "demonstration-of-nature.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Guillaume_de_Lorris_-_Romance_of_the_Rose_-_Google_Art_Project.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/demonstration-of-nature"
  },
  "discovery-of-witches": {
-  "caption": "『魔女の発見』口絵のマシュー・ホプキンス",
-  "credit": "Print made by: Anonymous\n\nPublished by: Richard Royston",
-  "file": "discovery-of-witches.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Matthew_Hopkins_Witch_Finder_Generall_(BM_1868,0808.3233).jpg"
+  "caption": "魔女の発見（原稿フォルダのヘッダー画像：discovery-of-witches/images/frontispiece-1647.png）",
+  "credit": "Matthew Hopkins『The Discovery of Witches』（1647年。扉と口絵つき）",
+  "file": "discovery-of-witches.png",
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/discovery-of-witches"
  },
  "dogen-irohauta-sho": {
-  "caption": "道元開創の曹洞宗大本山・永平寺（福井県）の伽藍",
-  "credit": "雷太（Flickr）",
+  "caption": "仏徳開山道元和尚伊呂波歌抄（原稿フォルダのヘッダー画像：dogen-irohauta-sho/dogen-irohauta-sho-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ 大惣本 RB00036559 (29コマ)",
   "file": "dogen-irohauta-sho.jpg",
-  "license": "CC BY 2.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Eihei-ji_Temple,_Fukui_Prefecture;_September_2019_(08).jpg"
+  "license": "パブリックドメイン（京都大学貴重資料デジタルアーカイブ free-license）",
+  "source_url": "https://github.com/hacchake/translations/tree/main/dogen-irohauta-sho"
  },
  "dunbar-speakin-o-christmas": {
   "caption": "ポール・ローレンス・ダンバー（1903年）",
@@ -371,11 +371,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Laurence_Dunbar_1903.png"
  },
  "egyptian-magic": {
-  "caption": "アメンホテプのパピルス（『死者の書』）",
-  "credit": "Unknown / The Metropolitan Museum of Art",
+  "caption": "エジプトの魔術（原稿フォルダのヘッダー画像：egyptian-magic/images/00_cover.jpg）",
+  "credit": "Florence Farr（S. S. D. D.）『Egyptian Magic』（1896年）",
   "file": "egyptian-magic.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/554676"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/egyptian-magic"
  },
  "en-no-gyoja-engi": {
   "caption": "八眷属を従える役行者像（南北朝・室町期）",
@@ -385,11 +385,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:En_no_Gyoja_with_Eight_Attendants.jpg"
  },
  "en-no-gyoja-honki": {
-  "caption": "役行者像（鎌倉時代）",
-  "credit": "作者不詳（クリーブランド美術館蔵）",
+  "caption": "役行者本記（原稿フォルダのヘッダー画像：en-no-gyoja-honki/en-no-gyoja-honki-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ RB00018937（蔵経書院文庫本、28コマ、全漢文写本・訓点朱注あり、電子テキストなし） https://doi.org/10.82748/rb00018937",
   "file": "en-no-gyoja-honki.jpg",
-  "license": "CC0",
-  "source_url": "https://clevelandart.org/art/1975.65"
+  "license": "京都大学貴重資料デジタルアーカイブ 自由利用（Free License：営利・非営利問わず申請不要で二次利用可）",
+  "source_url": "https://doi.org/10.82748/rb00018937"
  },
  "en-no-gyoja-reigenki": {
   "caption": "吉野の桜（葛飾北斎）",
@@ -406,11 +406,11 @@
   "source_url": "https://www.metmuseum.org/art/collection/search/39707"
  },
  "enkomon-ekotoba": {
-  "caption": "法然上人絵伝（1310〜1320年頃）",
-  "credit": "The Metropolitan Museum of Art",
+  "caption": "贈円光大師号絵詞（原稿フォルダのヘッダー画像：enkomon-ekotoba/enkomon-ekotoba-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（大惣本 RB00036542・全25コマ・画像のみ・free-license）",
   "file": "enkomon-ekotoba.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/44852"
+  "license": "原稿フォルダの記録参照",
+  "source_url": "https://github.com/hacchake/translations/tree/main/enkomon-ekotoba"
  },
  "esoteric-orders": {
   "caption": "フリーメイソンのロッジで秘儀を行う会員たち（エッチング）",
@@ -532,11 +532,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Koyasan_Goma_Ritual.jpg"
  },
  "glory-of-the-world": {
-  "caption": "『哲学者たちの薔薇園』1550年フランクフルト版",
-  "credit": "Wellcome Collection / Wikimedia Commons",
+  "caption": "世界の栄光、あるいは楽園の板（原稿フォルダのヘッダー画像：glory-of-the-world/images/title-1893.jpg）",
+  "credit": "著者不詳『The Glory of the World, or, Table of Paradise』（Gloria Mundi, alias Paradeiss Taffel。『ヘルメス博物館』1678年、A. E. Waite 英訳18",
   "file": "glory-of-the-world.jpg",
-  "license": "CC BY 4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Rosarium_Philosophorum_Wellcome_L0026378.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/glory-of-the-world"
  },
  "gogaku-shingyo-zushu": {
   "caption": "五嶽真形図（高濂）",
@@ -546,25 +546,25 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Wuyue_zhenxing_tu.jpg"
  },
  "golden-age-restored": {
-  "caption": "黄金時代（テオドール・ド・ブリーの銅版画）",
-  "credit": "Theodor de Bry",
+  "caption": "黄金時代の復活（原稿フォルダのヘッダー画像：golden-age-restored/images/title-1893.jpg）",
+  "credit": "Henricus Madathanus（Adrian von Mynsicht）『The Golden Age Restored』（1625年。『ヘルメス博物館』1678年、A. E. Waite 英訳1893年。扉つき）",
   "file": "golden-age-restored.jpg",
-  "license": "CC0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Theodor_de_Bry_-_The_Golden_Age_-_1945.235_-_Cleveland_Museum_of_Art.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/golden-age-restored"
  },
  "golden-calf": {
-  "caption": "金の子牛の礼拝（ニコラ・プッサン画）",
-  "credit": "Nicolas Poussin",
+  "caption": "金の子牛（原稿フォルダのヘッダー画像：golden-calf/images/title-1893.jpg）",
+  "credit": "Johann Friedrich Helvetius『Vitulus Aureus（The Golden Calf）』（1667年。『ヘルメス博物館』1678年、A. E. Waite 英訳1893年。扉とプラハのメダルの図つき）",
   "file": "golden-calf.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:The_Adoration_of_the_Golden_Calf_%E2%80%93_Nicolas_Poussin.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/golden-calf"
  },
  "golden-tract": {
-  "caption": "都市の上に昇る太陽（『太陽の輝き』第22図）",
-  "credit": "w:Splendor Solis",
+  "caption": "賢者の石についての黄金論文（原稿フォルダのヘッダー画像：golden-tract/images/title-1893.jpg）",
+  "credit": "『The Golden Tract concerning the Stone of the Philosophers』（ドイツの匿名の哲学者。『ヘルメス博物館』1625/1678年、A. E. Waite 英訳1893年。扉と図版つき）",
   "file": "golden-tract.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Splendor_Solis_22_sun_rising_over_city.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/golden-tract"
  },
  "goryu-shinto-daiji": {
   "caption": "春日鹿曼荼羅（奈良国立博物館蔵）",
@@ -574,11 +574,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Kasuga_Deer_Mandala_(Nara_National_Museum).jpg"
  },
  "gosokui-yoshihobei": {
-  "caption": "熊野曼荼羅（14世紀初め）",
-  "credit": "The Metropolitan Museum of Art",
+  "caption": "御即位由奉幣次第（神祇官行幸儀）（原稿フォルダのヘッダー画像：gosokui-yoshihobei/gosokui-yoshihobei-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（平松文庫 RB00006119・全9コマ・画像のみ・free-license）",
   "file": "gosokui-yoshihobei.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/73370"
+  "license": "原稿フォルダの記録参照",
+  "source_url": "https://github.com/hacchake/translations/tree/main/gosokui-yoshihobei"
  },
  "goyuigo-25": {
   "caption": "高野山奥之院の空海廟（1912年の絵葉書）",
@@ -609,11 +609,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E7%94%B0%E7%AF%A4%E8%83%A4%E8%82%96%E5%83%8F%E7%94%BB.jpg"
  },
  "hachimanzan-meisho-kyuseki": {
-  "caption": "石清水八幡宮",
-  "credit": "663highland",
+  "caption": "八幡山上山下名所旧跡之ケ所書（原稿フォルダのヘッダー画像：hachimanzan-meisho-kyuseki/hachimanzan-meisho-kyuseki-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（平松文庫 RB00006147） https://rmda.kulib.kyoto-u.ac.jp/item/rb00006147",
   "file": "hachimanzan-meisho-kyuseki.jpg",
-  "license": "CC BY 2.5",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Iwashimizu_hachimangu04s3200.jpg"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ二次利用自由）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00006147"
  },
  "hannya-shingyo-hiken": {
   "caption": "般若心経と山水（池大雅）",
@@ -630,11 +630,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Bret_Harte_by_Napoleon_Sarony.jpg"
  },
  "hasshoin-ise-hobei": {
-  "caption": "二見ヶ浦の眺め（1854年、木版画）",
-  "credit": "Utagawa Kuniyoshi (Japanese, 1797–1861)",
+  "caption": "行幸八省院被奉幣帛於大神宮儀（原稿フォルダのヘッダー画像：hasshoin-ise-hobei/hasshoin-ise-hobei-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（平松文庫 RB00006115・全19コマ・画像のみ・free-license）",
   "file": "hasshoin-ise-hobei.jpg",
-  "license": "CC0",
-  "source_url": "https://clevelandart.org/art/1943.10"
+  "license": "原稿フォルダの記録参照",
+  "source_url": "https://github.com/hacchake/translations/tree/main/hasshoin-ise-hobei"
  },
  "heraclitus-paradoxographus-de-incredibilibus": {
   "caption": "アントニオ・テンペスタ画「ヘーラクレースとケルベロス」",
@@ -651,11 +651,11 @@
   "source_url": "https://wellcomecollection.org/works/evfcqpvb"
  },
  "hermetic-art": {
-  "caption": "錬金術師の実験室（テニールス風）",
-  "credit": "Wellcome Collection",
+  "caption": "錬金術についての短い探究（原稿フォルダのヘッダー画像：hermetic-art/images/00_cover.jpg）",
+  "credit": "A Lover of Philalethes『A Short Enquiry concerning the Hermetic Art』（1714年。1894年版、ファー〈S. S. D. D.〉の錬金術入門・注付き）",
   "file": "hermetic-art.jpg",
-  "license": "Public domain",
-  "source_url": "https://wellcomecollection.org/works/kx33g6x5"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/hermetic-art"
  },
  "hikosan-raireki-ryakki": {
   "caption": "英彦山の天狗と問答する小早川隆景",
@@ -693,18 +693,18 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Gozu-Tenno.jpg"
  },
  "hokkoku-kidan-junjoki-vol1": {
-  "caption": "木曽の雪山（歌川広重）",
-  "credit": "歌川広重",
+  "caption": "北国奇談巡杖記 巻之一（原稿フォルダのヘッダー画像：hokkoku-kidan-junjoki-vol1/hokkoku-kidan-junjoki-vol1-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（谷村文庫）文化4年（1807）刊本 RB00011716 https://doi.org/10.82748/rb00011716 （巻一：コマ05〜26、全22コマ）",
   "file": "hokkoku-kidan-junjoki-vol1.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/36545"
+  "license": "フリーライセンス（京都大学貴重資料デジタルアーカイブ https://rmda.kulib.kyoto-u.ac.jp/reuse ）",
+  "source_url": "https://doi.org/10.82748/rb00011716"
  },
  "hokkoku-kidan-junjoki-vol2": {
-  "caption": "飛騨と越中の国境の吊橋（葛飾北斎）",
-  "credit": "葛飾北斎",
+  "caption": "北国奇談巡杖記 巻之二（原稿フォルダのヘッダー画像：hokkoku-kidan-junjoki-vol2/hokkoku-kidan-junjoki-vol2-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（谷村文庫）文化4年（1807）刊本 RB00011716 https://doi.org/10.82748/rb00011716 （巻二：コマ29〜46、本文16コマ）",
   "file": "hokkoku-kidan-junjoki-vol2.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/53192"
+  "license": "フリーライセンス（京都大学貴重資料デジタルアーカイブ https://rmda.kulib.kyoto-u.ac.jp/reuse ）",
+  "source_url": "https://doi.org/10.82748/rb00011716"
  },
  "hokkoku-kidan-junjoki-vol3": {
   "caption": "相州七里の浜（歌川広重）",
@@ -735,25 +735,25 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Kongokai.jpg"
  },
  "honganji-500ki-teigi": {
-  "caption": "親鸞聖人絵伝（17〜18世紀）",
-  "credit": "Unidentified artist",
+  "caption": "本願寺聖人五百年忌大御法会庭儀之図（原稿フォルダのヘッダー画像：honganji-500ki-teigi/honganji-500ki-teigi-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（大惣本 RB00036541・全20コマ・画像のみ・free-license）",
   "file": "honganji-500ki-teigi.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/76115"
+  "license": "原稿フォルダの記録参照",
+  "source_url": "https://github.com/hacchake/translations/tree/main/honganji-500ki-teigi"
  },
  "honzan-shugen-jishin-indo": {
-  "caption": "七宝瀧寺での修験道の火祭り（護摩）の様子",
-  "credit": "Kuroshiononeko",
+  "caption": "本山修験自身引導並葬祭法（原稿フォルダのヘッダー画像：honzan-shugen-jishin-indo/honzan-shugen-jishin-indo-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ 島田文庫 RB00008970 (30コマ)",
   "file": "honzan-shugen-jishin-indo.jpg",
-  "license": "CC0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Shipporyuji_-_Shugendo_fire_ritual_pen.jpg"
+  "license": "パブリックドメイン（京都大学貴重資料デジタルアーカイブ free-license）",
+  "source_url": "https://github.com/hacchake/translations/tree/main/honzan-shugen-jishin-indo"
  },
  "honzan-shugen-ryakuyo": {
-  "caption": "聖護院蔵「熊野本地仏曼荼羅図」（鎌倉時代）",
-  "credit": "作者不詳",
+  "caption": "本山修験略要（原稿フォルダのヘッダー画像：honzan-shugen-ryakuyo/honzan-shugen-ryakuyo-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ RB00019352 https://rmda.kulib.kyoto-u.ac.jp/item/rb00019352",
   "file": "honzan-shugen-ryakuyo.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:%E3%80%8A%E7%86%8A%E9%87%8E%E6%9C%AC%E5%9C%B0%E4%BB%8F%E6%9B%BC%E8%8D%BC%E7%BE%85%E5%9B%B3%E3%80%8B13%EF%BD%9E14%E4%B8%96%E7%B4%80%E3%80%81%E9%8E%8C%E5%80%89%E6%99%82%E4%BB%A3%E3%80%81%E8%81%96%E8%AD%B7%E9%99%A2%E3%80%81%E4%BA%AC%E9%83%BD.jpg"
+  "license": "自由利用（free-license）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00019352"
  },
  "horyu-kirigami": {
   "caption": "東寺講堂の降三世明王像",
@@ -819,11 +819,11 @@
   "source_url": "https://clevelandart.org/art/1933.480"
  },
  "ihachi-shonin-gyojoki": {
-  "caption": "阿弥陀如来と聖衆の来迎図（平安時代）",
-  "credit": "作者不詳、京都国立博物館資料（Buddhist Art and Amida Raigo Triads）",
+  "caption": "光明院開基以八上人行状記（原稿フォルダのヘッダー画像：ihachi-shonin-gyojoki/ihachi-shonin-gyojoki-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ 大惣本 RB00036535 (38コマ)",
   "file": "ihachi-shonin-gyojoki.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:AmidaRaigo.jpg"
+  "license": "パブリックドメイン（京都大学貴重資料デジタルアーカイブ free-license）",
+  "source_url": "https://github.com/hacchake/translations/tree/main/ihachi-shonin-gyojoki"
  },
  "ikyo-biboroku": {
   "caption": "百鬼夜行絵巻の付喪神たち",
@@ -868,18 +868,18 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Nicholas_icon,_Lebanon_(14th_Century).jpg"
  },
  "jindai-zukai": {
-  "caption": "伊邪那岐命と伊邪那美命（西川祐信、1700〜1750年頃）",
-  "credit": "西川祐信（Nishikawa Sukenobu）、メトロポリタン美術館蔵（2015.300.115）",
+  "caption": "神代図解（原稿フォルダのヘッダー画像：jindai-zukai/jindai-zukai-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ 大惣本 RB00036507 (26コマ)",
   "file": "jindai-zukai.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Nishikawa_Sukenobu_-_The_God_Izanagi_and_Goddess_Izanami_-_2015.300.115_-_Metropolitan_Museum_of_Art.jpg"
+  "license": "パブリックドメイン（京都大学貴重資料デジタルアーカイブ free-license）",
+  "source_url": "https://github.com/hacchake/translations/tree/main/jindai-zukai"
  },
  "jingi-bukki-ryo": {
-  "caption": "神職（男性）の祭祀服制を等級別に示した図表",
-  "credit": "Qwicahkrj",
+  "caption": "神祇服紀令（原稿フォルダのヘッダー画像：jingi-bukki-ryo/jingi-bukki-ryo-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ 大惣本 RB00036503 (18コマ)",
   "file": "jingi-bukki-ryo.jpg",
-  "license": "CC0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Tables_of_Shinto_male_priest_attire.jpg"
+  "license": "パブリックドメイン（京都大学貴重資料デジタルアーカイブ free-license）",
+  "source_url": "https://github.com/hacchake/translations/tree/main/jingi-bukki-ryo"
  },
  "jingi-hisho": {
   "caption": "厳島神社の祭壇",
@@ -896,11 +896,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Benefit_Ticket_for_Joe_Miller_MET_DP825648.jpg"
  },
  "jokyo-daijoe-shidai": {
-  "caption": "平安神宮の大極殿（1895〜1900年頃、京都）",
-  "credit": "The Metropolitan Museum of Art",
+  "caption": "貞享大嘗会次第（原稿フォルダのヘッダー画像：jokyo-daijoe-shidai/jokyo-daijoe-shidai-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（平松文庫 RB00006123・全20コマ・画像のみ・free-license）",
   "file": "jokyo-daijoe-shidai.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/54464"
+  "license": "原稿フォルダの記録参照",
+  "source_url": "https://github.com/hacchake/translations/tree/main/jokyo-daijoe-shidai"
  },
  "joseph-carpenter-history": {
   "caption": "聖ヨセフ像（16世紀末、彩色木彫）",
@@ -938,11 +938,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Otsu_Enryaku-ji_Amidado_Exterior_1.jpg"
  },
  "kelly-alchemical-writings": {
-  "caption": "死者の霊を呼び出すエドワード・ケリー（18世紀末の銅版画）",
-  "credit": "Ebenezer Sibly",
+  "caption": "エドワード・ケリー錬金術著作集（原稿フォルダのヘッダー画像：kelly-alchemical-writings/images/00_title.jpg）",
+  "credit": "エドワード・ケリー『The Alchemical Writings of Edward Kelly』（A. E. Waite 英訳・伝記的序文、1893年。『地上天文学の劇場』の寓意図16点つき）",
   "file": "kelly-alchemical-writings.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Edward_Kelley_%E2%80%93_Totenbeschw%C3%B6rung.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/kelly-alchemical-writings"
  },
  "kibi-oni-suyama": {
   "caption": "吉備の鬼ノ城・西門",
@@ -1057,11 +1057,11 @@
   "source_url": "https://www.metmuseum.org/art/collection/search/51753"
  },
  "kosugeyama-genryuji-ryakuengi": {
-  "caption": "信州・戸隠神社の拝殿と森に囲まれた石畳の参道",
-  "credit": "lumoplank（Flickr）",
+  "caption": "信州高井郡小菅山元隆寺略縁起（原稿フォルダのヘッダー画像：kosugeyama-genryuji-ryakuengi/kosugeyama-genryuji-ryakuengi-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ 谷村文庫 RB00009251 (11コマ)",
   "file": "kosugeyama-genryuji-ryakuengi.jpg",
-  "license": "CC0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Togakushi_-_Togakushi13.jpg"
+  "license": "パブリックドメイン（京都大学貴重資料デジタルアーカイブ free-license）",
+  "source_url": "https://github.com/hacchake/translations/tree/main/kosugeyama-genryuji-ryakuengi"
  },
  "koya-daishi-gokoden": {
   "caption": "高野四社明神曼荼羅",
@@ -1085,11 +1085,11 @@
   "source_url": "https://www.metmuseum.org/art/collection/search/57576"
  },
  "kyo-meisho-annaiki": {
-  "caption": "『都名所図会』より三条大橋（1786年）",
-  "credit": "竹原春朝斎『都名所図会』（国際日本文化研究センター）",
+  "caption": "京名所案内記（原稿フォルダのヘッダー画像：kyo-meisho-annaiki/kyo-meisho-annaiki-header.jpg）",
+  "credit": "画像のみ: 京都大学貴重資料デジタルアーカイブ（谷村文庫） https://rmda.kulib.kyoto-u.ac.jp/item/rb00011909",
   "file": "kyo-meisho-annaiki.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Miyakomeishozue_Sanjo_Ohashi.jpg"
+  "license": "パブリックドメイン（free-license）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00011909"
  },
  "kyookyo-kaidai": {
   "caption": "不動明王像（快慶）",
@@ -1106,11 +1106,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Andrew_Lang_by_Alvin_Langdon_Coburn,_August_27,_1904,_photogravure,_from_the_National_Portrait_Gallery_-_NPG-S-NPG_87_288_c.jpg"
  },
  "lead-enochian-walks": {
-  "caption": "雲上のエノク（エッチング）",
-  "credit": "Wellcome Collection",
+  "caption": "エノクの神との歩み（原稿フォルダのヘッダー画像：lead-enochian-walks/images/title-1694.jpg）",
+  "credit": "Jane Lead『The Enochian Walks with God』（1694年。初版扉つき）",
   "file": "lead-enochian-walks.jpg",
-  "license": "Public domain",
-  "source_url": "https://wellcomecollection.org/works/tprfp26m"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/lead-enochian-walks"
  },
  "leskov-the-beast": {
   "caption": "熊狩りのための習作（1639年頃、フランドル）",
@@ -1141,11 +1141,11 @@
   "source_url": "https://www.metmuseum.org/art/collection/search/752033"
  },
  "maier-subtle-allegory": {
-  "caption": "マイアー『逃げるアタランタ』エンブレム2",
-  "credit": "Michael Maier",
+  "caption": "錬金術の秘密についての精妙な寓意（原稿フォルダのヘッダー画像：maier-subtle-allegory/images/title-1893.jpg）",
+  "credit": "Michael Maier『A Subtle Allegory concerning the Secrets of Alchemy』（『ヘルメス博物館』1678年、A. E. Waite 英訳1893年。扉の銅版画つき）",
   "file": "maier-subtle-allegory.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Maier_Atalanta_Fugiens_Emblem_02.jpeg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/maier-subtle-allegory"
  },
  "mathers-tarot": {
   "caption": "タロッキ（タロット札）",
@@ -1197,11 +1197,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:%27Twelve_Zodiac_Animals%27_by_Ganku_Kishi,_late_18th-early_19th_century,_Dayton_Art_Institute.JPG"
  },
  "minobusan-ki": {
-  "caption": "身延山久遠寺",
-  "credit": "Yoshio Kohara",
+  "caption": "身延山記（原稿フォルダのヘッダー画像：minobusan-ki/minobusan-ki-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（大惣本 RB00036551） https://rmda.kulib.kyoto-u.ac.jp/item/rb00036551",
   "file": "minobusan-ki.jpg",
-  "license": "CC BY 3.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:%E8%BA%AB%E5%BB%B6%E5%B1%B1%E4%B9%85%E9%81%A0%E5%AF%BA_-_panoramio.jpg"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ二次利用自由）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00036551"
  },
  "minor-homeric-hymns": {
   "caption": "牧神パーンの大理石像",
@@ -1274,11 +1274,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:%E3%80%8A%E5%BC%A5%E5%8B%92%E8%8F%A9%E8%96%A9%E5%83%8F%E3%80%8B12%E4%B8%96%E7%B4%80%E5%BE%8C%E5%8D%8A%E3%80%81%E6%85%88%E5%B0%8A%E9%99%A2%E3%80%81%E5%92%8C%E6%AD%8C%E5%B1%B1.jpg"
  },
  "mitama-no-tane": {
-  "caption": "神事の案（台）の上に置かれた玉串",
-  "credit": "Urashimataro撮影（Own work、2009年夏）",
+  "caption": "みたまのたね（原稿フォルダのヘッダー画像：mitama-no-tane/mitama-no-tane-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ 大惣本 RB00036526 (33コマ)",
   "file": "mitama-no-tane.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Tamagushi_on_an_an.jpg"
+  "license": "パブリックドメイン（京都大学貴重資料デジタルアーカイブ free-license）",
+  "source_url": "https://github.com/hacchake/translations/tree/main/mitama-no-tane"
  },
  "miwa-monogatari": {
   "caption": "大和国一宮・大神神社の拝殿（三輪山）",
@@ -1302,32 +1302,32 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Children_looking_through_doorway_for_Christmas_tree_-_George_Varian_-_1899.jpg"
  },
  "mubi-no-setsu": {
-  "caption": "歌川国芳筆「夢浮橋」",
-  "credit": "Print artist: Utagawa Kuniyoshi (歌川国芳)",
+  "caption": "夢寐の説（原稿フォルダのヘッダー画像：mubi-no-setsu/mubi-no-setsu-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（大惣本 RB00036527） https://rmda.kulib.kyoto-u.ac.jp/item/rb00036527",
   "file": "mubi-no-setsu.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Yume_no_ukihashi_%E5%A4%A2%E6%B5%AE%E6%A9%8B_(No._54_The_Floating_Bridge_of_Dreams)_(BM_2008,3037.17454).jpg"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ二次利用自由）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00036527"
  },
  "myomyo-kidan": {
-  "caption": "月岡芳年筆、蛇体となって日高川に現れる清姫（1890年）",
-  "credit": "Tsukioka Yoshitoshi (1839-1892), made in 1890.",
+  "caption": "学者必読 妙々奇譚（原稿フォルダのヘッダー画像：myomyo-kidan/myomyo-kidan-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（大惣本 RB00031882）https://rmda.kulib.kyoto-u.ac.jp/item/rb00031882",
   "file": "myomyo-kidan.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Kiyohime-Serpent-1890-Tsukioka-Yoshitoshi.png"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ自由利用）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00031882"
  },
  "nakatomi-harae-chushaku": {
-  "caption": "服部住吉神社の拝殿と水無月大祓の茅の輪",
-  "credit": "Bakkai",
+  "caption": "中臣祓註釈（平松文庫本）（原稿フォルダのヘッダー画像：nakatomi-harae-chushaku/nakatomi-harae-chushaku-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ 平松文庫 RB00006146 https://rmda.kulib.kyoto-u.ac.jp/item/rb00006146",
   "file": "nakatomi-harae-chushaku.jpg",
-  "license": "CC BY 3.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Hattori-Sumiyoshi_shrine.jpg"
+  "license": "自由利用（free-license）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00006146"
  },
  "nakatomi-harae-sho": {
-  "caption": "春日鹿曼荼羅",
-  "credit": "作者不詳（メトロポリタン美術館蔵）",
+  "caption": "中臣祓抄（原稿フォルダのヘッダー画像：nakatomi-harae-sho/nakatomi-harae-sho-header.jpg）",
+  "credit": "国書データベース慶安4年刊本 https://kokusho.nijl.ac.jp/biblio/100206873 ／龍谷大 卜部兼倶撰本 https://da.library.ryukoku.ac.jp/page/160397 。東山御",
   "file": "nakatomi-harae-sho.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/53187"
+  "license": "原典PD。底本画像（奈良女子大学学術情報センター蔵・国書データベース DOI:10.20730/100206873）はCC BY-SA 4.0（2026-12-24確認）",
+  "source_url": "https://kokusho.nijl.ac.jp/biblio/100206873"
  },
  "nasreddin-hoca-letaif": {
   "caption": "コーヒーを飲むトルコの夫婦（1775〜1780年頃）",
@@ -1337,39 +1337,39 @@
   "source_url": "https://www.metmuseum.org/art/collection/search/206049"
  },
  "neville-isle-of-pines": {
-  "caption": "難破（1638〜41年頃）",
-  "credit": "Claude Lorrain (Claude Gellée) / The Metropolitan Museum of Art",
+  "caption": "パインズ島（原稿フォルダのヘッダー画像：neville-isle-of-pines/images/title-1668.jpg）",
+  "credit": "Henry Neville『The Isle of Pines』（1668年。初版扉つき）",
   "file": "neville-isle-of-pines.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/384340"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/neville-isle-of-pines"
  },
  "new-chemical-light": {
-  "caption": "ミハウ・センヂヴォイ（センディヴォギウス）の肖像",
-  "credit": "Łuszczkiewicz",
+  "caption": "化学の新しい光（原稿フォルダのヘッダー画像：new-chemical-light/images/title-1893.jpg）",
+  "credit": "Michael Sendivogius『The New Chemical Light』（Novum Lumen Chymicum, 1604; Tractatus de Sulphure, 1616。『ヘルメス博物館』1678年、A. E.",
   "file": "new-chemical-light.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:POL_Micha%C5%82_S%C4%99dziw%C3%B3j.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/new-chemical-light"
  },
  "nichizo-bosatsu-tokugyoki": {
-  "caption": "日像曼荼羅本尊（14世紀、紙本金泥・掛軸、京都・妙顕寺蔵）",
-  "credit": "作者不詳、京都・妙顕寺蔵（『日本美術全集』11巻、小学館、2013年）",
+  "caption": "増補龍華日像菩薩徳行記（原稿フォルダのヘッダー画像：nichizo-bosatsu-tokugyoki/nichizo-bosatsu-tokugyoki-header.jpg）",
+  "credit": "京都大学附属図書館(大惣本) RB00036546 https://rmda.kulib.kyoto-u.ac.jp/item/RB00036546",
   "file": "nichizo-bosatsu-tokugyoki.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:%E3%80%8A%E6%97%A5%E5%83%8F%E6%9B%BC%E8%8D%BC%E7%BE%85%E6%9C%AC%E5%B0%8A%E3%80%8B14%E4%B8%96%E7%B4%80%E3%80%81%E5%A6%99%E9%A1%95%E5%AF%BA%E3%80%81%E4%BA%AC%E9%83%BD.jpg"
+  "license": "PD(free-license)",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/RB00036546"
  },
  "niinamesai-shidai": {
-  "caption": "秋の収穫祭を描く屏風（1763年頃）",
-  "credit": "Ike no Taiga",
+  "caption": "新嘗祭次第（原稿フォルダのヘッダー画像：niinamesai-shidai/niinamesai-shidai-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（平松文庫 RB00006126・全13コマ・画像のみ・free-license）",
   "file": "niinamesai-shidai.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/53456"
+  "license": "原稿フォルダの記録参照",
+  "source_url": "https://github.com/hacchake/translations/tree/main/niinamesai-shidai"
  },
  "niinamesai-toyoakari": {
-  "caption": "女官たちの中の天皇（1880年頃、木版画）",
-  "credit": "Yōshū (Hashimoto) Chikanobu",
+  "caption": "新嘗祭豊明節会次第（原稿フォルダのヘッダー画像：niinamesai-toyoakari/niinamesai-toyoakari-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（平松文庫 RB00006131・全9コマ・画像のみ・free-license）",
   "file": "niinamesai-toyoakari.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/55184"
+  "license": "原稿フォルダの記録参照",
+  "source_url": "https://github.com/hacchake/translations/tree/main/niinamesai-toyoakari"
  },
  "ninnokyo-kaidai": {
   "caption": "仁王経曼荼羅図像",
@@ -1400,11 +1400,11 @@
   "source_url": "https://clevelandart.org/art/1953.16"
  },
  "only-true-way": {
-  "caption": "マイアー『逃げるアタランタ』エンブレム21",
-  "credit": "Michael Maier",
+  "caption": "唯一の真の道（原稿フォルダのヘッダー画像：only-true-way/images/title-1893.jpg）",
+  "credit": "著者不詳『The Only True Way』（1677年。『ヘルメス博物館』1678年、A. E. Waite 英訳1893年。扉つき）",
   "file": "only-true-way.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Maier_Atalanta_Fugiens_Emblem_21.jpeg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/only-true-way"
  },
  "palacio-valdes-pajaro-nieve": {
   "caption": "雪の中のコマドリ（1917年、ウィリアム・マクドゥーガル・アンダーソン画）",
@@ -1428,130 +1428,130 @@
   "source_url": "https://wellcomecollection.org/works/v8vkgzd4"
  },
  "paracelsus-coelum": {
-  "caption": "パラケルススの肖像",
-  "credit": "After Peter Paul Rubens / Wenceslaus Hollar",
+  "caption": "哲学者の天（原稿フォルダのヘッダー画像：paracelsus-coelum/images/title-1894.jpg）",
+  "credit": "Paracelsus『The Coelum Philosophorum』『The Tincture of the Philosophers』『The Gradations of Metals』『The Treasure of Treasur",
   "file": "paracelsus-coelum.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Paracelsus-portrait.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/paracelsus-coelum"
  },
  "paracelsus-coelum--coelum": {
-  "caption": "天球の図（『快楽の園』より）",
-  "credit": "Wellcome Collection / Wikimedia Commons",
+  "caption": "哲学者たちの天（原稿フォルダのヘッダー画像：paracelsus-coelum/images/title-1894.jpg）",
+  "credit": "paracelsus-coelum",
   "file": "paracelsus-coelum--coelum.jpg",
-  "license": "CC BY 4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:The_Celestial_Sphere._Wellcome_M0005751.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/paracelsus-coelum"
  },
  "paracelsus-coelum--gradations": {
-  "caption": "孔雀の尾（『太陽の輝き』第16図）",
-  "credit": "Splendor Solis",
+  "caption": "金属の階梯（原稿フォルダのヘッダー画像：paracelsus-coelum/images/title-1894.jpg）",
+  "credit": "paracelsus-coelum",
   "file": "paracelsus-coelum--gradations.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Splendor_Solis_16_venus_peacocks_tail.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/paracelsus-coelum"
  },
  "paracelsus-coelum--hermes-apocalypse": {
-  "caption": "ヘルメス・トリスメギストスの図像",
-  "credit": "Wellcome Collection / Wikimedia Commons",
+  "caption": "ヘルメスの黙示（原稿フォルダのヘッダー画像：paracelsus-coelum/images/title-1894.jpg）",
+  "credit": "paracelsus-coelum",
   "file": "paracelsus-coelum--hermes-apocalypse.jpg",
-  "license": "CC BY 4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Hermes_Trismegistus_illustration_Wellcome_L0016507.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/paracelsus-coelum"
  },
  "paracelsus-coelum--tincture": {
-  "caption": "初期の蒸留装置・アレンビック",
-  "credit": "Wellcome Collection / Wikimedia Commons",
+  "caption": "哲学者たちのティンクチャー（原稿フォルダのヘッダー画像：paracelsus-coelum/images/title-1894.jpg）",
+  "credit": "paracelsus-coelum",
   "file": "paracelsus-coelum--tincture.jpg",
-  "license": "CC BY 4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Early_forms_of_distillation_apparatus_Wellcome_M0011832.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/paracelsus-coelum"
  },
  "paracelsus-coelum--transmutations": {
-  "caption": "錬金術師の実験室（『永遠の知恵の円形劇場』）",
-  "credit": "Hans Vredeman de Vries",
+  "caption": "金属とセメントの変成（原稿フォルダのヘッダー画像：paracelsus-coelum/images/title-1894.jpg）",
+  "credit": "paracelsus-coelum",
   "file": "paracelsus-coelum--transmutations.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Amphitheatrum_sapientiae_aeternae_-_Alchemist%27s_Laboratory.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/paracelsus-coelum"
  },
  "paracelsus-coelum--treasure": {
-  "caption": "哲学者に宝の鍵を渡す「知恵」",
-  "credit": "Wellcome Collection / Wikimedia Commons",
+  "caption": "宝の中の宝（原稿フォルダのヘッダー画像：paracelsus-coelum/images/title-1894.jpg）",
+  "credit": "paracelsus-coelum",
   "file": "paracelsus-coelum--treasure.jpg",
-  "license": "CC BY 4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:A_woman_representing_Wisdom_(%3F)_giving_to_a_philosopher_(Ari_Wellcome_L0029895.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/paracelsus-coelum"
  },
  "paracelsus-elements": {
-  "caption": "四大元素「気（アエル）」の円形意匠",
-  "credit": "Crispijn van de Passe the Elder",
+  "caption": "元素の生成について（原稿フォルダのヘッダー画像：paracelsus-elements/images/title-1894.jpg）",
+  "credit": "Paracelsus『The Generations of the Elements』ほか小論三篇（金属の水銀・硫黄・クロクス。A. E. Waite 英訳1894年第一巻。扉つき）",
   "file": "paracelsus-elements.jpg",
-  "license": "CC0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:%27Aer%27_in_a_Decorative_Border_with_Birds,_from_a_Series_of_Circular_Designs_with_the_Four_Elements_MET_DP837383.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/paracelsus-elements"
  },
  "paracelsus-minerals": {
-  "caption": "アグリコラ『デ・レ・メタリカ』1556年版扉",
-  "credit": "Georgius Agricola",
+  "caption": "鉱物の経済（原稿フォルダのヘッダー画像：paracelsus-minerals/images/title-1894.jpg）",
+  "credit": "Paracelsus『The Economy of Minerals』『The Composition of Metals』（Oeconomia mineralium と De compositione metallorum。A. E. W",
   "file": "paracelsus-minerals.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:De_re_metallica_title_page_1556.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/paracelsus-minerals"
  },
  "paracelsus-minerals--composition": {
-  "caption": "鉱石を溶かす炉（『デ・レ・メタリカ』）",
-  "credit": "Wellcome Collection / Wikimedia Commons",
+  "caption": "金属の構成（原稿フォルダのヘッダー画像：paracelsus-minerals/images/title-1894.jpg）",
+  "credit": "paracelsus-minerals",
   "file": "paracelsus-minerals--composition.jpg",
-  "license": "CC BY 4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Agricola,_De_re_metallica_libri_XII_Wellcome_L0006611.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/paracelsus-minerals"
  },
  "paracelsus-minerals--economy": {
-  "caption": "鉱山の排水ポンプ（『デ・レ・メタリカ』）",
-  "credit": "Wellcome Collection / Wikimedia Commons",
+  "caption": "鉱物の秩序（原稿フォルダのヘッダー画像：paracelsus-minerals/images/title-1894.jpg）",
+  "credit": "paracelsus-minerals",
   "file": "paracelsus-minerals--economy.jpg",
-  "license": "CC BY 4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Agricola,_De_re_metallica_libri_XII._Wellcome_L0006609.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/paracelsus-minerals"
  },
  "paracelsus-nature": {
-  "caption": "パラケルススの線刻肖像",
-  "credit": "Wellcome Collection / Wikimedia Commons",
+  "caption": "事物の本性について（原稿フォルダのヘッダー画像：paracelsus-nature/images/title-1894.jpg）",
+  "credit": "Paracelsus『Concerning the Nature of Things』（De natura rerum、全九書。A. E. Waite 英訳1894年第一巻。扉つき）",
   "file": "paracelsus-nature.jpg",
-  "license": "CC BY 4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Line_engraving;_portrait_of_Paracelsus,_Wellcome_L0018455.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/paracelsus-nature"
  },
  "paracelsus-planets": {
-  "caption": "地球・太陽・惑星の図（アルベルトゥス・マグヌス）",
-  "credit": "Wellcome Collection / Wikimedia Commons",
+  "caption": "惑星の霊について（原稿フォルダのヘッダー画像：paracelsus-planets/images/title-1894.jpg）",
+  "credit": "Paracelsus『Concerning the Spirits of the Planets』（De spiritibus planetarum。A. E. Waite 英訳1894年第一巻。扉つき）",
   "file": "paracelsus-planets.jpg",
-  "license": "CC BY 4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Albertus_Magnus._Philosphia_naturalis_Wellcome_L0006599.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/paracelsus-planets"
  },
  "philalethes-open-entrance": {
-  "caption": "王冠を戴く錬金術フラスコの中の若い王",
-  "credit": "Wellcome Collection",
+  "caption": "王の閉ざされた宮殿への開かれた入口（原稿フォルダのヘッダー画像：philalethes-open-entrance/images/title-1667.jpg）",
+  "credit": "Eirenaeus Philalethes『An Open Entrance to the Closed Palace of the King』（ラテン語原典1667年。英訳による。扉図版つき）",
   "file": "philalethes-open-entrance.jpg",
-  "license": "Public domain",
-  "source_url": "https://wellcomecollection.org/works/t9q54x63"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/philalethes-open-entrance"
  },
  "philalethes-three-treatises": {
-  "caption": "金属の変成を論じる三論文集の扉",
-  "credit": "Eirenaeus Philalethes a.k.a. George Starkey (1628-1665)",
+  "caption": "三つの論文（原稿フォルダのヘッダー画像：philalethes-three-treatises/images/title-1893.jpg）",
+  "credit": "Eirenaeus Philalethes『The Three Treatises』（Metamorphosis of Metals／Short Vade Mecum to the Celestial Ruby／Fount of Chemi",
   "file": "philalethes-three-treatises.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Drey_sch%C3%B6ne_und_auserlesene_Tract%C3%A4tlein_von_Verwandelung_der_Metallen_title_page.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/philalethes-three-treatises"
  },
  "philalethes-three-treatises--fount": {
-  "caption": "若返りの泉（15世紀の銅版画）",
-  "credit": "Master of the Banderoles",
+  "caption": "化学的真理の泉（原稿フォルダのヘッダー画像：philalethes-three-treatises/images/title-1893.jpg）",
+  "credit": "philalethes-three-treatises",
   "file": "philalethes-three-treatises--fount.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Fountain_of_Youth_(Albertina_DG_1926_933).jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/philalethes-three-treatises"
  },
  "philalethes-three-treatises--metamorphosis": {
-  "caption": "炉の前に座る錬金術師（ライカールト派）",
-  "credit": "David Ryckaert III / Wellcome Collection",
+  "caption": "金属の変成（原稿フォルダのヘッダー画像：philalethes-three-treatises/images/title-1893.jpg）",
+  "credit": "philalethes-three-treatises",
   "file": "philalethes-three-treatises--metamorphosis.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:David_Ryckaert_III_(1612-1661)_(by_or_after)_-_An_Alchemist_Seated_at_a_Furnace,_Turning_Away_in_Thought_-_47474i_-_Wellcome_Collection.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/philalethes-three-treatises"
  },
  "philalethes-three-treatises--vade-mecum": {
-  "caption": "太陽を喰らう獅子（『哲学者たちの薔薇園』）",
-  "credit": "Unknown authorUnknown author",
+  "caption": "天のルビーへの小手引き（原稿フォルダのヘッダー画像：philalethes-three-treatises/images/title-1893.jpg）",
+  "credit": "philalethes-three-treatises",
   "file": "philalethes-three-treatises--vade-mecum.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Lion_eating_Sun_Rosarium_philosophorum.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/philalethes-three-treatises"
  },
  "pico-900-conclusions": {
   "caption": "ピコ・デッラ・ミランドラの肖像（クリストファノ・デッラルティッシモ作）",
@@ -1589,11 +1589,11 @@
   "source_url": "https://www.metmuseum.org/art/collection/search/263214"
  },
  "raphael-talismanic-magic": {
-  "caption": "ソロモンの魔術的印章（19世紀の護符魔術写本より）",
-  "credit": "Wellcome Collection",
+  "caption": "ラファエルの護符魔術古写本（原稿フォルダのヘッダー画像：raphael-talismanic-magic/images/00_cover.jpg）",
+  "credit": "ラファエル『Raphael's Ancient Manuscript of Talismanic Magic』（1880年の手稿、de Laurence 刊1916年。ペンタクル・護符・魔方陣の図版つき）",
   "file": "raphael-talismanic-magic.jpg",
-  "license": "CC BY 4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:A_magical_seal_of_Solomon,_19th_C_Wellcome_L0037444.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/raphael-talismanic-magic"
  },
  "rattray-akan-ashanti": {
   "caption": "サンゴファ鳥の金衡り（18〜19世紀、アカン）",
@@ -1638,11 +1638,11 @@
   "source_url": "https://clevelandart.org/art/1961.423"
  },
  "rokkon-shojo-oharai-shofusho": {
-  "caption": "身延川から見る富士の裏側（葛飾北斎）",
-  "credit": "葛飾北斎",
+  "caption": "六根清浄大祓松風抄（原稿フォルダのヘッダー画像：rokkon-shojo-oharai-shofusho/rokkon-shojo-oharai-shofusho-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ RB00036531（大惣本・享保期江戸刊本、全45コマ、平仮名交じり付訓木版本、電子テキストなし） https://doi.org/10.82748/rb00036531",
   "file": "rokkon-shojo-oharai-shofusho.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/56217"
+  "license": "京都大学貴重資料デジタルアーカイブ 自由利用（Free License：営利・非営利問わず申請不要で二次利用可）",
+  "source_url": "https://doi.org/10.82748/rb00036531"
  },
  "rokoshiki": {
   "caption": "善通寺誕生院の中庭（空海誕生の地）",
@@ -1687,11 +1687,11 @@
   "source_url": "https://www.metmuseum.org/art/collection/search/49116"
  },
  "sakunatari-jinja-ki": {
-  "caption": "近江国一之宮・建部大社",
-  "credit": "先従隗始",
+  "caption": "佐久奈多利神社記（近江国粟田郡）（原稿フォルダのヘッダー画像：sakunatari-jinja-ki/sakunatari-jinja-ki-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（平松文庫 RB00006122）https://rmda.kulib.kyoto-u.ac.jp/item/rb00006122",
   "file": "sakunatari-jinja-ki.jpg",
-  "license": "CC0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Takebe_Taisha_20200919_01.jpg"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ自由利用）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00006122"
  },
  "sanctum-regnum": {
   "caption": "魔女のサバトの準備（1610年頃）",
@@ -1722,18 +1722,18 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E5%A4%A7%E5%AF%BA_%E5%A4%A7%E4%BB%8F%E6%AE%BF-2.jpg"
  },
  "sansai-inyo-shobatsu": {
-  "caption": "安倍晴明像",
-  "credit": "作者不詳",
+  "caption": "三才陰陽小抜（原稿フォルダのヘッダー画像：sansai-inyo-shobatsu/sansai-inyo-shobatsu-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（富士川文庫 RB00002771、全20コマ、漢文写本画像）",
   "file": "sansai-inyo-shobatsu.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Abe_Seimei.jpg"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ・二次利用自由）",
+  "source_url": "https://github.com/hacchake/translations/tree/main/sansai-inyo-shobatsu"
  },
  "sansha-takusen-sho": {
-  "caption": "春日大社の石灯籠と鹿",
-  "credit": "Zairon",
+  "caption": "三社託宣鈔（原稿フォルダのヘッダー画像：sansha-takusen-sho/sansha-takusen-sho-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（大惣本 RB00036510） https://rmda.kulib.kyoto-u.ac.jp/item/rb00036510",
   "file": "sansha-takusen-sho.jpg",
-  "license": "CC BY 4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Nara_Kasuga-taisha_Lanterns_%26_Deer_05.jpg"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ二次利用自由）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00036510"
  },
  "scipio-pythagoras": {
   "caption": "大スキピオの青銅胸像（ナポリ国立考古学博物館）",
@@ -1778,11 +1778,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Sepher_yetzirah_mantua_1562.jpg"
  },
  "sekija-manpitsu": {
-  "caption": "長崎の役人の前でキリスト教の聖像を踏む絵踏みの図（シーボルト『Nippon』、1832〜1852年）",
-  "credit": "Philipp Franz von Siebold『Nippon. Archiv zur Beschreibung von Japan』（Leiden、1832〜1852年）所収図版",
+  "caption": "斥邪漫筆（原稿フォルダのヘッダー画像：sekija-manpitsu/sekija-manpitsu-header.jpg）",
+  "credit": "京都大学附属図書館(大惣本) RB00036532 https://rmda.kulib.kyoto-u.ac.jp/item/RB00036532",
   "file": "sekija-manpitsu.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Nippon_2_Efumi.jpg"
+  "license": "PD(free-license)",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/RB00036532"
  },
  "sepher-yetzirah": {
   "caption": "キルヒャー『エジプトのオイディプス』の生命の樹",
@@ -1792,11 +1792,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Kircher_Tree_of_Life.png"
  },
  "shakushi-nijushiko": {
-  "caption": "二十四孝図（19世紀半ば、日本）",
-  "credit": "Utagawa Kuniyoshi",
+  "caption": "釈氏二十四孝（原稿フォルダのヘッダー画像：shakushi-nijushiko/shakushi-nijushiko-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（大惣本 RB00036538・全30コマ・画像のみ・free-license）",
   "file": "shakushi-nijushiko.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/45005"
+  "license": "原稿フォルダの記録参照",
+  "source_url": "https://github.com/hacchake/translations/tree/main/shakushi-nijushiko"
  },
  "shan-folk-lore-griggs": {
   "caption": "ビルマの坐仏（12世紀頃）",
@@ -1820,18 +1820,18 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%B1%B1%E7%A5%87%E7%A5%9E%E7%A4%BE%E8%83%BD%E8%88%9E%E5%8F%B0.jpg"
  },
  "shingaku-taigi": {
-  "caption": "天照大神の岩戸隠れに由来する岩戸神楽の起源を描く歌川国貞の三枚続き浮世絵",
-  "credit": "歌川国貞（三代豊国、1844年頃）",
-  "file": "shingaku-taigi.png",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:The_Origin_of_Iwato_Kagura_Triptych_(Amaterasu)_by_Utagawa_Kunisada_c1844.png"
+  "caption": "神学太義（原稿フォルダのヘッダー画像：shingaku-taigi/shingaku-taigi-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ 大惣本 RB00036502 (19コマ)",
+  "file": "shingaku-taigi.jpg",
+  "license": "パブリックドメイン（京都大学貴重資料デジタルアーカイブ free-license）",
+  "source_url": "https://github.com/hacchake/translations/tree/main/shingaku-taigi"
  },
  "shingo-saiyo-nukigaki": {
-  "caption": "天志良波神社の社殿に掲げられた神号の扁額",
-  "credit": "Nesnad",
+  "caption": "神号最要抜書（原稿フォルダのヘッダー画像：shingo-saiyo-nukigaki/shingo-saiyo-nukigaki-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（平松文庫 RB00006125） https://rmda.kulib.kyoto-u.ac.jp/item/rb00006125",
   "file": "shingo-saiyo-nukigaki.jpg",
-  "license": "CC BY 4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Amenoshirahano_shrine_-_ibaraki_-_main_shrine_name_board_-_2019-4-29.jpg"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ二次利用自由）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00006125"
  },
  "shingon-shichisozo-san": {
   "caption": "真言七祖・龍猛像（東寺蔵）",
@@ -1841,11 +1841,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:N%C4%81g%C4%81rjuna_-_Toji.jpg"
  },
  "shingyo-shiteisen": {
-  "caption": "白隠慧鶴「隻履達磨図」（18世紀）、片履を提げた達磨の禅画",
-  "credit": "白隠慧鶴（18世紀）／龍嶽寺（長野）所蔵",
+  "caption": "退蔵螺蛤老人般若心経止啼銭（原稿フォルダのヘッダー画像：shingyo-shiteisen/shingyo-shiteisen-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ 大惣本 RB00036555 (36コマ)",
   "file": "shingyo-shiteisen.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E9%9A%A0%E6%85%A7%E9%B6%B4%E3%80%8A%E9%9A%BB%E5%B1%A5%E9%81%94%E7%A3%A8%E5%9B%B3%E3%80%8B18%E4%B8%96%E7%B4%80%E3%80%81%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3%E3%80%81%E9%BE%8D%E5%B6%BD%E5%AF%BA%E3%80%81%E9%95%B7%E9%87%8E.jpg"
+  "license": "パブリックドメイン（京都大学貴重資料デジタルアーカイブ free-license）",
+  "source_url": "https://github.com/hacchake/translations/tree/main/shingyo-shiteisen"
  },
  "shinjitsukyo-monku": {
   "caption": "胎蔵界・月光菩薩（宅磨為遠）",
@@ -1855,18 +1855,18 @@
   "source_url": "https://www.metmuseum.org/art/collection/search/45618"
  },
  "shinkoku-ishiusu-uta": {
-  "caption": "曙の国・伊勢二見浦の岩を描いた浮世絵（1835年頃）",
-  "credit": "歌川国貞、メトロポリタン美術館所蔵",
+  "caption": "神国石臼歌（原稿フォルダのヘッダー画像：shinkoku-ishiusu-uta/shinkoku-ishiusu-uta-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ 大惣本 RB00036505 (18コマ)",
   "file": "shinkoku-ishiusu-uta.jpg",
-  "license": "CC0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Futami-ga-ura_akebono-no_kuni-Futami-ga-ura_Rocks_at_Ise,_Land_of_Dawn_MET_DP124454.jpg"
+  "license": "パブリックドメイン（京都大学貴重資料デジタルアーカイブ free-license）",
+  "source_url": "https://github.com/hacchake/translations/tree/main/shinkoku-ishiusu-uta"
  },
  "shinmei-hiden-mondo": {
-  "caption": "伊勢神宮を参拝する明治天皇を描いた浮世絵（1869年）",
-  "credit": "歌川貞秀（1869年）",
-  "file": "shinmei-hiden-mondo.png",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Ise-Grand-Shrine-Emperor-Meiji-Sadahide-Utagawa-1869.png"
+  "caption": "神明秘伝問答（原稿フォルダのヘッダー画像：shinmei-hiden-mondo/shinmei-hiden-mondo-header.jpg）",
+  "credit": "画像のみ: 京都大学貴重資料デジタルアーカイブ（大惣本） https://rmda.kulib.kyoto-u.ac.jp/item/rb00036504",
+  "file": "shinmei-hiden-mondo.jpg",
+  "license": "パブリックドメイン（free-license）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00036504"
  },
  "shinto-denju": {
   "caption": "神社で神楽を舞う場面",
@@ -1890,11 +1890,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Sacred_tree_bound_with_a_shimenawa_at_Suwa_Shrine_in_Nagasaki,_20240815_1403_3686.jpg"
  },
  "shinto-ichimai-kisho": {
-  "caption": "伊勢神宮の神楽殿",
-  "credit": "Zairon（2023年撮影）",
+  "caption": "神道一枚起請・神道度会の橋・三国弁惑図説（原稿フォルダのヘッダー画像：shinto-ichimai-kisho/shinto-ichimai-kisho-header.jpg）",
+  "credit": "京都大学附属図書館(大惣本) RB00036508 https://rmda.kulib.kyoto-u.ac.jp/item/RB00036508",
   "file": "shinto-ichimai-kisho.jpg",
-  "license": "CC BY 4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Ise_Ise-jingu_Kagura-den_01.jpg"
+  "license": "PD(free-license)",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/RB00036508"
  },
  "shinto-taii-kikigaki": {
   "caption": "吉川惟足の肖像（『肖像集』）",
@@ -1904,11 +1904,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Kikkawa_Koretari.jpg"
  },
  "shinto-taii-yomon": {
-  "caption": "両部曼荼羅のうち金剛界曼荼羅（15世紀、掛軸）",
-  "credit": "作者不詳（15世紀）／チェスター・ビーティー図書館（J 1216.1）",
+  "caption": "神道大意要文并両部説（原稿フォルダのヘッダー画像：shinto-taii-yomon/shinto-taii-yomon-header.jpg）",
+  "credit": "京都大学附属図書館 RB00027852 https://rmda.kulib.kyoto-u.ac.jp/item/RB00027852",
   "file": "shinto-taii-yomon.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Diamond_World_from_Mandala_of_the_Two_Worlds_(Kong%C5%8Dkai_Taiz%C5%8Dkai_mandala)_(CBL_J_1216.1).jpg"
+  "license": "PD(free-license)",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/RB00027852"
  },
  "shinto-yoketsu": {
   "caption": "伊勢神宮内宮への宇治橋",
@@ -1932,11 +1932,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Yamato-Takeru-with-Sword-Kusanagi-no-Tsurugi-by-Ogata-Gekko.png"
  },
  "shitennoji-goshuin-engi": {
-  "caption": "聖徳太子絵伝",
-  "credit": "作者不詳（メトロポリタン美術館蔵）",
+  "caption": "四天王寺御手印縁起（荒陵寺御手印縁起）（原稿フォルダのヘッダー画像：shitennoji-goshuin-engi/shitennoji-goshuin-engi-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ RB00009250（谷村文庫・請求記号1-22/シ/1貴・文亀3年〔1503〕倚運臨写本、全21コマ、電子テキストなし） https://rmda.kulib.kyoto-u.ac.jp/item/RB",
   "file": "shitennoji-goshuin-engi.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/45370"
+  "license": "京都大学貴重資料デジタルアーカイブ 自由利用（Free License：営利・非営利問わず申請不要で二次利用可）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/RB00009250"
  },
  "shoji-jissogi": {
   "caption": "両界の梵字真言（寂厳）",
@@ -1946,18 +1946,18 @@
   "source_url": "https://www.metmuseum.org/art/collection/search/921040"
  },
  "shugen-gakusoku": {
-  "caption": "修験道の山伏の装束と道具の名称図（1928年刊）",
-  "credit": "中島宗陽（1928年刊、Wikimedia Commons）",
+  "caption": "修験学則（原稿フォルダのヘッダー画像：shugen-gakusoku/shugen-gakusoku-header.jpg）",
+  "credit": "画像のみ: 京都大学貴重資料デジタルアーカイブ（島田文庫） https://rmda.kulib.kyoto-u.ac.jp/item/rb00008965",
   "file": "shugen-gakusoku.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Appearance-of-Yamabushi-rm.jpg"
+  "license": "パブリックドメイン（free-license）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00008965"
  },
  "shugen-indoshu": {
-  "caption": "修験道の柴灯護摩",
-  "credit": "117koumyou",
+  "caption": "修験引導集（原稿フォルダのヘッダー画像：shugen-indoshu/shugen-indoshu-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（RB00008971）https://rmda.kulib.kyoto-u.ac.jp/item/rb00008971",
   "file": "shugen-indoshu.jpg",
-  "license": "CC0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BF%AE%E9%A8%93%E9%81%93%E6%9F%B4%E7%81%AF%E8%AD%B7%E6%91%A9.jpg"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ自由利用）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00008971"
  },
  "shugen-sainiku-meikoshu": {
   "caption": "長谷寺蔵王堂の蔵王権現像",
@@ -1974,11 +1974,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:%E5%87%BA%E7%BE%BD%E4%B8%89%E5%B1%B1%E7%A5%9E%E7%A4%BE%E4%BA%94%E9%87%8D%E5%A1%9420221015-IMG_4106.jpg"
  },
  "shugen-tenshobun-shichitsu": {
-  "caption": "熊野那智大社飛瀧神社から望む那智の滝",
-  "credit": "Zairon",
+  "caption": "修験添書分七通（原稿フォルダのヘッダー画像：shugen-tenshobun-shichitsu/shugen-tenshobun-shichitsu-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ 島田文庫 RB00008940 https://rmda.kulib.kyoto-u.ac.jp/item/rb00008940",
   "file": "shugen-tenshobun-shichitsu.jpg",
-  "license": "CC BY 4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_06.jpg"
+  "license": "自由利用（free-license）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00008940"
  },
  "shunju-shanichi-shogi": {
   "caption": "陰陽道ゆかりの京都・晴明神社",
@@ -2009,32 +2009,32 @@
   "source_url": "https://www.metmuseum.org/art/collection/search/44911"
  },
  "son-o-osho-gyojo": {
-  "caption": "黄檗宗の禅僧・木庵性瑫の肖像（1674年）",
-  "credit": "Kita Genki",
+  "caption": "奥州損翁和尚行状并引（原稿フォルダのヘッダー画像：son-o-osho-gyojo/son-o-osho-gyojo-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（大惣本 RB00036543・全24コマ・画像のみ・free-license）",
   "file": "son-o-osho-gyojo.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/78155"
+  "license": "原稿フォルダの記録参照",
+  "source_url": "https://github.com/hacchake/translations/tree/main/son-o-osho-gyojo"
  },
  "sophic-hydrolith": {
-  "caption": "『賢者たちの水石（ヒュドロリトゥス・ソピクス）』1625年版扉絵",
-  "credit": "Wellcome Collection / Wikimedia Commons",
+  "caption": "賢者たちの水石（原稿フォルダのヘッダー画像：sophic-hydrolith/images/title-1893.jpg）",
+  "credit": "[Johann Ambrosius Siebmacher]『The Sophic Hydrolith; or, Water Stone of the Wise』（1619年。『ヘルメス博物館』1678年、A. E. Waite 英訳1893",
   "file": "sophic-hydrolith.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Fotothek_df_tg_0006144_Theosophie_%5E_Alchemie.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/sophic-hydrolith"
  },
  "spee-cautio-criminalis": {
-  "caption": "フリードリヒ・シュペー『犯罪への警告』1631年版",
-  "credit": "Wikimedia Commons",
+  "caption": "犯罪への警告（原稿フォルダのヘッダー画像：spee-cautio-criminalis/img/title.jpg）",
+  "credit": "Friedrich Spee『Cautio Criminalis』（1631年初版、ラテン語原典から。初版扉つき）",
   "file": "spee-cautio-criminalis.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Spee_Cautio_1631.JPG"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/spee-cautio-criminalis"
  },
  "suika-o-shinsetsu": {
-  "caption": "神像（10世紀）",
-  "credit": "作者不詳（メトロポリタン美術館蔵）",
+  "caption": "垂加翁神説（山崎闇斎）（原稿フォルダのヘッダー画像：suika-o-shinsetsu/suika-o-shinsetsu-header.jpg）",
+  "credit": "国立公文書館デジタルアーカイブ 内閣文庫『片玉集』巻11（請求番号 217-0026-0058） https://www.digital.archives.go.jp/item/729628 ／神道大系 論説編12 垂加神道 上（1984）",
   "file": "suika-o-shinsetsu.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/53165"
+  "license": "原典PD（山崎闇斎1619-1682・跡部良顕1658-1729）。国立公文書館デジタルコンテンツは申請不要で複製・改変・再配布自由（2026-12-24確認）",
+  "source_url": "https://www.digital.archives.go.jp/item/729628"
  },
  "survantsyants-armenian-tales": {
   "caption": "アルメニア語写本の見開き（15世紀）",
@@ -2044,18 +2044,18 @@
   "source_url": "https://www.metmuseum.org/art/collection/search/662941"
  },
  "susanoo-kaijo-shinkyo": {
-  "caption": "素盞嗚尊と八岐大蛇（豊原周延）",
-  "credit": "豊原周延",
+  "caption": "素盞嗚尊解除神教（原稿フォルダのヘッダー画像：susanoo-kaijo-shinkyo/images/cover.jpg）",
+  "credit": "穂積耕雲『素盞嗚尊解除神教』（明治11年〈1878年〉、氷川神社刊。国立国会図書館デジタルコレクション pid 815739。表紙・扉・奥付つき）",
   "file": "susanoo-kaijo-shinkyo.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:YamataNoOrochi.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/susanoo-kaijo-shinkyo"
  },
  "tachibanake-hikime-kudenhi": {
-  "caption": "逗子の流鏑馬（2010年）",
-  "credit": "Urashimataro",
+  "caption": "橘家蟇目口伝秘（全2巻）（原稿フォルダのヘッダー画像：tachibanake-hikime-kudenhi/tachibanake-hikime-kudenhi-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（清家文庫 RB00008222）https://rmda.kulib.kyoto-u.ac.jp/item/rb00008222",
   "file": "tachibanake-hikime-kudenhi.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Zushi_Yabusame_2010_11.jpg"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ自由利用）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00008222"
  },
  "tansho-kasho": {
   "caption": "道教の仙人（老子とみられる）像（10世紀、中国）",
@@ -2072,11 +2072,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:King_of_the_tengu_with_Ushiwakamaru.jpg"
  },
  "testament-of-cremer": {
-  "caption": "炉にふいごを送る錬金術師",
-  "credit": "Wellcome Collection / Wikimedia Commons",
+  "caption": "クレーマーの遺言（原稿フォルダのヘッダー画像：testament-of-cremer/images/title-1893.jpg）",
+  "credit": "伝 John Cremer『The Testament of Cremer』（マイアー編『黄金の三脚台』1618年、『ヘルメス博物館』1678年、A. E. Waite 英訳1893年。扉つき）",
   "file": "testament-of-cremer.jpg",
-  "license": "CC BY 4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:An_alchemist_using_bellows_on_a_small_furnace_to_heat_a_conc_Wellcome_V0011641.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/testament-of-cremer"
  },
  "theogony": {
   "caption": "ギュスターヴ・モロー画「ヘーシオドスとムーサ」",
@@ -2100,25 +2100,25 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Kyoto-Toji_Temple-xl.jpg"
  },
  "tofuku-shoichi-kokushi-hogo": {
-  "caption": "紅葉に囲まれた東福寺の通天橋と本堂",
-  "credit": "lumoplank（Flickr経由、Wikimedia Commons）",
+  "caption": "東福聖一国師法語（原稿フォルダのヘッダー画像：tofuku-shoichi-kokushi-hogo/tofuku-shoichi-kokushi-hogo-header.jpg）",
+  "credit": "画像のみ: 京都大学貴重資料デジタルアーカイブ（大惣本） https://rmda.kulib.kyoto-u.ac.jp/item/rb00036569",
   "file": "tofuku-shoichi-kokushi-hogo.jpg",
-  "license": "CC0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Tofuku-ji,_Kyoto_-_Tofukuji6592.jpg"
+  "license": "パブリックドメイン（free-license）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00036569"
  },
  "toke-sendai-shinyo-saiten": {
-  "caption": "日本の仏壇",
-  "credit": "Corpse Reviver",
+  "caption": "当家先代真容祭典之事（原稿フォルダのヘッダー画像：toke-sendai-shinyo-saiten/toke-sendai-shinyo-saiten-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（平松文庫 RB00006144） https://rmda.kulib.kyoto-u.ac.jp/item/rb00006144",
   "file": "toke-sendai-shinyo-saiten.jpg",
-  "license": "CC BY 3.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Butsudan_by_CR.jpg"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ二次利用自由）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00006144"
  },
  "tract-great-price": {
-  "caption": "卵を持つ両性具有者（『太陽の輝き』第9図）",
-  "credit": "Splendor Solis",
+  "caption": "賢者の石についての大いなる価値の論文（原稿フォルダのヘッダー画像：tract-great-price/images/title-1893.jpg）",
+  "credit": "ドイツの一賢者『A Tract of Great Price concerning the Philosophical Stone』（1423年とされる。『ヘルメス博物館』1678年、A. E. Waite 英訳1893年。扉つき）",
   "file": "tract-great-price.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Splendor_Solis_09_hermaphrodite_with_egg.jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/tract-great-price"
  },
  "training-initiate": {
   "caption": "ペルセポネの帰還（1890〜91年頃）",
@@ -2135,11 +2135,11 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_tree_1858.jpg"
  },
  "tsutsushimigusa": {
-  "caption": "雪の亀戸天満宮境内を描く歌川広重の浮世絵「東都名所 亀戸天満宮境内雪」",
-  "credit": "歌川広重（1833–43年頃）／メトロポリタン美術館",
+  "caption": "つつしみ草（原稿フォルダのヘッダー画像：tsutsushimigusa/tsutsushimigusa-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ 谷村文庫 RB00009143 (30コマ)",
   "file": "tsutsushimigusa.jpg",
-  "license": "CC0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Kameido_Tenmangu_keidai_no_yuki-%E6%9D%B1%E9%83%BD%E5%90%8D%E6%89%80_%E4%BA%80%E6%88%B8%E5%A4%A9%E6%BA%80%E5%AE%AE%E5%A2%83%E5%86%85%E9%9B%AA-Tenmang%C5%AB_Shrine_at_Kameido_in_Snow_MET_DP123255.jpg"
+  "license": "パブリックドメイン（京都大学貴重資料デジタルアーカイブ free-license）",
+  "source_url": "https://github.com/hacchake/translations/tree/main/tsutsushimigusa"
  },
  "twain-letter-from-santa-claus": {
   "caption": "トマス・ナスト画「陣営のサンタクロース」（1863年）",
@@ -2233,11 +2233,11 @@
   "source_url": "https://wellcomecollection.org/works/hpguyfvm"
  },
  "westcott-isiac": {
-  "caption": "ベンボのイシス表（キルヒャー『エジプトのオイディプス』）",
-  "credit": "Athanasius Kircher (1602-1680)",
+  "caption": "ベンボ枢機卿のイシス表（原稿フォルダのヘッダー画像：westcott-isiac/images/title-1887.jpg）",
+  "credit": "W. Wynn Westcott『Tabula Bembina sive Mensa Isiaca. The Isiac Tablet of Cardinal Bembo』（1887年。イシス表の口絵、レヴィの図、ウェストコットの図、扉つき",
   "file": "westcott-isiac.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Bembine_Table_of_Isis.png"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/westcott-isiac"
  },
  "westcott-kabalah": {
   "caption": "マザーズ訳『カバラの開示』図版",
@@ -2254,11 +2254,11 @@
   "source_url": "https://wellcomecollection.org/works/ef8g3dz7"
  },
  "westcott-suicide": {
-  "caption": "デューラー『メレンコリアI』（1514年）",
-  "credit": "Albrecht Dürer",
+  "caption": "自殺（原稿フォルダのヘッダー画像：westcott-suicide/images/title_1885.jpg）",
+  "credit": "W. Wynn Westcott『Suicide: its history, literature, jurisprudence, causation, and prevention』（1885年。扉つき）",
   "file": "westcott-suicide.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Melencolia_I_-_Google_Art_Project_(427760).jpg"
+  "license": "PDM",
+  "source_url": "https://github.com/hacchake/translations/tree/main/westcott-suicide"
  },
  "weyer-praestigiis": {
   "caption": "ヨハン・ヴァイヤーの肖像",
@@ -2289,18 +2289,18 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Yamabushi-Omini-Okugakemichi-Yoshino.jpg"
  },
  "yamato-katsuragi-hozanki": {
-  "caption": "大和・立田山と立田川（歌川広重）",
-  "credit": "歌川広重",
+  "caption": "大和葛城宝山記（付・金剛山縁起・加州石川郡白山縁起）（原稿フォルダのヘッダー画像：yamato-katsuragi-hozanki/yamato-katsuragi-hozanki-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ RB00019362（蔵経書院文庫本、全14コマ、電子テキストなし） https://rmda.kulib.kyoto-u.ac.jp/item/RB00019362",
   "file": "yamato-katsuragi-hozanki.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/37041"
+  "license": "京都大学貴重資料デジタルアーカイブ 自由利用（Free License：営利・非営利問わず申請不要で二次利用可）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/RB00019362"
  },
  "yoshida-kanemi-jingi": {
-  "caption": "吉田神社斎場所大元宮の社殿",
-  "credit": "Saigen Jiro",
+  "caption": "神祇（吉田兼見答問聞書）（原稿フォルダのヘッダー画像：yoshida-kanemi-jingi/yoshida-kanemi-jingi-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（平松文庫 RB00006124） https://rmda.kulib.kyoto-u.ac.jp/item/rb00006124",
   "file": "yoshida-kanemi-jingi.jpg",
-  "license": "CC0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Yoshida-jinja_(Kyoto),_Daigengu,_shaden.jpg"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ二次利用自由）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00006124"
  },
  "yugashijiron-digest": {
   "caption": "弥勒と脇侍の石碑（500年、北魏）",
@@ -2310,38 +2310,38 @@
   "source_url": "https://clevelandart.org/art/1959.130"
  },
  "yuiitsu-shinto-meigen-hiden": {
-  "caption": "弓矢ゆかりの箭弓稲荷神社",
-  "credit": "Carbonium",
+  "caption": "唯一神道八目鳴鏑并鳴弦之秘伝（原稿フォルダのヘッダー画像：yuiitsu-shinto-meigen-hiden/yuiitsu-shinto-meigen-hiden-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ 大惣本 RB00036530 https://rmda.kulib.kyoto-u.ac.jp/item/rb00036530",
   "file": "yuiitsu-shinto-meigen-hiden.jpg",
-  "license": "CC BY 3.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Yakyu_Inari_Shrine(Arrow-and-Bow_Inari_Shrine)_-_%E7%AE%AD%E5%BC%93%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE_-_panoramio.jpg"
+  "license": "自由利用（free-license）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00036530"
  },
  "yuiitsu-shinto-myoho-yoshu": {
-  "caption": "山王曼荼羅",
-  "credit": "作者不詳（メトロポリタン美術館蔵）",
+  "caption": "唯一神道名法要集（原稿フォルダのヘッダー画像：yuiitsu-shinto-myoho-yoshu/yuiitsu-shinto-myoho-yoshu-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ RB00006151（平松文庫写本・請求記号5/ユ/1・全36コマ、訓点朱注あり、電子テキストなし） https://rmda.kulib.kyoto-u.ac.jp/item/RB00006151",
   "file": "yuiitsu-shinto-myoho-yoshu.jpg",
-  "license": "CC0",
-  "source_url": "https://www.metmuseum.org/art/collection/search/45631"
+  "license": "京都大学貴重資料デジタルアーカイブ 自由利用（Free License：営利・非営利問わず申請不要で二次利用可）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/RB00006151"
  },
  "yuiitsu-shinto-taii-kuketsusho": {
-  "caption": "吉田兼倶の肖像画",
-  "credit": "作者不詳",
+  "caption": "唯一神道大意口訣抄（原稿フォルダのヘッダー画像：yuiitsu-shinto-taii-kuketsusho/yuiitsu-shinto-taii-kuketsusho-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（大惣本 RB00036528、全53コマ、漢文写本画像）",
   "file": "yuiitsu-shinto-taii-kuketsusho.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:%E5%90%89%E7%94%B0%E5%85%BC%E5%80%B6%E8%82%96%E5%83%8F%E7%94%BB.jpg"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ・二次利用自由）",
+  "source_url": "https://github.com/hacchake/translations/tree/main/yuiitsu-shinto-taii-kuketsusho"
  },
  "yumi-engi-no-maki": {
-  "caption": "鳥居清長筆「弓始」（1787年）",
-  "credit": "Torii Kiyonaga",
+  "caption": "弓縁起之巻（小笠原流諸礼式伝授巻）（原稿フォルダのヘッダー画像：yumi-engi-no-maki/yumi-engi-no-maki-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ 谷村文庫 RB00025224 https://rmda.kulib.kyoto-u.ac.jp/item/rb00025224",
   "file": "yumi-engi-no-maki.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Yumi-Hajime-Kyudo-by-Torii-Kiyonaga-1787.png"
+  "license": "自由利用（free-license）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00025224"
  },
  "zenkoji-nyorai-ryakuengi": {
-  "caption": "長野・善光寺",
-  "credit": "RachelH_",
+  "caption": "善光寺如来略縁起（原稿フォルダのヘッダー画像：zenkoji-nyorai-ryakuengi/zenkoji-nyorai-ryakuengi-header.jpg）",
+  "credit": "京都大学貴重資料デジタルアーカイブ（谷村文庫 RB00009255） https://rmda.kulib.kyoto-u.ac.jp/item/rb00009255",
   "file": "zenkoji-nyorai-ryakuengi.jpg",
-  "license": "CC BY 2.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Zenko-ji_Shrine,_Nagano;_October_2018_(09).jpg"
+  "license": "free-license（京都大学貴重資料デジタルアーカイブ二次利用自由）",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00009255"
  }
 }
