@@ -13,12 +13,26 @@
   "license": "CC BY 3.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Mt.Bandai_10.jpg"
  },
+ "alchemical-catechism": {
+  "caption": "実験室の錬金術師（テニールス派の絵画）",
+  "credit": "Follower of David Teniers the Younger / Wellcome Collection",
+  "file": "alchemical-catechism.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:An_alchemist_in_his_laboratory._Wellcome_L0051290.jpg"
+ },
  "amatsunorito-ko": {
   "caption": "平田篤胤自筆等身面部図（天保11年、65歳）",
   "credit": "Hirata Atsutane",
   "file": "amatsunorito-ko.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hirata_Atsutane_Jigazo.jpg"
+ },
+ "aradia": {
+  "caption": "山羊に乗る魔女（アルブレヒト・デューラー）",
+  "credit": "Albrecht Dürer",
+  "file": "aradia.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Witch_Riding_on_a_Goat,_c._1500-1501,_NGA_6674.jpg"
  },
  "benbokusho": {
   "caption": "伊勢神宮外宮の風宮",
@@ -27,12 +41,40 @@
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Ise-Shrine_Geku-Kazenomiya.jpg"
  },
+ "book-of-alze": {
+  "caption": "『無言の書（ムートゥス・リベル）』1677年版扉絵",
+  "credit": "Isaac Baulot",
+  "file": "book-of-alze.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mutus_liber_1677_1.jpg"
+ },
  "chomyoji-reiho-mokuroku": {
   "caption": "百済の金銅仏三尊像（法隆寺献納宝物143号、東京国立博物館蔵）",
   "credit": "shibainu（Flickr）／東京国立博物館蔵",
   "file": "chomyoji-reiho-mokuroku.jpg",
   "license": "CC BY 2.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Korean_gilt-bronze_Buddha,_Tokyo_National_Museum.jpg"
+ },
+ "daemonologie": {
+  "caption": "ジェームズ6世『悪魔学』扉",
+  "credit": "Wellcome Collection / Wikimedia Commons",
+  "file": "daemonologie.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:James_I;_Daemonologie,_in_forme_of_a_dialogue._Title_page._Wellcome_M0014280.jpg"
+ },
+ "daemonologie--main": {
+  "caption": "『悪魔学』の魔女の挿絵",
+  "credit": "James I",
+  "file": "daemonologie--main.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Daemonologie_Witches.jpg"
+ },
+ "daemonologie--newes-from-scotland": {
+  "caption": "『スコットランドからの知らせ』の木版画",
+  "credit": "Unknown authorUnknown author",
+  "file": "daemonologie--newes-from-scotland.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Facsimile_woodcut_Newes_from_Scotland.png"
  },
  "daianji-engi": {
   "caption": "奈良・大安寺",
@@ -69,6 +111,20 @@
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Inari_fox_statue,_Fushimi_Inari,_Kyoto,_20240818_1356_4464.jpg"
  },
+ "demonstration-of-nature": {
+  "caption": "『薔薇物語』写本の細密画",
+  "credit": "Guillaume de Lorris",
+  "file": "demonstration-of-nature.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Guillaume_de_Lorris_-_Romance_of_the_Rose_-_Google_Art_Project.jpg"
+ },
+ "discovery-of-witches": {
+  "caption": "『魔女の発見』口絵のマシュー・ホプキンス",
+  "credit": "Print made by: Anonymous\n\nPublished by: Richard Royston",
+  "file": "discovery-of-witches.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Matthew_Hopkins_Witch_Finder_Generall_(BM_1868,0808.3233).jpg"
+ },
  "dogen-irohauta-sho": {
   "caption": "道元開創の曹洞宗大本山・永平寺（福井県）の伽藍",
   "credit": "雷太（Flickr）",
@@ -104,12 +160,40 @@
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Koyasan_Goma_Ritual.jpg"
  },
+ "glory-of-the-world": {
+  "caption": "『哲学者たちの薔薇園』1550年フランクフルト版",
+  "credit": "Wellcome Collection / Wikimedia Commons",
+  "file": "glory-of-the-world.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Rosarium_Philosophorum_Wellcome_L0026378.jpg"
+ },
  "gogaku-shingyo-zushu": {
   "caption": "五嶽真形図（高濂）",
   "credit": "高濂",
   "file": "gogaku-shingyo-zushu.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Wuyue_zhenxing_tu.jpg"
+ },
+ "golden-age-restored": {
+  "caption": "黄金時代（テオドール・ド・ブリーの銅版画）",
+  "credit": "Theodor de Bry",
+  "file": "golden-age-restored.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Theodor_de_Bry_-_The_Golden_Age_-_1945.235_-_Cleveland_Museum_of_Art.jpg"
+ },
+ "golden-calf": {
+  "caption": "金の子牛の礼拝（ニコラ・プッサン画）",
+  "credit": "Nicolas Poussin",
+  "file": "golden-calf.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:The_Adoration_of_the_Golden_Calf_%E2%80%93_Nicolas_Poussin.jpg"
+ },
+ "golden-tract": {
+  "caption": "都市の上に昇る太陽（『太陽の輝き』第22図）",
+  "credit": "w:Splendor Solis",
+  "file": "golden-tract.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Splendor_Solis_22_sun_rising_over_city.jpg"
  },
  "goryu-shinto-daiji": {
   "caption": "春日鹿曼荼羅（奈良国立博物館蔵）",
@@ -349,6 +433,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Miyakomeishozue_Sanjo_Ohashi.jpg"
  },
+ "maier-subtle-allegory": {
+  "caption": "マイアー『逃げるアタランタ』エンブレム2",
+  "credit": "Michael Maier",
+  "file": "maier-subtle-allegory.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Maier_Atalanta_Fugiens_Emblem_02.jpeg"
+ },
  "minakata-kumagusu": {
   "caption": "十二支図（岸駒、18世紀末〜19世紀初）",
   "credit": "岸駒",
@@ -405,12 +496,145 @@
   "license": "CC BY 3.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hattori-Sumiyoshi_shrine.jpg"
  },
+ "new-chemical-light": {
+  "caption": "ミハウ・センヂヴォイ（センディヴォギウス）の肖像",
+  "credit": "Łuszczkiewicz",
+  "file": "new-chemical-light.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:POL_Micha%C5%82_S%C4%99dziw%C3%B3j.jpg"
+ },
  "nichizo-bosatsu-tokugyoki": {
   "caption": "日像曼荼羅本尊（14世紀、紙本金泥・掛軸、京都・妙顕寺蔵）",
   "credit": "作者不詳、京都・妙顕寺蔵（『日本美術全集』11巻、小学館、2013年）",
   "file": "nichizo-bosatsu-tokugyoki.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:%E3%80%8A%E6%97%A5%E5%83%8F%E6%9B%BC%E8%8D%BC%E7%BE%85%E6%9C%AC%E5%B0%8A%E3%80%8B14%E4%B8%96%E7%B4%80%E3%80%81%E5%A6%99%E9%A1%95%E5%AF%BA%E3%80%81%E4%BA%AC%E9%83%BD.jpg"
+ },
+ "only-true-way": {
+  "caption": "マイアー『逃げるアタランタ』エンブレム21",
+  "credit": "Michael Maier",
+  "file": "only-true-way.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Maier_Atalanta_Fugiens_Emblem_21.jpeg"
+ },
+ "paracelsus-coelum": {
+  "caption": "パラケルススの肖像",
+  "credit": "After Peter Paul Rubens / Wenceslaus Hollar",
+  "file": "paracelsus-coelum.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Paracelsus-portrait.jpg"
+ },
+ "paracelsus-coelum--coelum": {
+  "caption": "天球の図（『快楽の園』より）",
+  "credit": "Wellcome Collection / Wikimedia Commons",
+  "file": "paracelsus-coelum--coelum.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:The_Celestial_Sphere._Wellcome_M0005751.jpg"
+ },
+ "paracelsus-coelum--gradations": {
+  "caption": "孔雀の尾（『太陽の輝き』第16図）",
+  "credit": "Splendor Solis",
+  "file": "paracelsus-coelum--gradations.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Splendor_Solis_16_venus_peacocks_tail.jpg"
+ },
+ "paracelsus-coelum--hermes-apocalypse": {
+  "caption": "ヘルメス・トリスメギストスの図像",
+  "credit": "Wellcome Collection / Wikimedia Commons",
+  "file": "paracelsus-coelum--hermes-apocalypse.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hermes_Trismegistus_illustration_Wellcome_L0016507.jpg"
+ },
+ "paracelsus-coelum--tincture": {
+  "caption": "初期の蒸留装置・アレンビック",
+  "credit": "Wellcome Collection / Wikimedia Commons",
+  "file": "paracelsus-coelum--tincture.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Early_forms_of_distillation_apparatus_Wellcome_M0011832.jpg"
+ },
+ "paracelsus-coelum--transmutations": {
+  "caption": "錬金術師の実験室（『永遠の知恵の円形劇場』）",
+  "credit": "Hans Vredeman de Vries",
+  "file": "paracelsus-coelum--transmutations.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Amphitheatrum_sapientiae_aeternae_-_Alchemist%27s_Laboratory.jpg"
+ },
+ "paracelsus-coelum--treasure": {
+  "caption": "哲学者に宝の鍵を渡す「知恵」",
+  "credit": "Wellcome Collection / Wikimedia Commons",
+  "file": "paracelsus-coelum--treasure.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:A_woman_representing_Wisdom_(%3F)_giving_to_a_philosopher_(Ari_Wellcome_L0029895.jpg"
+ },
+ "paracelsus-elements": {
+  "caption": "四大元素「気（アエル）」の円形意匠",
+  "credit": "Crispijn van de Passe the Elder",
+  "file": "paracelsus-elements.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%27Aer%27_in_a_Decorative_Border_with_Birds,_from_a_Series_of_Circular_Designs_with_the_Four_Elements_MET_DP837383.jpg"
+ },
+ "paracelsus-minerals": {
+  "caption": "アグリコラ『デ・レ・メタリカ』1556年版扉",
+  "credit": "Georgius Agricola",
+  "file": "paracelsus-minerals.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:De_re_metallica_title_page_1556.jpg"
+ },
+ "paracelsus-minerals--composition": {
+  "caption": "鉱石を溶かす炉（『デ・レ・メタリカ』）",
+  "credit": "Wellcome Collection / Wikimedia Commons",
+  "file": "paracelsus-minerals--composition.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Agricola,_De_re_metallica_libri_XII_Wellcome_L0006611.jpg"
+ },
+ "paracelsus-minerals--economy": {
+  "caption": "鉱山の排水ポンプ（『デ・レ・メタリカ』）",
+  "credit": "Wellcome Collection / Wikimedia Commons",
+  "file": "paracelsus-minerals--economy.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Agricola,_De_re_metallica_libri_XII._Wellcome_L0006609.jpg"
+ },
+ "paracelsus-nature": {
+  "caption": "パラケルススの線刻肖像",
+  "credit": "Wellcome Collection / Wikimedia Commons",
+  "file": "paracelsus-nature.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Line_engraving;_portrait_of_Paracelsus,_Wellcome_L0018455.jpg"
+ },
+ "paracelsus-planets": {
+  "caption": "地球・太陽・惑星の図（アルベルトゥス・マグヌス）",
+  "credit": "Wellcome Collection / Wikimedia Commons",
+  "file": "paracelsus-planets.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Albertus_Magnus._Philosphia_naturalis_Wellcome_L0006599.jpg"
+ },
+ "philalethes-three-treatises": {
+  "caption": "金属の変成を論じる三論文集の扉",
+  "credit": "Eirenaeus Philalethes a.k.a. George Starkey (1628-1665)",
+  "file": "philalethes-three-treatises.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Drey_sch%C3%B6ne_und_auserlesene_Tract%C3%A4tlein_von_Verwandelung_der_Metallen_title_page.jpg"
+ },
+ "philalethes-three-treatises--fount": {
+  "caption": "若返りの泉（15世紀の銅版画）",
+  "credit": "Master of the Banderoles",
+  "file": "philalethes-three-treatises--fount.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fountain_of_Youth_(Albertina_DG_1926_933).jpg"
+ },
+ "philalethes-three-treatises--metamorphosis": {
+  "caption": "炉の前に座る錬金術師（ライカールト派）",
+  "credit": "David Ryckaert III / Wellcome Collection",
+  "file": "philalethes-three-treatises--metamorphosis.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:David_Ryckaert_III_(1612-1661)_(by_or_after)_-_An_Alchemist_Seated_at_a_Furnace,_Turning_Away_in_Thought_-_47474i_-_Wellcome_Collection.jpg"
+ },
+ "philalethes-three-treatises--vade-mecum": {
+  "caption": "太陽を喰らう獅子（『哲学者たちの薔薇園』）",
+  "credit": "Unknown authorUnknown author",
+  "file": "philalethes-three-treatises--vade-mecum.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Lion_eating_Sun_Rosarium_philosophorum.jpg"
  },
  "rekirin-mondoshu": {
   "caption": "1867年の日本の暦の彩色木版画",
@@ -608,6 +832,13 @@
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Seimei-jinja_(Kamigyo-ku,_Kyoto)_Shrine_hdsr_S5_04.jpg"
  },
+ "sophic-hydrolith": {
+  "caption": "『賢者たちの水石（ヒュドロリトゥス・ソピクス）』1625年版扉絵",
+  "credit": "Wellcome Collection / Wikimedia Commons",
+  "file": "sophic-hydrolith.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fotothek_df_tg_0006144_Theosophie_%5E_Alchemie.jpg"
+ },
  "susanoo-kaijo-shinkyo": {
   "caption": "素盞嗚尊と八岐大蛇（豊原周延）",
   "credit": "豊原周延",
@@ -628,6 +859,13 @@
   "file": "tengu-meigiko.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:King_of_the_tengu_with_Ushiwakamaru.jpg"
+ },
+ "testament-of-cremer": {
+  "caption": "炉にふいごを送る錬金術師",
+  "credit": "Wellcome Collection / Wikimedia Commons",
+  "file": "testament-of-cremer.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:An_alchemist_using_bellows_on_a_small_furnace_to_heat_a_conc_Wellcome_V0011641.jpg"
  },
  "toboki-nukigaki": {
   "caption": "京都・東寺",
@@ -650,12 +888,54 @@
   "license": "CC BY 3.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Butsudan_by_CR.jpg"
  },
+ "tract-great-price": {
+  "caption": "卵を持つ両性具有者（『太陽の輝き』第9図）",
+  "credit": "Splendor Solis",
+  "file": "tract-great-price.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Splendor_Solis_09_hermaphrodite_with_egg.jpg"
+ },
  "tsutsushimigusa": {
   "caption": "雪の亀戸天満宮境内を描く歌川広重の浮世絵「東都名所 亀戸天満宮境内雪」",
   "credit": "歌川広重（1833–43年頃）／メトロポリタン美術館",
   "file": "tsutsushimigusa.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Kameido_Tenmangu_keidai_no_yuki-%E6%9D%B1%E9%83%BD%E5%90%8D%E6%89%80_%E4%BA%80%E6%88%B8%E5%A4%A9%E6%BA%80%E5%AE%AE%E5%A2%83%E5%86%85%E9%9B%AA-Tenmang%C5%AB_Shrine_at_Kameido_in_Snow_MET_DP123255.jpg"
+ },
+ "vaughan-anima-magica": {
+  "caption": "世界霊魂アニマ・ムンディ（フラッド『両宇宙誌』）",
+  "credit": "Robert Fludd",
+  "file": "vaughan-anima-magica.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Anima_Mundi_(by_Robert_Fludd,_Utriusque_Cosmi_Historia,_1617).png"
+ },
+ "vaughan-anthroposophia": {
+  "caption": "小宇宙としての人間（ロバート・フラッド）",
+  "credit": "Wellcome Collection / Wikimedia Commons",
+  "file": "vaughan-anthroposophia.jpg",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:R._Fludd,_Utriusque_cosmi...metaphysica;_microcosm_Wellcome_L0005902.jpg"
+ },
+ "vaughan-coelum-terrae": {
+  "caption": "創造以前の虚空（フラッド『両宇宙誌』）",
+  "credit": "Robert Fludd",
+  "file": "vaughan-coelum-terrae.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Fludd_Utriusque_Cosmi_Tract1_Lib1_p26.jpg"
+ },
+ "vaughan-magia-adamica": {
+  "caption": "動物に名づけるアダム（サーンルダム版画）",
+  "credit": "Jan Pietersz Saenredam after Abraham Bloemaert",
+  "file": "vaughan-magia-adamica.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Pietersz_Saenredam_after_Abraham_Bloemaert,_Adam_Naming_the_Animals,_1604,_NGA_90145.jpg"
+ },
+ "westcott-isiac": {
+  "caption": "ベンボのイシス表（キルヒャー『エジプトのオイディプス』）",
+  "credit": "Athanasius Kircher (1602-1680)",
+  "file": "westcott-isiac.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bembine_Table_of_Isis.png"
  },
  "yamabushi-nijigi": {
   "caption": "大峯奥駈道を行く山伏（吉野）",
