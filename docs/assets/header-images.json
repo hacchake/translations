@@ -2952,5 +2952,47 @@
   "file": "zenkoji-nyorai-ryakuengi.jpg",
   "license": "free-license（京都大学貴重資料デジタルアーカイブ二次利用自由）",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00009255"
+ },
+ "arimayama-onsenki": {
+  "caption": "本文の初め。底本4コマの見開き。国立公文書館所蔵",
+  "credit": "国立公文書館",
+  "file": "arimayama-onsenki.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
+  "source_url": "https://www.digital.archives.go.jp/item/742257"
+ },
+ "katsuoji-engi": {
+  "caption": "本文の書き出し。左の丁に「攝津國勝尾寺縁起」とある。『摂津徴』（国立公文書館所蔵",
+  "credit": "国立公文書館",
+  "file": "katsuoji-engi.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
+  "source_url": "https://www.digital.archives.go.jp/item/741055"
+ },
+ "setsuyo-ochiboshu": {
+  "caption": "本文の初め「大坂錦城之事」。底本3コマの見開き。国立公文書館所蔵",
+  "credit": "国立公文書館",
+  "file": "setsuyo-ochiboshu.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
+  "source_url": "https://www.digital.archives.go.jp/item/742259"
+ },
+ "sumiyoshi-nenchu-gyoji": {
+  "caption": "本文の書き出し。左の丁に「住吉大神宮年中行事」とある。『摂津徴』（国立公文書館所蔵",
+  "credit": "国立公文書館",
+  "file": "sumiyoshi-nenchu-gyoji.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
+  "source_url": "https://www.digital.archives.go.jp/file/1248023"
+ },
+ "sumiyoshi-shoshinji-shidai": {
+  "caption": "本文の初め。底本3コマの見開き。国立公文書館所蔵",
+  "credit": "国立公文書館",
+  "file": "sumiyoshi-shoshinji-shidai.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
+  "source_url": "https://www.digital.archives.go.jp/item/741655"
+ },
+ "yu-naniwa-ki": {
+  "caption": "『遊難波記』の初め。右から二行めに有賀長伯の名がある。底本3コマの左の丁。国立公文書館所蔵",
+  "credit": "国立公文書館",
+  "file": "yu-naniwa-ki.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
+  "source_url": "https://www.digital.archives.go.jp/item/741235"
  }
 }
