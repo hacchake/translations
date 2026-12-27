@@ -11,7 +11,7 @@ Usage: build_index.py [repo_path]   (default: repo root relative to script)
 import csv, html, json, os, re, sys
 from collections import Counter, defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from gen import GENRES, genre_of, esc, CSS, GOATCOUNTER
+from gen import GENRES, genres_of, esc, CSS, GOATCOUNTER
 
 REPO = sys.argv[1] if len(sys.argv) > 1 else os.path.abspath(
     os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
@@ -57,9 +57,10 @@ if os.path.isdir(_works_root):
         if os.path.isdir(_p):
             total_pages += sum(1 for f in os.listdir(_p) if f.endswith(".html"))
 
-def work_genre(w):
-    return genre_of(" ".join([w.get("title_ja", ""), w.get("title_orig", ""),
-                              w.get("author", ""), w.get("note", "")[:200]]))
+def work_genres(w):
+    # 複数ジャンル所属（2026-12-28）。一致した全ジャンルを返す。
+    return genres_of(" ".join([w.get("title_ja", ""), w.get("title_orig", ""),
+                               w.get("author", ""), w.get("note", "")[:200]]))
 
 work_date = {}
 for a in arts:
@@ -73,21 +74,27 @@ if _missing_hdr:
 published_works.sort(key=lambda w: (bool(work_date.get(w["work_id"])),
                                     work_date.get(w["work_id"], "")), reverse=True)
 candidates = [w for w in works if w["status"] == "candidate"]
-genre_counts = Counter(work_genre(w) for w in published_works + candidates)
+# ボタン件数は重複込み（複数所属の作品は各ジャンルで数える）。
+# 表示は合算でなく「公開◯／候補◯」に分ける（2026-12-28）。
+genre_counts_pub = Counter(g for w in published_works for g in work_genres(w))
+genre_counts_cand = Counter(g for w in candidates for g in work_genres(w))
+genre_counts = genre_counts_pub + genre_counts_cand
 REGIONS = ["日本","中国","朝鮮・韓国","東南アジア","インド・南アジア","中央アジア","イラン・ペルシア","中東・アラブ","トルコ","ユダヤ","エジプト・古代近東","ギリシア・ローマ","ヨーロッパ","ロシア・東欧","アフリカ","アメリカ","オセアニア","シベリア・北極圏"]
 ERAS = ["紀元前","1〜5世紀","6〜10世紀","11〜15世紀","16〜18世紀","19世紀","20世紀以降"]
 region_counts = Counter((w.get("region") or "") for w in published_works + candidates)
 era_counts = Counter((w.get("era") or "") for w in published_works + candidates)
 
 def work_li(w):
-    g = work_genre(w)
+    gs = work_genres(w)
+    g = "|".join(gs)
+    glabel = "・".join(gs)
     links = [f'<a href="{rel}">本文:{esc(label)}</a>' for rel, label in body_pages(w["work_id"])]
     arts_w = art_by_work.get(w["work_id"], [])
     for a in arts_w[:3]:
         links.append(f'<a href="{a["url"]}">note:{esc(a["part"])}</a>')
     if len(arts_w) > 3:
         links.append(f"note全{len(arts_w)}回")
-    st = esc(" ".join([w["title_ja"], w.get("title_orig", ""), w.get("author", ""), w.get("aliases", ""), w.get("aliases_author", ""), g, w.get("region", ""), w.get("era", "")]).lower())
+    st = esc(" ".join([w["title_ja"], w.get("title_orig", ""), w.get("author", ""), w.get("aliases", ""), w.get("aliases_author", ""), glabel, w.get("region", ""), w.get("era", "")]).lower())
     d = work_date.get(w["work_id"], "")
     datemeta = f' <span class="meta">{esc(d[:10])}</span>' if d else ""
     reg = w.get("region") or ""; era = w.get("era") or ""
@@ -97,16 +104,18 @@ def work_li(w):
     return (f'<li class="work" data-date="{esc(d)}" data-title="{esc(w["title_ja"])}" '
             f'data-genre="{esc(g)}" data-region="{esc(reg)}" data-era="{esc(era)}" data-search="{st}">{thumb}'
             f'<span class="work-body"><strong>{esc(w["title_ja"])}</strong> '
-            f'<span class="meta">[{esc(g)}]</span>{datemeta} ' + " ／ ".join(links) + "</span></li>")
+            f'<span class="meta">[{esc(glabel)}]</span>{datemeta} ' + " ／ ".join(links) + "</span></li>")
 
 def cand_li(w):
-    g = work_genre(w)
-    st = esc(" ".join([w["title_ja"], w.get("title_orig", ""), w.get("author", ""), w.get("aliases", ""), w.get("aliases_author", ""), g, w.get("region", ""), w.get("era", "")]).lower())
+    gs = work_genres(w)
+    g = "|".join(gs)
+    glabel = "・".join(gs)
+    st = esc(" ".join([w["title_ja"], w.get("title_orig", ""), w.get("author", ""), w.get("aliases", ""), w.get("aliases_author", ""), glabel, w.get("region", ""), w.get("era", "")]).lower())
     reg = w.get("region") or ""; era = w.get("era") or ""
-    return f'<li data-genre="{esc(g)}" data-region="{esc(reg)}" data-era="{esc(era)}" data-search="{st}">{esc(w["title_ja"])} <span class="meta">[{esc(g)}]</span></li>'
+    return f'<li data-genre="{esc(g)}" data-region="{esc(reg)}" data-era="{esc(era)}" data-search="{st}">{esc(w["title_ja"])} <span class="meta">[{esc(glabel)}]</span></li>'
 
 genre_buttons = "".join(
-    f'<button data-genre="{esc(g)}" onclick="setGenre(\'{esc(g)}\')">{esc(g)} ({genre_counts.get(g,0)})</button>'
+    f'<button data-genre="{esc(g)}" onclick="setGenre(\'{esc(g)}\')">{esc(g)} (公開{genre_counts_pub.get(g,0)}／候補{genre_counts_cand.get(g,0)})</button>'
     for g in GENRES if genre_counts.get(g, 0))
 region_buttons = "".join(
     f'<button data-region="{esc(r)}" onclick="setRegion(\'{esc(r)}\')">{esc(r)} ({region_counts.get(r,0)})</button>'
@@ -191,7 +200,7 @@ document.querySelectorAll('.eras button').forEach(function(b){{b.classList.toggl
 applyFilter();}}
 function applyFilter(){{var q=document.getElementById('q').value.toLowerCase();var n=0;
 document.querySelectorAll('#works li,#candidates li').forEach(function(li){{
-var words=q.split(/\s+/).filter(Boolean);var ok=(curGenre==='すべて'||li.dataset.genre===curGenre)&&(curRegion==='すべて'||li.dataset.region===curRegion)&&(curEra==='すべて'||li.dataset.era===curEra)&&words.every(function(w){{return li.dataset.search.indexOf(w)>=0;}});
+var words=q.split(/\s+/).filter(Boolean);var ok=(curGenre==='すべて'||li.dataset.genre.split('|').indexOf(curGenre)>=0)&&(curRegion==='すべて'||li.dataset.region===curRegion)&&(curEra==='すべて'||li.dataset.era===curEra)&&words.every(function(w){{return li.dataset.search.indexOf(w)>=0;}});
 li.style.display=ok?(li.classList.contains('work')?'flex':''):'';if(!ok)li.style.display='none';if(ok)n++;}});
 document.getElementById('count').textContent=n+' 件表示中';}}
 setSort('new');
