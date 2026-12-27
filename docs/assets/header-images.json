@@ -328,6 +328,13 @@
     "license": "Public domain",
     "source_url": "https://commons.wikimedia.org/wiki/File:Patriarch_Photius,_Madrid_Skylitzes.jpg"
   },
+  "coppee-sabots-petit-wolff": {
+    "caption": "『フランソワ・コペー全集』散文第3巻（1890年）215ページ。「小さなヴォルフの木靴　クリスマスの物語」の題がある（原稿フォルダの図版画像）",
+    "credit": "フランソワ・コペー『全集』散文第3巻（1890年）",
+    "file": "coppee-sabots-petit-wolff.jpg",
+    "license": "Public domain",
+    "source_url": "https://github.com/hacchake/translations/tree/main/coppee-sabots-petit-wolff"
+  },
   "cosmic-consciousness": {
     "caption": "渦巻銀河NGC 4414（ハッブル宇宙望遠鏡撮影）",
     "credit": "The Hubble Heritage Team (AURA/STScI/NASA)",
@@ -369,6 +376,13 @@
     "file": "daianji-engi.jpg",
     "license": "free-license（京都大学貴重資料デジタルアーカイブ・二次利用自由）",
     "source_url": "https://github.com/hacchake/translations/tree/main/daianji-engi"
+  },
+  "daijingu-shin-no-mihashira-ki": {
+    "caption": "太神宮心御柱記（本文の始まり、底本5コマ左丁。原稿フォルダの図版画像）",
+    "credit": "京都大学附属図書館 谷村文庫",
+    "file": "daijingu-shin-no-mihashira-ki.jpg",
+    "license": "原典PD。画像は所蔵表示とサイトへのリンクで二次利用自由（京都大学貴重資料デジタルアーカイブ free-license）",
+    "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00009140"
   },
   "daijoe-shiki": {
     "caption": "大嘗会式（原稿フォルダのヘッダー画像：daijoe-shiki/daijoe-shiki-header.jpg）",
@@ -1028,6 +1042,13 @@
     "license": "CC0",
     "source_url": "https://clevelandart.org/art/1985.311"
   },
+  "izumo-koyoden": {
+    "caption": "出雲国孝養伝 仁之巻の目録の始まり（底本6コマ左丁。原稿フォルダの図版画像）",
+    "credit": "島根大学附属図書館 桑原文庫",
+    "file": "izumo-koyoden.jpg",
+    "license": "原典PD。画像はSUL-Open-NoC（所蔵館表示とサイトへのリンクで二次利用自由）",
+    "source_url": "https://da.lib.shimane-u.ac.jp/content/ja/683"
+  },
   "james-immortality": {
     "caption": "ウィリアム・ジェイムズ（1890年代）",
     "credit": "Sarah Choate Sears (1858-1935)",
@@ -1314,6 +1335,13 @@
     "file": "konopnicka-na-jagody.jpg",
     "license": "Public domain",
     "source_url": "https://github.com/hacchake/translations/tree/main/konopnicka-na-jagody"
+  },
+  "kosugesan-ganryuji-ryakuengi": {
+    "caption": "信州高井郡小菅山元隆寺略縁起（本文の始まり、底本4コマ左丁。原稿フォルダの図版画像）",
+    "credit": "京都大学附属図書館 谷村文庫",
+    "file": "kosugesan-ganryuji-ryakuengi.jpg",
+    "license": "原典PD。画像は所蔵表示とサイトへのリンクで二次利用自由（京都大学貴重資料デジタルアーカイブ free-license）",
+    "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00009251"
   },
   "kosugeyama-genryuji-ryakuengi": {
     "caption": "信州高井郡小菅山元隆寺略縁起（原稿フォルダのヘッダー画像：kosugeyama-genryuji-ryakuengi/kosugeyama-genryuji-ryakuengi-header.jpg）",
@@ -1658,6 +1686,13 @@
     "license": "原典PD。底本画像（奈良女子大学学術情報センター蔵・国書データベース DOI:10.20730/100206873）はCC BY-SA 4.0（2026-12-24確認）",
     "source_url": "https://kokusho.nijl.ac.jp/biblio/100206873"
   },
+  "nakatomi-harae-suikaden": {
+    "caption": "中臣祓垂加傳（本文の最初の丁、底本4コマ。原稿フォルダの図版画像）",
+    "credit": "東北大学附属図書館所蔵（請求記号173/9）",
+    "file": "nakatomi-harae-suikaden.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://touda.tohoku.ac.jp/collection/database/library/10050020000343"
+  },
   "narbut-ukrainska-abetka": {
     "caption": "ナルブト『ウクライナ文字絵本』 表紙（原稿フォルダの元画像：narbut-ukrainska-abetka/images/cover-front.jpg）",
     "credit": "Georgiy Narbut",
@@ -1714,6 +1749,13 @@
     "license": "CC0",
     "source_url": "https://clevelandart.org/art/1987.39"
   },
+  "nukemairi-yume-monogatari": {
+    "caption": "抜参夢物語（序に続く本文の始まり、底本7コマ左丁。原稿フォルダの図版画像）",
+    "credit": "京都大学附属図書館 谷村文庫",
+    "file": "nukemairi-yume-monogatari.jpg",
+    "license": "原典PD。画像は所蔵表示とサイトへのリンクで二次利用自由（京都大学貴重資料デジタルアーカイブ free-license）",
+    "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00009170"
+  },
   "occult-medicine": {
     "caption": "惑星と黄道十二宮が人体に及ぼす影響（銅版画）",
     "credit": "Wellcome Collection",
@@ -1748,6 +1790,13 @@
     "file": "only-true-way.jpg",
     "license": "PDM",
     "source_url": "https://github.com/hacchake/translations/tree/main/only-true-way"
+  },
+  "ordo-virtutum": {
+    "caption": "ピトラ編『アナレクタ・サクラ』第8巻（1882年）457ページ。下半分の「LXIX」から『諸徳目の秩序』が始まる（原稿フォルダの図版画像）",
+    "credit": "J. B. Pitra, Analecta sacra 第8巻（1882年）",
+    "file": "ordo-virtutum.jpg",
+    "license": "Public domain",
+    "source_url": "https://archive.org/details/analectasanctae00hildgoog"
   },
   "palacio-valdes-pajaro-nieve": {
     "caption": "雪の中のコマドリ（1917年、ウィリアム・マクドゥーガル・アンダーソン画）",
@@ -2498,6 +2547,13 @@
     "license": "free-license（京都大学貴重資料デジタルアーカイブ自由利用）",
     "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00008222"
   },
+  "taisha-zakki": {
+    "caption": "大社雑記（本文の初め「出雲國杵築大社再興記」、底本3コマ左丁。原稿フォルダの図版画像）",
+    "credit": "島根大学附属図書館 桑原文庫",
+    "file": "taisha-zakki.jpg",
+    "license": "原典PD。画像はSUL-Open-NoC（所蔵館表示とサイトへのリンクで二次利用自由）",
+    "source_url": "https://da.lib.shimane-u.ac.jp/content/ja/691"
+  },
   "tansho-kasho": {
     "caption": "道教の仙人（老子とみられる）像（10世紀、中国）",
     "credit": "The Metropolitan Museum of Art",
@@ -2777,6 +2833,13 @@
     "file": "yoshida-kanemi-jingi.jpg",
     "license": "free-license（京都大学貴重資料デジタルアーカイブ二次利用自由）",
     "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00006124"
+  },
+  "yoshizaki-yomeodoshi-engi": {
+    "caption": "吉崎願慶寺嫁威面略縁起（巻頭の鬼の面の図、底本4コマ右丁。原稿フォルダの図版画像）",
+    "credit": "京都大学附属図書館 谷村文庫",
+    "file": "yoshizaki-yomeodoshi-engi.jpg",
+    "license": "原典PD。画像は所蔵表示とサイトへのリンクで二次利用自由（京都大学貴重資料デジタルアーカイブ free-license）",
+    "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00009269"
   },
   "yugashijiron-digest": {
     "caption": "弥勒と脇侍の石碑（500年、北魏）",
