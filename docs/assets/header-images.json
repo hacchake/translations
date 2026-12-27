@@ -223,6 +223,13 @@
   "license": "PDM",
   "source_url": "https://github.com/hacchake/translations/tree/main/book-of-alze"
  },
+ "brooke-johnny-crows-garden": {
+  "caption": "レスリー・ブルック『ジョニー・クロウの庭』 表紙（原稿フォルダの元画像：brooke-johnny-crows-garden/images/cover-front.jpg）",
+  "credit": "L. Leslie Brooke",
+  "file": "brooke-johnny-crows-garden.jpg",
+  "license": "Public domain",
+  "source_url": "https://github.com/hacchake/translations/tree/main/brooke-johnny-crows-garden"
+ },
  "bruni-laudatio-florentinae-urbis": {
   "caption": "レオナルド・ブルーニ肖像",
   "credit": "Wikimedia Commons",
@@ -250,6 +257,20 @@
   "file": "butler-machines--lucubratio.jpg",
   "license": "Public domain",
   "source_url": "https://wellcomecollection.org/works/nnvjsmdm"
+ },
+ "calleja-aventuras-de-un-burro": {
+  "caption": "カジェーハ『ロバの冒険』 表紙（原稿フォルダの元画像：calleja-aventuras-de-un-burro/images/cover-front.jpg）",
+  "credit": "Calleja / Silya等画",
+  "file": "calleja-aventuras-de-un-burro.jpg",
+  "license": "Public domain",
+  "source_url": "https://github.com/hacchake/translations/tree/main/calleja-aventuras-de-un-burro"
+ },
+ "caspari-fruehling": {
+  "caption": "『春、春、いたるところに！』 表紙（原稿フォルダの元画像：caspari-fruehling/images/cover-front.jpg）",
+  "credit": "Friedrich Güll / Gertrud Caspari画",
+  "file": "caspari-fruehling.jpg",
+  "license": "Public domain",
+  "source_url": "https://github.com/hacchake/translations/tree/main/caspari-fruehling"
  },
  "chaldean-oracles": {
   "caption": "ゾロアスター像（19世紀、ムンバイ）",
@@ -306,6 +327,13 @@
   "file": "cosmic-consciousness.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:NGC_4414_(NASA-med).jpg"
+ },
+ "crane-babys-opera": {
+  "caption": "ウォルター・クレイン『赤ちゃんのオペラ』 表紙（原稿フォルダの元画像：crane-babys-opera/images/cover-front.jpg）",
+  "credit": "Walter Crane",
+  "file": "crane-babys-opera.jpg",
+  "license": "Public domain",
+  "source_url": "https://github.com/hacchake/translations/tree/main/crane-babys-opera"
  },
  "daemonologie": {
   "caption": "悪魔学（原稿フォルダのヘッダー画像：daemonologie/images/title-1597.jpg）",
@@ -734,6 +762,13 @@
   "license": "原稿フォルダの記録参照",
   "source_url": "https://github.com/hacchake/translations/tree/main/hasshoin-ise-hobei"
  },
+ "headland-chinese-mother-goose": {
+  "caption": "ヘッドランド『中国のマザーグース』 表紙（原稿フォルダの元画像：headland-chinese-mother-goose/images/cover-front.jpg）",
+  "credit": "Isaac Taylor Headland",
+  "file": "headland-chinese-mother-goose.jpg",
+  "license": "Public domain",
+  "source_url": "https://github.com/hacchake/translations/tree/main/headland-chinese-mother-goose"
+ },
  "heraclitus-paradoxographus-de-incredibilibus": {
   "caption": "アントニオ・テンペスタ画「ヘーラクレースとケルベロス」",
   "credit": "Antonio Tempesta",
@@ -873,6 +908,13 @@
   "file": "howells-christmas-every-day.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:William_Dean_Howells_by_Valerian_Gribay%C3%A9doff,_1892.jpg"
+ },
+ "hoytama-vogels-koning": {
+  "caption": "ホイテマ『鳥たちはどうして王さまを決めたか』 表紙（原稿フォルダの元画像：hoytama-vogels-koning/images/cover-front.jpg）",
+  "credit": "Theo van Hoytema",
+  "file": "hoytama-vogels-koning.jpg",
+  "license": "Public domain",
+  "source_url": "https://github.com/hacchake/translations/tree/main/hoytama-vogels-koning"
  },
  "hundred-merry-tales": {
   "caption": "ヘンリー8世の宮廷道化ウィル・ソマーズ",
@@ -1210,6 +1252,13 @@
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/51753"
  },
+ "konopnicka-na-jagody": {
+  "caption": "コノプニツカ『いちごつみへ！』 表紙（原稿フォルダの元画像：konopnicka-na-jagody/images/cover-front.jpg）",
+  "credit": "Maria Konopnicka / Elsa Beskow画",
+  "file": "konopnicka-na-jagody.jpg",
+  "license": "Public domain",
+  "source_url": "https://github.com/hacchake/translations/tree/main/konopnicka-na-jagody"
+ },
  "kosugeyama-genryuji-ryakuengi": {
   "caption": "信州高井郡小菅山元隆寺略縁起（原稿フォルダのヘッダー画像：kosugeyama-genryuji-ryakuengi/kosugeyama-genryuji-ryakuengi-header.jpg）",
   "credit": "京都大学貴重資料デジタルアーカイブ 谷村文庫 RB00009251 (11コマ)",
@@ -1223,6 +1272,13 @@
   "file": "koya-daishi-gokoden.jpg",
   "license": "CC0",
   "source_url": "https://clevelandart.org/art/1999.262"
+ },
+ "krohn-peters-juul": {
+  "caption": "クローン『ペーターのクリスマス』 表紙（原稿フォルダの元画像：krohn-peters-juul/images/cover-front.jpg）",
+  "credit": "Johan Krohn / Pietro Krohn画",
+  "file": "krohn-peters-juul.jpg",
+  "license": "Public domain",
+  "source_url": "https://github.com/hacchake/translations/tree/main/krohn-peters-juul"
  },
  "kukai-wajo-denki": {
   "caption": "十三仏と弘法大師",
@@ -1286,6 +1342,13 @@
   "file": "levi-splendeurs.jpg",
   "license": "CC0",
   "source_url": "https://clevelandart.org/art/1924.432.50"
+ },
+ "lobato-menina-narizinho": {
+  "caption": "ロバート『つんと上向いた鼻の女の子』 表紙（原稿フォルダの元画像：lobato-menina-narizinho/images/cover-front.jpg）",
+  "credit": "Monteiro Lobato / Voltolino画",
+  "file": "lobato-menina-narizinho.jpg",
+  "license": "Public domain",
+  "source_url": "https://github.com/hacchake/translations/tree/main/lobato-menina-narizinho"
  },
  "macaria": {
   "caption": "理想のルネサンス都市の舞台装置デザイン（1550〜60年頃）",
@@ -1489,6 +1552,13 @@
   "file": "nakatomi-harae-sho.jpg",
   "license": "原典PD。底本画像（奈良女子大学学術情報センター蔵・国書データベース DOI:10.20730/100206873）はCC BY-SA 4.0（2026-12-24確認）",
   "source_url": "https://kokusho.nijl.ac.jp/biblio/100206873"
+ },
+ "narbut-ukrainska-abetka": {
+  "caption": "ナルブト『ウクライナ文字絵本』 表紙（原稿フォルダの元画像：narbut-ukrainska-abetka/images/cover-front.jpg）",
+  "credit": "Georgiy Narbut",
+  "file": "narbut-ukrainska-abetka.jpg",
+  "license": "Public domain",
+  "source_url": "https://github.com/hacchake/translations/tree/main/narbut-ukrainska-abetka"
  },
  "nasreddin-hoca-letaif": {
   "caption": "コーヒーを飲むトルコの夫婦（1775〜1780年頃）",
