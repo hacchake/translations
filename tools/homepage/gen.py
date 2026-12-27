@@ -76,6 +76,302 @@ def genres_of(text):
 def genre_of(text):
     return genres_of(text)[0]
 
+def work_genres(w):
+    """作品の所属ジャンル（複数所属）。build_index.py と共通の判定材料。"""
+    return genres_of(" ".join([w.get("title_ja", ""), w.get("title_orig", ""),
+                               w.get("author", ""), (w.get("note") or "")[:200]]))
+
+# ---------------------------------------------------------------------------
+# 関連作品カード（2026-12-28追加、ハーミー承認）
+#
+# 本文ページ末尾（</article> の直前、フッターの前）に
+#   1. 同一作品の他の回（多回作品のみ。第1回〜最終回＋ダイジェスト、
+#      現在の回はリンクにせず「（現在）」と明示）
+#   2. 関連する作品 上位5作のカード
+# を自動生成する。原稿から本文を再生成した直後に、生成済みHTMLへ
+# マーカー付きセクションとして注入する方式なので、再実行しても
+# セクションは置き換わるだけで重複しない（冪等）。
+# `--related-only` を付けると原稿の再生成をせず、既存の本文ページへ
+# 関連セクションだけを注入／更新する。
+#
+# 関連作品の選定ロジック（status=published の作品だけが候補。
+# 未公開作品は決して出さない。リンク先はホームページ本文ページを
+# 優先し、本文ページが無い作品だけ note URL へリンクする）:
+#   同じ本の収録作（parent_id が同じ兄弟作、または親子） … +1000
+#   同じ著者（author＋aliases_author の正規化キー一致。
+#             未詳・不詳・匿名などの汎用名は著者として扱わない） … +500
+#   ジャンル一致（work_genres の共通ジャンル1つにつき） … +40
+#             （「その他」同士だけは弱い一致として +5）
+#   地域一致（region 完全一致 +30、イギリス→ヨーロッパ等の
+#             上位地域グループ一致 +20）
+#   年代一致（era 完全一致、または江戸系同士） … +10
+#   同点の場合は note 公開日が新しい順、次に題名順で決定的に並べる。
+# ---------------------------------------------------------------------------
+
+_RELATED_START = "<!-- related-works:start -->"
+_RELATED_END = "<!-- related-works:end -->"
+
+_RELATED_CSS = """
+.related-works{margin-top:48px;border-top:2px solid #d9c8ee;padding-top:8px}
+.related-works h2{font-size:22px;margin:12px 0 4px}
+.related-works h3{font-size:17px;margin:20px 0 8px;color:#5b2a86}
+.rel-parts{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.rel-parts li{margin:0}
+.rel-parts a,.rel-parts .rel-current{display:inline-block;padding:4px 14px;border:1px solid #5b2a86;border-radius:20px;font-size:15px}
+.rel-parts .rel-current{background:#5b2a86;color:#fff;font-weight:bold}
+.rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.rel-card{display:block;border:1px solid #ddd;border-radius:10px;padding:10px;color:#222;background:#fff}
+.rel-card:hover{border-color:#5b2a86;text-decoration:none;box-shadow:0 2px 8px rgba(91,42,134,.15)}
+.rel-card img{width:100%;height:110px;object-fit:cover;border-radius:6px;display:block;background:#eee}
+.rel-thumb-none{display:block;width:100%;height:110px;border-radius:6px;background:linear-gradient(135deg,#efe7f7,#d9c8ee)}
+.rel-title{display:block;font-weight:bold;margin-top:8px;line-height:1.5}
+.rel-meta{display:block;color:#666;font-size:13px;margin-top:2px;line-height:1.5}
+.rel-reason{display:inline-block;color:#5b2a86;background:#f3ecfb;border-radius:3px;padding:0 6px;font-size:12px;margin-top:6px}
+"""
+
+_GENERIC_AUTHORS = {"未詳", "不詳", "匿名", "失訳", "作者不詳", "撰者未詳",
+                    "編者不明", "不明", "anonymous", "unknown", "佚名"}
+
+def author_keys(w):
+    """著者照合用キー集合。author と aliases_author を正規化する。
+
+    括弧内の注記（（伝空海筆）等）を落とし、「/」「&」で共著を分け、
+    「伝」接頭辞と「訳／編／撰／著」等の役割接尾辞を外すので、
+    「鳩摩羅什訳」と別名「鳩摩羅什」、「伝空海」と「空海」が一致する。
+    「・」はカタカナ名の一部（フロレンス・ファー等）なので分けない。
+    未詳・不詳・匿名などの汎用名はキーにしない（別人同士を
+    「同じ著者」にしないため）。1文字のキーも誤一致を避けて除く。
+    """
+    raw = [w.get("author") or ""]
+    raw += re.split(r"[;；|]", w.get("aliases_author") or "")
+    keys = set()
+    for item in raw:
+        item = re.sub(r"[（(][^）)]*[）)]", "", item)
+        for part in re.split(r"[/／&]", item):
+            part = part.strip().strip("　")
+            part = re.sub(r"^伝[・\s]*", "", part)
+            part = re.sub(r"(訳|編|撰|著|採録|記録|画|ほか)$", "", part).strip()
+            if len(part) < 2:
+                continue
+            if part in _GENERIC_AUTHORS or re.search(r"未詳|不詳|匿名|失訳|不明", part):
+                continue
+            keys.add(re.sub(r"\s+", " ", part).lower())
+    return keys
+
+# region の表記ゆれを上位グループへ寄せる（完全一致より弱い加点用）
+_REGION_GROUP = {
+    "イギリス": "ヨーロッパ", "ドイツ": "ヨーロッパ", "フランス": "ヨーロッパ",
+    "デンマーク": "ヨーロッパ", "ハンガリー": "ヨーロッパ",
+    "オランダ": "ヨーロッパ", "スペイン": "ヨーロッパ",
+    "ポーランド": "ロシア・東欧", "ウクライナ": "ロシア・東欧",
+    "インド": "インド・南アジア", "中東": "中東・アラブ",
+    "ブラジル": "アメリカ", "カナダ": "アメリカ",
+}
+
+def _natural_key(name):
+    return [int(t) if t.isdigit() else t for t in re.split(r"(\d+)", name)]
+
+def ordered_body_pages(out_dir, work_id):
+    """docs/works/<work_id>/*.html を読む順に並べたファイル名リスト。
+
+    index → partN → その他（自然順）→ digest の順。
+    リグ・ヴェーダだけは RIGVEDA_FILES の既知の回順を使う
+    （part1〜3 が book2 より前に来るため、ファイル名順では並ばない）。
+    """
+    wdir = os.path.join(out_dir, "works", work_id)
+    if not os.path.isdir(wdir):
+        return []
+    names = [f for f in os.listdir(wdir) if f.endswith(".html")]
+    if work_id == "rigveda":
+        order = {slug + ".html": i for i, (slug, _fn, _part) in enumerate(RIGVEDA_FILES)}
+        return sorted(names, key=lambda f: (order.get(f, len(order)), _natural_key(f)))
+    def _cat(fn):
+        stem = fn[:-5]
+        if stem == "index":
+            return 0
+        if re.fullmatch(r"part\d+", stem):
+            return 1
+        if stem == "digest":
+            return 3
+        return 2
+    return sorted(names, key=lambda f: (_cat(f), _natural_key(f)))
+
+def _part_label(work_id, filename, position):
+    """他の回リストの表示名。position は1始まりの並び順。"""
+    stem = filename[:-5]
+    if work_id == "rigveda":
+        for slug, _fn, part in RIGVEDA_FILES:
+            if slug == stem:
+                return part
+    if stem == "digest":
+        return "ダイジェスト"
+    return f"第{position}回"
+
+def select_related(work, published, genres_map, author_map, work_date, limit=5):
+    """関連作品上位 limit 作を [(score, work, reasons)] で返す。
+
+    候補は published（status=published）のみ。選定ロジックは
+    この節冒頭のコメント参照。
+    """
+    wid = work["work_id"]
+    my_genres = set(genres_map.get(wid, []))
+    my_authors = author_map.get(wid, set())
+    my_region = (work.get("region") or "").strip()
+    my_era = (work.get("era") or "").strip()
+    scored = []
+    for other in published:
+        oid = other["work_id"]
+        if oid == wid:
+            continue
+        score = 0
+        reasons = []
+        parent = (work.get("parent_id") or "").strip()
+        o_parent = (other.get("parent_id") or "").strip()
+        if (parent and parent == o_parent) or parent == oid or o_parent == wid:
+            score += 1000
+            reasons.append("同じ本の収録作")
+        if my_authors and (my_authors & author_map.get(oid, set())):
+            score += 500
+            reasons.append("同じ著者")
+        shared = my_genres & set(genres_map.get(oid, []))
+        for g in sorted(shared):
+            score += 5 if g == "その他" else 40
+        strong = [g for g in sorted(shared) if g != "その他"]
+        if strong:
+            reasons.append("同じジャンル（" + "・".join(strong) + "）")
+        o_region = (other.get("region") or "").strip()
+        if my_region and o_region:
+            if my_region == o_region:
+                score += 30
+                reasons.append(f"同じ地域（{my_region}）")
+            elif _REGION_GROUP.get(my_region, my_region) == _REGION_GROUP.get(o_region, o_region):
+                score += 20
+                reasons.append(f"近い地域（{o_region}）")
+        o_era = (other.get("era") or "").strip()
+        if my_era and o_era and (my_era == o_era
+                                 or (my_era.startswith("江戸") and o_era.startswith("江戸"))):
+            score += 10
+        if score > 0:
+            scored.append((score, other, reasons))
+    # 同点は新しい公開順 → 題名順 → work_id 順（決定的に）
+    scored.sort(key=lambda x: (x[1].get("title_ja", ""), x[1]["work_id"]))
+    scored.sort(key=lambda x: work_date.get(x[1]["work_id"], ""), reverse=True)
+    scored.sort(key=lambda x: x[0], reverse=True)
+    return scored[:limit]
+
+def related_section_html(work, current_file, pages, related, first_page,
+                         note_url_map, header_images):
+    """1ページ分の関連作品セクションHTML（マーカー付き）。"""
+    wid = work["work_id"]
+    parts = []
+    if len(pages) > 1:
+        items = []
+        position = 0
+        for fn in pages:
+            if fn[:-5] != "digest":
+                position += 1
+            label = _part_label(wid, fn, position)
+            if fn == current_file:
+                items.append(f'<li><span class="rel-current" aria-current="page">'
+                             f'{esc(label)}（現在）</span></li>')
+            else:
+                items.append(f'<li><a href="{esc(fn)}">{esc(label)}</a></li>')
+        parts.append(f'<h3>この作品の他の回（全{len(pages)}ページ）</h3>'
+                     f'<ol class="rel-parts">{"".join(items)}</ol>')
+    cards = []
+    for _score, other, reasons in related:
+        oid = other["work_id"]
+        if first_page.get(oid):
+            href = f"../{oid}/{first_page[oid]}"
+            note_mark = ""
+        elif note_url_map.get(oid):
+            href = note_url_map[oid]
+            note_mark = "（note）"
+        else:
+            continue
+        hdr = header_images.get(oid) or {}
+        if hdr.get("file"):
+            thumb = (f'<img src="../../assets/headers/{esc(hdr["file"])}" '
+                     f'alt="" loading="lazy">')
+        else:
+            thumb = '<span class="rel-thumb-none" aria-hidden="true"></span>'
+        meta_bits = [b for b in [(other.get("author") or "").strip(),
+                                 "・".join(work_genres(other)),
+                                 (other.get("region") or "").strip(),
+                                 (other.get("era") or "").strip()] if b]
+        reason = "／".join(reasons[:3])
+        cards.append(
+            f'<a class="rel-card" href="{esc(href)}">{thumb}'
+            f'<span class="rel-title">{esc(other.get("title_ja", ""))}{note_mark}</span>'
+            f'<span class="rel-meta">{esc("｜".join(meta_bits))}</span>'
+            + (f'<span class="rel-reason">{esc(reason)}</span>' if reason else "")
+            + "</a>")
+    if cards:
+        parts.append(f'<h3>関連する作品</h3><div class="rel-grid">{"".join(cards)}</div>')
+    if not parts:
+        return ""
+    return (f"{_RELATED_START}\n"
+            f'<section class="related-works" aria-label="関連作品">'
+            f"<style>{_RELATED_CSS}</style><h2>関連作品</h2>"
+            + "".join(parts)
+            + f"</section>\n{_RELATED_END}")
+
+def inject_related_sections(works, arts, header_images, out_dir=None, only=None):
+    """公開作品の全本文ページ末尾へ関連作品セクションを注入する。
+
+    既存セクションがあれば置き換える（冪等）。未公開作品のページには
+    触れない。only 指定時はその作品のページだけ更新する
+    （関連の選定自体は全公開作品を候補にする）。
+    戻り値: {"related_pages": 注入したページ数, "related_changed": 変更数}
+    """
+    out_dir = out_dir or OUT
+    published = [w for w in works if w["status"] == "published"]
+    genres_map = {w["work_id"]: work_genres(w) for w in published}
+    author_map = {w["work_id"]: author_keys(w) for w in published}
+    work_date = {}
+    note_url_map = {}
+    for a in sorted(arts, key=lambda a: a.get("published_at") or ""):
+        if a.get("url") and a["work_id"] not in note_url_map:
+            note_url_map[a["work_id"]] = a["url"]
+        if (a.get("published_at") or "") > work_date.get(a["work_id"], ""):
+            work_date[a["work_id"]] = a["published_at"]
+    pages_map = {w["work_id"]: ordered_body_pages(out_dir, w["work_id"])
+                 for w in published}
+    first_page = {wid: (pages[0] if pages else None)
+                  for wid, pages in pages_map.items()}
+    stats = {"related_pages": 0, "related_changed": 0}
+    for w in published:
+        wid = w["work_id"]
+        if only and wid not in only:
+            continue
+        pages = pages_map[wid]
+        if not pages:
+            continue
+        related = select_related(w, published, genres_map, author_map, work_date)
+        for fn in pages:
+            section = related_section_html(w, fn, pages, related, first_page,
+                                           note_url_map, header_images)
+            if not section:
+                continue
+            path = os.path.join(out_dir, "works", wid, fn)
+            text = open(path, encoding="utf-8").read()
+            if _RELATED_START in text and _RELATED_END in text:
+                new = re.sub(re.escape(_RELATED_START) + r".*?" + re.escape(_RELATED_END),
+                             lambda _m: section, text, count=1, flags=re.S)
+            elif "</article>" in text:
+                new = text.replace("</article>", section + "\n</article>", 1)
+            elif "<footer" in text:
+                new = text.replace("<footer", section + "\n<footer", 1)
+            elif "</body>" in text:
+                new = text.replace("</body>", section + "\n</body>", 1)
+            else:
+                new = text + "\n" + section
+            stats["related_pages"] += 1
+            if new != text:
+                open(path, "w", encoding="utf-8").write(new)
+                stats["related_changed"] += 1
+    return stats
+
 def esc(s):
     return html.escape(s, quote=False)
 
@@ -729,6 +1025,9 @@ def main():
             work_pages[wid] = links
             stats["works_with_pages"] += 1
 
+    # --- Related-works cards at the foot of every body page ---
+    stats.update(inject_related_sections(works, arts, header_images, only=ONLY))
+
     # --- Self-check: every published work must have a body page ---
     published = [w for w in works if w["status"] == "published"]
     missing = []
@@ -759,4 +1058,12 @@ def main():
             print("WARNING: build_index.py not found beside gen.py; index not regenerated", file=sys.stderr)
 
 if __name__ == "__main__":
-    main()
+    if "--related-only" in sys.argv:
+        # Inject/update only the related-works sections of existing body
+        # pages (no manuscript regeneration, no index regeneration).
+        _works = list(csv.DictReader(open(os.path.join(REPO, "ledger/works.csv"), encoding="utf-8")))
+        _arts = list(csv.DictReader(open(os.path.join(REPO, "ledger/articles.csv"), encoding="utf-8")))
+        print(json.dumps(inject_related_sections(_works, _arts, load_header_images(),
+                                                 only=ONLY), ensure_ascii=False))
+    else:
+        main()

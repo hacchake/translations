@@ -11,7 +11,7 @@ Usage: build_index.py [repo_path]   (default: repo root relative to script)
 import csv, html, json, os, re, sys
 from collections import Counter, defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from gen import GENRES, genres_of, esc, CSS, GOATCOUNTER
+from gen import GENRES, genres_of, work_genres, esc, CSS, GOATCOUNTER
 
 REPO = sys.argv[1] if len(sys.argv) > 1 else os.path.abspath(
     os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
@@ -57,10 +57,8 @@ if os.path.isdir(_works_root):
         if os.path.isdir(_p):
             total_pages += sum(1 for f in os.listdir(_p) if f.endswith(".html"))
 
-def work_genres(w):
-    # 複数ジャンル所属（2026-12-28）。一致した全ジャンルを返す。
-    return genres_of(" ".join([w.get("title_ja", ""), w.get("title_orig", ""),
-                               w.get("author", ""), w.get("note", "")[:200]]))
+# work_genres は gen.py と共通（複数ジャンル所属、2026-12-28）。
+# 関連作品カードのジャンル判定と索引のジャンル判定を一致させるため。
 
 work_date = {}
 for a in arts:
