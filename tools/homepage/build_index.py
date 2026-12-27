@@ -11,7 +11,7 @@ Usage: build_index.py [repo_path]   (default: repo root relative to script)
 import csv, html, json, os, re, sys
 from collections import Counter, defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from gen import GENRES, genres_of, work_genres, esc, CSS, GOATCOUNTER
+from gen import GENRES, GENRE_GROUPS, genres_of, work_genres, esc, CSS, GOATCOUNTER
 
 REPO = sys.argv[1] if len(sys.argv) > 1 else os.path.abspath(
     os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
@@ -112,9 +112,19 @@ def cand_li(w):
     reg = w.get("region") or ""; era = w.get("era") or ""
     return f'<li data-genre="{esc(g)}" data-region="{esc(reg)}" data-era="{esc(era)}" data-search="{st}">{esc(w["title_ja"])} <span class="meta">[{esc(glabel)}]</span></li>'
 
+def _genre_button(g):
+    return (f'<button data-genre="{esc(g)}" onclick="setGenre(\'{esc(g)}\')">'
+            f'{esc(g)} (公開{genre_counts_pub.get(g,0)}／候補{genre_counts_cand.get(g,0)})</button>')
+
+# ジャンルは大分類の見出しの下に並べる（2026-12-28）。大分類に入っていない
+# ジャンルがあれば末尾に出して、ボタンが消えないようにする。
+_grouped = [g for _, gs in GENRE_GROUPS for g in gs]
 genre_buttons = "".join(
-    f'<button data-genre="{esc(g)}" onclick="setGenre(\'{esc(g)}\')">{esc(g)} (公開{genre_counts_pub.get(g,0)}／候補{genre_counts_cand.get(g,0)})</button>'
-    for g in GENRES if genre_counts.get(g, 0))
+    f'<div class="genre-group"><span class="meta">{esc(group)}:</span>'
+    + "".join(_genre_button(g) for g in gs if genre_counts.get(g, 0)) + "</div>"
+    for group, gs in GENRE_GROUPS if any(genre_counts.get(g, 0) for g in gs))
+genre_buttons += "".join(_genre_button(g) for g in GENRES
+                         if g not in _grouped and genre_counts.get(g, 0))
 region_buttons = "".join(
     f'<button data-region="{esc(r)}" onclick="setRegion(\'{esc(r)}\')">{esc(r)} ({region_counts.get(r,0)})</button>'
     for r in REGIONS if region_counts.get(r, 0))
@@ -135,6 +145,7 @@ index = f"""<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 input{{width:100%;padding:10px;font-size:16px;box-sizing:border-box}}
 .genres button,.sorts button,.regions button,.eras button{{font-size:14px;padding:5px 12px;margin:0 6px 8px 0;border:1px solid #5b2a86;background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer}}
 .genres button.on,.sorts button.on,.regions button.on,.eras button.on{{background:#5b2a86;color:#fff}}li{{margin:4px 0}}
+.genre-group{{margin:2px 0}}.genre-group .meta{{font-weight:bold;margin-right:8px}}
 #works li.work{{display:flex;gap:10px;align-items:flex-start;margin:8px 0;list-style:none}}
 #works{{padding-left:0}}
 .thumb{{width:96px;height:64px;object-fit:cover;border-radius:6px;flex:0 0 96px;background:#eee}}
