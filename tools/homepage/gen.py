@@ -2,7 +2,7 @@
 """Generate genre index + work body pages for GitHub Pages (docs/).
 Mechanical conversion only: manuscripts are transformed, not interpreted.
 """
-import csv, html, json, os, re, shutil, sys
+import csv, hashlib, html, json, os, re, shutil, struct, sys
 from collections import Counter, defaultdict
 
 _args = [a for a in sys.argv[1:] if not a.startswith("--")]
@@ -428,6 +428,105 @@ def load_header_images():
             return {}
     return {}
 
+def _file_md5(path):
+    try:
+        with open(path, "rb") as fh:
+            return hashlib.md5(fh.read()).hexdigest()
+    except OSError:
+        return None
+
+def _image_size(path):
+    """(width, height) for JPEG/PNG/GIF/WebP from the file header, else None."""
+    try:
+        with open(path, "rb") as fh:
+            head = fh.read(65536)
+    except OSError:
+        return None
+    if head[:8] == b"\x89PNG\r\n\x1a\n" and len(head) >= 24:
+        return struct.unpack(">II", head[16:24])
+    if head[:6] in (b"GIF87a", b"GIF89a") and len(head) >= 10:
+        return struct.unpack("<HH", head[6:10])
+    if head[:4] == b"RIFF" and head[8:12] == b"WEBP" and len(head) >= 30:
+        if head[12:16] == b"VP8X":
+            return (1 + int.from_bytes(head[24:27], "little"),
+                    1 + int.from_bytes(head[27:30], "little"))
+        return None
+    if head[:2] == b"\xff\xd8":  # JPEG: scan segments for a start-of-frame
+        i = 2
+        while i + 9 < len(head):
+            if head[i] != 0xFF:
+                i += 1
+                continue
+            marker = head[i + 1]
+            if marker in (0xC0, 0xC1, 0xC2):
+                height, width = struct.unpack(">HH", head[i + 5:i + 9])
+                return (width, height)
+            if marker in (0xD8, 0x01) or 0xD0 <= marker <= 0xD7:
+                i += 2
+                continue
+            seg_len = struct.unpack(">H", head[i + 2:i + 4])[0]
+            if seg_len < 2:
+                return None
+            i += 2 + seg_len
+    return None
+
+def _norm_caption(text):
+    text = html.unescape(text or "")
+    text = re.sub(r"^（図版[:：]", "", text)
+    text = re.sub(r"[）)]$", "", text)
+    return re.sub(r"[\s「」『』（）()・、。，．:：|｜/／\-—–_]+", "", text)
+
+def _caption_dice(a, b):
+    grams_a = {a[i:i + 2] for i in range(len(a) - 1)}
+    grams_b = {b[i:i + 2] for i in range(len(b) - 1)}
+    if not grams_a or not grams_b:
+        return 0.0
+    return 2 * len(grams_a & grams_b) / (len(grams_a) + len(grams_b))
+
+def header_is_opening_duplicate(entry, body_html, body_dir):
+    """True when the header picture is already the page's first body figure.
+
+    Headers are often taken from a work's first figure (cover, title page,
+    opening illustration), and page_html would then show the same picture
+    twice at the top: once as header-image, once as the body figure
+    (2026-12-27, 『マギの啓示』: header was a differently cropped copy of
+    note's opening figure, so the two also looked different). Suppress the
+    header figure in that case; the body figure stays in context and the
+    header file still serves as the index thumbnail.
+
+    Duplicate means either byte-identical files, or near-identical
+    captions (bigram Dice >= 0.85) AND matching aspect ratio (within 2%).
+    Caption alone is not enough: ポッジョ's header and opening figure share
+    the caption 「ポッジョ・ブラッチョリーニの肖像」 but are different
+    portraits, and their aspect ratios differ. Only the FIRST body figure
+    counts; the same picture reappearing later in the body is the
+    manuscript's own placement, not an opening duplication.
+    """
+    if not entry or not body_dir:
+        return False
+    m = re.search(r'<figure class="body-figure"><img src="([^"]+)" alt="([^"]*)"',
+                  body_html)
+    if not m:
+        return False
+    header_path = os.path.join(OUT, "assets", "headers", entry["file"])
+    body_path = os.path.normpath(os.path.join(body_dir, m.group(1)))
+    header_md5 = _file_md5(header_path)
+    if header_md5 and header_md5 == _file_md5(body_path):
+        return True
+    cap_header = _norm_caption(entry.get("caption", ""))
+    cap_body = _norm_caption(m.group(2))
+    if len(cap_header) < 8 or len(cap_body) < 8:
+        return False
+    if _caption_dice(cap_header, cap_body) < 0.85:
+        return False
+    size_header = _image_size(header_path)
+    size_body = _image_size(body_path)
+    if not size_header or not size_body or not size_header[1] or not size_body[1]:
+        return False
+    ratio_header = size_header[0] / size_header[1]
+    ratio_body = size_body[0] / size_body[1]
+    return abs(ratio_header - ratio_body) / ratio_body <= 0.02
+
 def header_html(entry):
     if not entry:
         return ""
@@ -441,7 +540,10 @@ def header_html(entry):
             f'loading="lazy" style="max-width:100%">'
             f'<figcaption class="meta">{cap}（{credit_html}／{lic}）</figcaption></figure>\n')
 
-def page_html(title, body_html, note_url=None, back="../../", header_entry=None):
+def page_html(title, body_html, note_url=None, back="../../", header_entry=None,
+              body_dir=None):
+    if header_is_opening_duplicate(header_entry, body_html, body_dir):
+        header_entry = None
     note = f'<p class="meta">note版: <a href="{note_url}">{note_url}</a></p>' if note_url else ""
     buttons = []
     if 'class="blk ja"' in body_html or "blk ja" in body_html:
@@ -544,7 +646,7 @@ def main():
         body = "\n".join(h for _, h in blocks)
         title = rv_title.get(part) or f"『リグ・ヴェーダ』{part}"
         outp = os.path.join(rv_dir, slug + ".html")
-        open(outp, "w", encoding="utf-8").write(page_html(title, body, rv_note.get(part), header_entry=header_images.get("rigveda")))
+        open(outp, "w", encoding="utf-8").write(page_html(title, body, rv_note.get(part), header_entry=header_images.get("rigveda"), body_dir=rv_dir))
         rv_links.append((part, f"works/rigveda/{slug}.html", rv_note.get(part, "")))
         stats["rigveda_pages"] += 1
         stats["blocks_orig"] += sum(1 for c, _ in blocks if c == "orig")
@@ -610,7 +712,7 @@ def main():
             used_slugs.add(slug)
             outp = os.path.join(wdir, slug + ".html")
             open(outp, "w", encoding="utf-8").write(
-                page_html(title, body, note_urls[0] if note_urls else None, header_entry=header_images.get(wid)))
+                page_html(title, body, note_urls[0] if note_urls else None, header_entry=header_images.get(wid), body_dir=wdir))
             links.append((base, f"works/{wid}/{slug}.html", note_urls[0] if note_urls else ""))
             stats["work_pages"] += 1
         if links:
