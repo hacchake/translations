@@ -125,6 +125,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Matthias_Gr%C3%BCnewald_-_Visit_of_St_Anthony_to_St_Paul_and_Temptation_of_St_Anthony_-_WGA10771.jpg"
  },
+ "arimayama-onsenki": {
+  "caption": "本文の初め。底本4コマの見開き。国立公文書館所蔵",
+  "credit": "国立公文書館",
+  "file": "arimayama-onsenki.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
+  "source_url": "https://www.digital.archives.go.jp/item/742257"
+ },
  "arlotto-motti-facezie": {
   "caption": "ピオヴァーノ・アルロットの悪戯（バルダッサーレ・フランチェスキーニ作）",
   "credit": "Baldassarre Franceschini",
@@ -1196,6 +1203,13 @@
   "license": "free-license（京都大学貴重資料デジタルアーカイブ・二次利用自由）",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00011899"
  },
+ "katsuoji-engi": {
+  "caption": "本文の書き出し。左の丁に「攝津國勝尾寺縁起」とある。『摂津徴』（国立公文書館所蔵",
+  "credit": "国立公文書館",
+  "file": "katsuoji-engi.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
+  "source_url": "https://www.digital.archives.go.jp/item/741055"
+ },
  "keiran-dakini": {
   "caption": "比叡山延暦寺の阿弥陀堂",
   "credit": "Zairon",
@@ -2239,6 +2253,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Kircher_Tree_of_Life.png"
  },
+ "setsuyo-ochiboshu": {
+  "caption": "本文の初め「大坂錦城之事」。底本3コマの見開き。国立公文書館所蔵",
+  "credit": "国立公文書館",
+  "file": "setsuyo-ochiboshu.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
+  "source_url": "https://www.digital.archives.go.jp/item/742259"
+ },
  "shakushi-nijushiko": {
   "caption": "釈氏二十四孝（原稿フォルダのヘッダー画像：shakushi-nijushiko/shakushi-nijushiko-header.jpg）",
   "credit": "京都大学貴重資料デジタルアーカイブ（大惣本 RB00036538・全30コマ・画像のみ・free-license）",
@@ -2560,6 +2581,20 @@
   "file": "sumisen-zukai.jpg",
   "license": "パブリックドメイン（free-license）",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00036602"
+ },
+ "sumiyoshi-nenchu-gyoji": {
+  "caption": "本文の書き出し。左の丁に「住吉大神宮年中行事」とある。『摂津徴』（国立公文書館所蔵",
+  "credit": "国立公文書館",
+  "file": "sumiyoshi-nenchu-gyoji.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
+  "source_url": "https://www.digital.archives.go.jp/file/1248023"
+ },
+ "sumiyoshi-shoshinji-shidai": {
+  "caption": "本文の初め。底本3コマの見開き。国立公文書館所蔵",
+  "credit": "国立公文書館",
+  "file": "sumiyoshi-shoshinji-shidai.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
+  "source_url": "https://www.digital.archives.go.jp/item/741655"
  },
  "survantsyants-armenian-tales": {
   "caption": "アルメニア語写本の見開き（15世紀）",
@@ -2911,6 +2946,13 @@
   "license": "原典PD。画像は所蔵表示とサイトへのリンクで二次利用自由（京都大学貴重資料デジタルアーカイブ free-license）",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00009269"
  },
+ "yu-naniwa-ki": {
+  "caption": "『遊難波記』の初め。右から二行めに有賀長伯の名がある。底本3コマの左の丁。国立公文書館所蔵",
+  "credit": "国立公文書館",
+  "file": "yu-naniwa-ki.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
+  "source_url": "https://www.digital.archives.go.jp/item/741235"
+ },
  "yugashijiron-digest": {
   "caption": "弥勒と脇侍の石碑（500年、北魏）",
   "credit": "The Cleveland Museum of Art",
@@ -2946,53 +2988,25 @@
   "license": "自由利用（free-license）",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00025224"
  },
+ "zagaki": {
+  "caption": "本文の始まり「讀書法」。底本2コマの見開き（左の丁）。『坐臥記』（島根大学附属図書館所蔵）（原稿フォルダの図版画像）",
+  "credit": "島根大学附属図書館 桑原文庫",
+  "file": "zagaki.jpg",
+  "license": "原典PD。画像はSUL-Open-NoC（所蔵館表示とサイトへのリンクで二次利用自由）",
+  "source_url": "https://da.lib.shimane-u.ac.jp/content/ja/787"
+ },
+ "zamagu-koki": {
+  "caption": "頼朝の名のある寄進状二通、第七（右）と第八（左）。底本8コマの見開き。国立公文書館所蔵『摂津徴』所収「座摩宮古記」（原稿フォルダの図版画像）",
+  "credit": "国立公文書館デジタルアーカイブ 内閣文庫『摂津徴』218-0038-0005",
+  "file": "zamagu-koki.jpg",
+  "license": "原典PD。国立公文書館デジタルアーカイブ：複製・改変・再配布自由、申請不要、出典明示推奨",
+  "source_url": "https://www.digital.archives.go.jp/item/741847"
+ },
  "zenkoji-nyorai-ryakuengi": {
   "caption": "善光寺如来略縁起（原稿フォルダのヘッダー画像：zenkoji-nyorai-ryakuengi/zenkoji-nyorai-ryakuengi-header.jpg）",
   "credit": "京都大学貴重資料デジタルアーカイブ（谷村文庫 RB00009255） https://rmda.kulib.kyoto-u.ac.jp/item/rb00009255",
   "file": "zenkoji-nyorai-ryakuengi.jpg",
   "license": "free-license（京都大学貴重資料デジタルアーカイブ二次利用自由）",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00009255"
- },
- "arimayama-onsenki": {
-  "caption": "本文の初め。底本4コマの見開き。国立公文書館所蔵",
-  "credit": "国立公文書館",
-  "file": "arimayama-onsenki.jpg",
-  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
-  "source_url": "https://www.digital.archives.go.jp/item/742257"
- },
- "katsuoji-engi": {
-  "caption": "本文の書き出し。左の丁に「攝津國勝尾寺縁起」とある。『摂津徴』（国立公文書館所蔵",
-  "credit": "国立公文書館",
-  "file": "katsuoji-engi.jpg",
-  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
-  "source_url": "https://www.digital.archives.go.jp/item/741055"
- },
- "setsuyo-ochiboshu": {
-  "caption": "本文の初め「大坂錦城之事」。底本3コマの見開き。国立公文書館所蔵",
-  "credit": "国立公文書館",
-  "file": "setsuyo-ochiboshu.jpg",
-  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
-  "source_url": "https://www.digital.archives.go.jp/item/742259"
- },
- "sumiyoshi-nenchu-gyoji": {
-  "caption": "本文の書き出し。左の丁に「住吉大神宮年中行事」とある。『摂津徴』（国立公文書館所蔵",
-  "credit": "国立公文書館",
-  "file": "sumiyoshi-nenchu-gyoji.jpg",
-  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
-  "source_url": "https://www.digital.archives.go.jp/file/1248023"
- },
- "sumiyoshi-shoshinji-shidai": {
-  "caption": "本文の初め。底本3コマの見開き。国立公文書館所蔵",
-  "credit": "国立公文書館",
-  "file": "sumiyoshi-shoshinji-shidai.jpg",
-  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
-  "source_url": "https://www.digital.archives.go.jp/item/741655"
- },
- "yu-naniwa-ki": {
-  "caption": "『遊難波記』の初め。右から二行めに有賀長伯の名がある。底本3コマの左の丁。国立公文書館所蔵",
-  "credit": "国立公文書館",
-  "file": "yu-naniwa-ki.jpg",
-  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
-  "source_url": "https://www.digital.archives.go.jp/item/741235"
  }
 }
