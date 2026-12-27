@@ -69,6 +69,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Egyptian_Mummy_%26_Sarcophagus_Lid_(48464764551).jpg"
  },
+ "amanoya-kayano-den": {
+  "caption": "『天野屋利兵衛伝』の初め。底本1コマの左の丁。国立公文書館所蔵。（原稿フォルダの図版画像）",
+  "credit": "国立公文書館 内閣文庫『摂津徴』 萱野三平伝 218-0038-0072",
+  "file": "amanoya-kayano-den.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、申請不要、出典明示推奨（2026-12-23確認）。原典PD",
+  "source_url": "https://www.digital.archives.go.jp/item/742268"
+ },
  "amatsunorito-ko": {
   "caption": "大祓太詔刀考（天津祝詞考）（原稿フォルダのヘッダー画像：amatsunorito-ko/amatsunorito-ko-header.jpg）",
   "credit": "京都大学貴重資料デジタルアーカイブ（谷村文庫 RB00009129）https://rmda.kulib.kyoto-u.ac.jp/item/rb00009129",
@@ -790,6 +797,13 @@
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/75347"
  },
+ "hanyu-hachiman-engi": {
+  "caption": "縁起の初め。底本4コマの左の丁。京都大学附属図書館所蔵。（原稿フォルダの図版画像）",
+  "credit": "京都大学附属図書館 谷村文庫 RB00009150",
+  "file": "hanyu-hachiman-engi.jpg",
+  "license": "京都大学貴重資料デジタルアーカイブ：二次利用自由（所蔵表示） https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license（2026-12-23確認）。原典PD",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/RB00009150"
+ },
  "harte-christmas-gift-rupert": {
   "caption": "ブレット・ハート（ナポレオン・サロニー撮影）",
   "credit": "Napoleon Sarony / Adam Cuerden",
@@ -1217,6 +1231,13 @@
   "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
   "source_url": "https://www.digital.archives.go.jp/item/741055"
  },
+ "keichu-gyojitsu": {
+  "caption": "伝の初め。底本1コマの左の丁。国立公文書館所蔵。（原稿フォルダの図版画像）",
+  "credit": "国立公文書館 内閣文庫『摂津徴』",
+  "file": "keichu-gyojitsu.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、申請不要、出典明示推奨（2026-12-23確認）。原典PD",
+  "source_url": "https://www.digital.archives.go.jp/item/742266"
+ },
  "keiran-dakini": {
   "caption": "比叡山延暦寺の阿弥陀堂",
   "credit": "Zairon",
@@ -1266,6 +1287,13 @@
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Kinojo,_enkei-2.jpg"
  },
+ "kinai-chika-ki": {
+  "caption": "『畿内治河記』の初め。題の次の行に「白石　新井君美　著」とある。底本1コマの左の丁。国立公文書館所蔵。（原稿フォルダの図版画像）",
+  "credit": "国立公文書館 内閣文庫『摂津徴』 218-0038（巻二十八）",
+  "file": "kinai-chika-ki.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、申請不要、出典明示推奨（2026-12-23確認）。原典PD",
+  "source_url": "https://www.digital.archives.go.jp/item/742262"
+ },
  "kintosho": {
   "caption": "佐渡・正法寺の世阿弥の石の腰掛け",
   "credit": "Wakuwaku99",
@@ -1314,6 +1342,13 @@
   "file": "kobo-zenshu-14.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Kobo_Daishi_Kukai_(%E7%A9%BA%E6%B5%B7)_shrine_-_Kanchi-in_-_Toji_-_Kyoto,_Japan_-_DSC07103.jpg"
+ },
+ "kojima-wakasa-osaka-monogatari": {
+  "caption": "『幸島若狭大坂物語』の初め。底本1コマの左の丁。国立公文書館所蔵。（原稿フォルダの図版画像）",
+  "credit": "国立公文書館 内閣文庫『摂津徴』 218-0038-0093",
+  "file": "kojima-wakasa-osaka-monogatari.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、申請不要、出典明示推奨（2026-12-23確認）。原典PD",
+  "source_url": "https://www.digital.archives.go.jp/item/740687"
  },
  "kokon-youmikou": {
   "caption": "鰐口の妖怪（江戸時代）",
@@ -1560,6 +1595,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:CADAL02000553_%E8%A6%93%E7%87%88%E5%9B%A0%E8%A9%B1.djvu"
  },
+ "mikagegatani-sairei-engi": {
+  "caption": "縁起の初め。底本2コマの左の丁。京都大学附属図書館所蔵。（原稿フォルダの図版画像）",
+  "credit": "京都大学附属図書館 平松文庫 5/コ/1 RB00006118",
+  "file": "mikagegatani-sairei-engi.jpg",
+  "license": "京都大学貴重資料デジタルアーカイブ：二次利用自由（所蔵表示） https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license（2026-12-23確認）。原典PD",
+  "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/RB00006118"
+ },
  "minakata-kumagusu": {
   "caption": "十二支図（岸駒、18世紀末〜19世紀初）",
   "credit": "岸駒",
@@ -1734,6 +1776,20 @@
   "file": "nakatomi-harae-suikaden.jpg",
   "license": "CC BY 4.0",
   "source_url": "https://touda.tohoku.ac.jp/collection/database/library/10050020000343"
+ },
+ "nakayamadera-raiyuki": {
+  "caption": "『摂州河邊郡紫雲山中山寺来由記』の初め。底本1コマの左の丁。国立公文書館所蔵。（原稿フォルダの図版画像）",
+  "credit": "国立公文書館 内閣文庫『摂津徴』 218-0038-0035",
+  "file": "nakayamadera-raiyuki.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、申請不要、出典明示推奨（2026-12-23確認）。原典PD",
+  "source_url": "https://www.digital.archives.go.jp/item/742065"
+ },
+ "naniwa-kyuchi-ko": {
+  "caption": "若山棐の序の初め。底本3コマの左の丁。国立公文書館所蔵。（原稿フォルダの図版画像）",
+  "credit": "国立公文書館 内閣文庫『摂津徴』 218-0038-0042",
+  "file": "naniwa-kyuchi-ko.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、申請不要、出典明示推奨（2026-12-23確認）。原典PD",
+  "source_url": "https://www.digital.archives.go.jp/item/742069"
  },
  "narbut-ukrainska-abetka": {
   "caption": "ナルブト『ウクライナ文字絵本』 表紙（原稿フォルダの元画像：narbut-ukrainska-abetka/images/cover-front.jpg）",
@@ -2126,6 +2182,13 @@
   "file": "ryuju-gomyoron.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Nagarjuna_Conqueror_of_the_Serpent.jpg"
+ },
+ "saisei-kiko-kiso": {
+  "caption": "日記の初め。底本1コマの左の丁。国立公文書館所蔵。（原稿フォルダの図版画像）",
+  "credit": "国立公文書館 内閣文庫『摂津徴』",
+  "file": "saisei-kiko-kiso.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、申請不要、出典明示推奨（2026-12-23確認）。原典PD",
+  "source_url": "https://www.digital.archives.go.jp/item/742261"
  },
  "saishigyoku-zayumei": {
   "caption": "行草書の掛軸（清代、1660〜1709年頃、中国）",
@@ -2588,6 +2651,13 @@
   "file": "sumisen-zukai.jpg",
   "license": "パブリックドメイン（free-license）",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00036602"
+ },
+ "sumiyoshi-kiko": {
+  "caption": "『住吉紀行』の初め。題の次の行に「藤原實隆」とある。底本1コマの左の丁。国立公文書館所蔵。（原稿フォルダの図版画像）",
+  "credit": "国立公文書館 内閣文庫『摂津徴』 218-0038-0060",
+  "file": "sumiyoshi-kiko.jpg",
+  "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、申請不要、出典明示推奨（2026-12-23確認）。原典PD",
+  "source_url": "https://www.digital.archives.go.jp/item/742263"
  },
  "sumiyoshi-nenchu-gyoji": {
   "caption": "本文の書き出し。左の丁に「住吉大神宮年中行事」とある。『摂津徴』（国立公文書館所蔵",
