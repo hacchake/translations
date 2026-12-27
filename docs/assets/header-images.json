@@ -846,6 +846,13 @@
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hercules_and_Cerberus-_Hercules_grasps_the_collar_of_Cerberus,_two_demons_appear_at_left,_from_the_series_%27The_Labors_of_Hercules%27_MET_DP832522.jpg"
  },
+ "herczeg-mesek": {
+  "caption": "表紙。白樺の枝に座る少年と、巣を守るカササギの色刷りの絵。中ほどに題名と著者名、下に出版社名。底本の前表紙（原稿フォルダの図版画像 cover-front.jpg、note第1回冒頭図版と同一ファイル）",
+  "credit": "Herczeg Ferenc『Mesék』底本表紙、Mühlbeck Károly画",
+  "file": "herczeg-mesek.jpg",
+  "license": "著者・画家とも著作権切れ",
+  "source_url": "https://www.gutenberg.org/ebooks/77540"
+ },
  "hermetic-arcanum": {
   "caption": "ヘルメス・トリスメギストスとしてのメルクリウス（エッチング）",
   "credit": "Wellcome Collection",
@@ -1076,6 +1083,13 @@
   "file": "issai-chi-komyo-sennin-kyo.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Standing_Bodhisattva_Maitreya_(Buddha_of_the_Future).jpg"
+ },
+ "iwaya-nihon-otogibanashi": {
+  "caption": "表紙。赤い大理石模様の地に、恩地孝四郎の図案による馬の郷土玩具を中央へ据える。底本1コマ（原稿フォルダの図版画像 cover-front.jpg、note冒頭図版と同一ファイル）",
+  "credit": "巌谷小波『日本お伽噺集』（1927）底本表紙、装幀・恩地孝四郎。国立国会図書館デジタルコレクション pid 1168122",
+  "file": "iwaya-nihon-otogibanashi.jpg",
+  "license": "インターネット公開（保護期間満了）",
+  "source_url": "https://dl.ndl.go.jp/info:ndljp/pid/1168122"
  },
  "izumo-jinja-junpaiki": {
   "caption": "出雲大社ほとほと祭（歌川広重『六十余州名所図会』）",
@@ -1524,6 +1538,13 @@
   "file": "macaria.jpg",
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/752033"
+ },
+ "macmillan-canadian-wonder-tales": {
+  "caption": "灰茶色の布の表紙。緑の文字の題名と著者名、記号を並べた輪のなかに羽根飾りの横顔。左上に図書館のラベルが貼られている。底本の前表紙（原稿フォルダの図版画像 cover-front.jpg、note第1回冒頭図版と同一ファイル）",
+  "credit": "Cyrus Macmillan『Canadian Wonder Tales』底本表紙、George Sheringham画",
+  "file": "macmillan-canadian-wonder-tales.jpg",
+  "license": "著者・画家とも著作権切れ",
+  "source_url": "https://www.fadedpage.com/showbook.php?pid=20080705"
  },
  "maier-subtle-allegory": {
   "caption": "錬金術の秘密についての精妙な寓意（原稿フォルダのヘッダー画像：maier-subtle-allegory/images/title-1893.jpg）",
@@ -2666,6 +2687,13 @@
   "license": "PDM",
   "source_url": "https://github.com/hacchake/translations/tree/main/spee-cautio-criminalis"
  },
+ "steel-tales-of-punjab": {
+  "caption": "前の表紙。紺色の無地の布で、左上に図書館のバーコード札。底本画像0（原稿フォルダの図版画像 cover-front.jpg、note第1回冒頭図版と同一ファイル）",
+  "credit": "Flora Annie Steel『Tales of the Punjab』底本表紙、J. Lockwood Kipling画",
+  "file": "steel-tales-of-punjab.jpg",
+  "license": "著者・画家とも著作権切れ",
+  "source_url": "https://digital.library.upenn.edu/women/steel/punjab/punjab.html"
+ },
  "suika-o-shinsetsu": {
   "caption": "垂加翁神説（山崎闇斎）（原稿フォルダのヘッダー画像：suika-o-shinsetsu/suika-o-shinsetsu-header.jpg）",
   "credit": "国立公文書館デジタルアーカイブ 内閣文庫『片玉集』巻11（請求番号 217-0026-0058） https://www.digital.archives.go.jp/item/729628 ／神道大系 論説編12 垂加神道 上（1984）",
@@ -3015,6 +3043,13 @@
   "file": "weyer-praestigiis.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Johann_Weyer.png"
+ },
+ "wilhelm-chinese-fairy-book": {
+  "caption": "表紙。黄色い布に、赤い竜と、緑の額に金で入れた書名。底本と同じ本のニューヨーク公共図書館所蔵本の前の表紙（原稿フォルダの図版画像 cover-front.jpg、note第1回冒頭図版と同一ファイル）",
+  "credit": "Richard Wilhelm編『The Chinese Fairy Book』底本表紙、George W. Hood画",
+  "file": "wilhelm-chinese-fairy-book.jpg",
+  "license": "著者・英訳者・画家とも没後70年経過",
+  "source_url": "https://archive.org/details/cu31924023482338"
  },
  "wilkins-wind-rose-bush": {
   "caption": "メアリー・E・ウィルキンズ・フリーマン",
