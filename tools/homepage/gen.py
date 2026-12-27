@@ -1,0 +1,650 @@
+#!/usr/bin/env python3
+"""Generate genre index + work body pages for GitHub Pages (docs/).
+Mechanical conversion only: manuscripts are transformed, not interpreted.
+"""
+import csv, html, json, os, re, shutil, sys
+from collections import Counter, defaultdict
+
+_args = [a for a in sys.argv[1:] if not a.startswith("--")]
+REPO = _args[0] if _args else os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+ONLY = None
+for _a in sys.argv[1:]:
+    if _a.startswith("--only="):
+        ONLY = set(_a.split("=", 1)[1].split(","))
+NO_INDEX = "--no-index" in sys.argv
+OUT = os.path.join(REPO, "docs")
+RIGVEDA_LOCAL = os.path.expanduser("~/workspace/rigveda/publish")
+GOATCOUNTER = '<script data-goatcounter="https://hacchake.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
+
+GENRE_RULES = [
+    # 戯曲も形式ジャンルなので伝統ジャンルより優先（2026-12-20追加の戯曲候補46作等）。「伝奇」は中国説話のジャンル名でもあるので単独では入れない。
+    ('戯曲', '戯曲|喜劇|悲劇|道徳劇|奇跡劇|典礼劇|影絵劇|雑劇|笑劇|史劇|歴史劇|寓話劇|風刺劇|舞踊劇|能楽|狂言記|演劇|劇作'),
+    # 笑い話は形式ジャンルなので伝統ジャンルより優先（ホジャ・アルロット等）
+    ('笑い話', '笑話|笑い話|冗談|滑稽|とんち|愚者譚|ほら話|機知|愉快な話|愉快な物語|jests|facetiae|facezie|merry tales|mery talys|gotham|ホジャ|ナスレッディン|アルロット|arlotto|スコッギン|scoggin|ジョー・ミラー|joe miller|ラーレの書|lalebuch|シルト市民|ティモネダ|timoneda|宴会荒らし|けちんぼ|ジュハ|アブー・ナワース|シ・カバヤン|アルダル|テナーリ|ビールバル|ゴーパール|ハーシェレ|インジリ|ベクタシ|ミュンヒハウゼン|munchausen|広笑府|笑林|雪濤諧史|諧鐸|禦眠楯|村談解頤|フィグリキ|figliki|諧謔|いたずら|民衆の笑い|トールテール|サッケッティ|trecentonovelle|デ・ペリエ|デュ・ファイユ|庭の集い|gartengesellschaft|floresta española|ボンデソン|リーマスおじさん|uncle remus|マカーマート|悪漢譚'),
+    # 単独の「仏」は「仏語」に一致し、「瞑想」はデカルト／ヴォルネー等の題名にも現れるため入れない（2026-12-23、ヴォルネー『廃墟』が仏教に誤判定された）。
+    ('仏教', '仏教|仏典|仏伝|仏陀|仏性|仏法|仏像|仏寺|仏塔|仏画|仏国|仏種|仏般|仏説|仏名|仏頂|仏心|経論|大蔵|菩薩|禅|密教|空海|瑜伽|唯識|中論|般若|法華|華厳|浄土|天台|真言|曼荼羅|金剛|理趣|起信|僧|寺|釈迦|釈尊|阿弥陀|観音|地蔵|弥勒|龍樹|世親|無著|玄奘|鳩摩羅什|ダルマ|サンガ|涅槃|悟り|ヨーガ|yoga|buddh|sutra|tantra.*buddh|zen'),
+    # 2026-12-26細分化: 旧「東アジア」から神道・修験を分離
+    ('神道・修験', '神道|修験|山伏|神社|神宮|大祓|祓詞|祝詞|神祇|神代|天照|スサノオ|素戔嗚|大国主|伊勢|吉田兼倶|吉田兼見|平田篤胤|本居宣長|賀茂真淵|垂加|卜部|両部神道|唯一神道|神名|神号|牛頭天王|役行者|蔵王|熊野|英彦山|大峰|葛城|白山|shinto|shugen'),
+    ('ヒンドゥー・インド', 'ヴェーダ|ウパニシャッド|プラーナ|ギーター|マハーバーラタ|ラーマーヤナ|ヒンドゥー|シヴァ|ヴィシュヌ|クリシュナ|ソーマ|インドラ|アグニ|サンスクリット|ブラーフマナ|アーラニヤカ|シャンカラ|ラーマーヌジャ|タントラ|カーリー|デーヴィー|リグ|アタルヴァ|サーンキヤ|ヴェーダーンタ|vedic|veda|upanishad|purana|gita|hindu|shiva|vishnu|krishna|sanskrit'),
+    ('イスラム・スーフィー', 'イスラム|クルアーン|コーラン|スーフィー|ルーミー|イブン|アラビー|ガザーリー|マホメット|ムハンマド|アッラー|ペルシア|ニザーミー|アッタール|ハーフェズ|サアディー|ジャーミー|シャブスタリー|ファーラービー|スィーナー|ビールーニー|フワーリズミー|サドラー|islam|sufi|rumi|quran|persian|arabic'),
+    ('ユダヤ・カバラ', 'ユダヤ|カバラ|セフェル|ゾーハル|タルムード|ミシュナー|トーラー|ヘブライ|イェツィラー|バーヒール|マイモニデス|jewish|kabbalah|hebrew|zohar|talmud|torah'),
+    ('キリスト教', 'キリスト|聖書|福音|教会|修道|神学|アウグスティヌス|トマス|ディオニュシオス|エックハルト|神秘主義|christian|bible|gospel|church|theology'),
+    ('ギリシア・ローマ', 'ギリシア|ギリシャ|プラトン|アリストテレス|プロクロス|ポルピュリオス|イアンブリコス|ヘルメス|ローマ|ラテン|ピタゴラス|ソクラテス|ホメーロス|イリアス|オデュッセイア|greek|roman|plato|aristotle|hermes|latin'),
+    # 2026-12-26細分化: 旧「東アジア」から分離
+    ('道教・儒教', '道教|老子|荘子|儒教|孔子|孟子|荀子|易経|黄庭|内丹|張伯端|朱子|陽明|四書|五経|論語|tao|confuci'),
+    # 2026-12-26細分化: 旧「東アジア」から分離
+    ('日本古典・民俗', '古事記|日本書紀|万葉|源氏|平家|風姿花伝|世阿弥|南方熊楠|柳田|折口|民俗|和歌|俳諧|連歌|歌学|国学|japan'),
+    # 2026-12-26細分化: 旧「オカルト・秘教」から分離
+    ('錬金術', '錬金|賢者の石|パラケルスス|paracelsus|philaleth|sendivogius|金属の|金属と|化学的真理|化学の新しい光|alchem|エメラルド・タブレット|emerald tablet'),
+    ('オカルト・秘教', '魔術|錬金|薔薇十字|フリーメイソン|神智学|オカルト|秘教|占星|タロット|アグリッパ|パラケルスス|フラッド|ディー|ウェイト|クロウリー|ブラヴァツキー|magic|occult|alchem|rosicrucian|theosoph|astrolog|tarot|hermetic|悪魔学|魔女|demonolog|witch|ジオマンシー|geomancy|エリファス|dion fortune|秘儀|黄金の夜明け|golden dawn'),
+    ('エジプト・古代近東', 'エジプト|ピラミッド|死者の書|メソポタミア|シュメール|バビロン|ゾロアスター|アヴェスター|パフラヴィー|イラン|egypt|pyramid|zoroastr|avesta'),
+    # 2026-12-26細分化: 旧「昔話・神話・伝説」を分割
+    ('絵本・児童文学', '絵本・児童文学'),
+    ('昔話', '民話|昔話|folk-?tales|fairy tales|妖精物語|おとぎ話|童話'),
+    # 2026-12-26細分化: 旧「昔話・神話・伝説」を分割
+    ('神話・伝説', '神話|伝説|サガ|saga|説話集|物語集|枠物語|寓話|fables|志怪|野談|逸話集|アナンシ|コヨーテ譚|英雄譚|武勲詩|騎士道|folk ?lore|妖精'),
+    # 2026-12-26細分化: 旧「その他」から分離
+    ('哲学', '哲学|形而上|存在の本性|宇宙意識|不死|マクタガート|ウィリアム・ジェイムズ|デカルト|カント|スピノザ|ライプニッツ|ヒューム|バークリー|ショーペンハウアー|ニーチェ|キルケゴール|ベルクソン|ホワイトヘッド|ウィトゲンシュタイン|現象学|実存|倫理学|論理学|認識論|philosoph|metaphysic'),
+    # 2026-12-26細分化: 旧「その他」から分離。「化学」単独は錬金術と紛れるため入れない
+    ('科学・博物', '天文|暦学|暦法|博物|動物誌|植物誌|鉱物|医学|解剖|生理学|物理学|数学|幾何|算術|自然誌|ダーウィン|進化論|astronom|botan|zoolog|anatom|mathemat|geometr|natural history'),
+    # 2026-12-26細分化: 旧「その他」から分離
+    ('歴史・地誌・旅行', '歴史|年代記|地誌|風土記|旅行記|紀行|探検|航海記|名所|旧跡|略史|府志|県志|郡誌|縁起|来歴|chronicle|history of|travels|voyage'),
+    # 2026-12-26細分化: 旧「その他」から分離
+    ('文学・詩・物語', '詩集|叙事詩|抒情詩|歌集|小説|物語|ロマンス|sonnet|poems|poetry|novel|romance'),
+]
+GENRES = [g for g, _ in GENRE_RULES] + ["その他"]
+
+def genre_of(text):
+    t = text.lower()
+    # 台帳の登録バッチ名は作品自体の分類ではないので除く
+    # （「伝説・昔話・笑話」一括登録の叙事詩・神話まで笑い話にしないため）
+    for batch in ("伝説・昔話・笑話", "各国笑話集", "昔話・笑話系", "magic_pothos3723"):
+        t = t.replace(batch, "")
+    t = re.sub(r"https?://\S+", "", t)
+    for g, pat in GENRE_RULES:
+        if re.search(pat, t, re.I):
+            return g
+    return "その他"
+
+def esc(s):
+    return html.escape(s, quote=False)
+
+def inline(s):
+    s = esc(s)
+    # Figure embeds: render as an image with its caption (alt) below it.
+    # The image file must sit beside the generated page (docs/works/<id>/).
+    s = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)\)",
+               r'<img src="\2" alt="\1" loading="lazy" style="max-width:100%">'
+               r'<br><span class="meta">\1</span>', s)
+    s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2">\1</a>', s)
+    s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
+    s = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<em>\1</em>", s)
+    s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
+    return s
+
+# Block classes: orig (原典) / ja (日本語訳) / en (英語訳・英語原文) / kana / comment / other
+LABEL_CLASS = [
+    (r"^【(英訳|英語訳|英語原文|原文\s*[（(]英[語訳][）)])】\s*(.*)$", "en"),
+    (r"^【(原文|原典)(?:\s*[（(][^）)]*[）)])?】\s*(.*)$", "orig"),
+    (r"^【(音韻|読み|カナ)[^】]*】\s*(.*)$", "kana"),
+    (r"^【(翻刻原文|翻刻|書き下し文|書き下し)】\s*(.*)$", "orig"),
+    (r"^【(日本語訳|逐語訳|現代語訳|訳文)】\s*(.*)$", "ja"),
+    (r"^【(語釈・解説|語釈|解説|補足|現代的解説)】\s*(.*)$", "comment"),
+    (r"^(?:[-*]\s*)?\*\*(語釈・解説|語釈|解説|補足|現代的解説)[:：]?\*\*\s*[:：]?\s*(.*)$", "comment"),
+    (r"^(?:[-*]\s*)?(語釈・解説|語釈|解説|補足|現代的解説)\s*[:：]\s*(.+)$", "comment"),
+    (r"^(?:[-*]\s*)?(語釈・解説|語釈|解説|補足|現代的解説)\s*[:：]?\s*$", "comment"),
+    (r"^(?:[-*]\s*)?\*\*(英訳|英語訳|英語原文|原文\s*[（(]英[語訳][）)])[:：]?\*\*\s*[:：]?\s*(.*)$", "en"),
+    (r"^(?:[-*]\s*)?\*\*(原文|原典)(?:\s*[（(][^）)]*[）)])?[:：]?\*\*\s*[:：]?\s*(.*)$", "orig"),
+    (r"^(?:[-*]\s*)?\*\*(音韻|読み|カナ)[^:*：]*[:：]?\*\*\s*[:：]?\s*(.*)$", "kana"),
+    (r"^(?:[-*]\s*)?\*\*(翻刻原文|翻刻|書き下し文|書き下し)[:：]?\*\*\s*[:：]?\s*(.*)$", "orig"),
+    (r"^(?:[-*]\s*)?\*\*(日本語訳|逐語訳|現代語訳|訳文|訳)[:：]?\*\*\s*[:：]?\s*(.*)$", "ja"),
+    (r"^(?:[-*]\s*)?(英訳|英語訳|英語原文|原文\s*[（(]英[語訳][）)])\s*[:：]\s*(.+)$", "en"),
+    (r"^(?:[-*]\s*)?(原文|原典)(?:\s*[（(][^）)]*[）)])?\s*[:：]\s*(.+)$", "orig"),
+    (r"^(?:[-*]\s*)?(音韻|読み|カナ)(?:\s*\(カナ\))?\s*[:：]\s*(.+)$", "kana"),
+    (r"^(?:[-*]\s*)?(翻刻原文|翻刻|書き下し文|書き下し)(?:\s*[（(][^）)]*[）)])?\s*[:：]\s*(.+)$", "orig"),
+    (r"^(?:[-*]\s*)?(日本語訳|逐語訳|現代語訳|訳文)(?:\s*[（(][^）)]*[）)])?\s*[:：]\s*(.+)$", "ja"),
+    (r"^(?:[-*]\s*)?(英訳|英語訳|英語原文|原文\s*[（(]英[語訳][）)])\s*[:：]?\s*[:：]?\s*$", "en"),
+    (r"^(?:[-*]\s*)?(原文|原典)(?:\s*[（(][^）)]*[）)])?\s*[:：]?\s*$", "orig"),
+    (r"^(?:[-*]\s*)?(音韻|読み|カナ)(?:\s*\(カナ\))?\s*[:：]?\s*$", "kana"),
+    (r"^(?:[-*]\s*)?(翻刻原文|翻刻|書き下し文|書き下し)(?:\s*[（(][^）)]*[）)])?\s*[:：]?\s*[:：]?\s*$", "orig"),
+    (r"^(?:[-*]\s*)?(日本語訳|逐語訳|現代語訳|訳文)(?:\s*[（(][^）)]*[）)])?\s*[:：]?\s*[:：]?\s*$", "ja"),
+]
+
+def _is_english_dominant(text):
+    """True when a block is mostly Latin letters with little Japanese.
+    Used for unqualified 原文 headings whose base text is an English
+    translation (e.g. Nasreddin Khoja from Barnham 1923)."""
+    latin = len(re.findall(r"[A-Za-z]", text))
+    japanese = len(re.findall(r"[\u3040-\u30ff\u4e00-\u9fff]", text))
+    if not (latin >= 40 and latin > japanese * 4):
+        return False
+    # Require English function words so IAST / other romanised originals
+    # (Sanskrit, Pali, Twi in Latin script) stay classified as orig.
+    words = re.findall(r"[a-z']+", text.lower())
+    stop = {"the", "and", "of", "to", "was", "he", "she", "it", "in", "a",
+            "an", "that", "had", "with", "for", "you", "his", "her", "they",
+            "said", "when", "then", "but", "not", "on", "at", "by", "from"}
+    strong = {"the", "and", "of", "to", "was", "that", "with", "for",
+              "said", "when", "then", "but", "from", "had", "his", "her",
+              "they", "you", "not", "were", "are", "have", "this"}
+    return (sum(1 for w in words if w in stop) >= 3
+            and len(set(words) & strong) >= 2)
+
+def md_to_blocks(text, figure_files=None):
+    """Return list of (cls, html) blocks. cls: orig/ja/en/kana/comment/other/heading"""
+    # Strip HTML comments: manuscripts carry work memos in them
+    # (作業メモ（note本文には含めない） etc.) that must not reach the page.
+    text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    lines = text.splitlines()
+    blocks = []
+    i = 0
+    in_comment = False
+    pending = None  # class for following plain paragraphs (label-only lines)
+    unit_stage = 0  # 段落/発話 unit: 1=next plain para is transcription/original, 2=next is modern translation
+    _fig_queue = list(figure_files or [])  # captions without file: get figures in order
+    while i < len(lines):
+        line = lines[i].rstrip()
+        s = line.strip()
+        if not s:
+            i += 1
+            continue
+        m = re.match(r"^(#{1,4})\s+(.*)$", s)
+        if m:
+            lvl = len(m.group(1))
+            title = m.group(2).strip()
+            in_comment = title.startswith("解説")
+            if re.match(r"^(?:[-*]\s*)?(英訳|英語訳|英語原文|原文\s*[（(]英[語訳][）)])", title):
+                pending = "en"
+            elif re.match(r"^(?:[-*]\s*)?(原文|原典)", title):
+                # Qualified headings (原文（トウィ語）etc.) are the original;
+                # unqualified 原文 is English when the following text is.
+                if re.search(r"[（(][^）)]+[）)]", title):
+                    pending = "orig"
+                else:
+                    lookahead = []
+                    j = i + 1
+                    while j < len(lines) and len("".join(lookahead)) < 2000:
+                        if re.match(r"^#{1,4}\s", lines[j].strip()):
+                            break
+                        lookahead.append(lines[j])
+                        j += 1
+                    pending = "en" if _is_english_dominant("".join(lookahead)) else "orig"
+            elif re.match(r"^(?:[-*]\s*)?(音韻|読み|カナ)", title):
+                pending = "kana"
+            elif re.match(r"^(?:[-*]\s*)?(翻刻原文|翻刻|書き下し文|書き下し)", title):
+                pending = "orig"
+            elif re.match(r"^(?:[-*]\s*)?(日本語訳|逐語訳|現代語訳|訳文)", title):
+                pending = "ja"
+            else:
+                pending = None
+            if re.match(r"^(段落|発話)\s*\d+", title):
+                unit_stage = 1
+            elif not in_comment:
+                unit_stage = 0
+            else:
+                unit_stage = 0
+            sec = pending or ("comment" if in_comment else "other")
+            blocks.append(("heading", f'<h{min(lvl+1,4)} class="blk heading sec-{sec}">{inline(title)}</h{min(lvl+1,4)}>'))
+            i += 1
+            continue
+        if re.match(r"^-{3,}$", s):
+            blocks.append(("other", "<hr>"))
+            i += 1
+            continue
+        # label lines
+        matched = False
+        for pat, cls in LABEL_CLASS:
+            m = re.match(pat, s)
+            if m:
+                rest = m.group(2).strip() if m.lastindex and m.lastindex >= 2 else ""
+                label = m.group(1)
+                if cls == "orig" and rest and _is_english_dominant(rest):
+                    cls = "en"
+                if cls == "orig" and not rest and not re.search(r"[（(][^）)]+[）)]", label):
+                    look = []
+                    j = i + 1
+                    while j < len(lines) and len("".join(look)) < 2000:
+                        if re.match(r"^#{1,4}\s", lines[j].strip()):
+                            break
+                        if look and not lines[j].strip():
+                            break
+                        look.append(lines[j]); j += 1
+                    if _is_english_dominant("".join(look)):
+                        cls = "en"
+                if rest:
+                    blocks.append((cls, f'<p class="blk {cls}"><span class="lab">{esc(label)}</span>{inline(rest)}</p>'))
+                    pending = None
+                    if cls in ("orig", "en"):
+                        unit_stage = 2 if unit_stage else unit_stage
+                    elif cls == "ja":
+                        unit_stage = 0
+                else:
+                    pending = cls
+                matched = True
+                break
+        if matched:
+            i += 1
+            continue
+        # list item
+        if re.match(r"^[-*]\s+", s):
+            items = []
+            while i < len(lines) and re.match(r"^\s*[-*]\s+", lines[i]):
+                items.append(re.sub(r"^\s*[-*]\s+", "", lines[i].strip()))
+                i += 1
+            cls = pending or ("comment" if in_comment else "other")
+            lis = "".join(f"<li>{inline(x)}</li>" for x in items)
+            blocks.append((cls, f'<ul class="blk {cls}">{lis}</ul>'))
+            continue
+        # plain paragraph (gather until blank)
+        para = [s]
+        i += 1
+        while i < len(lines) and lines[i].strip() and not re.match(r"^#{1,4}\s", lines[i].strip()) \
+                and not re.match(r"^-{3,}$", lines[i].strip()) \
+                and not any(re.match(p, lines[i].strip()) for p, _ in LABEL_CLASS):
+            para.append(lines[i].strip())
+            i += 1
+        # Figure caption line: （図版：キャプション｜file: xxx.jpg）
+        # Render the image (copied to docs/works/<id>/images/ by main)
+        # above its caption. Without this the figures silently vanish
+        # and only the caption text remains (2026-12-26 鎮宅霊符32点欠落).
+        if len(para) == 1:
+            fm = re.match(r"^[（(]図版[:：](.*?)[）)]$", para[0])
+            if fm:
+                cap = fm.group(1).strip()
+                filem = re.search(r"[｜|]\s*file:\s*([^\s｜|）)]+)", cap) or \
+                    re.search(r"画像ファイル\s*[:：]?\s*([^\s）)]+)", cap)
+                if not filem and _fig_queue:
+                    # Antigravity captions often omit the filename; assign
+                    # the work's figure files in order (2026-12-27).
+                    fname = _fig_queue.pop(0)
+                    blocks.append(("other",
+                        f'<figure class="body-figure"><img src="images/{esc(fname)}" '
+                        f'alt="{esc(cap)}" loading="lazy" style="max-width:100%">'
+                        f'<figcaption class="meta">（図版：{esc(cap)}）</figcaption></figure>'))
+                    continue
+                if filem:
+                    fname = os.path.basename(filem.group(1))
+                    if fname in _fig_queue:
+                        _fig_queue.remove(fname)
+                    cap_disp = re.sub(r"\s*[｜|]\s*file:\s*[^\s｜|）)]+", "", cap)
+                    cap_disp = re.sub(r"\s*画像ファイル\s*[:：]?\s*[^\s）)]+", "", cap_disp).strip()
+                    blocks.append(("other",
+                        f'<figure class="body-figure"><img src="images/{esc(fname)}" '
+                        f'alt="{esc(cap_disp)}" loading="lazy" style="max-width:100%">'
+                        f'<figcaption class="meta">（図版：{esc(cap_disp)}）</figcaption></figure>'))
+                    continue
+        if pending:
+            cls = pending
+        elif unit_stage == 1 and not re.match(r"^[（(]図版", para[0]):
+            cls = "en" if _is_english_dominant(" ".join(para)) else "orig"
+            unit_stage = 2
+        elif unit_stage == 2 and not re.match(r"^[（(]図版", para[0]):
+            cls = "ja"
+            unit_stage = 0
+        else:
+            cls = "comment" if in_comment else "other"
+        blocks.append((cls, f'<p class="blk {cls}">{"<br>".join(inline(x) for x in para)}</p>'))
+    return blocks
+
+CSS = """
+body{font-family:sans-serif;max-width:900px;margin:auto;padding:20px;line-height:1.8;color:#222}
+a{color:#5b2a86;text-decoration:none}a:hover{text-decoration:underline}
+.meta{color:#666;font-size:14px}.lab{display:inline-block;font-size:12px;color:#fff;background:#5b2a86;
+border-radius:3px;padding:0 6px;margin-right:8px;vertical-align:2px}
+.blk.orig{color:#333}.blk.en{color:#333}.blk.kana{color:#777;font-size:15px}.blk.ja{font-size:17px}
+.blk.comment{background:#f7f3fc;border-left:3px solid #b79ce0;padding:8px 14px}
+.controls{position:sticky;top:0;background:#fff;padding:10px 0;border-bottom:1px solid #ddd;z-index:5}
+.controls button{font-size:15px;padding:6px 14px;margin-right:8px;border:1px solid #5b2a86;
+background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer}
+.controls button.on{background:#5b2a86;color:#fff}
+body[data-mode=ja] .blk.orig,body[data-mode=ja] .blk.en,body[data-mode=ja] .blk.kana,
+body[data-mode=ja] .blk.heading.sec-orig,body[data-mode=ja] .blk.heading.sec-en,
+body[data-mode=ja] .blk.heading.sec-kana{display:none}
+body[data-mode=jaonly] .blk.orig,body[data-mode=jaonly] .blk.en,body[data-mode=jaonly] .blk.kana,
+body[data-mode=jaonly] .blk.comment,body[data-mode=jaonly] .blk.heading.sec-orig,
+body[data-mode=jaonly] .blk.heading.sec-en,body[data-mode=jaonly] .blk.heading.sec-kana,
+body[data-mode=jaonly] .blk.heading.sec-comment{display:none}
+body[data-mode=en] .blk.orig,body[data-mode=en] .blk.ja,body[data-mode=en] .blk.kana,
+body[data-mode=en] .blk.comment,body[data-mode=en] .blk.heading.sec-orig,
+body[data-mode=en] .blk.heading.sec-ja,body[data-mode=en] .blk.heading.sec-kana,
+body[data-mode=en] .blk.heading.sec-comment{display:none}
+body[data-mode=orig] .blk.ja,body[data-mode=orig] .blk.en,body[data-mode=orig] .blk.comment,
+body[data-mode=orig] .blk.heading.sec-ja,body[data-mode=orig] .blk.heading.sec-en,
+body[data-mode=orig] .blk.heading.sec-comment{display:none}
+footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;padding-top:16px}
+"""
+
+JS = """
+function setMode(m){if(m==='trans')m='ja';
+if(!document.querySelector('.controls button[data-mode="'+m+'"]'))m='parallel';
+document.body.dataset.mode=m;
+document.querySelectorAll('.controls button').forEach(function(b){
+b.classList.toggle('on',b.dataset.mode===m);});
+try{localStorage.setItem('viewMode',m);}catch(e){}}
+document.addEventListener('DOMContentLoaded',function(){
+var m='parallel';try{m=localStorage.getItem('viewMode')||'parallel';}catch(e){}
+setMode(m);});
+
+document.addEventListener('DOMContentLoaded',function(){try{
+var h=document.querySelector('h1');var title=h?h.textContent.trim():document.title;
+var url=location.pathname;var i=url.indexOf('/works/');if(i>=0)url=url.slice(i+1);
+var list=[];try{list=JSON.parse(localStorage.getItem('recentWorks')||'[]');}catch(e){}
+list=list.filter(function(x){return x&&x.url!==url;});
+list.unshift({title:title,url:url,at:Date.now()});
+localStorage.setItem('recentWorks',JSON.stringify(list.slice(0,20)));
+}catch(e){}});
+"""
+
+
+TTS_JS = """
+let ttsSpeakers={},ttsPlaying=false,ttsStop=false,ttsCtx=null,ttsSource=null;
+async function ttsLoad(voice){
+ const key=(voice==='torano')?'torano':'chibi-tts';
+ if(ttsSpeakers[key])return ttsSpeakers[key];
+ const m=await import('https://cdn.jsdelivr.net/npm/chibi-runtime@0.2.0/js/tts.mjs');
+ if(key==='torano'){
+  // torano: tlano/chibi-tts-torano (Apache-2.0) を int4 GGUF に変換したもの。詳細は models/README.md
+  const buf=await (await fetch(new URL('../../models/chibi-tts-torano-int4.gguf',location.href))).arrayBuffer();
+  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',buf))).map(function(b){return b.toString(16).padStart(2,'0');}).join('');
+  if(hash!=='5f86f2dc53b9ebe163b2ae590744608e18d3f6c9314e8fb6df25cd95285cc81b')throw new Error('torano model hash mismatch');
+  ttsSpeakers[key]=await m.load(new Uint8Array(buf));
+ }else{
+  ttsSpeakers[key]=await m.load('chibi-tts');
+ }
+ return ttsSpeakers[key];
+}
+function ttsTexts(fromEl){
+ let els=Array.from(document.querySelectorAll('.blk.ja, .blk.comment, .blk.other')).filter(function(el){return getComputedStyle(el).display!=='none';});
+ if(fromEl)els=els.filter(function(el){return !!(fromEl.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING);});
+ const out=[];
+ if(fromEl&&fromEl.dataset.ttsTitle)out.push(fromEl.dataset.ttsTitle);
+ els.forEach(function(el){
+   const t=el.innerText.replace(/^\s*(逐語訳|現代語訳|日本語訳|解説|語釈・解説)\s*/,'').trim();
+   if(t && /[\u3040-\u30ff\u4e00-\u9fff]/.test(t)) out.push(t);
+ });
+ return out;
+}
+async function ttsPlay(fromEl){
+ const btn=document.getElementById('tts-play'),st=document.getElementById('tts-status');
+ if(ttsPlaying)return;
+ ttsPlaying=true;ttsStop=false;btn.disabled=true;
+ try{
+  st.textContent='音声モデルを読み込み中（初回のみ約10MB）…';
+  if(!ttsCtx)ttsCtx=new (window.AudioContext||window.webkitAudioContext)();
+  await ttsCtx.resume();
+  const texts=ttsTexts(fromEl);
+  for(let i=0;i<texts.length && !ttsStop;i++){
+   st.textContent='音読中 '+(i+1)+' / '+texts.length;
+   const parts=texts[i].split(/(?<=[。！？])/).filter(function(x){return x.trim();});
+   for(const part of parts){
+    if(ttsStop)break;
+    const v=(document.getElementById('tts-voice')||{}).value||'yamato';
+    const spd=parseFloat((document.getElementById('tts-speed')||{}).value||'1')||1;
+    const sp=await ttsLoad(v);
+    if(ttsStop)break;
+    const r=sp.speak(part,{voice:v,speed:spd});
+    const buf=ttsCtx.createBuffer(1,r.audio.length,r.sampleRate);
+    buf.copyToChannel(r.audio,0);
+    await new Promise(function(res){
+      ttsSource=ttsCtx.createBufferSource();ttsSource.buffer=buf;
+      ttsSource.connect(ttsCtx.destination);ttsSource.onended=res;ttsSource.start();
+    });
+   }
+  }
+  st.textContent=ttsStop?'停止しました':'音読完了';
+ }catch(e){st.textContent='音読エラー: '+e.message;}
+ ttsPlaying=false;btn.disabled=false;
+}
+function ttsHalt(){ttsStop=true;if(ttsSource){try{ttsSource.stop();}catch(e){}}}
+function ttsPlayFrom(h){if(ttsPlaying){ttsHalt();var n=0;var iv=setInterval(function(){if(!ttsPlaying||++n>50){clearInterval(iv);if(!ttsPlaying)ttsPlay(h);}},100);}else ttsPlay(h);}
+document.addEventListener('DOMContentLoaded',function(){
+ var sel=document.getElementById('tts-voice');if(!sel)return;
+ try{var v=localStorage.getItem('ttsVoice');if(v==='mio'||v==='yamato'||v==='torano')sel.value=v;}catch(e){}
+ sel.addEventListener('change',function(){try{localStorage.setItem('ttsVoice',sel.value);}catch(e){}});
+ var spd=document.getElementById('tts-speed');if(!spd)return;
+ try{var sv=localStorage.getItem('ttsSpeed');if(['0.8','1','1.25','1.5','2'].indexOf(sv)>=0)spd.value=sv;}catch(e){}
+ spd.addEventListener('change',function(){try{localStorage.setItem('ttsSpeed',spd.value);}catch(e){}});
+ document.querySelectorAll('h2.blk.heading.sec-other, h3.blk.heading.sec-other').forEach(function(h){
+  h.dataset.ttsTitle=h.innerText.trim();
+  var b=document.createElement('button');
+  b.textContent='ここから音読';b.className='tts-from';
+  b.style.cssText='font-size:13px;padding:2px 10px;margin-left:10px;border:1px solid #5b2a86;background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer;vertical-align:middle';
+  b.addEventListener('click',function(){ttsPlayFrom(h);});
+  h.appendChild(b);
+ });
+});
+"""
+
+def load_header_images():
+    """Header image manifest: docs/assets/header-images.json
+    {work_id: {file, caption, credit, license, source_url}}.
+    Images live in docs/assets/headers/. Only published works are
+    rendered, so unpublished entries never reach a page."""
+    path = os.path.join(OUT, "assets", "header-images.json")
+    if os.path.exists(path):
+        try:
+            return json.load(open(path, encoding="utf-8"))
+        except Exception:
+            return {}
+    return {}
+
+def header_html(entry):
+    if not entry:
+        return ""
+    src = "../../assets/headers/" + entry["file"]
+    cap = esc(entry.get("caption", ""))
+    credit = esc(entry.get("credit", ""))
+    lic = esc(entry.get("license", ""))
+    url = entry.get("source_url", "")
+    credit_html = f' <a href="{esc(url)}">{credit}</a>' if url and credit else credit
+    return (f'<figure class="header-image"><img src="{esc(src)}" alt="{cap}" '
+            f'loading="lazy" style="max-width:100%">'
+            f'<figcaption class="meta">{cap}（{credit_html}／{lic}）</figcaption></figure>\n')
+
+def page_html(title, body_html, note_url=None, back="../../", header_entry=None):
+    note = f'<p class="meta">note版: <a href="{note_url}">{note_url}</a></p>' if note_url else ""
+    buttons = []
+    if 'class="blk ja"' in body_html or "blk ja" in body_html:
+        buttons.append('<button data-mode="ja" onclick="setMode(\'ja\')">日本語のみ</button>')
+        if "blk comment" in body_html:
+            buttons.append('<button data-mode="jaonly" onclick="setMode(\'jaonly\')">現代語訳のみ</button>')
+    if "blk en" in body_html:
+        buttons.append('<button data-mode="en" onclick="setMode(\'en\')">英語のみ</button>')
+    if "blk orig" in body_html:
+        buttons.append('<button data-mode="orig" onclick="setMode(\'orig\')">原典のみ</button>')
+    buttons.append('<button data-mode="parallel" onclick="setMode(\'parallel\')">並列</button>')
+    controls = "\n".join(buttons) + '\n<select id="tts-voice" aria-label="音読の声"><option value="mio">声: mio</option><option value="yamato" selected>声: yamato</option><option value="torano">声: torano</option></select><select id="tts-speed" aria-label="音読の速度"><option value="0.8">0.8倍</option><option value="1" selected>1倍</option><option value="1.25">1.25倍</option><option value="1.5">1.5倍</option><option value="2">2倍</option></select><button id="tts-play" onclick="ttsPlay()">音読</button><button id="tts-stop" onclick="ttsHalt()">停止</button><span id="tts-status" class="meta"></span>'
+    return f"""<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)} — hacchake 翻訳アーカイブ</title>
+<meta name="description" content="{esc(title)}。日本語訳・英語訳・原典・解説を切り替えて読めます。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(title)}の現代語訳・解説。">
+<meta property="og:locale" content="ja_JP">
+<style>{CSS}</style>{GOATCOUNTER}</head><body data-mode="parallel">
+<header><p class="meta"><a href="{back}">← トップへ</a></p></header>
+<main><article lang="ja">
+<h1>{esc(title)}</h1>{note}
+{header_html(header_entry)}<nav class="controls" aria-label="表示と音読">
+{controls}
+</nav>
+{body_html}
+</article></main>
+<footer>翻訳・解説は人工知能によるもので、誤りを含む可能性があります。各記事に底本とライセンスを明記しています。</footer>
+<script>{JS}{TTS_JS}</script></body></html>"""
+
+RIGVEDA_FILES = [
+    ("part1", "part1-publish.md", "第一回"), ("part2", "part2-publish.md", "第二回"),
+    ("part3", "part3-publish.md", "第三回"), ("book2", "book2-publish.md", "第四回"),
+    ("book3", "book3-publish.md", "第五回"), ("book4", "book4-publish.md", "第六回"),
+    ("book5", "book5-publish.md", "第七回"), ("book6", "book6-publish.md", "第八回"),
+    ("book7a", "book7a-publish.md", "第九回"), ("book7b", "book7b-publish.md", "第十回"),
+    ("book8-part1", "rigveda-book8-part1.md", "第十一回"),
+    ("book8-part2", "rigveda-book8-part2.md", "第十二回"),
+    ("book9-part1", "rigveda-book9-part1.md", "第十三回"),
+    ("book9-part2", "rigveda-book9-part2.md", "第十四回"),
+    ("book10-part1", "rigveda-book10-part1.md", "第十五回"),
+    ("book10-part2", "rigveda-book10-part2.md", "第十六回"),
+    ("book10-part3", "rigveda-book10-part3.md", "第十七回"),
+    ("digest", "rigveda-digest.md", "ダイジェスト"),
+]
+
+# NOTE: "<work_id>-note.md" (Antigravity naming) IS a manuscript and must
+# not be skipped. An earlier "-note.md" exclusion silently dropped 10
+# published works from body-page generation (2026-12-27). Only memo-like
+# names are skipped; "notes.md" stays skipped, "-note.md" does not match it.
+SKIP_NAME = re.compile(r"(readme|license|changelog|todo|memo|notes\.md$|index\.md$|ledger|format|sources|Muse|gemini|prompt|check|plan|draft-note)", re.I)
+
+def pick_manuscripts(folder_path):
+    """Publish-like md/txt files in a work folder (mechanical heuristics)."""
+    out = []
+    for root, dirs, files in os.walk(folder_path):
+        dirs[:] = [d for d in dirs if d not in (".git", "chunks", "chunks2", "ledger", "node_modules")]
+        for fn in sorted(files):
+            if not fn.lower().endswith((".md", ".txt")):
+                continue
+            if SKIP_NAME.search(fn):
+                continue
+            p = os.path.join(root, fn)
+            if os.path.getsize(p) < 2000:
+                continue
+            out.append(p)
+    # prefer publish/note/final named files if present
+    pref = [p for p in out if re.search(r"(publish|note|final|complete|honbun|本文)", os.path.basename(p), re.I)]
+    return pref if pref else out
+
+def main():
+    works = list(csv.DictReader(open(os.path.join(REPO, "ledger/works.csv"), encoding="utf-8")))
+    arts = list(csv.DictReader(open(os.path.join(REPO, "ledger/articles.csv"), encoding="utf-8")))
+    art_by_work = defaultdict(list)
+    for a in arts:
+        art_by_work[a["work_id"]].append(a)
+
+    os.makedirs(os.path.join(OUT, "works"), exist_ok=True)
+    stats = Counter()
+    header_images = load_header_images()
+    work_pages = {}  # work_id -> list of (label, relpath)
+
+    # --- Rigveda (local manuscripts, known mapping) ---
+    rv_dir = os.path.join(OUT, "works", "rigveda")
+    os.makedirs(rv_dir, exist_ok=True)
+    rv_note = {a["part"]: a["url"] for a in art_by_work.get("rigveda", [])}
+    rv_title = {a["part"]: a["title"] for a in art_by_work.get("rigveda", [])}
+    rv_links = []
+    for slug, fn, part in (RIGVEDA_FILES if not ONLY or "rigveda" in ONLY else []):
+        src = os.path.join(RIGVEDA_LOCAL, fn)
+        if not os.path.exists(src):
+            src = os.path.join(REPO, "rigveda", fn)
+        if not os.path.exists(src):
+            stats["rigveda_missing"] += 1
+            continue
+        text = open(src, encoding="utf-8", errors="ignore").read()
+        blocks = md_to_blocks(text)
+        body = "\n".join(h for _, h in blocks)
+        title = rv_title.get(part) or f"『リグ・ヴェーダ』{part}"
+        outp = os.path.join(rv_dir, slug + ".html")
+        open(outp, "w", encoding="utf-8").write(page_html(title, body, rv_note.get(part), header_entry=header_images.get("rigveda")))
+        rv_links.append((part, f"works/rigveda/{slug}.html", rv_note.get(part, "")))
+        stats["rigveda_pages"] += 1
+        stats["blocks_orig"] += sum(1 for c, _ in blocks if c == "orig")
+        stats["blocks_ja"] += sum(1 for c, _ in blocks if c == "ja")
+        stats["blocks_en"] += sum(1 for c, _ in blocks if c == "en")
+    work_pages["rigveda"] = rv_links
+
+    # --- All other works from repo folders ---
+    for w in works:
+        wid = w["work_id"]
+        if wid == "rigveda" or w["status"] != "published" or (ONLY and wid not in ONLY):  # unpublished works get no body page
+            continue
+        folder = w.get("folder") or wid
+        fpath = os.path.join(REPO, folder)
+        if not os.path.isdir(fpath):
+            stats["no_folder"] += 1
+            continue
+        mss = pick_manuscripts(fpath)
+        if not mss:
+            stats["no_manuscript"] += 1
+            continue
+        wdir = os.path.join(OUT, "works", wid)
+        os.makedirs(wdir, exist_ok=True)
+        # Copy manuscript figures beside the pages (images/ subdir) so
+        # （図版：…｜file: xxx） embeds resolve (2026-12-26).
+        figure_files = []
+        for _root in (fpath, os.path.join(fpath, "images")):
+            if os.path.isdir(_root):
+                for fn in sorted(os.listdir(_root)):
+                    if fn.lower().endswith((".jpg", ".jpeg", ".png", ".gif", ".webp", ".svg")) \
+                            and "header" not in fn.lower() and "cover" not in fn.lower():
+                        figure_files.append(fn)
+        src_images = os.path.join(fpath, "images")
+        if os.path.isdir(src_images) or figure_files:
+            dst_images = os.path.join(wdir, "images")
+            os.makedirs(dst_images, exist_ok=True)
+            for fn in figure_files:
+                sp = os.path.join(src_images, fn)
+                if not os.path.isfile(sp):
+                    sp = os.path.join(fpath, fn)
+                if os.path.isfile(sp):
+                    shutil.copyfile(sp, os.path.join(dst_images, fn))
+                    stats["figure_images_copied"] += 1
+        links = []
+        used_slugs = set()
+        # Reuse existing page filenames when counts line up, so regeneration
+        # overwrites in place instead of creating duplicate pages under a
+        # new slug (e.g. index.html vs <work_id>-note.html, 2026-12-27).
+        _existing = sorted(f[:-5] for f in os.listdir(wdir) if f.endswith(".html")) if os.path.isdir(wdir) else []
+        _reuse = _existing if len(_existing) == len(mss) else []
+        note_urls = [a["url"] for a in art_by_work.get(wid, [])]
+        for idx, ms in enumerate(mss, 1):
+            text = open(ms, encoding="utf-8", errors="ignore").read()
+            if len(text) < 500:
+                continue
+            blocks = md_to_blocks(text, figure_files=figure_files)
+            body = "\n".join(h for _, h in blocks)
+            base = os.path.splitext(os.path.basename(ms))[0]
+            slug = _reuse[idx - 1] if _reuse else (re.sub(r"[^A-Za-z0-9_-]+", "-", base).strip("-") or f"part{idx}")
+            title = w["title_ja"] + (f"（{base}）" if len(mss) > 1 else "")
+            if slug in used_slugs:  # same-run collision only; stale files are overwritten
+                slug = f"{slug}-{idx}"
+            used_slugs.add(slug)
+            outp = os.path.join(wdir, slug + ".html")
+            open(outp, "w", encoding="utf-8").write(
+                page_html(title, body, note_urls[0] if note_urls else None, header_entry=header_images.get(wid)))
+            links.append((base, f"works/{wid}/{slug}.html", note_urls[0] if note_urls else ""))
+            stats["work_pages"] += 1
+        if links:
+            work_pages[wid] = links
+            stats["works_with_pages"] += 1
+
+    # --- Self-check: every published work must have a body page ---
+    published = [w for w in works if w["status"] == "published"]
+    missing = []
+    for w in published:
+        wdir = os.path.join(OUT, "works", w["work_id"])
+        pages = [f for f in os.listdir(wdir) if f.endswith(".html")] if os.path.isdir(wdir) else []
+        if not pages:
+            missing.append(w["work_id"])
+    if missing:
+        print(f"WARNING: {len(missing)} published works have no body page: {missing}", file=sys.stderr)
+    else:
+        print(f"self-check OK: all {len(published)} published works have a body page", file=sys.stderr)
+    stats["published_without_body_page"] = len(missing)
+    stats["works_total"] = len(published)
+    stats["candidates"] = sum(1 for w in works if w["status"] == "candidate")
+    stats["articles"] = len(arts)
+    json.dump(dict(stats), open("/tmp/homepage-stats.json", "w"), ensure_ascii=False, indent=1)
+    print(json.dumps(dict(stats), ensure_ascii=False))
+    # Index generation lives in build_index.py (region/era filters etc.).
+    # gen.py used to write its own older index template, which would
+    # regress the live index; delegate instead.
+    if not NO_INDEX:
+        import subprocess
+        bi = os.path.join(os.path.dirname(os.path.abspath(__file__)), "build_index.py")
+        if os.path.exists(bi):
+            subprocess.run([sys.executable, bi, REPO], check=True)
+        else:
+            print("WARNING: build_index.py not found beside gen.py; index not regenerated", file=sys.stderr)
+
+if __name__ == "__main__":
+    main()
