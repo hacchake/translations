@@ -56,7 +56,7 @@
 
 （図版：第1章の章頭飾り。物語に聞き入る子どもたちの顔の列。底本3ページ｜file: fig04.jpg）
 
-**原文**
+### 原文
 
 Nel quale si fa la presentazione di Ciuffettino e della sua famiglia, e si lancia uno sguardo reverente alla culta città di Cocciapelata.
 
@@ -100,7 +100,7 @@ Compare Attanasio, imbestialito - con ragione, veh! - gli tirava una forma di le
 
 E il povero padre, sospirando per la gran passione, tutto confuso, finiva sempre per rimettere i tacchi delle scarpe alla rovescia, sollevando la suprema quanto legittima indignazione degli avventori: fra i quali, non ultimo, l'illustrissimo signor Spiridione Falbalà, sindaco e droghiere del comune di Cocciapelata.
 
-**訳**
+### 日本語訳
 
 さあ、わたしのまわりにお座りなさい、子どもたち。そしてチウフェッティーノのほんとうの物語を聞いてください。それはもう有名な男の子で、賭けてもいいが、君たちのうち名前を聞いたことのある者は、ただの一人もいないでしょう。
 
@@ -166,7 +166,7 @@ E il povero padre, sospirando per la gran passione, tutto confuso, finiva sempre
 
 （図版：学校の教室。黒板の文字を指す先生と、並んだ子どもたち。「学校」とある。底本9ページ｜file: fig10.jpg）
 
-**原文**
+### 原文
 
 In cui Ciuffettino lascia onorevolmente gli studi, e compie una di quelle tali prodezze che lo hanno reso celebre fra i monelli.
 
@@ -358,7 +358,7 @@ Una scarpa venne lanciata proprio sul naso di compar Attanasio, il quale, cieco 
 
 E intanto, la vera causa di tutto quel putiferio... correva a gambe levate giù per le pendici del colle, verso la spiaggia del mare. Ciuffettino, per affogare la paura, andava a fare un bel bagno!
 
-**訳**
+### 日本語訳
 
 ある日、チウフェッティーノは機嫌が悪いまま学校へ行きました。二か月に一度の試験の日で、答えなければならないことを、ひとことも知らなかったからです。先生は、頭のはげた小柄な老人でした。機関車の前灯のような眼鏡をかけ、大きな傘の袋みたいな長い緑の外套を着ています。その先生が、いきなり彼を黒板へ呼び出しました。先生はこの悪たれに厳しくしてもよかったはずです。なにしろ何日か前に、外套の裾に紙で作ったはしごをぶら下げられたばかりなのですから。けれどもこの立派な学者は、それはそれは優しくて、いい人だったのです。
 
@@ -570,7 +570,7 @@ E intanto, la vera causa di tutto quel putiferio... correva a gambe levate giù 
 
 ## 第三章　居酒屋ヴェレーノの息子ブルキエッロが、チウフェッティーノに心から同情し、床屋トサカーニの甥のところへ花火を見に行こうと誘う
 
-**原文**
+### 原文
 
 Dove Burchiello, figlio dell'oste Veleno, compiange di vero cuore Ciuffettino e gli propone di andar con lui a vedere i fochi dal nipote del barbiere Tosacani.
 
@@ -672,7 +672,7 @@ E i due bricconcelli si avvicinarono al banco e alzarono uno dei piatti portati 
 
 Era stracotto con lenti: ma uno stracotto così bello e profumato, che sembrava dicesse: mangiami, mangiami!
 
-**訳**
+### 日本語訳
 
 さて、チウフェッティーノは、俗にトリペッタと呼ばれるテオドーロ親方の店で、ふいごを引くことになりました。ふいごは息を吹きますが、子どもはふいごよりもっと、ふうふう息を吐きました。初めの四日ほどは、まあまあうまくいきました。真っ赤に焼けた鉄がたたかれ、形になり、やすりをかけられ、磨かれるのを見るのがおもしろくて、ふいごの退屈さも骨折りも忘れていられたのです。けれどもその何日かが過ぎると……またいつもの調子に戻りました。六時に店へ行くはずが、しまいには午後の二時に行くようになります。親方の仕事を手伝うはずが、店の戸口で仲間と騒いでいます。テオドーロ親方はさっそく、アッタナージョ親方に苦情を言いました。
 
@@ -790,7 +790,7 @@ Era stracotto con lenti: ma uno stracotto così bello e profumato, che sembrava 
 
 （図版：第4章の章頭。夕食の皿を手にする二人の影絵。底本25ページ｜file: fig20.jpg）
 
-**原文**
+### 原文
 
 Dove Ciuffettino e Burchiello si mangiano la cena di compare Teodoro detto Trippetta, e poi vogliono fare arrosto il gatto di bottega.
 
@@ -946,7 +946,7 @@ Senza stare a pensarci sopra, si dettero la mano, si abbracciarono, si baciarono
 
 Ciuffettino rincorreva il gatto per la bottega, ma il gatto, prevedendo il fatale pericolo che lo minacciava, faceva dei lanci incredibili, di qua e di là, e ogni tanto si ficcava negli angoli più oscuri, per riscappare al momento opportuno. Burchiello, nella smania di attivare il fuoco, aveva strappato la corda del mantice. Per non fare altri malanni, accese tutti i libri e i giornali che trovò in bottega (il sor Teodoro ci teneva, a fare il fabbro -ferraio letterato) ma rovesciò subito un bigonzolo d'acqua sulle fiamme perchè gli pareva che... divampassero troppo. Intanto, Ciufìettino, sempre più accanito correva dietro al gatto, e buttava arnesi, banchi, sgabelli; per ultimo, volendo tirar fuori la vittima da sotto una credenza dove c'erano delle bottiglie e dei bicchieri, fece cader la credenza: non vi so dire che spicinio: tutto andò in pezzi: bottiglie, vetri, bicchieri; una rovina senza T uguale. E il gatto, còlto il momento buono, prese l'uscio e filò in piazza. Allora il nostro eroe, furibondo senza pensare più a nulla, piantò la bottega, e si cacciò a correre disperatamente dietro l'animale: Burchiello, in due lanci, gli fu accosto: e tutti e due, come dèmoni scatenati, seguitarono la corsa furiosa. Il gatto andava verso la campagna: e loro dietro, a scapicollo, per vie scoscese, nella notte limpida, soffusa della melanconica alba lunare.
 
-**訳**
+### 日本語訳
 
 「変だなあ」。少し間をおいて、ブルキエッロが言いました。「こうして見たところ、だいたいの勘なんだけど、この煮こみは塩からいんじゃないかって気がする……」
 
@@ -1118,7 +1118,7 @@ Ciuffettino rincorreva il gatto per la bottega, ma il gatto, prevedendo il fatal
 
 （図版：第5章の章頭。大木の根もとにうずくまる姿。底本35ページ｜file: fig26.jpg）
 
-**原文**
+### 原文
 
 In cui Ciuffettino, per le sue birichinate, si trova a dover passare la notte nel bosco, e s'incontra nel terribile lupo mannaro.
 
@@ -1250,7 +1250,7 @@ Ma all'urlo segui una voce tremenda, che disse:
 
 — Ciuffettino! sono il lupo mannaro! alzati, e vieni via con me!
 
-**訳**
+### 日本語訳
 
 海の岸に着くと、二人は砂浜に沿って進み、松林の中へ入りこみました。木の下は真っ暗です。けれども子どもたちは、でたらめに走りつづけました。ときどき木の幹に頭をぶつけ、低い枝や深い草に足をとられ、転んでは起きあがりながら。やがて息を切らして、月の光が降りそそぐ、開けた場所で足をとめました。
 
@@ -1388,7 +1388,7 @@ Ma all'urlo segui una voce tremenda, che disse:
 
 （図版：夜の森の人狼の家。「人狼の家」とある。底本43ページ｜file: fig29.jpg）
 
-**原文**
+### 原文
 
 Nel quale Ciuffettino vien portato dal lupo mannaro entro una sacca, fino alla capanna dell'Orca.
 
@@ -1522,7 +1522,7 @@ E quest'ultima volta, il lupo parlò con una voce che sembrava il rombo del tuon
 
 E di lì a un momento, arrivarono ad una capanna, tutta nera, con il tetto a sghimbescio, addossata a due alberi colossali.
 
-**訳**
+### 日本語訳
 
 チウフェッティーノは動かず、息もしませんでした。人狼はもう一度吠えて、
 
@@ -1666,7 +1666,7 @@ E di lì a un momento, arrivarono ad una capanna, tutta nera, con il tetto a sgh
 
 （図版：第7章の章頭。鬼婆の肖像。底本51ページ｜file: fig33.jpg）
 
-**原文**
+### 原文
 
 In cui Ciuffettino giuoca un bel tiro al lupo e alla sua degna consorte.
 
@@ -1834,7 +1834,7 @@ Il lupo mannaro e la megera, in cucina, sbadigliavano screanzatamente, e mugolav
 
 Di lì a un quarto d'ora, dormivano tutti e due come due marmotte, e russavano in modo così sfacciato, che, intorno alla capanna, per la paura, non c'era più un cardellino o un'allodola a pagarli un milione.
 
-**訳**
+### 日本語訳
 
 小屋に着きました。
 
@@ -2020,7 +2020,7 @@ Di lì a un quarto d'ora, dormivano tutti e due come due marmotte, e russavano i
 
 （図版：第8章の章頭。木立のあいだの長い白い道を行くチウフェッティーノ。底本61ページ｜file: fig39.jpg）
 
-**原文**
+### 原文
 
 In cui Ciuffettino si trova senza volerlo in una città di sapienti.
 
@@ -2138,7 +2138,7 @@ Ed eccolo nella gran piazza della città, dove gli uomini sapienti erano quel gi
 
 Ciuffettino, appena vide quel gruppo di scienziati, si pose a ridere sgangheratamente.
 
-**訳**
+### 日本語訳
 
 そこでチウフェッティーノは、そうっと、そうっと、つま先立ちで、息を殺して寝台を下り、台所を横切り、人狼とそのよき伴侶にあかんべえを二つして、猫をひとけりし、戸口へ行って、戸を開け……外へ、森の中へ飛び出しました。高い高い木々のあいだから、輝く太陽の最初の光が差しこんでいます。
 
@@ -2276,7 +2276,7 @@ Ciuffettino, appena vide quel gruppo di scienziati, si pose a ridere sgangherata
 
 （図版：第9章の章頭。ひげと鼻の長い老学者。底本69ページ｜file: fig46.jpg）
 
-**原文**
+### 原文
 
 Nel quale Ciuffettino restituisce... per forza l'« Elixir di lunga vita » che il professore Sotutto gli ha offerto generosamente.
 
@@ -2454,7 +2454,7 @@ La guardia scaraventò il fanciullo, come se fosse stato una palla di gomma, in 
 
 E, credendosi morto, si pose a dormire tranquillamente. Quando si svegliò, il sole era alto nell'orizzonte purissimo.
 
-**訳**
+### 日本語訳
 
 ほんとうのところ、君たちだって、あの名高い学者たちを見たら、少しは笑ったことでしょう。想像してごらんなさい。ひょろ長く、やせこけて、しなびた老人たちです。白や黄ばんだひげが滝のように流れ、鼻はでこぼこのいぼだらけでみっともなく、眼鏡はぎょっとするようなもので、そのうえ、金の刺繡をした長い黒いガウンを着て、おそろしく高いとんがり帽子をかぶり、緑色の大きな手袋をはめています……。まるで、死人がお休みをもらって、仮装しているようでした。
 
@@ -2648,7 +2648,7 @@ E, credendosi morto, si pose a dormire tranquillamente. Quando si svegliò, il s
 
 （図版：第10章の章頭。丘の上の水車小屋。「水車小屋」とある。底本79ページ｜file: fig53.jpg）
 
-**原文**
+### 原文
 
 Dove Ciuffettino dichiara di esser figlio di un banchiere, e poi accetta di affogare Melampo... per quattro soldi e un po' di aleatico.
 
@@ -2748,7 +2748,7 @@ E il mugnaio condusse il ragazzo vicino al casotto di Melampo. Melampo era un ve
 
 Ciuffettino, mogio mogio, trascinandosi dietro Melampo, s'avviò, per un sentieruolo che serpeggiava tra i campi, verso il fosso del mulino.
 
-**訳**
+### 日本語訳
 
 「なるほどね」と、賢者たちの町から遠ざかりながら、チウフェッティーノはぶつぶつ言っていました。「ぼくみたいな、やる気のない無知な悪い子は、こういう目にあうんだ！　……おかげで、こうして何も食べてない！　いい気味さ、うっ、うっ、うっ。だって、もし父さんの言うことを聞いていたら……先生の言うことを……。ああ……でも、うちへ帰ることさえできたら、神さまに誓って、働きはじめて、本気で良い子になるんだ。父さんと母さんは、うれし泣きするぞ、きっと……！　それからいつか、大きくなったら、すばらしい勤め口を見つけて、お金をシャベルですくうほど稼ぐんだ……。そしてコッチャペラータの通りでは、みんなが言うのさ。あれがチウフェッティーノだよ……あの悪たれの……うそのようだねえ！　今じゃ総理大臣だよ……なんて頭がいいんだ、って。それで、そのお金をみんな、どうしよう。まず一番に、父さんに服をこしらえてあげる、全部、金と銀でできたのを。母さんには、かわいそうな母さんには、お日さまみたいに光る石のついた耳飾りを買ってあげる。そしてぼくは、クリームのお菓子だけを食べて、泡立てたクリームだけでできた寝台で、巻き煎餅を枕にして眠るんだ……。おや、水車小屋だ……」
 
@@ -2866,7 +2866,7 @@ Ciuffettino, mogio mogio, trascinandosi dietro Melampo, s'avviò, per un sentier
 
 （図版：第11章の章頭。縄でメランポを引いていくチウフェッティーノ。底本87ページ｜file: fig58.jpg）
 
-**原文**
+### 原文
 
 Nel quale Ciuffettino si commuove alle lamentele del vecchio Melampo, e fa a meno della cena promessagli dal mugnaio.
 
@@ -2946,7 +2946,7 @@ Melampo, in un impeto di gioia, riacquistando per un attimo la vigoria della gio
 
 Il bambino e il cane si posero in via. E quella notte, l'uno e l'altro dormirono, a pancia vuota, in un pagliaio abbandonato, mentre la luna splendeva in cielo, e i grilli cantavano fra le alte erbe imperlate di guazza.
 
-**訳**
+### 日本語訳
 
 あるところまで来たとき、チウフェッティーノは悲しそうな声を聞きました。すすり泣きの合間に、こうつぶやいているのです。
 
@@ -3036,7 +3036,7 @@ Il bambino e il cane si posero in via. E quella notte, l'uno e l'altro dormirono
 
 （図版：第12章の章頭。メランポと駆けていくチウフェッティーノの影絵。底本91ページ｜file: fig61.jpg）
 
-**原文**
+### 原文
 
 In cui Ciuffettino fa la conoscenza del terribile Spellacane, sopranuominato Attila flagello dei burattini.
 
@@ -3276,7 +3276,7 @@ Spellacane andò ad acchiappare Ciuffettino.
 
 E si portò il ragazzo sul palcoscenico, in una specie di oscuro antro pieno di polvere e di tele di ragni, sparso di ordigni strani, di corde, di carrucole, di pali, e popolato di figure fantastiche, immobili, appese a dei fili, come tanti appiccati, e coperte di stoffe e di lustrini che rilucevano nella penombra, al fioco lume di un lampadino ad olio.
 
-**訳**
+### 日本語訳
 
 次の日の夕暮れ近く、チウフェッティーノと犬は、四本の道が集まる辻に着きました。そのうちの一本は、丘の斜面を上がり、うねうねと曲がりながら、高いところで木々の緑の中へ消えています。犬がそれをチウフェッティーノに指し示しました。
 
@@ -3522,7 +3522,7 @@ E si portò il ragazzo sul palcoscenico, in una specie di oscuro antro pieno di 
 
 （図版：第13章の章頭。糸につるされた人形たちと、その中のチウフェッティーノ。底本103ページ｜file: fig66.jpg）
 
-**原文**
+### 原文
 
 In cui Ciuffettino prega mastro Spellacane di non fargli fare il burattino.
 
@@ -3610,7 +3610,7 @@ La tragedia che Mastro Spellacane recitava, era stata composta, qualche anno add
 
 Per la storia dell'arte non posso a meno di riprodurre almeno il primo atto del sublime lavoro storicofantastico di mastro Spellacane, persuaso che i miei amici lettori saranno contenti del regalo, e mi dimostreranno la loro gratitudine rappresentando questo frammento nei loro teatrini di marionette.
 
-**訳**
+### 日本語訳
 
 「どうしようっていうんですか」と、じめじめした重苦しい空気に息が詰まりそうになって、チウフェッティーノは聞きました。「もしあなたが行儀のいい人形使いなら、もっと優しく扱ってくれなくちゃ……。ぼくは木でできてるんじゃないんだから！　あいた、あいた……わき腹を締めつけてますよ！　……気をつけて……」
 
@@ -3708,7 +3708,7 @@ Per la storia dell'arte non posso a meno di riprodurre almeno il primo atto del 
 
 （図版：第14章の章頭。オルランドとガーノの人形。底本109ページ｜file: fig68.jpg）
 
-**原文**
+### 原文
 
 Nel quale, come intermezzo, si rappresenta il primo atto della grande tragedia « Orlando a Roncisvalle. »
 
@@ -3938,7 +3938,7 @@ Arlecchino. Ma ho tanta fame!
 
 (Fuoco di bengala. Cala il sipario).
 
-**訳**
+### 日本語訳
 
 では、前置きはこのくらいにして、この貴重な作品、スペッラカーネ親方の詩の宝石をお目にかけましょう。
 
@@ -4223,7 +4223,7 @@ Arlecchino. Ma ho tanta fame!
 
 （図版：第15章の章頭。人形たちの合戦。底本119ページ｜file: fig73.jpg）
 
-**原文**
+### 原文
 
 Nel quale Ciuffettino sviene sotto una grandinata di pomodori e di mele fradicie.
 
@@ -4301,7 +4301,7 @@ Non c'era altro scampo di salvezza che la fuga. E Ciuffettino, mezzo morto, cope
 
 — Oh! mamma mia! - E svenne...
 
-**訳**
+### 日本語訳
 
 血なまぐさい悲劇の第二幕は、魔術師メルリーノの森でくり広げられました。オルランドは、最初の召使いアルレッキーノがあまりに臆病で怠け者なのに満足せず、月五リラ（食事と洗濯つき）で、勇敢にして抜け目のないファカナーパを雇ったのです。そのファカナーパの役を、スペッラカーネ親方の至上のお達しによって、チウフェッティーノが舞台で代わりに務めなければならないのでした。
 

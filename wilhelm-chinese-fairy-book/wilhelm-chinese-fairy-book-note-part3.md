@@ -42,7 +42,7 @@
 
 ## 第49話　ものを言う銀狐
 
-**原文**
+### 原文
 
 The silver foxes resemble other foxes, but are yellow, fire-red or white in color. They know how to influence human beings, too. There is a kind of silver fox which can learn to speak like a man in a year's time. These foxes are called "Talking Foxes."
 
@@ -80,7 +80,7 @@ From that time on the fox-spirit ceased to show itself.
 
 Note: The silver fox is known in Chinese as "Pi," the same word also being used for "panthers," since this legendary beast partakes of the nature of both animals. "The Old Mother" is really the mother-goddess of the Taischan. But in other localities she is chiefly honored as a child-giving goddess. "A picture of the head priest of the Taoists": Talismans painted by the head priest of the Taoists or the Taoist pope, the so-called "Master of the Heavens," (Tian Schi) have special virtues against all kinds of sorcery and enchantment. The war god Guan Di also is appealed to as a savior in all sorts of emergencies.
 
-**訳**
+### 日本語訳
 
 銀狐はほかの狐に似ていますが、色は黄色や、火のような赤や、白です。この狐もまた、人間をまどわすことを知っています。銀狐の中には、一年で、人間のように話すことをおぼえるものがいます。こういう狐は、「ものを言う狐」と呼ばれています。
 
@@ -126,7 +126,7 @@ Note: The silver fox is known in Chinese as "Pi," the same word also being used 
 
 ## 第50話　捕り手
 
-**原文**
+### 原文
 
 In a city in the neighborhood of Kaiutschou there once lived a constable by the name of Dung. One day when he returned from a hunt after thieves the twilight had already begun to fall. So before he waded through the stream that flowed through the city he sat down on the bank, lit a pipe and took off his shoes. When he looked up, he suddenly saw a man in a red hat dressed as a constable crouching beside him.
 
@@ -190,7 +190,7 @@ When he had said this, he disappeared.
 
 Note: "The Constable" is a tale of modern origin. The Lord of the Great Mountain (Taischan) is even greater than Yan Wang, the God of Death. His Temple of the Easterly Holy Mountain (Dung Yuo Miau), is to be found in every district capital. These temples play an important part in the care of the dead before interment.
 
-**訳**
+### 日本語訳
 
 膠州湾に近いある町に、昔、董という名の捕り手が住んでいました。ある日泥棒をさがして帰ってくると、もう日が暮れかかっていました。町を流れる川を渡る前に、岸にすわって煙管に火をつけ、靴をぬぎました。ふと顔をあげると、赤い帽子をかぶり、捕り手の身なりをした男が、そばにうずくまっていました。
 
@@ -262,7 +262,7 @@ Note: "The Constable" is a tale of modern origin. The Lord of the Great Mountain
 
 ## 第51話　危ないごほうび
 
-**原文**
+### 原文
 
 Once upon a time a man named Hu-Wu-Bau, who lived near the Great Mountain, went walking there one day. And there, under a tree, he met a messenger in a red robe who called out to him: "The Lord of the Great Mountain would like to see you!" The man was much frightened, but dared offer no objection. The messenger bade him shut his eyes, and when he was allowed to open them again after a short time, he found himself standing before a lofty palace. He entered it to see the god. The latter had a meal prepared for him and said: "I only sent for you to-day because I had heard you intended traveling to the West. And in that case I should like to give you a letter to take to my daughter."
 
@@ -290,7 +290,7 @@ Then the Lord of the Great Mountain appointed another field-god for that village
 
 Note: The Lord of the Great Mountain was originally Huang Fe-Hu, a faithful servant of the tyrant Dschou-Sin. Because of an insult offered him, he joined King Wu, and when the latter overcame the tyrant, was made Lord of the Mountain, and overlord of the ten princes of the nether world.
 
-**訳**
+### 日本語訳
 
 昔、大いなる山の近くに住む、胡母班という男が、ある日山を歩いていました。すると、一本の木の下で赤い衣を着た使いの者に会い、呼びかけられました。「大いなる山のご主君が、あなたに会いたいとおおせです！」男はたいそうおどろきましたが、さからう勇気はありませんでした。使いの者は目を閉じるようにと言いました。しばらくして目をあけてよいと言われると、高い宮殿の前に立っていました。神さまに会うために中へ入りました。神さまは食事の用意をさせて言いました。「きょう呼んだのは、ほかでもない。あなたが西へ旅をすると聞いたのでな。それなら、わたしの娘に持っていってもらう手紙を、あずけたいのだ」
 
@@ -326,7 +326,7 @@ Note: The Lord of the Great Mountain was originally Huang Fe-Hu, a faithful serv
 
 ## 第52話　むくい
 
-**原文**
+### 原文
 
 Once upon a time there was a boy named Ma, whose father taught him himself, at home. The window of the upper story looked out on the rear upon a terrace belonging to old Wang, who had a garden of chrysanthemums there. One day Ma rose early, and stood leaning against the window, watching the day dawn. And out came old Wang from his terrace and watered his chrysanthemums. When he had just finished and was going in again, along came a water-carrier, bearing two pails on his shoulders, who seemed to want to help him. But the old man grew annoyed and motioned him off. Yet the water-carrier insisted on mounting the terrace. So they pulled each other about on the terrace-edge. It had been raining, the terrace was slippery, its border high and narrow, and when the old man thrust back the water-carrier with his hand, the latter lost his balance, slipped and tumbled down the slope. Then the old man hastened down to pick him up; but the two pails had fallen on his chest and he lay there with feet outstretched. The old man was extremely frightened. Without uttering a sound, he took hold of the water-carrier's feet, and dragged him through the back door to the bank of the stream which flowed by the garden. Then he fetched the pails and set them down beside the corpse. After that he went home, locked the door and went to bed again.
 
@@ -348,7 +348,7 @@ One day Ma once more rose early, and stood leaning against his window. And he sa
 
 Note: This little tale, from the "Sin Tsi Hia," is a literary masterpiece because of the exactness with which the punishment follows upon the act, long after the latter has been forgiven, and all chance of mishap seemed to have passed.
 
-**訳**
+### 日本語訳
 
 昔、馬という名の男の子がいて、お父さんが家で勉強を教えていました。二階の窓の裏手には王老人の高台があって、菊の庭になっていました。ある日馬は早く起きて、窓にもたれ、夜が明けるのをながめていました。すると王老人が出てきて、高台の菊に水をやりました。ちょうど水をやり終えて、中へ入ろうとしたとき、肩にふたつの桶をかついだ水はこびがやってきて、手つだおうとするようすでした。けれども老人は、うるさく思って、あちらへ行けと手をふりました。それでも水はこびは、どうしても高台へのぼろうとしました。そこでふたりは、高台のふちで、ひっぱりあいをはじめました。雨が降ったあとで、高台はすべりやすく、ふちは高くてせまくなっていました。老人が、手で押しかえすと、水はこびは、つりあいを失って足をすべらせ、斜面をころげ落ちました。老人は、助けおこそうと、いそいでおりていきました。けれども、桶がふたつとも胸の上に落ち、水はこびは、足をのばしてたおれていました。老人はたいそうおびえました。声ひとつたてずに、水はこびの足を持って裏の戸から、庭のそばを流れる川の岸へ、ひきずっていきました。それから桶を取ってきて、死体のそばにおきました。それから家に帰って戸に錠をおろし、また寝床に入りました。
 
@@ -378,7 +378,7 @@ Note: This little tale, from the "Sin Tsi Hia," is a literary masterpiece becaus
 
 ## 第53話　しくじった幽霊
 
-**原文**
+### 原文
 
 There are ghosts of many kinds, but the ghosts of those who have hung themselves are the worst. Such ghosts are always coaxing other living people to hang themselves from the beams of the roof. If they succeed in persuading some one to hang himself, then the road to the Nether World is open to them, and they can once more enter into the wheel of transformation. The following story of such a ghost is told by persons worthy of belief.
 
@@ -418,7 +418,7 @@ The day was just dawning, so the soldier swung himself into his saddle and rode 
 
 Note: This tale has been handed down traditionally, and is given as told among the people.
 
-**訳**
+### 日本語訳
 
 幽霊にも、いろいろな種類がありますが、みずから首をくくって死んだ人の幽霊ほど、たちの悪いものはありません。そういう幽霊は、いつも生きているほかの人をさそって、同じように死なせようとします。うまく、だれかを身代わりにすることができれば、あの世への道がひらけてもう一度、生まれかわりの輪に入ることができるのです。つぎに話すのは、そういう幽霊の話で、信用のできる人たちが語っているものです。
 
@@ -466,7 +466,7 @@ Note: This tale has been handed down traditionally, and is given as told among t
 
 ## 第54話　欲ばりの罰
 
-**原文**
+### 原文
 
 Once upon a time there lived a man south of the Yangtze-kiang. He had taken a position as a teacher in Sutschoufu, on the border of Shantung. But when he got there he found that the schoolhouse had not yet been completed. Yet a two-story building in the neighborhood had been rented, in which the teacher was to live and hold school in the meantime. This house stood outside the village, not far from the river bank. A broad plain, overgrown with tangled brush, stretched out from it on every side. The teacher was pleased with the view.
 
@@ -476,7 +476,7 @@ At the time the school children had all long since gone home. And the owner of t
 
 Note: The corpse wears a mourning turban and is dressed in mourning. According to local tradition, young people who die before their parents, are laid in their coffins clad in mourning, so that even in death they may do their duty and be able to mourn their parents when the latter shall have died. The tale is taken from the Su Tsi Hia.
 
-**訳**
+### 日本語訳
 
 昔、揚子江の南に、ひとりの男が住んでいました。山東との境の、徐州府で先生の口を見つけました。ところが行ってみると、学校の建物が、まだできあがっていませんでした。けれども、近くに二階建ての家が借りてあって、そのあいだ、先生はそこに住んで、授業をすることになっていました。この家は、村の外の、川の岸からそう遠くないところに立っていました。まわりは、どちらをむいても、やぶのからみあう、広い野原でした。先生は、このながめが気に入りました。
 
@@ -494,7 +494,7 @@ Note: The corpse wears a mourning turban and is dressed in mourning. According t
 
 ## 第55話　戦場の一夜
 
-**原文**
+### 原文
 
 Once upon a time there was a merchant, who was wandering toward Shantung with his wares, along the road from the South. At about the second watch of the night, a heavy storm blew up from the North. And he chanced to see an inn at one side of the road, whose lights were just being lit. He went in to get something to drink and order lodgings for the night, but the folk at the inn raised objections. Yet an old man among them took pity on his unhappy situation and said: "We have just prepared a meal for warriors who have come a long distance, and we have no wine left to serve you. But there is a little side room here which is still free, and there you may stay overnight." With these words he led him into it. But the merchant could not sleep because of his hunger and thirst. Outside he could hear the noise of men and horses. And since all these proceedings did not seem quite natural to him, he got up and looked through a crack in the door. And he saw that the whole inn was filled with soldiers, who were sitting on the ground, eating and drinking, and talking about campaigns of which he had never heard. After a time they began calling to each other: "The general is coming!" And far off in the distance could be heard the cries of his bodyguard. All the soldiers hurried out to receive him. Then the merchant saw a procession with many paper lanterns, and riding in their midst a man of martial appearance with a long beard. He dismounted, entered the inn, and took his place at the head of the board. The soldiers mounted guard at the door, awaiting his commands, and the inn-keeper served food and drink, to which the general did full justice.
 
@@ -506,7 +506,7 @@ At last he heard a cock crow in the distance. He was shivering. He took his slee
 
 Note: This tale is taken from the Sin Tsi Hia.
 
-**訳**
+### 日本語訳
 
 昔、ひとりの商人が、品物を持って南からの道を、山東へむかって歩いていました。夜の二更ごろ、北から、はげしい嵐が吹いてきました。ふと見ると、道のそばに宿屋があってちょうど、あかりをともしているところでした。なにか飲むものをもらって、泊めてもらおうと入っていくと、宿の者たちは、いやな顔をしました。けれども、その中のひとりの老人が、商人のこまったようすをあわれんで言いました。「ちょうど、遠くから来た武士たちのために、食事の用意をしたところで、もうお出しするお酒が残っておりません。けれども、ここに、小さな脇の部屋がひとつ、あいております。そこなら、ひと晩泊まっていけますよ」こう言って案内してくれました。けれども商人は、おなかがすいてのどがかわいて、眠れませんでした。外では、人や馬のさわぐ音が聞こえました。どうも、ただごとではないような気がしたので、起きあがって戸のすきまからのぞきました。すると、宿じゅうが兵士でいっぱいで地面にすわって、食べたり飲んだりしながら、聞いたこともない、いくさの話をしていました。しばらくすると、みんなは、たがいに呼びあいはじめました。「将軍がおいでになるぞ！」はるか遠くで、護衛の者たちのさけび声が聞こえました。兵士たちは、みないそいで出むかえに出ました。すると、たくさんの紙の提灯をかかげた行列が見えました。そのまんなかに長いひげをたらした、いかめしい人が馬に乗っていました。馬をおりて宿屋へ入ると、食卓の上座につきました。兵士たちは、戸口で番をして命令を待ちました。宿屋の主人が食べ物と飲み物を出すと、将軍は、それをおおいにたいらげました。
 
@@ -526,7 +526,7 @@ Note: This tale is taken from the Sin Tsi Hia.
 
 ## 第56話　人食い鬼の国
 
-**原文**
+### 原文
 
 In the land of Annam there once dwelt a man named Su, who sailed the seas as a merchant. Once his ship was suddenly driven on a distant shore by a great storm. It was a land of hills broken by ravines and green with luxuriant foliage, yet he could see something along the hills which looked like human dwellings. So he took some food with him and went ashore. No sooner had he entered the hills than he could see at either hand the entrances to caves, one close beside the other, like a row of beehives. So he stopped and looked into one of the openings. And in it sat two ogres, with teeth like spears and eyes like fiery lamps. They were just devouring a deer. The merchant was terrified by this sight and turned to flee; but the ogres had already noticed him and they caught him and dragged him into their cave. Then they talked to each other with animal sounds, and were about to tear his clothes from his body and devour him. But the merchant hurriedly took a bag of bread and dried meat out and offered it to them. They divided it, ate it up and it seemed to taste good to them. Then they once more went through the bag; but he gestured with his hand to show them that he had no more.
 
@@ -602,7 +602,7 @@ It was long before Ogrechild found a husband, because all suitors were afraid of
 
 Note: The ogres here mentioned are the primitive inhabitants of the Island of Ceylon, also called Rakshas, who appear in legend as man-devouring monsters.
 
-**訳**
+### 日本語訳
 
 安南の国に、昔、徐という名の男が住んでいて商人として、海をわたっていました。あるとき、大嵐で、船が、とつぜん遠い岸に流れつきました。そこは谷にきざまれた丘の国で、葉がびっしりと青々と茂っていましたが、丘にそって、人のすまいのようなものが見えました。そこで、食べ物をいくらか持って岸へあがりました。丘へ入ると、すぐに、両側に、洞穴の入り口が見えました。蜂の巣箱の列のように、たがいにくっついてならんでいるのです。立ちどまってひとつの穴をのぞいてみました。すると、槍のような歯と、火のともしびのような目をした人食い鬼が、二匹すわっていました。ちょうど、鹿をむさぼり食っているところでした。商人は、おそろしくなって逃げようとしました。けれども鬼たちは、もう気がついていて商人をつかまえ、洞穴の中へひきずりこみました。それから、獣のような声で話しあい、着物をひき裂いて食おうとしました。けれども商人は、いそいでパンと干し肉の袋を取りだして、さしだしました。鬼たちは、それをわけて食べてしまい、おいしかったようでした。それから、もう一度、袋の中をしらべましたが、商人はもうないということを、手ぶりで見せました。
 
@@ -686,7 +686,7 @@ Note: The ogres here mentioned are the primitive inhabitants of the Island of Ce
 
 ## 第57話　さらわれた娘
 
-**原文**
+### 原文
 
 In the western portion of the old capital city of Lo Yang there was a ruined cloister, in which stood an enormous pagoda, several hundred stories high. Three or four people could still find room to stand on its very top.
 
@@ -712,7 +712,7 @@ And that was the end of the enchantment.
 
 Note: In this tale the ogre is a Yakscha or a Fe Tian Ya Tscha.
 
-**訳**
+### 日本語訳
 
 古い都、洛陽の西のほうに、荒れはてた寺があってそこに、何百層もある、とほうもなく大きな塔が立っていました。そのいちばん上にも、まだ三人か四人が立てる場所がありました。
 
@@ -746,7 +746,7 @@ Note: In this tale the ogre is a Yakscha or a Fe Tian Ya Tscha.
 
 ## 第58話　飛ぶ人食い鬼
 
-**原文**
+### 原文
 
 There once lived in Sianfu an old Buddhist monk, who loved to wander in lonely places. In the course of his wanderings he once came to the Kuku-Nor, and there he saw a tree which was a thousand feet high and many cords in breadth. It was hollow inside and one could see the sky shining down into it from above.
 
@@ -768,7 +768,7 @@ Afterward the monk told the tale to the scholar who wrote it down.
 
 Note: This flying ogre is also of the Yakscha tribe.
 
-**訳**
+### 日本語訳
 
 西安府に、昔、さびしいところを歩きまわるのが好きな、年とったお坊さんが住んでいました。歩きまわるうちに、あるとき、青海へ来ました。そこに、高さ千尺もあって、幅も、いくかかえもある、一本の木を見つけました。中はうつろになっていて上から、空が光ってさしこむのが見えました。
 
@@ -798,7 +798,7 @@ Note: This flying ogre is also of the Yakscha tribe.
 
 ## 第59話　魔法使いの土地
 
-**原文**
+### 原文
 
 The wild people who dwell in the South-West are masters of many black arts. They often lure men of the Middle Kingdom to their country by promising them their daughters in marriage, but their promises are not to be trusted. Once there was the son of a poor family, who agreed to labor for three years for one of the wild men in order to become his son-in-law. At the end of that time the wedding was celebrated, and the couple were given a little house for a home. But no sooner had they entered it than the wife warned her husband to be on his guard, since her parents did not like him, and would seek to do him harm. In accordance with the custom she entered the house first with a lighted lantern, but when the bridegroom followed her she had disappeared. And thus it went, day by day. During the daytime she was there, but when evening came she disappeared.
 
@@ -870,7 +870,7 @@ With these words she quickly seized the white cock, separated its head from its 
 
 Note: Realgar: The Chinese believe that realgar is a mithridate and tonic.
 
-**訳**
+### 日本語訳
 
 南西に住む蛮族は、いろいろな魔法の達人です。よく娘を嫁にやると約束して、中国の男を自分たちの国へさそいこみますが、その約束はあてになりません。昔、貧しい家の息子が蛮族の男のところで、三年はたらいて婿になることを承知しました。その年月が終わると、結婚式があげられ、夫婦は住むための小さな家をもらいました。けれども、家へ入ると、すぐに妻は、用心するようにと夫にいましめました。両親が夫を好いていなくて、ひどい目にあわせようとしているから、というのです。習わしによって、妻が火をともした提灯を持って、先に家へ入りましたが、花婿があとについていくと、もう姿がありませんでした。こうして、毎日がすぎました。昼のあいだはいるのに、夜になると、消えてしまうのです。
 
@@ -950,7 +950,7 @@ Note: Realgar: The Chinese believe that realgar is a mithridate and tonic.
 
 ## 第60話　白蓮教の魔法使い
 
-**原文**
+### 原文
 
 Once upon a time there was a sorcerer who belonged to the White Lotus Lodge. He knew how to deceive the multitude with his black arts, and many who wished to learn the secret of his enchantments became his pupils.
 
@@ -992,7 +992,7 @@ And now when it was too late, the soldiers realized that the sorcerer had tricke
 
 Note: The Lodge of the White Lotus is one of the secret revolutionary societies of China. It harks back to Tung Tian Giau Dschu as its founder. Compare note to No. 18. The "mountain spirit," of course, is an optical illusion called up by the sorcerer, by means of which he frees his family and himself from the soldiers.
 
-**訳**
+### 日本語訳
 
 昔、白蓮教の仲間の魔法使いがいました。あやしい術で人々をあざむくのがうまく、その術の秘密を知りたいと、たくさんの者が弟子になりました。
 
@@ -1042,7 +1042,7 @@ Note: The Lodge of the White Lotus is one of the secret revolutionary societies 
 
 ## 第61話　三つの害
 
-**原文**
+### 原文
 
 Once upon a time, in the old days, there lived a young man by the name of Dschou Tschu. He was of more than ordinary strength, and no one could withstand him. He was also wild and undisciplined, and wherever he was, quarrels and brawls arose. Yet the village elders never ventured to punish him seriously. He wore a high hat on his head, adorned with two pheasants' wings. His garments were woven of embroidered silk, and at his side hung the Dragonspring sword. He was given to play and to drinking, and his hand was inclined to take that which belonged to others. Whoever offended him had reason to dread the consequences, and he always mixed into disputes in which others were engaged. Thus he kept it up for years, and was a pest throughout the neighborhood.
 
@@ -1076,7 +1076,7 @@ When he had said this he enlisted as a soldier. In combat against the robbers he
 
 Note: A legendary tale rather than a folk-story, with a fine moral.
 
-**訳**
+### 日本語訳
 
 遠い昔、周処という若者がいました。人なみはずれた力があって、だれもかないませんでした。荒々しくてしつけもなく、行くところどこでも、いさかいやけんかがおこりました。それでも村の年よりたちは、きびしく罰する勇気がありませんでした。頭には雉の羽を二本飾った高い帽子をかぶり、刺繍をした絹の着物を着て、腰には竜泉の剣をさげていました。ばくちとお酒にふけり、手くせも悪くて、よく人の物に手を出しました。この男を怒らせれば、あとがこわいのでした。人の争いにも、かならず首をつっこみました。何年もそんなふうにして、あたり一帯の厄介者になっていました。
 
@@ -1118,7 +1118,7 @@ Note: A legendary tale rather than a folk-story, with a fine moral.
 
 ## 第62話　三人の勇士が二つの桃のために死んだ話
 
-**原文**
+### 原文
 
 At the beginning of his reign Duke Ging of Tsi loved to draw heroes about him. Among those whom he attached to him were three of quite extraordinary bravery. The first was named Gung Sun Dsia, the second Tian Kai Giang, the third Gu I Dsi. All three were highly honored by the prince, but the honor paid them made them presumptuous, they kept the court in a turmoil, and overstepped the bounds of respect which lie between a prince and his servants.
 
@@ -1150,7 +1150,7 @@ The Duke sighed incessantly, and commanded that they be given a splendid burial.
 
 Note: Duke Ging of Tsi (Eastern Shantung) was an older contemporary of Confucius. The chancellor Yan Dsi, who is the reputed author of a work on philosophy, is the same who prevented the appointment of Confucius at the court of Tsi.
 
-**訳**
+### 日本語訳
 
 斉の景公は、治めはじめたころ、勇士たちをまわりに集めるのが好きでした。召しかかえた者の中に、とびぬけて勇敢な三人がいました。第一は公孫捷、第二は田開疆、第三は古冶子といいました。三人とも主君にたいそう重んじられていましたが、重んじられたために思いあがり、宮廷をたえずさわがせて、主君と家来とのあいだにあるべき礼儀の境を越えました。
 
@@ -1190,7 +1190,7 @@ Note: Duke Ging of Tsi (Eastern Shantung) was an older contemporary of Confucius
 
 ## 第63話　川の神の婚礼がとりやめになった話
 
-**原文**
+### 原文
 
 At the time of the seven empires there lived a man by the name of Si-Men Bau, who was a governor on the Yellow River. In this district the river-god was held in high honor. The sorcerers and witches who dwelt there said: "Every year the river-god looks for a bride, who must be selected from among the people. If she be not found then wind and rain will not come at the proper seasons, and there will be scanty crops and floods!" And then, when a girl came of age in some wealthy family, the sorcerers would say that she should be selected. Whereupon her parents, who wished to protect their daughter, would bribe them with large sums of money to look for some one else, till the sorcerers would give in, and order the rich folk to share the expense of buying some poor girl to be cast into the river. The remainder of the money they would keep for themselves as their profit on the transaction. But whoever would not pay, their daughter was chosen to be the bride of the river-god, and was forced to accept the wedding gifts which the sorcerers brought her. The people of the district chafed grievously under this custom.
 
@@ -1210,7 +1210,7 @@ Then Si-Men held his hand, and sent the girl back to her home, and the evil cust
 
 Note: Si-Men Bau was an historical personage, who lived five centuries before Christ.
 
-**訳**
+### 日本語訳
 
 七つの国がならび立っていたころ、西門豹という人がいて、黄河のほとりで長官をしていました。この土地では、川の神がたいそうあがめられていました。そこに住むまじない師や巫女は、こう言っていました。「川の神は毎年お嫁さんをさがしている。人々の中から選ばなければならない。見つからなければ、時節にかなった風も雨も来なくなり、不作や大水になるぞ！」そして、金持ちの家の娘が年ごろになると、まじない師たちは、この娘を選ばなければならないと言うのでした。両親は娘を守ろうとして、だれかほかの者をさがしてくれと、たくさんのお金をつかませました。まじない師たちはそれで折れて、金持ちたちにお金を出しあわせ、貧しい娘を買って川へ投げこませました。残りのお金は、もうけとしてふところに入れました。けれども、お金を出さない家があると、その娘が川の神のお嫁さんに選ばれ、まじない師の持ってきた結納の品をむりやりうけとらされました。この土地の人々は、この習わしにひどく苦しんでいました。
 
@@ -1238,7 +1238,7 @@ Note: Si-Men Bau was an historical personage, who lived five centuries before Ch
 
 ## 第64話　張良
 
-**原文**
+### 原文
 
 Dschang Liang was a native of one of those states which had been destroyed by the Emperor Tsin Schi Huang. And Dschang Liang determined to do a deed for his dead king's sake, and to that end gathered followers with whom to slay Tsin Schi Huang.
 
@@ -1267,7 +1267,7 @@ Once his grandson Dschang Dau Ling went to Kunlun Mountain, in order to visit th
 
 Note: "In a yellow robe," is an indication of Taoism: compare with No. 38. "The Book of Hidden Complements" (Yin Fu Ging). Compare with Lia Dsi, Introduction.
 
-**訳**
+### 日本語訳
 
 張良は、秦の始皇帝にほろぼされた国のひとつの生まれでした。亡くなった王のために働きをしようと決心して、始皇帝を殺すための仲間を集めました。
 
@@ -1304,7 +1304,7 @@ Note: "In a yellow robe," is an indication of Taoism: compare with No. 38. "The 
 
 ## 第65話　竜ひげの男
 
-**原文**
+### 原文
 
 At the time of the last emperor of the Sui dynasty, the power was in the hands of the emperor's uncle, Yang Su. He was proud and extravagant. In his halls stood choruses of singers and bands of dancing girls, and serving-maids stood ready to obey his least sign. When the great lords of the empire came to visit him he remained comfortably seated on his couch while he received them.
 
@@ -1426,7 +1426,7 @@ Then the duke knew that Dragonbeard had accomplished his aim. He told his wife, 
 
 Note: Yang Su died in the year 606 A.D. The Li Dsing of this tale has nothing in common with Li Dsing, the father of Notscha (No. 18). He lived as a historical personage, 571-649 A.D. Li Yuan was the founder of the Tang dynasty, 565-635 A.D. His famous son, to whom he owed the throne, the "Prince of Tang," was named Li Schi Min. His father abdicated in 618 in his favor. This tale is not, of course, historical, but legendary. Compare with the introduction of the following one.
 
-**訳**
+### 日本語訳
 
 隋の王朝の、最後の皇帝のころ、権力は皇帝のおじの楊素の手にありました。おごりたかぶって、ぜいたくな人でした。広間には、歌うたいの合唱や舞姫の群れがひかえ、侍女たちが、ほんのわずかなしるしにもすぐに従おうと待っていました。国の偉い人々がたずねてきても、楊素は寝椅子にゆったりすわったまま会うのでした。
 
@@ -1556,7 +1556,7 @@ Note: Yang Su died in the year 606 A.D. The Li Dsing of this tale has nothing in
 
 ## 第66話　磨勒が美しい紅綃をぬすんだ話
 
-**原文**
+### 原文
 
 At the time when the Tang dynasty reigned over the Middle Kingdom, there were master swordsmen of various kinds. Those who came first were the saints of the sword. They were able to take different shapes at will, and their swords were like strokes of lightning. Before their opponents knew they had been struck their heads had already fallen. Yet these master swordsmen were men of lofty mind, and did not lightly mingle in the quarrels of the world. The second kind of master swordsmen were the sword heroes. It was their custom to slay the unjust, and to come to the aid of the oppressed. They wore a hidden dagger at their side and carried a leather bag at their belt. By magic means they were able to turn human heads into flowing water. They could fly over roofs and walk up and down walls, and they came and went and left no trace. The swordsmen of the lowest sort were the mere bought slayers. They hired themselves out to those who wished to do away with their enemies. And death was an everyday matter to them.
 
@@ -1610,7 +1610,7 @@ Yet ten years later one of his former master's servants ran across him in the So
 
 Note: This fairy-tale has many features in common with the fairy-tales of India, noticeably the use of the sign language, which the hero himself does not understand, but which is understood by his companion.
 
-**訳**
+### 日本語訳
 
 唐の王朝が中国を治めていたころ、いろいろな種類の剣の達人がいました。第一は剣の聖者です。思いのままに姿を変えることができ、その剣は稲妻のようでした。相手が打たれたと気づく前に、もう首が落ちているのでした。けれどもこの達人たちは志の高い人々で、世の争いに軽々しくまじりませんでした。第二は剣の英雄です。正しくない者を殺し、しいたげられた者を助けるのを習わしにしていました。腰に短剣をかくし、帯に皮の袋をさげていました。魔法の力で、人の首を流れる水に変えることができました。屋根をとびこえ、壁をのぼりおりし、来るにも行くにもあとを残しませんでした。いちばん下の剣士は、金でやとわれた、ただの人殺しです。敵をかたづけたいと思う者にやとわれました。その人たちにとって、死は毎日のことでした。
 
@@ -1674,7 +1674,7 @@ Note: This fairy-tale has many features in common with the fairy-tales of India,
 
 ## 第67話　金の小箱
 
-**原文**
+### 原文
 
 In the days of the Tang dynasty there lived a certain count in the camp at Ludschou. He had a slave who could play the lute admirably, and was also so well versed in reading and writing that the count employed her to indite his confidential letters.
 
@@ -1740,7 +1740,7 @@ The count could no longer hide his emotion, and the slave-girl also bowed before
 
 Note: This motive of the intelligent slave-girl also occurs in the story of the three empires. "On her forehead she wrote the name of the Great God": Regarding this god, Tai I, the Great One, compare annotation to No. 18. The God of the Great Bear, i.e., of the constellation. The letters which are exchanged are quite as noticeable for what is implied between the lines, as for what is actually set down.
 
-**訳**
+### 日本語訳
 
 唐の王朝のころ、潞州の陣に、ひとりの節度使がいました。この節度使には、琵琶をみごとに弾く侍女がいました。読み書きにもたいそうすぐれていたので、節度使は内密の手紙を書かせていました。
 
@@ -1814,7 +1814,7 @@ Note: This motive of the intelligent slave-girl also occurs in the story of the 
 
 ## 第68話　楊貴妃
 
-**原文**
+### 原文
 
 The favorite wife of the emperor Ming Huang of the Tang dynasty was the celebrated Yang Gui Fe. She so enchanted him by her beauty that he did whatever she wished him to do. But she brought her cousin to the court, a gambler and a drinker, and because of him the people began to murmur against the emperor. Finally a revolt broke out, and the emperor was obliged to flee. He fled with his entire court to the land of the four rivers.
 
@@ -1846,7 +1846,7 @@ Then he kept the ring and rewarded the magician lavishly.
 
 Note: The emperor Ming Huang of the Tang dynasty ruled from 713 to 756 A.D. The introduction to the tale is historical. The "land of the four rivers" is Setchuan.
 
-**訳**
+### 日本語訳
 
 唐の明皇帝の、いちばんお気に入りの妃は、名高い楊貴妃でした。その美しさにうっとりして、皇帝は楊貴妃の望むことはなんでもしました。けれども楊貴妃は、いとこを宮廷へ連れてきました。ばくち打ちの酒飲みで、この男のために、人々は皇帝に不平を言いはじめました。とうとう反乱がおこって、皇帝は逃げなければならなくなりました。宮廷の者をのこらず連れて、四川の国へ逃れました。
 
@@ -1886,7 +1886,7 @@ Note: The emperor Ming Huang of the Tang dynasty ruled from 713 to 756 A.D. The 
 
 ## 第69話　揚子江の坊さん
 
-**原文**
+### 原文
 
 Buddhism took its rise in southern India, on the island of Ceylon. It was there that the son of a Brahminic king lived, who had left his home in his youth, and had renounced all wishes and all sensation. With the greatest renunciation of self he did penance so that all living creatures might be saved. In the course of time he gained the hidden knowledge and was called Buddha.
 
@@ -1968,7 +1968,7 @@ He was absent for seventeen years. When he returned he brought three collections
 
 Note: The emperor Tai Dsung is Li Schi Min, the Prince of Tang mentioned in No. 65. He was the most glorious and splendid of all Chinese rulers. The "Dragon-King of the Eastern Sea" has appeared frequently in these fairy-tales. As regards the "Lord of the High Mountain," and the ten princes of the Nether World, comp. Nos. 38 and 50. The Highest Lord is Yu Huang, the Lord of Jade or of Nephrite. Huan Dschuang was originally known as Tschen. Regarding his father's fate subsequent to his being drowned, and that of his sons in the spirit-world see No. 24. The "bamboo basket" is a Moses motive which occurs in other Chinese fairy-tales. "The Monk of the Yangtze-kiang" is, literally, (in Chinese, Giang Liu Ho Schang) "The monk washed ashore by the stream." "Wooden fish": A hollow piece of wood in the form of a fish, which is beaten by the Buddhists as sign of watchfulness. Three collections of books--the Tripitaka. As regards one of the legendary companions of Huan Dschuang on his journey, see No. 74.
 
-**訳**
+### 日本語訳
 
 仏教は、南インドのセイロンの島におこりました。そこに婆羅門の王の息子が住んでいました。若いころに家を出て、望みと感覚のすべてを捨てました。命あるすべてのものが救われるように、自分をすっかり捨てて、苦しい修行をしました。やがてかくれた知恵を得て、仏陀と呼ばれました。
 

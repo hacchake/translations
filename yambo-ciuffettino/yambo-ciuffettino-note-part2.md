@@ -44,7 +44,7 @@
 
 （図版：第16章の章頭。憲兵の人形二人にはさまれて縛られたチウフェッティーノ。底本125ページ｜file: fig76.jpg）
 
-**原文**
+### 原文
 
 Nel quale Melampo paga un debito di riconoscenza verso Ciuffettino.
 
@@ -114,7 +114,7 @@ Ma le tristi idee di vendetta non portano mai fortuna a chi le concepisce: anche
 
 Mastro Spellacane andò ad infilarsi gli stivali delle ette leghe e riprese l'inseguimento dei nostri amici: ma proprio quegli stivali fatali lo portarono alla rovina. Attenti, e vedrete!...
 
-**訳**
+### 日本語訳
 
 チウフェッティーノが気がつくと、舞台の暗い片隅で、小さな梁にきつく縛りつけられていました。両側には、長い長い、やせこけた影が二つ。どうやら人形のようです。そして、じっさいそうでした。
 
@@ -196,7 +196,7 @@ Mastro Spellacane andò ad infilarsi gli stivali delle ette leghe e riprese l'in
 
 ## 第十七章　チウフェッティーノが、スペッラカーネ親方の爪を逃れたものの、マンジャヴェント船長の長い航海についていかねばならなくなる
 
-**原文**
+### 原文
 
 Dove Ciuffettino, sfuggendo dalle grinfe di Mastro Spellacane, è costretto a seguire il capitano Mangiavento nei suoi viaggi di lungo corso.
 
@@ -358,7 +358,7 @@ Ciuffettino storse la bocca.
 
 E. così il nostro eroe, dopo mille peripezie strane, per colpa della sua testolina bislacca, si trovò costretto ad abbandonare il bel cielo della patria.
 
-**訳**
+### 日本語訳
 
 メランポとチウフェッティーノは、浜辺に着きました。静かな入り江に、古い商船が一そう、じっと浮かんで、しわだらけの黒い船体を澄んだ水に映しています。
 
@@ -536,7 +536,7 @@ E. così il nostro eroe, dopo mille peripezie strane, per colpa della sua testol
 
 （図版：第18章の章頭。鰊を食べるチウフェッティーノと、スープを飲むメランポ。底本141ページ｜file: fig85.jpg）
 
-**原文**
+### 原文
 
 In cui Ciuffettino diventa di punto in bianco un istancabile lavoratore.
 
@@ -608,7 +608,7 @@ Ma per l'appunto...
 
 Vi dirò il resto in quest'altro capitolo.
 
-**訳**
+### 日本語訳
 
 その晩、チウフェッティーノは好きでない鰊を食べ、メランポは大好きな、古くなった肉汁のスープをむさぼりました。
 
@@ -690,7 +690,7 @@ Vi dirò il resto in quest'altro capitolo.
 
 （図版：第19章の章頭。机に向かう船長。底本147ページ｜file: fig89.jpg）
 
-**原文**
+### 原文
 
 Dove Ciuffettino dimostra il proprio carattere generoso, e si fa buttare in mare piuttosto che commettere una cattiva azione.
 
@@ -902,7 +902,7 @@ Compiuto questo atto coraggioso, l'eroe, còlto da una idea spiacevole, borbott�
 
 — Siamo intesi.
 
-**訳**
+### 日本語訳
 
 知っておいていただきたいのですが、マンジャヴェント親方は、チウフェッティーノをたいそうかわいがるようになっていました。態度はどちらかといえばぶっきらぼうで、どんな骨折り仕事も容赦なくさせましたが、心の中では、深い優しさを抱いていたのです。チウフェッティーノは、かわいそうな自分の息子を思い出させました。もうずっと前、家族のパンを稼ぐために命がけで、遠い大洋の上にいたあいだに死んでしまった息子です。何もかもが、ほんとうによく似ていました。顔も、体の小ささも、身のこなしも……。それならどうして、このがみがみ屋は黙っていたのだろう、と君たちは言うでしょう。
 
@@ -1126,7 +1126,7 @@ Compiuto questo atto coraggioso, l'eroe, còlto da una idea spiacevole, borbott�
 
 （図版：第20章の章頭。月下の波間。底本159ページ｜file: fig95.jpg）
 
-**原文**
+### 原文
 
 In cui Ciuffettino si vendica nobilmente dei suoi carnefici, e salva la vita al capitano Mangiavento.
 
@@ -1250,7 +1250,7 @@ Mangiavento si fermò, sorpreso.
 
 Così fecero. All'alba avevano già percorso un paio di miglia, a furia di remi. Poi, sentendo un po' di brezza, compare Mangiavento issò la vela che si stese subito come un'ala candida. A volte, nell'alto silenzio, il vento che si levava portava alle orecchie dei nostri amici le urla rabbiose dei marinai che si agitavano furibondi nel ventre del vecchio bastimento nero.
 
-**訳**
+### 日本語訳
 
 かわいそうなチウフェッティーノは、袋の中へしみこんでくる水の冷たさを感じると、心の中で優しい神さまにおすがりし……父さんと母さんの助けを呼びました……。けれども、もう、助かるにはまさしく奇跡が必要でした。子どもは袋から出ようと、死にもの狂いで暴れました。むだです！　あの布は、とても丈夫だったのですから！　……指で、歯で、包みを破ろうとしましたが、とんでもない！　一秒、また一秒と過ぎていき、チウフェッティーノは息が詰まってきました……。
 
@@ -1398,7 +1398,7 @@ Così fecero. All'alba avevano già percorso un paio di miglia, a furia di remi.
 
 （図版：第21章の章頭。月を背に波を越える小舟。底本171ページ｜file: fig104.jpg）
 
-**原文**
+### 原文
 
 Nel quale son raccontate le disgrazie che toccano a Ciuffettino, a mastro Mangiavento e al cane Melampo nella loro navigazione, prima di toccar l'Isola dei Pappagalli.
 
@@ -1490,7 +1490,7 @@ La balena corse a lungo, per la grande distesa delle acque irate: e, ai primi al
 
 E riprese a correre su le onde con la velocità del treno lampo, spaventando i poveri pesciolini, che correvano a rifugiarsi nelle misteriose caverne sottomarine.
 
-**訳**
+### 日本語訳
 
 さわやかな風に押され、大きな真っ白な帆をいっぱいに広げて、小舟は大きな海鳥のように、軽い泡のあいだを跳ねながら、青い波の上を走っていきました……。
 
@@ -1604,7 +1604,7 @@ E riprese a correre su le onde con la velocità del treno lampo, spaventando i p
 
 （図版：第22章の章頭。砂浜のチウフェッティーノととかげ。底本183ページ｜file: fig112.jpg）
 
-**原文**
+### 原文
 
 In cui Ciuffettino vien creato sui due piedi Imperatore dei Pappagalli, e prende il nome augusto di Ciuffettino XXXV.
 
@@ -1738,7 +1738,7 @@ Questa frase il pappagallo oratore la disse in tono lugubre, e l'altro, strofina
 
 In quella un raggio di sole ruppe il velo di nubi, e sfolgorò sul capo augusto di Ciuffettino XXXV!
 
-**訳**
+### 日本語訳
 
 チウフェッティーノは、おどすような空の下、しばらくのあいだ砂の上に長々と伸びて、じっと考えていました。耳には、荒れくるう海の、つんざくような叫びが届きます。
 
@@ -1886,7 +1886,7 @@ In quella un raggio di sole ruppe il velo di nubi, e sfolgorò sul capo augusto 
 
 （図版：第23章の章頭。二羽のおうむに運ばれて空を飛ぶチウフェッティーノ。底本191ページ｜file: fig117.jpg）
 
-**原文**
+### 原文
 
 Dove Ciuffettino è obbligato a dimostrare la propria sagacia e la propria tattica nella guerra contro le scimmie predone.
 
@@ -1998,7 +1998,7 @@ Eccoti il vecchio kakatoa con gli occhiali che arriva nel nido del nostro amico,
 
 E Ciuffettino scivolò lungo il tronco dell'albero, e si avviò per la foresta, seguito dal valoroso principe Beccolungo e dall'integerrimo duca Beccocorto.
 
-**訳**
+### 日本語訳
 
 長くちばしと短くちばしは、爪をチウフェッティーノの服に食いこませて、飛び立ちました。子どもはあっという間に、目のくらむような高さに来てしまい、まっさかさまに落ちるのではないかと、とても怖くなりました。
 
@@ -2122,7 +2122,7 @@ E Ciuffettino scivolò lungo il tronco dell'albero, e si avviò per la foresta, 
 
 （図版：第24章の章頭。いかだに乗ったマカク猿たち。底本199ページ｜file: fig120.jpg）
 
-**原文**
+### 原文
 
 In cui Ciuffettino XXXV vince i terribili macacchi con uno stratagemma meraviglioso.
 
@@ -2186,7 +2186,7 @@ E, compiuta questa immane fatica, per tutta risola un solo grido, assordante, us
 
 — Viva Ciuffettino XXXV!
 
-**訳**
+### 日本語訳
 
 軍隊を作っているおうむたちはみんな、森のとっつきの木々に止まっていました。ちょうどその向かいの海辺には、近くの小島に住む、汚らわしいマカク猿たちのいかだが、次々に着いているところです。
 
@@ -2276,7 +2276,7 @@ E, compiuta questa immane fatica, per tutta risola un solo grido, assordante, us
 
 （図版：第25章の章頭。抱きあう二匹のマカク猿の影絵。底本207ページ｜file: fig128.jpg）
 
-**原文**
+### 原文
 
 In cui Ciuffettino XXXV si stanca di far l'imperatore, e ritorna un Ciuffettino qualunque, scappando dall'isola dei pappagalli su di una zucca vuota.
 
@@ -2402,7 +2402,7 @@ Gli ci volle del bello e del buono per ritrovare la zucca: ma poi la trovò. Cer
 
 L'onda lieve lo spinse al largo.
 
-**訳**
+### 日本語訳
 
 チウフェッティーノは、かわいそうに、大仕事をやりとげたあと、疲れと眠さで倒れそうでした。そこで宮殿までよじのぼると、二羽の副官に、いささかそっけなく言いました。
 
@@ -2546,7 +2546,7 @@ L'onda lieve lo spinse al largo.
 
 （図版：第26章の章頭。蝶の羽の妖精と、ひざまずくチウフェッティーノ。底本217ページ｜file: fig136.jpg）
 
-**原文**
+### 原文
 
 Nel quale Ciuffettino gusta le delizie del beato regno dei Fannulloni.
 
@@ -2722,7 +2722,7 @@ Ciuffettino, lusingato dalla generosa offerta, ringraziò commosso e baciò le m
 
 Il ragazzo si tacque, e aspettando il risveglio di Pipino il losco, si diverti a far delle oche di carta con un trattato di commercio che era scivolato dalle mani del grande monarca di Sbadigliopolis.
 
-**訳**
+### 日本語訳
 
 そしてあくる朝、彼はまた別の見知らぬ陸地の、岩だらけの岸に着きました。くさびのようにとがった岩礁に、かぼちゃを細い綱でつなぎ、どんな国か少し見てやろうと、崖をよじのぼります。いちばん高い岩のてっぺんに着いたとき、チウフェッティーノは舌を出してあえいでいました。けれども、みごとな眺めにうれしくなって、疲れも忘れ、まるで……マカク猿のように跳ねはじめました。
 
@@ -2896,7 +2896,7 @@ Il ragazzo si tacque, e aspettando il risveglio di Pipino il losco, si diverti a
 
 （図版：第27章の章頭。こわれた寝台に埋もれて寝るチウフェッティーノ。底本225ページ｜file: fig137.jpg）
 
-**原文**
+### 原文
 
 Nel quale Ciuffettino prende un mezzo gelato di crema e sente ancora la voce della Fata dei bambini.
 
@@ -3050,7 +3050,7 @@ E la vocina riprese:
 
 E difatti, quella notte, Ciuffettino non dormì.
 
-**訳**
+### 日本語訳
 
 スバディーリオポリの偉大な君主の宮殿で、自分にあてがわれた部屋に入ると、チウフェッティーノは不満そうに顔をしかめ、案内してきた家令に、遠慮もなしに言いました。
 
@@ -3212,7 +3212,7 @@ E difatti, quella notte, Ciuffettino non dormì.
 
 ## 第二十八章　チウフェッティーノが、怠け者の王さまを楽しませるために道化をさせられる
 
-**原文**
+### 原文
 
 In cui Ciuffettino è costretto a fare il buffone per divertire il re dei Fannulloni.
 
@@ -3336,7 +3336,7 @@ Ciuffettino dovette ripetere l'elegante esercizio una cinquantina di volte: poi 
 
 — Sono proprio convinto che mi divertirai molto. Oramai tu sei necessario nel palazzo. È un gran bello svago, per un uomo come me, che deve reggere un popolo di fannulloni, e deve dare il buon esempio a tutti, sacrificandosi a non far nulla... è un gran bello svago, volevo dire, quello di possedere una graziosa scimmietta ammaestrata! » E, in segno di suprema soddisfazione, re Pipino offerse al nostro eroe una caramella di menta di quelle da tre un soldo.
 
-**訳**
+### 日本語訳
 
 次の日の晩、怠け者の王さまは、チウフェッティーノを大至急呼びにやりました。かわいそうにチウフェッティーノは、暇をつぶそうとして、しゃぼん玉という気高くためになる遊びに励んでいるところでした。しぶしぶ遊びをやめると、ぶつぶつ言いながら、足を引きずって、宮殿の大広間に入りました。そこでは、並ぶもののない君主が、王室の高位の顧問官たちと、国のことを話しあっていました。
 
@@ -3476,7 +3476,7 @@ Ciuffettino dovette ripetere l'elegante esercizio una cinquantina di volte: poi 
 
 （図版：第29章の章頭。光を放つ子どもたちの妖精にすがるチウフェッティーノ。底本239ページ｜file: fig143.jpg）
 
-**原文**
+### 原文
 
 Nel quale la Fata dei bambini dichiara che le crudeli prove di Ciuffettino sono cessate.
 
@@ -3528,7 +3528,7 @@ E la zucca, spinta dalla vela di foglie di banana, prese il largo, mentre il sol
 
 — Addio, isola dei Fannulloni! -strillò Ciuffettino, agitando il cappelluccio. Ma, quasi per incanto, l'isola fu di un subito avvolta da un fitto nebbione, e disparve come un miraggio.
 
-**訳**
+### 日本語訳
 
 こういう仕事を三日続けると、チウフェッティーノは、何もかもすっかりいやになってしまいました。おきまりの、芸を仕込んだ猿の話ばかりする怠け者の王さま。いまいましい寝坊ばかりのスバディーリオポリ。蜘蛛の巣と鼠だらけの宮殿。何もしないくせに、いつも面倒ばかり起こす、家令と召使いたち。ばかげた、眠たげな、むだで、よどんだものばかりが、とうとうわれらが友の心に、激しい嫌悪を呼び起こしたのです。そして三日目の晩、自分の部屋に入って、いつもの、敷布の汚れた、こわれた寝台を見たとたん、チウフェッティーノは床にひざまずき、わっと泣きくずれました。
 
@@ -3590,7 +3590,7 @@ E la zucca, spinta dalla vela di foglie di banana, prese il largo, mentre il sol
 
 （図版：第30章の章頭。船長と再会するチウフェッティーノ。底本245ページ｜file: fig145.jpg）
 
-**原文**
+### 原文
 
 Dove Ciuffettino ritrova miracolosamente il capitano Mangiavento e il cane Melampo, e poi torna a Cocciapelata, a rivedere i suoi genitori che lo avevano creduto morto.
 
@@ -3650,7 +3650,7 @@ Ma questi, passato il primo istante di intensa commozione, sorrise.
 
 In quel momento soave ridevano tutti: rideva il povero ciabattino, rideva la sora Rosa, rideva il ragazzo, rideva Melampo, mostrando le gengive... E rideva anche il cielo, sotto l'ultima carezza della Luce!
 
-**訳**
+### 日本語訳
 
 航海を始めて四日目の夕方、チウフェッティーノは、水平線に黒い点を見つけました。
 

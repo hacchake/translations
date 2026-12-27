@@ -42,7 +42,7 @@
 
 ## 第70話　薄情な夫
 
-**原文**
+### 原文
 
 In olden times Hanchow was the capital of Southern China, and for that reason a great number of beggars had gathered there. These beggars were in the habit of electing a leader, who was officially entrusted with the supervision of all begging in the town. It was his duty to see that the beggars did not molest the townsfolk, and he received a tenth of their income from all his beggar subjects. When it snowed or rained, and the beggars could not go out to beg, he had to see to it that they had something to eat, and he also had to conduct their weddings and funerals. And the beggars obeyed him in all things.
 
@@ -150,7 +150,7 @@ Note: "To marry into": as a rule the wife enters the home of her husband's paren
 
 The costume here described is still the wedding-costume of China. "Little Golden Daughter" said: "You heartless scoundrel!"; despite her faithfulness, in accordance with Chinese custom, she is obliged to show her anger over his faithlessness; this is necessary before the matter can be properly adjusted, so that she may "preserve her face."
 
-**訳**
+### 日本語訳
 
 昔、杭州は南中国の都でした。そのため、おおぜいの物乞いが集まっていました。物乞いたちはかしらを選ぶのが習わしで、かしらは、町じゅうの物乞いの取り締まりを、役所からまかされていました。物乞いが町の人にうるさくしないように気をつけるのがつとめで、手下の物乞いみんなから、実入りの十分の一をうけとりました。雪や雨で物乞いに出られないときには、食べる物の世話をし、婚礼や葬式もとりしきらなければなりませんでした。物乞いたちは、なにごとにもかしらに従いました。
 
@@ -266,7 +266,7 @@ The costume here described is still the wedding-costume of China. "Little Golden
 
 ## 第71話　美しい嬌娜
 
-**原文**
+### 原文
 
 Once upon a time there was a descendant of Confucius. His father had a friend, and this friend held an official position in the South and offered the young man a place as secretary. But when the latter reached the town where he was to have been active, he found that his father's friend had already died. Then he was much embarrassed, seeing that he did not have the means to return home again. So he was glad to take refuge in the Monastery of Puto, where he copied holy books for the abbot.
 
@@ -399,7 +399,7 @@ But Kung's little son had a somewhat pointed face, which resembled a fox's, and 
 
 Note: "Not in the new-fangled eight-section form": Ba Gu Wen Dschang, i.e., essays in eight-section form, divided according to strict rules, were the customary theses in the governmental examinations in China up to the time of the great educational reform. To-day there is a general return to the style of the old masters, the free form of composition. "The danger of thunder": Three times the foxes must have escaped the mortal danger of thunder.
 
-**訳**
+### 日本語訳
 
 昔、孔子の子孫がいました。父の友だちが南のほうで役についていて、この若者に書記の口を世話しようと言ってくれました。ところが、つとめるはずの町へ着いてみると、父の友だちはもう亡くなっていました。家へ帰るお金もなかったので、若者はたいそうこまりました。そこで喜んで普陀寺に身を寄せ、住職のためにお経を書き写しました。
 
@@ -540,7 +540,7 @@ Note: "Not in the new-fangled eight-section form": Ba Gu Wen Dschang, i.e., essa
 
 ## 第72話　蛙の姫
 
-**原文**
+### 原文
 
 There where the Yangtze-kiang has come about half-way on its course to the sea, the Frog King is worshiped with great devotion. He has a temple there and frogs by the thousand are to be found in the neighborhood, some of them of enormous size. Those who incur the wrath of the god are apt to have strange visitations in their homes. Frogs hop about on tables and beds, and in extreme cases they even creep up the smooth walls of the room without falling. There are various kinds of omens, but all indicate that some misfortune threatens the house in question. Then the people living in it become terrified, slaughter a cow and offer it as a sacrifice. Thus the god is mollified and nothing further happens.
 
@@ -618,7 +618,7 @@ The Sia family has many descendants, whom the people call "the little frog men."
 
 Note: "Little frog men," Wa Dsi, is the derogatory name which the North Chinese give the Chinese of the South on occasion.
 
-**訳**
+### 日本語訳
 
 揚子江が海へむかう道のりを、半分ほど来たところでは、蛙の王がたいそう熱心にまつられています。そこに廟があって、近くには何千匹もの蛙がいます。中には、とほうもなく大きいのもいます。この神の怒りにふれた者の家には、おかしなことがおこります。蛙が机や寝台の上をとびはね、ひどいときには、部屋のなめらかな壁まで、落ちずにはいあがります。しるしはいろいろありますが、どれも、その家に災いが迫っていることを知らせるのです。すると家の者はおそろしくなって、牛を殺して供えます。そうすれば神の心はやわらいで、もうなにもおこりません。
 
@@ -704,7 +704,7 @@ Note: "Little frog men," Wa Dsi, is the derogatory name which the North Chinese 
 
 ## 第73話　晩霞
 
-**原文**
+### 原文
 
 On the fifth day of the fifth month the festival of the Dragon Junk is held along the Yangtze-kiang. A dragon is hollowed out of wood, painted with an armor of scales, and adorned with gold and bright colors. A carved red railing surrounds this ship, and its sails and flags are made of silks and brocade. The after part of the vessel is called the dragon's tail. It rises ten feet above the water, and a board which floats in the water is tied to it by means of a cloth. Upon this board sit boys who turn somersaults, stand on their heads, and perform all sorts of tricks. Yet, being so close to the water their danger is very great. It is the custom, therefore, when a boy is hired for this purpose, to give his parents money before he is trained. Then, if he falls into the water and is drowned, no one has him on their conscience. Farther South the custom differs in so much that instead of boys, beautiful girls are chosen for this purpose.
 
@@ -776,7 +776,7 @@ Aduan sold his pearl, for which a merchant from foreign parts gave him an enormo
 
 Note: "Rose of Evening" is one of the most idyllic of Chinese art fairy-tales. The idea that the departed spirit throws no shadow has analogies in Norse and other European fairy-tales.
 
-**訳**
+### 日本語訳
 
 五月五日に、揚子江のほとりで竜船の祭りがあります。木をくりぬいて竜を作り、うろこの鎧をえがき、金とあざやかな色で飾ります。彫刻のある赤い欄干が船をかこみ、帆と旗は、絹と錦でできています。船の後ろのほうは竜のしっぽと呼ばれます。水の上に十フィートも高くそびえ、水にうかぶ板が布で結びつけてあります。この板の上に男の子たちがすわり、とんぼ返りをしたり、さか立ちをしたり、ありとあらゆる芸をしてみせます。けれども水がすぐ近いので、とても危険です。そこで、この仕事に男の子を雇うときには、芸を仕込む前に両親へお金をはらうのが習わしです。もし水に落ちておぼれても、だれも良心をとがめられないというわけです。もっと南のほうでは、男の子のかわりに、美しい女の子が選ばれるところがちがいます。
 
@@ -856,7 +856,7 @@ Note: "Rose of Evening" is one of the most idyllic of Chinese art fairy-tales. T
 
 ## 第74話　猿の孫悟空
 
-**原文**
+### 原文
 
 Far, far away to the East, in the midst of the Great Sea there is an island called the Mountain of Flowers and Fruits. And on this mountain there is a high rock. Now this rock, from the very beginning of the world, had absorbed all the hidden seed power of heaven and earth and sun and moon, which endowed it with supernatural creative gifts. One day the rock burst, and out came an egg of stone. And out of this stone egg a stone ape was hatched by magic power. When he broke the shell he bowed to all sides. Then he gradually learned to walk and to leap, and two streams of golden radiance broke from his eyes which shot up to the highest of the castles of heaven, so that the Lord of the Heavens was frightened. So he sent out the two gods, Thousandmile-Eye and Fine-Ear, to find out what had happened. The two gods came back and reported: "The rays shine from the eyes of the stone ape who was hatched out of the egg which came from the magic rock. There is no reason for uneasiness."
 
@@ -1191,7 +1191,7 @@ Here he was obliged to lie for hundreds of years, until he finally reformed and 
 
 Note: This tale, like "The Pilgrim's Progress," is an allegory, the ape symbolizing the human heart. Yet despite its allegorical character, a number of mythological and fairy-tale motives are incorporated in it. The ape himself suggests Hanumant, the companion of Rama. Yo Huang is the Lord of the Heavens. The stone ape is the stone heart of natural man. The Buddhas, blessed spirits and gods, represent the ideals of Buddhism, Taoism and Confucianism. Sun Wu Kung: In Chinese apes are called Hu Sun, but the word Hu having an unlucky meaning, the Master chooses Sun as a family name, while at the same time the letter-sign is freed from the radical indicating an animal. Wu Kung--"the magic awaking to nothingness" (Nirwana). The different ways: magic, the way of raising spirits; the sciences: The three faiths are: Confucianism, Buddhism and Taoism; to these are added six "schools": the Yin-Yang School, the Mo-Di School, Medicine, War, Law, Miscellaneous, so that nine directions in all are represented. Quiescence is the Taoism for non-activity, while Action is the Taoism for care of the body, as inaugurated by We Be Yang. The Devil-King of Chaos, i.e., sensuality, whose seat is supposed to be in Kidneys. "Red garments," colors, here all have an allegorical meaning. Death, i.e., Yama. The Evening Star is the star of metal; Sun Wu Kung also personifies a metal, hence the Evening Star appears as his apologist. As regards Li Dsing and Notscha see No. 18. As regards the Queen Mother of the West, see No. 15. As regards Yang Oerlang, see No. 17. Guan Yin is generally worshipped throughout China as the Feminine goddess. The motive of the magic flight is found frequently in fairy-tales the world over. Guan Yin is often represented holding a vase, Bau Ping. Laotzse's circlet or ring is the Tao. The eight elemental powers, i.e., Ba Gua. Buddha: while Sun Wu Kung is equipped to struggle against all external powers, he is conquered by Buddha, who does not combat him, but subdues him by his omnipresence. The Monk of the Yangtze-kiang is Huan Dschuang, see No. 69. The circlet or ring which can be made tighter when the ape does not obey, reappears in Hauff's fairy-tale of "The Young Englishman," as a cravat.
 
-**訳**
+### 日本語訳
 
 遠い遠い東の、大きな海のまんなかに、花果山という島があります。この山の上に高い岩がありました。この岩は世界のはじめから、天と地と太陽と月の、かくれた種の力をみな吸いこんで、ふしぎな生みだす力をそなえていました。ある日、岩がさけて、石の卵が出てきました。その石の卵から、魔法の力で石の猿がかえりました。猿は殻をやぶると、四方におじぎをしました。それからだんだん、歩くこととはねることをおぼえました。目からはふたすじの金の光がほとばしって、いちばん高い天の城までとどいたので、天の主はおどろきました。それで、千里眼と順風耳というふたりの神をやって、なにがおこったのかをしらべさせました。ふたりはもどってきて言いました。「あの光は、魔法の岩から出た卵からかえった、石の猿の目から出ております。ご心配にはおよびません」
 

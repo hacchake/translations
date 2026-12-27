@@ -50,7 +50,7 @@
 
 ## 第9話　義務
 
-**原文**
+### 原文
 
 Szilveszter estéje volt.
 
@@ -118,7 +118,7 @@ Künn kutya ugatott. Kulcs csattogott. A hazatérő szülőket rémület fogta e
 
 Édes anyja reggelig ott ült ágya mellett és csókjaival melengette tagjait. Nagy beteg lett, az életét azonban megmentették. De madárdalt holtáig sem hallott többet, mert megsiketült.
 
-**訳**
+### 日本語訳
 
 （図版：第9話の題扉。鈴のついた鳥かごとカナリア。底本107ページ、数字の印刷なし｜file: fig47.jpg）
 
@@ -200,7 +200,7 @@ Künn kutya ugatott. Kulcs csattogott. A hazatérő szülőket rémület fogta e
 
 ## 第10話　天然痘通り
 
-**原文**
+### 原文
 
 Volt egyszer egy fiatal özvegy királyné és annak volt egy hétesztendős kis királyfia. A királyné tündérszép asszony volt, a kiskirály pedig úgy hasonlított hozzá, mint a bimbó a rózsához. Alattvalóik szerették őket és ellenségük sohasem támadt. Ha tavasszal a szép királyné kezén fogva végigvezette fiát a palota kertjén, akkor egyszerre kihajtott minden rügy, megszólalt minden madár és elmosolyodtak még a holt kőszobrok is.
 
@@ -430,7 +430,7 @@ A fiu szenvedélyesen odavetette magát az édesanyja keblére.
 
 És gyöngéd kézzel végigsimított a királyné fehér haján és forró csókjaival elárasztotta arcát. És ekkor csoda történt. A gyermek csókjai alatt egymásután eltünedeztek a sebhelyek; a királyné arca rózsás és tündöklő lett; a megvakult szép szeme megint fölragyogott; a haja színaranyként fénylett. Megint ő volt a világ legszebb asszonya. A palotában és a kertben ekkor mindenütt nyilni kezdtek a virágok, dalolni a madarak, a kőszobrok pedig elmosolyodtak.
 
-**訳**
+### 日本語訳
 
 （図版：第10話の題扉。街灯がひとつともる、暗い天然痘通り。底本115ページ、数字の印刷なし｜file: fig50.jpg）
 
@@ -678,7 +678,7 @@ A fiu szenvedélyesen odavetette magát az édesanyja keblére.
 
 ## 第11話　放浪者コンドル
 
-**原文**
+### 原文
 
 Sok, sok esztendővel ezelőtt Székelyországban utazgattam. Ahol csak tehettem, ott gyalog róttam az országútat, mert arrafelé szép hegyek és nagy erdők vannak. Amint egyszer mendegéltem a rengetegben, egy embert pillantottam meg, aki egyedül heverészett egy öreg bükkfa tövében. Afféle országjáró csavargónak látszott, a ruhája legalább csupa folt meg rongy volt, a csizmája orrán kilátszott a lábujja, a süvege pedig lyukas volt, akár a szita.
 
@@ -798,7 +798,7 @@ Megadtam Kondornak a kialkudott koronát.
 
 Hogy találkozott-e Kondor még egyszer Csipercs nénivel, azt már nem tudom megmondani, mivel azóta sem jártam Székelyországban és nem is láttam többet a csavargót.
 
-**訳**
+### 日本語訳
 
 （図版：第11話の題扉。杖をかかえた放浪者コンドル。底本133ページ、数字の印刷なし｜file: fig55.jpg）
 
@@ -936,7 +936,7 @@ Hogy találkozott-e Kondor még egyszer Csipercs nénivel, azt már nem tudom me
 
 ## 第12話　ラーラミ王妃
 
-**原文**
+### 原文
 
 Egy alföldi kis városban élt egyszer egy öreg költő. Fehérhaju, szelid arcu, csöndes aggastyán volt. Az emberek nem igen törődtek vele, de a gyerekek szerették, mert szép meséket tudott nekik mondani.
 
@@ -1094,7 +1094,7 @@ Másnap rengeteg sok gólya gyülekezett a réten. Harmadnapra pedig útra kerek
 
 A madár egyet-kettőt kelepelt, aztán gyors szárnycsapásokkal hasítva a verőfényes levegőt, többi társával együtt délnek sietett, a tenger felé.
 
-**訳**
+### 日本語訳
 
 （図版：第12話の題扉。羽の衣を着て、小さなワニを抱くラーラミ。底本145ページ、数字の印刷なし｜file: fig60.jpg）
 
@@ -1272,7 +1272,7 @@ A madár egyet-kettőt kelepelt, aztán gyors szárnycsapásokkal hasítva a ver
 
 ## 第13話　カササギの歌
 
-**原文**
+### 原文
 
 Volt egyszer egy Pali nevü iskolásfiu. Legelső gyerek volt a verekedés, a nadrágszakítás, a későnkelés és a nyalakodás tudományában, a tanulásban azonban, sajnos, legutolsó volt. Ha szóba került Pali jövője, akkor a tanítója aggodalmasan rázta a fejét. Olykor a Pali fejét is megrázta, még pedig a fülénél fogva.
 
@@ -1345,7 +1345,7 @@ Pali ma is nyomja még az iskolapadot, ha jól tudom, most a harmadik elemibe j�
 
 (Figyelmeztetés! A szerző óva inti tanköteles olvasóit, nehogy az iskolában próbát tegyenek a szarkaverssel. Megeshetnék, hogy a tanító úr zsebében szarkatoll van és a szerző nem vállal felelősséget az esetleges szomoru következményekért.)
 
-**訳**
+### 日本語訳
 
 （図版：第13話の題扉。枝のあいだの巣と、カササギ。底本167ページ、数字の印刷なし｜file: fig66.jpg）
 
@@ -1436,7 +1436,7 @@ Pali ma is nyomja még az iskolapadot, ha jól tudom, most a harmadik elemibe j�
 
 ## 第14話　見習い憲兵
 
-**原文**
+### 原文
 
 Ezt a mesét azért mondom el, hogy próbára tegyem a bátorságtokat. Kisleányoknak egyáltalában nem ajánlom, hogy meghallgassák. A vitéz fiú azonban, aki nem ijed meg a varangyos békától és nem fut meg a sziszegő gúnár elől, aki nem búvik az ágy alá, mikor zeng az ég és aki egyedül mer maradni a sötét szobában is, az olyan fiú figyeljen ide.
 
@@ -1608,7 +1608,7 @@ Bátoré a szerencse.
 
 S ha a mesémből egy szó sem volna igaz, ennek az egy mondásnak minden betűje való igazság. Ezt még tapasztalni fogjátok az életben, azért ne is ijedjetek meg soha a magatok árnyékától.
 
-**訳**
+### 日本語訳
 
 （図版：第14話の題扉。雄鶏の羽のついた帽子の憲兵パルコー。底本175ページ、数字の印刷なし｜file: fig71.jpg）
 
@@ -1802,7 +1802,7 @@ S ha a mesémből egy szó sem volna igaz, ennek az egy mondásnak minden betűj
 
 ## 第15話　馬の毛の勇士
 
-**原文**
+### 原文
 
 Nem jó, ha az ember régmult idők emlékei közt kotorász; a visszajöhetetlenül letünt napok lehelete bolondos gondolatokat kelt a legjózanabb főben is.
 
@@ -1962,7 +1962,7 @@ Husz év multán megint előttem van a lószőr-vitéz, amelyhez a szegény Vica
 
 – Nesze, Vica-cica, pattogatott kukorica, – nesze, bizony Isten, igazán neked adom a lószőr-vitézt!
 
-**訳**
+### 日本語訳
 
 （図版：第15話の題扉。車のついた馬に乗る軽騎兵の人形。底本191ページ、数字の印刷なし｜file: fig78.jpg）
 

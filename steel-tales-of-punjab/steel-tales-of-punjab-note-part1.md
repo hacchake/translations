@@ -52,7 +52,7 @@
 
 ## まえがき
 
-**原文**
+### 原文
 
 Many of the tales in this collection appeared either in the Indian Antiquary, the Calcutta Review, or the Legends of the Punjab. They were then in the form of literal translations, in many cases uncouth or even unpresentable to ears polite, in all scarcely intelligible to the untravelled English reader; for it must be remembered that, with the exception of the Adventures of Raja Rasâlu, all these stories are strictly folk-tales passing current among a people who can neither read nor write, and whose diction is full of colloquialisms, and, if we choose to call them so, vulgarisms. It would be manifestly unfair, for instance, to compare the literary standard of such tales with that of the Arabian Nights, the Tales of a Parrot, or similar works. The manner in which these stories were collected is in itself sufficient to show how misleading it would be, if, with the intention of giving the conventional Eastern flavour to the text, it were to be manipulated into a flowery dignity; and as a description of the procedure will serve the double purpose of credential and excuse, the authors give it,--premising that all the stories but three have been collected by Mrs. F. A. Steel during winter tours through the various districts of which her husband has been Chief Magistrate.
 
@@ -70,7 +70,7 @@ It is therefore hoped that the form of the book may fulfil the double intention 
 
 F. A. Steel R. C. Temple
 
-**訳**
+### 日本語訳
 
 この集に収めた話の多くは、『インディアン・アンティクエリー』『カルカッタ・レヴュー』『パンジャーブの伝説』のいずれかに載ったことがある。そのときは逐語訳の形で、粗野な、上品な耳には聞かせられないものさえ多く、インドを旅したことのない英国の読者には、どれもほとんど意味の通じないものだった。忘れてならないのは、ラージャ・ラサールーの冒険を別にすれば、これらはすべて、読み書きを知らない人々のあいだに行われている純粋な民話だということである。語り手の言葉には口語の言いまわしがあふれ、そう呼びたければ、卑俗な言い方に満ちている。したがって、こうした話の文学としての水準を、『アラビアン・ナイト』や『鸚鵡の話』などの作品とくらべるのは、明らかに公平を欠く。話がどのように集められたかを知れば、ありきたりの東洋風の味つけをするために本文を花やかな荘重さへ作りかえることが、どれほど人を誤らせるかは、おのずと分かるはずだ。その手順を述べておけば、信用の裏づけにも言いわけにもなるから、著者らはここに記すことにする。なお、三編をのぞくすべての話は、F・A・スティール夫人が、夫の治安判事の任地である各地方を冬に巡回した折に集めたものである。
 
@@ -96,7 +96,7 @@ F・A・スティール、R・C・テンプル
 
 ## 小さな読者へ
 
-**原文**
+### 原文
 
 Would you like to know how these stories are told? Come with me, and you shall see. There! take my hand and do not be afraid, for Prince Hassan's carpet is beneath your feet. So now!--'Hey presto! Abracadabra!' Here we are in a Punjabi village.
 
@@ -110,7 +110,7 @@ The stars twinkle overhead, the mosquito sings through the hot air, the village 
 
 'Once upon a time--'
 
-**訳**
+### 日本語訳
 
 このお話が、どんなふうに語られるのか、知りたいと思いませんか。わたしといっしょにおいでなさい、見せてあげましょう。さあ、手をとって、こわがらないで。足の下にあるのは、ハサン王子の絨毯です。では、いきますよ。「それっ、アブラカダブラ！」はい、ここはパンジャーブの村です。
 
@@ -132,7 +132,7 @@ The stars twinkle overhead, the mosquito sings through the hot air, the village 
 
 ## 第1話　ぶんぶん卿
 
-**原文**
+### 原文
 
 Once upon a time a soldier died, leaving a widow and one son. They were dreadfully poor, and at last matters became so bad that they had nothing left in the house to eat.
 
@@ -256,7 +256,7 @@ Then with a louder boom! bing! boom! than usual, Sir Buzz, without even waiting 
 
 But the soldier's son and the Princess Blossom lived happily ever after.
 
-**訳**
+### 日本語訳
 
 （図版：第1話の飾り文字O。長いひげのぶんぶん卿が、両手に大きな袋をさげて飛ぶ。底本1ページ（画像24）｜file: fig06.jpg）
 
@@ -394,7 +394,7 @@ But the soldier's son and the Princess Blossom lived happily ever after.
 
 ## 第2話　ねずみの婚礼
 
-**原文**
+### 原文
 
 Once upon a time a fat sleek Rat was caught in a shower of rain, and being far from shelter he set to work and soon dug a nice hole in the ground, in which he sat as dry as a bone while the raindrops splashed outside, making little puddles on the road.
 
@@ -521,7 +521,7 @@ At first he sat down on the edge of the stool, but even there it was warm, and a
 
 But he didn't! for the stewpan-lid by this time had become so hot, that the Rat fairly frizzled when he sat down on it; and it was not until he had left all his tail, half his hair, and a large piece of his skin behind him, that he managed to escape, howling with pain, and vowing that never, never, never again would he make a bargain!
 
-**訳**
+### 日本語訳
 
 （図版：第2話の飾り文字O。頭に壺をのせて立つねずみ。底本13ページ（画像36）｜file: fig09.jpg）
 
@@ -660,7 +660,7 @@ But he didn't! for the stewpan-lid by this time had become so hot, that the Rat 
 
 ## 第3話　誠実な王子
 
-**原文**
+### 原文
 
 Long ago there lived a King who had an only son, by name Prince Bahrâmgor, who was as splendid as the noonday sun, and as beautiful as the midnight moon. Now one day the Prince went a-hunting, and he hunted to the north, but found no game; he hunted to the south, yet no quarry arose; he hunted to the east, and still found nothing. Then he turned towards the setting sun, when suddenly from a thicket flashed a golden deer. Burnished gold were its hoofs and horns, rich gold its body. Dazzled by the wonderful sight, the astonished Prince bade his retainers form a circle round the beautiful strange creature, and so gradually enclose and secure it.
 
@@ -762,7 +762,7 @@ Great was the astonishment of the servant next day when she found the handsome y
 
 Then he appointed the Prince to be his heir, and the faithful Prince Bahrâmgor and his beautiful bride lived happily ever afterwards in the Emerald kingdom.
 
-**訳**
+### 日本語訳
 
 （図版：第3話の飾り文字L。草花の中を駆ける鹿。底本23ページ（画像46）｜file: fig11.jpg）
 
@@ -874,7 +874,7 @@ Then he appointed the Prince to be his heir, and the faithful Prince Bahrâmgor 
 
 ## 第4話　熊の損な取引
 
-**原文**
+### 原文
 
 Once upon a time, a very old woodman lived with his very old wife in a tiny hut close to the orchard of a rich man,--so close that the boughs of a pear-tree hung right over the cottage yard. Now it was agreed between the rich man and the woodman, that if any of the fruit fell into the yard, the old couple were to be allowed to eat it; so you may imagine with what hungry eyes they watched the pears ripening, and prayed for a storm of wind, or a flock of flying foxes, or anything which would cause the fruit to fall. But nothing came, and the old wife, who was a grumbling, scolding old thing, declared they would infallibly become beggars. So she took to giving her husband nothing but dry bread to eat, and insisted on his working harder than ever, till the poor old soul got quite thin; and all because the pears would not fall down! At last, the woodman turned round and declared he would not work any more unless his wife gave him khichrî to his dinner; so with a very bad grace the old woman took some rice and pulse, some butter and spices, and began to cook a savoury khichrî. What an appetising smell it had, to be sure! The woodman was for gobbling it up as soon as ever it was ready. 'No, no,' cried the greedy old wife, 'not till you have brought me in another load of wood; and mind it is a good one. You must work for your dinner.'
 
@@ -958,7 +958,7 @@ The bear, thinking some one had fired a gun at him, dropped the khichrî pot int
 
 So the woodman and his wife got the khichrî, the wood, and the coveted pears, but the poor bear got nothing but a very bad stomach-ache from eating unripe fruit.
 
-**訳**
+### 日本語訳
 
 （図版：第4話の冒頭。山を背にした木こりの家と、庭の木。底本35ページ（画像58）｜file: fig12.jpg）
 
@@ -1056,7 +1056,7 @@ So the woodman and his wife got the khichrî, the wood, and the coveted pears, b
 
 ## 第5話　獅子心王子と三人の友
 
-**原文**
+### 原文
 
 Once upon a time there lived a King and Queen who would have been as happy as the day was long had it not been for this one circumstance,--they had no children.
 
@@ -1256,7 +1256,7 @@ On this, the Prince flung himself on his father's neck, and told him all that ha
 
 So everybody was pleased, and lived happily ever after.
 
-**訳**
+### 日本語訳
 
 （図版：第5話の飾り文字O。木につるした籠の中で眠る姫の首と、したたるしずく。底本42ページ（画像65）｜file: fig15.jpg）
 
@@ -1466,7 +1466,7 @@ So everybody was pleased, and lived happily ever after.
 
 ## 第6話　子羊ちゃん
 
-**原文**
+### 原文
 
 Once upon a time there was a wee wee Lambikin, who frolicked about on his little tottery legs, and enjoyed himself amazingly.
 
@@ -1548,7 +1548,7 @@ But he never got any further, for the Jackal recognised his voice at once, and c
 
 Whereupon he tore open Drumikin and gobbled up Lambikin.
 
-**訳**
+### 日本語訳
 
 （図版：第6話の冒頭。まるくなって眠る子羊を囲む、獣と鳥の顔。底本61ページ（画像84）｜file: fig16.jpg）
 
@@ -1642,7 +1642,7 @@ Whereupon he tore open Drumikin and gobbled up Lambikin.
 
 ## 第7話　ボーポルーチー
 
-**原文**
+### 原文
 
 Once upon a time a number of young girls went to draw water at the village well, and while they were filling their jars, fell a-talking of their betrothals and weddings.
 
@@ -1721,7 +1721,7 @@ But the robber would not come down; so Bopolûchî gathered all the sticks she c
 
 After that, Bopolûchî went to the robber's house and carried off all the gold and silver, jewels and clothes, that were hidden there, coming back to the village so rich that she could marry any one she pleased. And that was the end of Bopolûchî's adventures.
 
-**訳**
+### 日本語訳
 
 （図版：第7話の飾り文字O。井戸につるした水がめ。底本65ページ（画像88）｜file: fig18.jpg）
 
@@ -1812,7 +1812,7 @@ After that, Bopolûchî went to the robber's house and carried off all the gold 
 
 ## 第8話　なすび姫
 
-**原文**
+### 原文
 
 Once upon a time there lived a poor Brahman and his wife, so poor, that often they did not know whither to turn for a meal, and were reduced to wild herbs and roots for their dinner.
 
@@ -1902,7 +1902,7 @@ Determined to poison the boy, and seeing no other way of inducing him to eat the
 
 So the King ordered a deep ditch to be dug, and had it filled with scorpions and snakes. Then he went to the sorceress-queen, and bade her come to see something very wonderful. But she refused, suspecting a trick. Then the guards seized her, bound her, flung her into the ditch amongst the scorpions and snakes, and buried her alive with them. As for the Princess Aubergine, she and her son walked over the grave, and lived happily in the palace ever after.
 
-**訳**
+### 日本語訳
 
 （図版：第8話の飾り文字O。花の形の枠の中の、ヴェールをかぶったなすび姫の横顔。底本71ページ（画像94）｜file: fig20.jpg）
 
@@ -2002,7 +2002,7 @@ So the King ordered a deep ditch to be dug, and had it filled with scorpions and
 
 ## 第9話　勇敢なヴィッキー、豪胆な機織り
 
-**原文**
+### 原文
 
 Once upon a time there lived a little weaver, by name Victor Prince, but because his head was big, his legs thin, and he was altogether small, and weak, and ridiculous, his neighbours called him Vicky--Little Vicky the Weaver.
 
@@ -2062,7 +2062,7 @@ So he received half the kingdom, and ruled it with great dignity, refusing ever 
 
 Thus he lived in peace, and when he died every one said Valiant Vicky was the greatest hero the world had ever seen.
 
-**訳**
+### 日本語訳
 
 （図版：第9話の飾り文字O。機に向かう機織りのヴィッキー。底本80ページ（画像103）｜file: fig21.jpg）
 
@@ -2134,7 +2134,7 @@ Thus he lived in peace, and when he died every one said Valiant Vicky was the gr
 
 ## 第10話　七人の母の息子
 
-**原文**
+### 原文
 
 Once upon a time there lived a King who had seven wives, but no children. This was a great grief to him, especially when he remembered that on his death there would be no heir to inherit the kingdom.
 
@@ -2226,7 +2226,7 @@ Soon she came to the heap of ashes, and knowing by her arts what it was, she too
 
 So the son of seven mothers returned joyfully to the seven Queens, who, by the aid of the million-fold rice, soon became the richest people in the kingdom. Then they celebrated their son's marriage to the clever Princess with all imaginable pomp; but the bride was so clever, she would not rest until she had made known her husband to his father, and punished the wicked white witch. So she made her husband build a palace exactly like the one in which the seven Queens had lived, and in which the white witch now dwelt in splendour. Then, when all was prepared, she bade her husband give a grand feast to the King. Now the King had heard much of the mysterious son of seven mothers, and his marvellous wealth, so he gladly accepted the invitation; but what was his astonishment when on entering the palace he found it was a facsimile of his own in every particular! And when his host, richly attired, led him straight to the private hall, where on royal thrones sat the seven Queens, dressed as he had last seen them, he was speechless with surprise, until the Princess, coming forward, threw herself at his feet, and told him the whole story. Then the King awoke from his enchantment, and his anger rose against the wicked white hind who had bewitched him so long, until he could not contain himself. So she was put to death, and her grave ploughed over, and after that the seven Queens returned to their own splendid palace, and everybody lived happily.
 
-**訳**
+### 日本語訳
 
 （図版：第10話の飾り文字O。玉の首飾りをかけた、険しい顔の女と二羽の鳩。底本89ページ（画像112）｜file: fig23.jpg）
 
@@ -2330,7 +2330,7 @@ So the son of seven mothers returned joyfully to the seven Queens, who, by the a
 
 ## 第11話　雀と鴉
 
-**原文**
+### 原文
 
 A sparrow and a crow once agreed to have khichrî for dinner. So the Sparrow brought rice, and the Crow brought lentils, and the Sparrow was cook, and when the khichrî was ready, the Crow stood by to claim his share.
 
@@ -2435,7 +2435,7 @@ So the Crow began to light the fire, and blow the bellows, but in so doing he fe
 
 So that was the end of him, and the Sparrow ate all the khichrî.
 
-**訳**
+### 日本語訳
 
 （図版：第11話の飾り文字A。上に雀、下に鴉。底本102ページ（画像125）｜file: fig25.jpg）
 

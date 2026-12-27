@@ -43,7 +43,7 @@
 
 ## グルースキャップの旅立ち
 
-**原文**
+### 原文
 
 GLOOSKAP, the magic master of the Indian tribes along the Atlantic coast of Canada, had very great power for many ages. But as he grew old, his power gradually grew less. He had done in his long lifetime many great and noble deeds. He had freed his land of all the mighty monsters that had inhabited it before his coming. No evil beasts nor serpents nor dragons were now found near his home, and there were no longer cruel giants in the forest hard by. He had made his people happy. But, strangely enough, his people showed him but scanty gratitude. When he grew old they became evil, and they were not as faithful as in the days of his youth and strength. Even the animals grew treacherous. His dogs, once loyal, were no longer eager to do his bidding, and one stormy day as he fished for porpoises they stubbornly refused to obey his command to head off the fish. Thereupon, in anger, he changed his dogs into a stone island, now a rocky light-housed island on the Atlantic coast. All around him he saw signs of faithlessness, and often he was in great sorrow because of his people's ingratitude.
 
@@ -73,7 +73,7 @@ When Glooskap knew that the wishes of all the good people who had obeyed his com
 
 So Glooskap sailed away over the sea to the distant hunting grounds of his fathers. There he lives still in a great long tent, where he is making arrows, preparing for his last Great Battle. And when the thunder rolls and the lightning flashes those of his people who still remain on earth know that he is angry; where the sea sparkles most brightly in the sunlight or moans most dismally in the storm, they know that Glooskap is there; when the phosphorescent lights appear at night upon the sea, they know that he is working late by the strange light; and when there are no stars, they know that Glooskap lies asleep, taking his rest. But when his great tent is filled with arrows, Glooskap will come back to fight his last battle and overcome the evil creatures of the world; he will then bring back the Golden Age of happiness to earth; and his people in hope and patience still await his coming.
 
-**訳**
+### 日本語訳
 
 カナダの大西洋岸に住むインディアンの部族たちの、魔法の主であったグルースキャップは、幾時代ものあいだ、とても大きな力を持っていました。けれども年をとるにつれて、その力は少しずつ弱っていきました。長い生涯のあいだに、数々の偉大で気高い行いをしてきました。自分の来る前から国に住んでいた、恐ろしい怪物たちを残らず追いはらいました。家の近くには、もう悪い獣も蛇も竜もいませんでしたし、すぐそばの森にも、残忍な巨人はいなくなりました。人々を幸せにしてきたのです。それなのに、不思議なことに、人々はわずかな感謝しか見せませんでした。グルースキャップが年をとると、人々は悪くなり、若くて力の強かったころのようには忠実でなくなりました。動物たちさえ、信用できなくなってきました。かつては忠実だった犬たちも、もう喜んで言いつけに従おうとはしませんでした。ある嵐の日、ネズミイルカをとっていたとき、先回りして追いこめと命じたのに、がんこに従おうとしません。そこで怒って、犬たちを石の島に変えてしまいました。今は大西洋の岸に、灯台の立つ岩の島になっています。まわりのどこを見ても不実のしるしばかりで、人々の恩知らずのために、たびたび深い悲しみに沈みました。
 
@@ -119,7 +119,7 @@ So Glooskap sailed away over the sea to the distant hunting grounds of his fathe
 
 ## インディアンのシンデレラ
 
-**原文**
+### 原文
 
 ON the shores of a wide bay on the Atlantic coast there dwelt in old times a great Indian warrior. It was said that he had been one of Glooskap's best helpers and friends, and that he had done for him many wonderful deeds. But that, no man knows. He had, however, a very wonderful and strange power; he could make himself invisible; he could thus mingle unseen with his enemies and listen to their plots. He was known among the people as Strong Wind, the Invisible. He dwelt with his sister in a tent near the sea, and his sister helped him greatly in his work. Many maidens would have been glad to marry him, and he was much sought after because of his mighty deeds; and it was known that Strong Wind would marry the first maiden who could see him as he came home at night. Many made the trial, but it was a long time before one succeeded.
 
@@ -135,7 +135,7 @@ Strong Wind's sister received the little girl kindly, and at twilight she took h
 
 Then Strong Wind's sister knew that because the girl had spoken the truth at first her brother had made himself visible to her. And she said, "Truly, you have seen him." And she took her home and bathed her, and all the scars disappeared from her face and body; and her hair grew long and black again like the raven's wing; and she gave her fine clothes to wear and many rich ornaments. Then she bade her take the wife's seat in the tent. Soon Strong Wind entered and sat beside her, and called her his bride. The very next day she became his wife, and ever afterwards she helped him to do great deeds. The girl's two elder sisters were very cross and they wondered greatly at what had taken place. But Strong Wind, who knew of their cruelty, resolved to punish them. Using his great power, he changed them both into aspen trees and rooted them in the earth. And since that day the leaves of the aspen have always trembled, and they shiver in fear at the approach of Strong Wind, it matters not how softly he comes, for they are still mindful of his great power and anger because of their lies and their cruelty to their sister long ago.
 
-**訳**
+### 日本語訳
 
 大西洋の岸の広い入り江のほとりに、むかし、偉大なインディアンの戦士が住んでいました。グルースキャップの一番よい助け手であり友だちのひとりで、グルースキャップのために、たくさんのすばらしい働きをしたのだと言われていました。けれども本当のところは、だれも知りません。それでも戦士は、とても驚くべき不思議な力を持っていました。姿を見えなくすることができたのです。それで、敵のなかに見られずにまぎれこみ、そのたくらみを聞くことができました。人々のあいだでは「見えない者、強い風」と呼ばれていました。海の近くのテントに妹と住んでいて、妹はその仕事をとてもよく助けていました。たくさんの娘たちが、喜んで結婚したいと思っていました。めざましい働きのために、大変もてはやされていたのです。強い風は、夜、家へ帰ってくる自分の姿を最初に見ることのできた娘と結婚するのだと知られていました。大勢が試しましたが、うまくいく者が出るまでには、長い時がかかりました。
 
@@ -163,7 +163,7 @@ Then Strong Wind's sister knew that because the girl had spoken the truth at fir
 
 ## 少年と三人の助け手
 
-**原文**
+### 原文
 
 AN Indian boy lived alone with his parents in the Canadian forest. His parents were very old, and the boy took care of them and hunted and provided them with food. He was always kind to them, and they told him that because of his goodness to them he would never lack happiness and good fortune. But soon his parents died, and the boy was left alone in the world. He lived far from other people, and now that his parents were gone, he decided to leave his old home and find friends elsewhere. One day before he left home, while he was hunting he killed a raven with his arrow. When he picked up the bird from the snow it was bleeding, and red blood stained his black, glossy feathers. He looked at the dead bird and said, "I wish I could find a comrade whose hair is as black as the raven's wing, whose skin is as white as the snow, and whose lips are as red as these blood stains." As he spoke, an old man came along and said, "I will help you to find such a comrade. I have heard of your goodness." So he gave the boy a belt and told him to wear it always, and that it would bring to him those who could help him. Then he went away and the boy went back to his own home.
 
@@ -177,7 +177,7 @@ The first feat was a test of speed between one of the boy's party and one of the
 
 After the wedding feast the four men and the bride set out on their journey home. The chief gave them a canoe and told them to go home by sea as the way was shorter. So one morning they set out. But when they were far out on the ocean, they saw a great storm coming behind them on the water. The chief had sent it after them; he hoped to drown them all, for he would rather see his daughter dead than wedded to a stranger. But before it reached them, the Wind-Blower rose in the canoe, and uncovered his nostrils and began to blow. Soon his breath met the wind-storm and there was a great struggle. But he soon overcame the storm and forced it back. The sea around them remained calm, and they reached the land unharmed. Then the Pine Chopper built a house for the boy and his bride. The boy thanked his three friends for their help. They told him that if he ever needed them again they would come quickly to his aid. Then they went on their way. The boy and his bride lived happily in their new home. But he always kept the old man's belt near him to aid him in times of need.
 
-**訳**
+### 日本語訳
 
 ひとりのインディアンの少年が、カナダの森に両親と暮らしていました。両親はとても年とっていて、少年はその世話をし、狩りをして食べ物を運んできました。いつも両親にやさしかったので、両親は、こんなによくしてくれたのだから、お前は幸せにも幸運にも困ることはないだろうと言いました。けれどもまもなく両親は死に、少年はこの世にひとり残されました。ほかの人々から遠く離れて住んでいたので、両親がいなくなった今、古い家を離れて、よそで友だちを見つけようと決めました。家を離れる前のある日、狩りをしているときに、矢でワタリガラスをしとめました。雪の上から鳥を拾いあげると、血を流していて、赤い血が、黒くつやつやした羽を染めていました。少年は死んだ鳥を見て言いました。「髪はワタリガラスの翼のように黒く、肌は雪のように白く、唇はこの血のしみのように赤い、そんな友だちが見つかったらいいのに。」そう言ったとき、ひとりのおじいさんが通りかかって言いました。「そんな友だちを見つけるのを手伝ってあげよう。お前のよい行いのことは聞いている。」そして少年に帯をくれて、いつもしめているように、そうすれば助けてくれる者を引き寄せてくれるだろうと言いました。それからおじいさんは行ってしまい、少年は自分の家へ帰りました。
 
@@ -203,7 +203,7 @@ After the wedding feast the four men and the bride set out on their journey home
 
 ## 赤い足の鴨
 
-**原文**
+### 原文
 
 A HUNTER in old times lived on the bank of a river far away in the Canadian forest. He passed all his days in the deep woods where he had great success in catching and killing game. There was no better hunter than he in all the country. Every evening he returned to his home, bringing his day's catch with him. His father and mother were both dead and he had no sister. He had only one brother. This brother was very small. He was so small that the hunter kept him in a little box; when he went away in the morning to hunt, he always closed the box up tight so that his little brother could not get out, for he feared that if he got out harm would come to him. Every night he took him out of the box to give him food, and the little man was so hungry that he always ate a great lot of food. The little man slept always with his brother, but every morning he was carefully locked up in the box. And in time he grew very tired of his prison.
 
@@ -217,7 +217,7 @@ That night when her husband came home, he cooked half a small moose for their ev
 
 The next day the man left early for his day's hunting. When she was sure he was far away, she thought she would take a peep at the queer little red man in the box. She found the key hanging on the wall, and opened the box and called to the little man to come out. But he would not come. He seemed to be very much afraid of her. She coaxed him to come out, but he refused. Then she caught him and pulled him out. He looked at her for a long time, but he would say not a word. Then he ran to the door, which was open, and with a sudden jump he sprang into the air and disappeared. The woman called to him but he would not come back. He was never seen again. The woman was very much afraid. But she was more frightened when she looked at her hands. They were all red because she had caught the little red man, and many red spots were on her arms and on her feet where the red colouring from the man had dropped. She tried to wash off the red spots, but she could not remove them. She washed and rubbed her hands all day, but the stains would not come off. When her husband came home in the evening, he knew when he saw her red hands what had happened. He knew that his brother of the box had gone. And he was very angry. He seized a rod and ran at her to beat her. She was afraid he would kill her, and she ran to the river and jumped in to go back to her old home. But as she reached the water, she was changed from what she was. At once she became a Sheldrake Duck. The red spots remained on her, and the sea could not wash them off. And to this day the Sheldrake Duck has red stains on her feet and feathers, because she was curious and took the funny little red man from the box in the olden days.
 
-**訳**
+### 日本語訳
 
 むかし、カナダの森の遠い奥の、川の岸に、ひとりの狩人が住んでいました。毎日を深い森で過ごし、獲物を捕まえてしとめるのがとても上手でした。国じゅうに、これほどの狩人はいませんでした。毎晩、その日の獲物を持って家へ帰りました。父も母も死んでいて、姉妹はなく、兄弟がひとりいるだけでした。この弟はとても小さい人でした。あまり小さいので、狩人は小さな箱に入れていました。朝、狩りに出かけるときには、弟が出られないように、いつも箱をしっかりしめました。出たらあぶない目にあうのではないかと心配だったからです。毎晩、箱から出して食べ物を与えました。小さな男はとてもおなかがすいていて、いつも山ほど食べました。小さな男はいつも兄と一緒に眠りましたが、毎朝、用心深く箱にとじこめられました。やがて、この牢屋にすっかり飽きてしまいました。
 
@@ -243,7 +243,7 @@ The next day the man left early for his day's hunting. When she was sure he was 
 
 ## オーロラ
 
-**原文**
+### 原文
 
 ONE autumn day in old times a woman and her infant son were lost in the Canadian woods. The woman was going back to her home from a long journey, and in some strange way she wandered from the path. The more she walked about, the more confused she became, and for many days she searched for the right road, but she could not find it. All the time she lived on berries and on the little food she carried. At last she found a cave in the woods, and she decided to use it for a home. She had not been long in the cave when a large bear came in, and she knew then that she had taken refuge in a bear's den. She thought the bear would kill her and her child. But the bear was good. He looked upon them as his own kind and soon they all became friends. The bear hunted during the day, and each night he brought to the cave much meat, which the woman cooked. So they lived comfortably through the long winter.
 
@@ -261,7 +261,7 @@ Then the strong boy left the little boy behind him to look after himself, and he
 
 His wife waited long for him to come back. Then she knew that her husband had forgotten her because of the black dog, and late in the autumn she set out to find him. Soon she came to the place where he dwelt. It was morning, and she decided to hide until night, and then go to his home. She went to a stream that ran beside the village, and climbed into a tree that stretched out over the water. Near by was an old house in which an old man lived. The old man came to the brook for water, and as he bent down to fill his pail, he saw the face of the beautiful girl in the tree reflected in the stream. He called to her to come down from the tree. He had never seen a creature so lovely. He brought her to his tent and gave her food, and he told her that her husband had gone far up the river to hunt. In the evening she went along the river to wait for her husband as he came home. When she saw him coming in his canoe, she sat on the bank of the stream and sang her magic song. It was a song of wonderful melody, such as only fairy maidens can sing, and the sound went far over the water and charmed all who heard it. When her husband heard the song, he stopped to listen. He soon knew that the music was that of his fairy wife of the forest, for no one else on earth could sing so wonderful a song. Then his old life in the forest came back to his mind, with memories of the two strong men and the tiny boy and the three fairy girls. And he remembered his wife to whom he had promised to return. Then he paddled his canoe to the bank, and found his wife, and they were happy again. It was a cold autumn night and the moon was full, and his wife said, "We must not stay here. This is a wicked place where men forget. If you stay here, you will forget me again." Then she shuddered when she thought that her husband might forget her again, and he shuddered when he thought that he might lose her again. And they continued to tremble in fear. Then she said, "We must go to another land. It is a more beautiful land than this. It is the Land of Eternal Memory where men and women never forget those they loved. I know where it is. We will go to it." Then she sang her magic song, and at once a great bird came through the air to where they sat. And still trembling in fear lest they should forget each other, they sprang to the bird's back, and the bird carried them up to the sky. And there they were changed into Northern Lights. And you can still see them, with their children around them, on autumn nights in the north country, beautiful in the northern sky. And they still tremble when they think of the Land of Forgetfulness they have left and of the pain it caused them in the old days of their youth.
 
-**訳**
+### 日本語訳
 
 むかし、ある秋の日に、ひとりの女と幼い息子が、カナダの森で道に迷いました。女は長い旅から家へ帰るところでしたが、どうしたわけか、道からそれてしまったのです。歩けば歩くほどわけがわからなくなり、幾日も正しい道をさがしましたが、見つかりませんでした。そのあいだずっと、木の実と、持っていたわずかな食べ物で命をつないでいました。とうとう森で洞穴を見つけ、そこを住まいにしようと決めました。洞穴に入って間もなく、大きな熊が入ってきました。それで、熊の巣に逃げこんだのだと知りました。自分も子どもも殺されると思いました。けれども熊はよい熊でした。二人を自分の仲間のように思い、まもなくみんな友だちになりました。熊は昼のあいだに狩りをし、毎晩、洞穴へたくさんの肉を持ってきて、女がそれを料理しました。こうしてみんなは、長い冬を気持ちよく暮らしました。
 
@@ -291,7 +291,7 @@ His wife waited long for him to come back. Then she knew that her husband had fo
 
 ## 少年と泥棒たちの魔法の獲物
 
-**原文**
+### 原文
 
 A VERY rich Seigneur lived once in a large town. He had three beautiful daughters and one son. The son was but a baby. The Seigneur wasted his money in wicked living. He spent much of his time in feasting and drinking and gambling. His wife and daughters were much troubled. Soon his money was all gone. But he decided that he would have to get more somewhere, for he wished to continue in his evil ways of living. One day he met a man in the fields. The man said, "I have heard of your beautiful daughters. Will you give me the eldest for my wife?" The Seigneur said, "You may have one if you pay me a great sum of money." So the man paid the money and took the eldest girl away. Then the Seigneur went back to his old ways. He spent his money on worthless friends, and he was idle for a long time. Soon his money was all gone. One day in the fields he met another man. The man said, "I have heard of your beautiful daughters. Will you give me the oldest one at home for my wife?" The Seigneur said, "You may take her if you will give me a great sum of money for her." The man paid him the money and took the second girl away. Then the Seigneur spent this money as he had spent all the rest. Soon it was all gone, and he looked for more. Again he met a man in the fields, and he sold him his youngest daughter for a great sum of money. So the three girls were sold to strangers. No one knew where they had gone or what had become of them. Their mother often wept over them. Only her little baby boy was left with her. The Seigneur soon died because of his wicked life, but he had not used up all the money he had received for the third girl, and he left some of it behind. When the little boy grew up he went to school. His mother had told him nothing of his three lost sisters. But his playmates in school told him, for they had heard their parents speak of them. They told him that his father had sold them, and that no one knew where they were. When he asked his mother about it she would not tell him at first; but at last she told him all, and she wept because she did not know where her daughters had gone.
 
@@ -313,7 +313,7 @@ The next day the boy put on his magical coat and shoes and took his sword and we
 
 When the boy heard this, he went away from the cave and sat on the shore. He took out his fish-scale and told it what he wished, and at once help came to him from the sea, as his brother-in-law had promised. A large whale swam to him and said, "What do you want?" The boy said, "Bring me the iron box and the keys that lie at the bottom of the ocean." He told him where to find them. At once the whale went off, and soon returned with the box and the keys. But the keys were rusty and the boy could not open the lock. Then he took out his lock of wool and told it what he wished, and at once help came to him from the fields. A large sheep came running to him and said, "What do you want?" The boy said, "Break open this box and each box you find inside." Then the sheep butted with his horns the outer box until he broke it, and butted each one until he broke them all. When he broke the last one the boy was not on his guard, and the giant's secret of life flew out and escaped into the air. Then the boy took out his feather, and told it what he wished. At once a great bird like a goose came flying through the air, and said, "What do you want?" The boy said, "Bring me the giant's secret of life; it has just escaped from the box and is flying in the air." The bird flew away and soon came back with his prisoner — the giant's secret of life — and the boy killed it with his magical sword. Then he went to the cave. He was still invisible. The giant had lost his power, for the secret of his life had been found and killed. So the boy easily killed him with his sword. Then the boy removed his magical coat and showed himself to the brides who sat in the cave. He brought them all back to the Seigneur's home and their husbands came and claimed them. The Seigneur gave the boy a large house near to his own, and there the boy and his wife lived happily. And the boy sent for his mother, and brought her to live with him and his wife. Soon the Seigneur died. He left all his money and his possessions to the boy, and the boy became Seigneur in his stead, and was lord of all the land. He lived to be very old, and he did many wonderful deeds with the sword and the shoes and the coat which he had taken from the robbers in the forest.
 
-**訳**
+### 日本語訳
 
 むかし、大きな町に、大金持ちの領主さまが住んでいました。三人の美しい娘と、ひとりの息子がいました。息子はまだほんの赤ん坊でした。領主さまは、よこしまな暮らしにお金をむだづかいしていました。宴会と酒とばくちに、多くの時を費やしました。奥さんと娘たちはとても困っていました。まもなくお金はすっかりなくなりました。けれども、悪い暮らしをつづけたかったので、どこかでもっと手に入れなければと思いました。ある日、野原でひとりの男に出会いました。男は言いました。「お前さんには、美しい娘がいるそうだな。一番上の娘を、わたしの妻にくれないか。」領主さまは言いました。「大金を払うなら、ひとりやろう。」そこで男はお金を払って、長女を連れていきました。それから領主さまは、またもとの暮らしに戻りました。くだらない友だちにお金を使い、長いこと何もせずにいました。まもなくお金はすっかりなくなりました。ある日、野原で別の男に出会いました。男は言いました。「お前さんには、美しい娘がいるそうだな。家にいるなかで一番上の娘を、わたしの妻にくれないか。」領主さまは言いました。「大金をくれるなら、連れていくがいい。」男はお金を払って、二番目の娘を連れていきました。領主さまは、そのお金も、前のと同じように使ってしまいました。まもなくすっかりなくなって、もっとほしくなりました。また野原で男に出会い、大金とひきかえに、末の娘を売ってしまいました。こうして三人の娘は、見知らぬ者に売られました。どこへ行ったのか、どうなったのか、だれも知りませんでした。母親はよく娘たちを思って泣きました。残っているのは、小さな赤ん坊の男の子だけでした。領主さまは、よこしまな暮らしのためにまもなく死にましたが、三番目の娘のお金はまだ使いきっていなかったので、いくらか残していきました。男の子は大きくなると、学校へ行きました。母親は、いなくなった三人の姉さんのことを何も話していませんでした。けれども学校の遊び友だちが教えました。親たちが話しているのを聞いたことがあったからです。お前の父さんが姉さんたちを売ったのだ、どこにいるのかだれも知らないのだと言いました。母親にたずねると、はじめは話そうとしませんでした。けれどもとうとう何もかも話して、娘たちがどこへ行ったのかわからないので泣きました。
 
@@ -347,7 +347,7 @@ When the boy heard this, he went away from the cave and sat on the shore. He too
 
 ## とうもろこしが来たわけ
 
-**原文**
+### 原文
 
 IN old times there dwelt on the shores of a great lake a mighty warrior. His people had all been driven far away inland by hostile tribes, but he remained behind to roam over the islands in the Lake and to send his people word of any approaching attack. His wife was dead; she had been killed by treacherous foes. He had two little boys, and he kept them with him in his wanderings by the Lake. He was a great magician as well as a man of great strength and he had no fear in his heart. The islands in the Lake were haunted by spirits or "manitous," but the man was not afraid of them, and with his boys he paddled his canoe up and down, watching for signs of his foes. Each night he landed in a cove, and pulled his canoe far up among the trees, and slept in the woods out of the sight of travellers. But he found it very hard to get game and fish, and often his boys were very hungry.
 
@@ -357,7 +357,7 @@ At the end of a month he went alone again to the plain. In the place where he ha
 
 When the man came to his boys, he told them what he had found. He ground some of the corn between stones, and made bread from the meal, and he cooked a pumpkin and ate it. Then he thought of his poor old father and mother far away beyond the hills, perhaps without food. So that night he took his boys and travelled far through the forest until he found his parents. He told them of his meeting with the man of the Red Plume and of the coming of the corn. And he brought them back with him to the "manitou" islands near the shores of the great lake. And ever afterwards the fields were fruitful and corn was abundant and never failed in the land where Red Plume fell.
 
-**訳**
+### 日本語訳
 
 むかし、大きな湖の岸に、力の強い戦士が住んでいました。仲間はみな、敵の部族に追われて、ずっと奥地へ行ってしまいましたが、戦士はあとに残って湖の島々をめぐり、敵の近づくときには仲間に知らせていました。妻は死んでいました。卑怯な敵に殺されたのです。小さな男の子が二人いて、湖のほとりをめぐるときには一緒に連れていました。大変な力持ちであるうえに、偉大な魔法使いでもあって、心に恐れがありませんでした。湖の島々には精霊、つまり「マニトゥ」が出ると言われていましたが、戦士はこわがりませんでした。子どもたちと一緒にカヌーをこいで行ったり来たりしながら、敵のいる気配を見張っていました。毎晩、入り江に上がって、カヌーを木々の奥へ引きあげ、旅人の目につかない森のなかで眠りました。けれども獲物や魚を手に入れるのはとてもむずかしく、子どもたちはよく、ひどくおなかをすかせていました。
 
@@ -379,7 +379,7 @@ When the man came to his boys, he told them what he had found. He ground some of
 
 ## 死の踊り
 
-**原文**
+### 原文
 
 ONCE long ago there lived on the banks of a beautiful Canadian river a powerful Indian tribe. In the tribe was a very handsome young man, very brave and a great hunter. He was loved by a young Indian girl who was likewise very beautiful. But the young man repulsed her love; he was a great warrior; he was busy getting ready for the autumn and winter hunt and he had little time for such nonsense as love. He frankly told the young girl that he did not love her and that she must follow him no more.
 
@@ -393,7 +393,7 @@ When the hunt was ended, the band returned home. It was night in the spring-time
 
 Then a very strange shadow came upon her. When she began to dance she was a young and beautiful girl, the loveliest of all the maidens in the land. But after she had drunk the magic cup she grew gradually older. Her friends noticed the change and stood rooted with terror; the tales of their parents came back to their memories; they knew that the girl was now passing through the Dance of Death from which no power could save her. Their fears were well founded. At each turn of the dance, a year was added to the girl's life; the colour faded slowly from her cheeks; her shoulders slowly stooped; wrinkles appeared upon her face; her hands trembled as if palsied; her feet lost their nimbleness and her tread was no longer light. She was growing old in the Dance of Death. Yet she was unconscious of it all, and her life ebbed away without her knowing it. At last she reached the end of the room, tottering to the music of the dance; but old age was now upon her, and she fell dead upon the floor. Her power over the young man was forever ended, for the Spirit of the Stream had brought about the Dance of Death. "She will trouble you no more," said the elder Indian to his brother as he gazed upon the shrunken face and form, "her dance is forever ended." The people wondered greatly at the strange happening and their merry-making was hushed; and since that day the Indians in silent fear still point you on the river to the scene of the Dance of Death.
 
-**訳**
+### 日本語訳
 
 むかしむかし、カナダの美しい川の岸に、力の強いインディアンの部族が住んでいました。部族には、とても美しく、とても勇敢で、偉大な狩人である若者がいました。
 
@@ -419,7 +419,7 @@ Then a very strange shadow came upon her. When she began to dance she was a youn
 
 ## はじめての豚とヤマアラシ
 
-**原文**
+### 原文
 
 A MAN and his wife lived once long ago in the Canadian forest. They lived far away from other people, and they found it very lonely. They were very poor, for game was not plentiful, yet they were always happy and contented. They had only one child, a boy, whom they loved well. The boy grew up to be very strong and clever. But he was often lonely without any companions but his parents. The birds and the animals of the woods were his friends, because he was kind to them and they looked upon him as a comrade. At last he grew tired of his lonely life. He longed for adventure. So one day he said to his parents, "I am going far away to see other men and women and to do great deeds." His parents did not want to let him go at first, for they would be very lonely without him. But they knew that he could never become great where he was, and they consented to let him go.
 
@@ -437,7 +437,7 @@ As the boy sat shivering on the island beach, Fox came along. "Hello, old friend
 
 The boy made a fire and dried his clothes and then went to the village. The people all wondered greatly to see him alive. They thought he was dead. They said, "To-morrow one of the men who took you fishing is to marry your wife. He told her you had drowned yourself because you were sorry you had married her. Then he asked her to be his wife and she consented." The boy went to his old home and there found his wife. She was very frightened when she saw him, for she thought he had come back from the land of the dead. He told her of the treachery of the two men. She wept, but he said, "Do not weep, but rejoice, for I shall punish the two men to-morrow. There will be no wedding feast for them as they expected." The next morning the boy went to the Chief, his father-in-law, and told him what had happened. The Chief said, "Put the two men to death." But the boy said, "No, I have a better form of punishment." Then he called Fox. When Fox came, he said to him, "Bring me two blades of grass that can change men into beasts, such as you used to change me yesterday." Fox ran away and soon came back with the grass. The boy took the two blades, and went to the men who had tried to drown him. He said, "Here is some sweet grass I found under the sea. Taste it." And each took a blade and ate it. At once they were changed. One became a pig and the other became a porcupine, and both had coarse hair or bristles all over them, and they had noses of a strange and funny shape. The boy's punishment of his enemies was then complete. He said, "Live now despised by men, with your noses always to the ground." So the first pig and the first porcupine appeared upon the earth.
 
-**訳**
+### 日本語訳
 
 むかしむかし、ひとりの男と妻が、カナダの森に住んでいました。ほかの人々から遠く離れて住んでいて、とてもさびしい暮らしでした。獲物が多くなかったので、とても貧しかったのですが、いつも幸せで満ち足りていました。子どもは男の子ひとりだけで、深く愛していました。男の子は、とても強くて賢い少年に育ちました。けれども両親のほかには連れがないので、よくさびしく思っていました。森の鳥や動物たちにやさしくしたので、みんな友だちになり、少年を仲間のように思っていました。とうとう少年は、さびしい暮らしに飽きてしまいました。冒険がしたくてたまらなくなりました。そこである日、両親に言いました。「ほかの男や女に会って、偉大なことをするために、遠くへ行きます。」両親は、いなくなったらとてもさびしくなるので、はじめは行かせたくありませんでした。けれども、今いるところでは偉くなれないと知っていたので、行くことを許しました。
 
@@ -467,7 +467,7 @@ The boy made a fire and dried his clothes and then went to the village. The peop
 
 ## 告解の火曜日の客
 
-**原文**
+### 原文
 
 IN olden times in Canada, Shrove Tuesday, the day before the beginning of Lent, was more strictly observed than it is to-day. The night was always one of great merriment and feasting. Boys and girls of the villages and country places gathered there for the last time before the long period of quiet. They danced until midnight, but the youth or maiden who dared to dance after the hour of twelve was henceforth followed with little luck. This rule was not often broken, for when it was broken the Spirits of Evil always walked the earth and brought disaster to the youthful dancers.
 
@@ -493,7 +493,7 @@ In answer, the old curé struck the stranger hard across the face with his stole
 
 The guests were long in recovering from their fear, and all night they prayed with the curé that their evil deeds might be forgiven. That she might be cleansed from her sins and that her promise to the stranger might be rightly broken, the girl entered a convent to pass the remainder of her life. A few years later she died. And since that day in her little village on the banks of the great river, the Shrove Tuesday dancers have always stopped their dance at midnight; for youths and maidens still keep in mind the strange dancer in the fine clothes who wooed the peasant's only daughter and almost carried her off.
 
-**訳**
+### 日本語訳
 
 むかしのカナダでは、四旬節のはじまる前の日である告解の火曜日が、今よりもきびしく守られていました。その夜はいつも、大いに浮かれて、ごちそうを食べる夜でした。
 
@@ -531,7 +531,7 @@ The guests were long in recovering from their fear, and all night they prayed wi
 
 ## 力の強い少年と巨人たち
 
-**原文**
+### 原文
 
 ON the banks of a mighty river near a great lake in the West, there lived in old times a boy who was very small in size. As he grew older he did not grow larger, and he remained very tiny. He lived alone with his sister, who was older than he. His sister looked upon him as a child and made him toys to play with. One day in winter he asked his sister to make him a ball to play with on the ice of the river. And she made him a ball out of strong cord. The boy played on the ice, throwing the ball in front of him and running after it as it rolled to see if he could catch it. At last the ball went very far in front of him and the wind blew it along so that it did not stop rolling. He followed it a long distance and he saw in front of him four giant men lying on the ice spearing fish. When he came close to them, they looked at him and laughed, and one said, "See what a tiny mite is here," but they did not speak to him. The boy was very cross because they had laughed at his small size, and he thought, "I shall teach them that I am powerful although I am small."
 
@@ -545,7 +545,7 @@ Then the boy went out and cut them into small pieces, and as he did so he said, 
 
 When the springtime came, the boy's sister made him new bows and arrows. He took one of the arrows and shot it far out into the lake. Then he swam out after it, while his sister in fear watched him from the shore and called to him to come back. But he cried loudly, "Fish of the red fins, come and swallow me." And at once a great fish came and swallowed him. Then his sister tied an old moccasin to a strong cord and fastened it to a tree that grew out over the lake. And the fish said to the boy, "What is that floating in the water?" And the boy said, "Take hold of it and swallow it." The fish swallowed it and was held fast to the tree by the cord. Then the boy took hold of the line and pulled himself and the fish to the shore. His sister cut the fish open and let the boy out. Then they cut up the fish and dried it, and the boy told his sister never again to doubt his strength, for although he was small he was very powerful. And since that time, men have never grown larger than he, but although small they have had power over all other creatures.
 
-**訳**
+### 日本語訳
 
 むかし、西のほうの大きな湖に近い、大きな川の岸に、とても体の小さな少年が住んでいました。年をとっても大きくならず、いつまでもとても小さいままでした。年上の姉と二人で暮らしていました。姉は子どものように思って、遊び道具を作ってやりました。冬のある日、川の氷の上で遊ぶ球を作ってくれと、少年は姉に頼みました。姉は丈夫なひもで球を作ってやりました。少年は氷の上で遊びました。前へ球を投げては、転がるあとを追って走り、つかまえられるかやってみるのでした。とうとう球はずっと先まで行ってしまい、風に吹かれて、転がるのをやめませんでした。長いことあとを追っていくと、前の氷の上に、四人の巨人の男が寝そべって、やすで魚を突いていました。
 
@@ -571,7 +571,7 @@ When the springtime came, the boy's sister made him new bows and arrows. He took
 
 ## カリブーとヘラジカの不思議な話
 
-**原文**
+### 原文
 
 TWO widows lived side by side in the forest. Their husbands had long been dead. Each widow had a little boy. One boy was called Caribou; the other was called Moose. One springtime the widows were gathering maple sap to make sugar. The two boys played at home. They talked of the great forest, and decided to travel, to see the big woods and the mountains far away. In the morning they set out on their journey. They walked all day, and in the evening they came to a camp far away in the woods. The camp was that of the Porcupines. The Porcupines were kind to the boys, and gave them food. In the morning they gave them new moccasins, and told them the road to follow. The road, they said, had many giants.
 
@@ -587,7 +587,7 @@ The next day she invited Moose to a wrestling match on a high hill. The hill was
 
 Moose never married again, and ever afterwards he lived a lonely life. He did not like company any more. That is why he is usually seen by himself, and why he usually travels alone in the forest. But Caribou, on the other hand, likes company, and that is why he is usually seen with five or six others of his kind, and why he seldom travels alone.
 
-**訳**
+### 日本語訳
 
 二人の未亡人が、森のなかで隣どうしに住んでいました。夫はどちらも、ずっと前に死んでいました。未亡人にはそれぞれ、小さな男の子がいました。ひとりはカリブーと呼ばれ、もうひとりはヘラジカと呼ばれていました。ある春、未亡人たちは、砂糖を作るためにかえでの樹液を集めていました。二人の男の子は家で遊んでいました。大きな森のことを話しあい、旅に出て、遠くの大きな森や山を見てこようと決めました。朝になると旅に出ました。一日じゅう歩いて、夕方、森の遠くの野営地に着きました。
 
@@ -615,7 +615,7 @@ Moose never married again, and ever afterwards he lived a lonely life. He did no
 
 ## ジャックと不思議なめんどり
 
-**原文**
+### 原文
 
 JACK lived with his parents in a remote part of Canada. He had no brothers or sisters. His parents were very poor, and their only possession was a goat that supplied them with milk. When the boy grew up, he decided to go out into the world and earn something to make his parents more comfortable in their old age. So one day he said, "I am going far away to look for work that you may be able to buy better food." His parents did not want him to go, for he was their one source of happiness; but he would not listen to their pleading. With no money and something of a heavy heart he went on his way. It was summer in the land, and when he came out of the forest into the open country he saw people in the meadows making hay. Soon he came to a very large farm where a number of men were busy. He asked the man in charge for work. The man said, "How long do you want to work?" Jack answered, "A week." The man hired him, and he went to work. He was a great worker, and in a week he had done as much as one of the other men could do in a year. The man was pleased with his work.
 
@@ -629,7 +629,7 @@ Jack decided not to go home at once. He planned to steal the goat back and take 
 
 After a few days Jack decided to set out again to seek his fortune. He took the stolen goat with him. Before he was out of the forest he came upon a man camped in a green place under the trees. The man asked him who he was. Jack said, "I am a servant of the Seigneur. I take care of his beautiful goats. He gave me this one for myself." The man liked the goat very much, and asked Jack what he would take for her. But Jack said he would not sell her. Then Jack asked him who he was. The man said, "I am a robber. If you will come with me, we will soon be very rich." So Jack agreed to join him. They went along together for some days. But the robber always had his eye on the goat. One night as they slept on the bank of a stream, the robber killed Jack with a blow and threw his body into the river. He wanted his goat. Then he took the old goat and went on his way. Poor Jack's stolen goat had brought him to a sad end.
 
-**訳**
+### 日本語訳
 
 ジャックは、カナダの人里離れたところに両親と住んでいました。兄弟も姉妹もいませんでした。両親はとても貧しく、持っているものといえば、乳を出してくれるやぎが一頭だけでした。少年は大きくなると、世の中へ出て、年とった両親をもっと楽にするために、何か稼ごうと決めました。そこである日言いました。「もっとよい食べ物が買えるように、遠くへ仕事をさがしに行くよ。」両親は行かせたくありませんでした。ジャックがたったひとつの幸せのもとだったからです。けれども頼みを聞こうとしませんでした。お金もなく、いくらか重い心で出かけていきました。夏のことで、森を出て開けた土地へ来ると、草原で人々が干し草を作っていました。まもなく、大勢の男たちが忙しく働いている、とても大きな農場に来ました。監督の男に、仕事をくださいと頼みました。男は言いました。「どのくらい働きたいのだ。」ジャックは「一週間」と答えました。男はジャックを雇い、ジャックは働きはじめました。大変な働き者で、一週間で、ほかの男のひとりが一年かかってするほどの仕事をしてしまいました。男はその働きぶりを喜びました。
 
@@ -655,7 +655,7 @@ After a few days Jack decided to set out again to seek his fortune. He took the 
 
 ## キツツキとアオカケスの悲しい話
 
-**原文**
+### 原文
 
 A SISTER and brother lived alone in a house in the forest. Their father and mother were dead. The boy had a strange magic power which had been given to him by his parents. The two children loved each other very deeply. The brother cared well for his sister and protected her from all danger. He knew that the forest had many evil creatures who would be glad to carry off his sister if they could. The brother often went far away to hunt. He was often gone for many days. When he went away, he always said to his sister, "Keep the door barred while I am gone, and do not speak to anyone."
 
@@ -671,7 +671,7 @@ Then the brother went home and told his sister that he had taken vengeance and h
 
 Then they said good-bye. And the brother said, "You go south-west; I will go north-east; and soon we shall be changed from what we are." Then they parted and went in different ways as he had said. And at once by his magic power they were changed, and she became a Woodpecker and he became a Bluejay. And her head is still red because of the paint he put on her; and he is still blue because of the paint he put on himself. But although they parted, they are still mindful of each other. She always taps on the trees to let her brother know that she is still alive, and he calls, "I am here; I am here," to let her know that he still lives. But he keeps more to the north country, and often in the autumn when the other birds fly south, he remains behind to spend the winter in the north.
 
-**訳**
+### 日本語訳
 
 姉と弟が、森のなかの家に二人きりで暮らしていました。父も母も死んでいました。少年は、両親からもらった不思議な魔法の力を持っていました。二人の子どもは、お互いをとても深く愛していました。弟は姉をよく世話して、あらゆる危険から守っていました。森には、できることなら姉をさらっていこうという悪い生き物がたくさんいると知っていたのです。弟はよく遠くへ狩りに行きました。何日も帰らないことがよくありました。出かけるときには、いつも姉に言いました。「留守のあいだ、扉にはかんぬきをかけておいて、だれとも口をきかないで。」
 
@@ -699,7 +699,7 @@ Then they said good-bye. And the brother said, "You go south-west; I will go nor
 
 ## まぬけな少年と杖
 
-**原文**
+### 原文
 
 THREE brothers lived with their mother in the forest. They had no sisters; their father was dead, and their mother was an invalid. The youngest boy was very stupid and silly; he was always doing foolish things, and he could never be trusted to do anything in the right way. His two brothers provided for the home, and worked to get food and clothing for themselves and their mother. While they were away, the youngest boy was left in charge of the house and his sick mother. But each night when the two older boys came home, they found that their brother had made many mistakes during the day. Sometimes he gave all the food in the house away to beggars. So they often beat him. But his mother always said, "He will do better yet." His brothers were more cruel to him each day. One day when they were away, an old woman came to the door and asked for food and clothing. The boy worked hard to give her what she asked for, but when his brothers came home they only beat him for his pains.
 
@@ -713,7 +713,7 @@ The next day when the tide was out and the beach was bare again, the brothers we
 
 Soon his brothers came out of the eating-place. They gave the bag a kick and thought that the boy was still in it. Then they went on their way. When they came to a spot above the waterfall, they tossed the bag far out into the stream. It was carried over the falls, and the poor drover was never seen again. Meanwhile the boy had sold all the drover's cattle and sheep. He went home with a large sum of money and gave it to his mother. When his brothers arrived home, he met them at the door and laughed at them. Then his brothers decided to make no further attempt to kill him, for they saw that it would be of no use. They asked him to let them join him, for they knew that in some way he had received strange power. So the three set out one morning together. As they went along through the forest, a band of robbers fell upon them, and killed the two brothers. But because of his wand, the boy escaped. That night he came upon the robbers' house. The robbers were sitting inside counting out their money. The boy went in with his wand and killed them all. He took their money and went home to his mother. Then he went back to the forest and roused his two brothers from their death sleep. And they all went home and lived happily and comfortably ever afterwards.
 
-**訳**
+### 日本語訳
 
 三人の兄弟が、母親と一緒に森に住んでいました。姉妹はなく、父親は死んでいて、母親は病身でした。末の子はとてもまぬけでおろかでした。いつもばかなことをして、何をまかせても、まともにできたためしがありませんでした。二人の兄が家を養い、自分たちと母親の食べ物や着るものを手に入れるために働きました。二人の留守のあいだ、末の子が家と病気の母親の世話をまかされていました。けれども毎晩、二人の兄が帰ってくると、弟は昼のあいだに、たくさんのしくじりをしていました。家にある食べ物を、みんな物乞いにやってしまうこともありました。それでよく弟をぶちました。けれども母親はいつも言いました。「この子は、今にもっとよくなるよ。」兄たちは日ごとに、弟にますますひどく当たりました。二人が留守のある日、おばあさんが戸口に来て、食べ物と着るものをくださいと言いました。少年は、頼まれたものをあげようと一生懸命にやりましたが、兄たちは帰ってくると、骨折り損にただぶつばかりでした。
 
@@ -739,7 +739,7 @@ Soon his brothers came out of the eating-place. They gave the bag a kick and tho
 
 ## ブラックフットと熊
 
-**原文**
+### 原文
 
 ONE summer long ago, when the Blackfeet Indians roamed freely over the Canadian plains, the son of one of the Chiefs decided to go off alone to seek adventure. He wanted to be a great man like his father, and he thought he could never become great if he always stayed at home. He said to his father, "I am going away far to the West, beyond the mountains. I have heard that our Indian enemies who live there have many fine horses. I will bring some of their horses back to you." His father loved his son well, for he was his only child. He knew that it would be a very dangerous journey, and he tried to persuade his son not to go. But the boy said, "Have no fear for me. If I do not come back before the frost is on the prairies, do not be worried about me. But if I do not come before the snow lies deep on the plains, then you will know that I have gone for ever and that I shall never come back." His father knew that only by attempting dangerous deeds and doing hard tasks could his son become great. And although he was loath to see him go, he said good-bye and wished him good luck.
 
@@ -751,7 +751,7 @@ One day when the snow was falling and he knew that winter had come, he heard foo
 
 He thought that the bear would eat him. But the bear only sniffed and smelled him all over. The man said, "Are you going to kill me or to help me?" The bear said, "I will help you. I will take you home to your people. We will start in a few days." Then the bear licked the man's wounds The man said he was very hungry, and the bear said he would go out and get food. So he went off and soon came back with a grouse in his mouth. The man ate the grouse and felt better. Each day the bear brought him food, and licked his wounds so that they healed. At last, one morning the bear said, "To-day I must take you home. Get on my back and hold on tight, and I will soon carry you to your people." So the man climbed up on the bear's back and held on tight to his long hair. And the bear trotted off towards the man's home. For many days he ran over the plains. Each night he rested and caught food to feed himself and the man. At last they came one night to the top of a ridge in the plains. From here, as the young man looked, he could see not far away the camps of his people near a broad winding river. The bear said, "Now you see your home-land. We shall camp here to-night. To-morrow you must go on alone, and I shall go back to the hills." So in the morning the bear got ready to go back. He said, "The snow is lying deep on the hills. I must hurry and find a den for the winter." The man was sorry to see him go. He said, "You have been very kind to me. Can I do anything for you in return for your kindness?" And the bear answered, "You can do one thing for me. Tell your people what I have done for you. And tell them never to kill a bear that has gone to its den for the winter. Tell them always to give a bear a chance to fight or to run for his life." Then the bear said good-bye and trotted away towards his winter home in the distant hills, and the man walked on to his people on the plains. He told his people of his adventures and what the bear had done for him. And since that day the Blackfeet of the Canadian plains will not kill a bear that has gone to its den for the winter. They still remember the favour asked by the bear in return for his kindness to their ancestor in the old days.
 
-**訳**
+### 日本語訳
 
 ずっとむかしのある夏、ブラックフットのインディアンがカナダの平原を自由にめぐっていたころ、酋長のひとりの息子が、冒険を求めてひとりで出かけようと決めました。父のような偉い人になりたかったのです。いつも家にいたのでは、けっして偉くなれないと思いました。父に言いました。「山の向こう、ずっと西へ行ってきます。そこに住む敵のインディアンは、りっぱな馬をたくさん持っていると聞きました。その馬をいくらか持って帰ってきます。」父は、ひとり息子なので深く愛していました。とてもあぶない旅になると知っていたので、行かないように説き伏せようとしました。けれども少年は言いました。「わたしのことは心配しないでください。草原に霜がおりるまでに帰らなくても、心配はいりません。でも、平原に雪が深く積もるまでに帰らなかったら、永遠に行ってしまって、もう二度と帰ってこないのだと思ってください。」父は、あぶないことに挑み、むずかしい仕事をやってこそ、息子が偉くなれるのだと知っていました。それで、行かせるのは気が進みませんでしたが、さよならを言って、幸運を祈りました。
 
@@ -771,7 +771,7 @@ He thought that the bear would eat him. But the bear only sniffed and smelled hi
 
 ## 少年たちと巨人
 
-**原文**
+### 原文
 
 THREE little boys were hunting in the Canadian woods in old times. They pretended to be big like men. A giant was prowling about looking for food. He saw the boys through the trees. He thought he would catch them and have a good meal. So he slapped his hands together rapidly and made a noise like a partridge drumming. The little boys heard the noise. They thought it was a partridge, and they went towards the sound. The giant caught them. He picked each one by the heels and struck the head of each on the ground. He thought they were all dead. Then he put them in a big birch-bark bag, put it on his back, and started home, well pleased with the thought of the nice meal he was going to have.
 
@@ -781,7 +781,7 @@ The giant was very strong. He had not felt the weight of the boys on his back. A
 
 When the boys reached home, they told their people what had happened to them. The people set out to find the giants. Soon they came to their cave. The giant and his brother were sleeping before the fire after their hearty meal. The people hid in the trees and shot at the giants. An arrow struck the old giant. He awoke and said to his brother, "I have a stitch in my side." But soon a shower of arrows struck them and they fell dead, and the place was troubled no more by giants.
 
-**訳**
+### 日本語訳
 
 むかし、三人の小さな少年が、カナダの森で狩りをしていました。大人の男のように大きいつもりでいました。ひとりの巨人が、食べ物をさがしてうろついていました。木々のあいだに少年たちを見て、つかまえればおいしい食事ができると思いました。そこで両手をすばやく打ち合わせて、ヤマウズラが太鼓を打つような音を立てました。小さな少年たちはその音を聞いて、ヤマウズラだと思い、音のするほうへ行きました。巨人は少年たちをつかまえました。ひとりずつかかとをつかんで持ちあげ、頭を地面に打ちつけました。みんな死んだと思いました。それから白樺の皮の大きな袋に入れて、背中にしょい、これから食べるおいしい食事のことを考えて、大喜びで家へ向かいました。
 

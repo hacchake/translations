@@ -58,7 +58,7 @@
 
 ## 第1話　さすらいの人形たち
 
-**原文**
+### 原文
 
 Az idő már erősen éjfélnek hajolt. A sötét gyermekszobában mély csönd honolt, csak a kályhában pattogott még néhány haragos parázs, az öreg fali óra meg fontoskodó hangon ütötte el a tizenkettőt.
 
@@ -266,7 +266,7 @@ Mivel én nem hihetem, hogy egy gyermek saját anyja arcába hazudni tudjon, fö
 
 Mit gondoltok gyerekek?
 
-**訳**
+### 日本語訳
 
 （図版：第1話の題扉。編み針の槍をかついだ軽騎兵を先頭に、女の子の人形、道化のヤンチ、封筒を着た黒人の人形が手を組んで歩く。底本3ページ、数字の印刷なし｜file: fig03.jpg）
 
@@ -494,7 +494,7 @@ Mit gondoltok gyerekek?
 
 ## 第2話　ベゲイの三人の妻
 
-**原文**
+### 原文
 
 A régi jó időkben, mikor a cigányok még széptornácu, cserepes házakban laktak, élt egy kondorhaju, füstös képü, fehérfogu cigánylegény, akinek Bögöly volt a neve. Ez a Bögöly cigány elment egyszer ürgét fogni. Tudjátok, gyerekek, hogyan fog ürgét a cigány? Kimegy a rétre, magával visz egy vödör vizet és ha ürgelyukat lát, teli önti vízzel. Amint színültig van a lyuk, kimászik belőle az elázott ürge és a cigány könnyü szerrel elcsípi. Igy tett Bögöly is. A lyuk megtelt vízzel, az ürge haragos csicsergéssel kipattant a föld alól, a cigány pedig nagyhirtelen ráborította a süvegét, hogy elfogja.
 
@@ -580,7 +580,7 @@ A menyecske kibontotta és meglengette a szőke haját és ekkor egyszerre olyan
 
 Bögöly cigány azután nem házasodott meg többet és nem is épített házat. Azt mondta, hogy nem érdemes, mert ha le nem ég a ház, akkor vagy elmossa az árvíz, vagy elhordja a szél. A többi cigány is okult a Bögöly kárán, ők sem építenek rendes házat, hanem nyáron sátorban, télen pedig kis vityillóban laknak.
 
-**訳**
+### 日本語訳
 
 （図版：第2話の題扉。帽子をかぶり、縫い取りの上着を着たベゲイ。底本19ページ、数字の印刷なし｜file: fig09.jpg）
 
@@ -686,7 +686,7 @@ Bögöly cigány azután nem házasodott meg többet és nem is épített házat
 
 ## 第3話　古い家の地下室
 
-**原文**
+### 原文
 
 Egy felvidéki kis bányavárosban, közel a lengyel határhoz, élt egy Mihálka nevü ember. Mihálka irnok volt a városházán. Szorgalmas és rendes életü tisztviselőnek ismerte mindenki. Magányos ember volt, nem volt sem felesége, sem hozzátartozója és ha elvégezte a hivatalos dolgát, akkor hazament, elővette a lombfűrészét és dolgozott. Vékony fából szép képkereteket, kosárkákat, óratartókat fűrészelt ki. A szobája már teli volt ilyenféle holmival.
 
@@ -812,7 +812,7 @@ A plébános hívására elősietett Mihálka, égő lámpással a kezében. A k
 
 E naptól fogva Mihálka nyugodtan élhetett a régi házában. Senki sem zavarta többé álmát.
 
-**訳**
+### 日本語訳
 
 （図版：第3話の題扉。ランプを掲げて階段を下りるミハールカ。底本29ページ、数字の印刷なし｜file: fig15.jpg）
 
@@ -954,7 +954,7 @@ E naptól fogva Mihálka nyugodtan élhetett a régi házában. Senki sem zavart
 
 ## 第4話　猿
 
-**原文**
+### 原文
 
 Lakott Budapesten egy özvegy asszony, annak volt egy Gyurka nevü kis fia. Az özvegyasszony egyszer húsz fillért adott a fiának és elküldte a boltba, hogy hozzon sajtot. Gyurka a boltba ment. Útközben a pénzzel labdázott, földobta a levegőbe és elkapta megint. A húszfilléres azonban, egyszerre leesett a földre, továbbgurult a kövezeten és eltünt az utcai csatorna rostélyában. A fiú ekkor nagyon megijedt és elkezdett keservesen sírni.
 
@@ -1056,7 +1056,7 @@ Gyurka édesanyja estefelé jött csak haza. Mikor meglátta a fiát, megsimogot
 
 – Úgy látom, nincs már semmi bajod? Pedig már féltettelek, hogy beteg leszel!
 
-**訳**
+### 日本語訳
 
 （図版：第4話の題扉。眠る子どもの寝台に腰かけ、布団をなでる猿の影。底本41ページ、数字の印刷なし｜file: fig19.jpg）
 
@@ -1178,7 +1178,7 @@ Gyurka édesanyja estefelé jött csak haza. Mikor meglátta a fiát, megsimogot
 
 ## 第5話　リュート弾きの結婚
 
-**原文**
+### 原文
 
 Volt egyszer egy szegény királyleány. Édesanyja talán soha nem is volt, királyapja pedig meghalt, amikor a királyleány még kurta szoknyában járt. Az új király, akit megkoronáztak, haragos ember volt és kikergette a kis árvát a várkastélyából, hogy menjen Isten hírével. Semmit se adott neki az apai jussából, csak egy ócska aranykoronát, mivelhogy egy királyleány még se lehet el aranykorona nélkül.
 
@@ -1242,7 +1242,7 @@ Amikor a szegény királyleány megtudta, hogy az ura nem hozott neki semmit, s�
 
 A lantos ekkor elsápadt, de nem szólt semmit, hanem kiment az erdőbe. Ott egy sziklán összezúzta a lantját. Azután eltünt a sűrű bozótban és soha senki sem látta többet. A királyleány pedig nagy szegénységben élt tovább és a könnyei sohasem szüntek meg folyni.
 
-**訳**
+### 日本語訳
 
 （図版：第5話の題扉。リュートを背に、白馬に乗る旅のリュート弾き。底本51ページ、数字の印刷なし｜file: fig25.jpg）
 
@@ -1326,7 +1326,7 @@ A lantos ekkor elsápadt, de nem szólt semmit, hanem kiment az erdőbe. Ott egy
 
 ## 第6話　アニマ
 
-**原文**
+### 原文
 
 I.
 
@@ -1444,7 +1444,7 @@ Egy este mégis csak meglátták megint a bártfai harangtornyot. Egy erdős tis
 
 És kezüket egybetéve, áhítatosan mentek a harangszó irányában.
 
-**訳**
+### 日本語訳
 
 （図版：第6話の題扉。雲の流れる夕空と糸杉。底本61ページ、数字の印刷なし｜file: fig31.jpg）
 
@@ -1578,7 +1578,7 @@ Egy este mégis csak meglátták megint a bártfai harangtornyot. Egy erdős tis
 
 ## 第7話　金のラッパ
 
-**原文**
+### 原文
 
 Már alkonyodott, de az utcai lámpákat még nem gyujtották meg. A kihalt, keskeny Boldogasszony-utca szürkületén egy férfi ment végig. Talpig érő bundát viselt, amelynek két szárnya lábszárát csapkodta és égő szivart tartott a fogai között.
 
@@ -1652,7 +1652,7 @@ A Boldogasszony-templomának sekrestyése, miután az éjféli misére kinyitott
 
 A rendőr nem válaszolt semmit, hanem bement a sarki kávéházba, hogy a mentőknek telefonáljon.
 
-**訳**
+### 日本語訳
 
 （図版：第7話の題扉。蝋燭の炎に囲まれた金のラッパ。底本75ページ、数字の印刷なし｜file: fig35.jpg）
 
@@ -1742,7 +1742,7 @@ A rendőr nem válaszolt semmit, hanem bement a sarki kávéházba, hogy a ment�
 
 ## 第8話　真珠ちゃん
 
-**原文**
+### 原文
 
 Ezt a mesét, amelyet most el fogok nektek mondani, nem én eszeltem ki, hanem magam is úgy hallottam más valakitől, még kis fiú koromban.
 
@@ -2030,7 +2030,7 @@ A felesége nem nézett a szemébe, csak halkan mondta:
 
 – Szeretném, ha három fiút ajándékozna nekem a jó Isten!
 
-**訳**
+### 日本語訳
 
 （図版：第8話の題扉。長い衣装の真珠ちゃん。底本85ページ、数字の印刷なし｜file: fig39.jpg）
 

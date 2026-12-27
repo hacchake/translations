@@ -43,7 +43,7 @@
 
 ## 第5話　年老いたふしぎな木と若いふしぎな木
 
-**原文**
+### 原文
 
 Bűbájos, mielőtt Tündérországba irányította volna útját, fölszállt a rengeteg erdő fölé, onnan hirtelen fordulással Mirkó király palotája felé irányította szárnyalását. Sokáig ott kerengett a palota fölött, aztán lassan, óvatosan szállt, szállt lefelé, ott gomolygott a kert felett a fekete felhő, s a fekete felhőből könnyezve nézett le Bűbájos a kertbe, abba a kertbe, ahol annyiszor látta a hétszer szép királykisasszonyt. — Aztán a csudafa fölé szállt, sokáig kerengett fölötte s felsóhajtott:
 
@@ -286,7 +286,7 @@ A Méz király boldogan vigyorgott fel e szavakra, mélyen meghajtotta magát s 
 
 Ezt mondván visszarepült a csudafára, mert — mi türés-tagadás — félt őkelme még mindég a Bűbájostól, egyedül csak a csudafán érezte biztonságban magát. Az öreg király s királyné, meg az udvarbeliek most mind bevonultak a palotába s lett ott egyszeribe nagy sürgés-forgás, kinyitották a hét esztendőn át zárva tartott szobákat, rendezgették. Az öreg hold is gyönyörűséggel nézett le a palotába, nézte a nagy készülődést, s mert olyan a természete, hogy szeret mindent látni és aztán elujságolni, virradatkor már hét ország minden népe tudta, hogy Mirkó király reggel útnak indul s egyetlen leányát hazahozza Tündérországból.
 
-**訳**
+### 日本語訳
 
 魔法使いは、妖精の国へ向かう前に、果てしない森の上へ舞い上がり、そこから急に向きを変えて、ミルコー王の宮殿へ飛びました。長いこと宮殿の上をぐるぐると回ってから、ゆっくりと、用心深く、下へ、下へと下りていきました。黒い雲は庭の上でむくむくと漂い、黒い雲の中から、魔法使いは涙を流しながら庭を見下ろしました。何度となく、七倍も美しい王女を見た、あの庭です。それからふしぎな木の上へ飛んでいき、長いことその上を回って、ため息をつきました。
 
@@ -539,7 +539,7 @@ Ezt mondván visszarepült a csudafára, mert — mi türés-tagadás — félt 
 
 ## 第6話　大地の霊
 
-**原文**
+### 原文
 
 Nagy Bűbájos varázslószobájának ablakán haloványan szürődött be a reggeli napsugár. Szikra lassanként ébredezni kezdett a mély álmából, körülnézett, dörzsölte szeméből az álmot. Most már tudta, hol van, s hirtelen lepattant a kemence padkájáról. Ujra meg ujra körülnézett a szobában Szikra, szeme mind a Nagy Bűbájost kereste, de a nagy karosszék, amelyben előző este ült a Nagy Bűbájos, üres volt, ajtó, ablak becsukva s olyan mélységes mély csend a szobában, hogy Szikra valósággal reszketett a félelemtől. Nemcsak félelmet, de nagy éhséget is érzett, de hiába dugta bele az orrát a tégelyekbe meg a fazekakba, sehol sem talált ennivalót. Egy egész sereg fazékban gyíkbőrök áztak, aztán több fazékban patkányfogak voltak fodormentalevéllel letakarva; volt egy sereg fazék, amelyek denevérszárnyakkal voltak tele. Isten tudja, hogy mi volt a többiben, mert Szikra a többibe nem is nézett bele: úgy émelygett, hogy valósággal forgott vele a világ. Búsan ült vissza a kemence padkájára, s már a körmét rágicsálta nagy kínjában, amikor egyszerre nehéz léptek zaja hallatszott kivülről, aztán egyszerre csak nagy dördüléssel félrecsapódott az ajtó és belépett azon a Nagy Bűbájos, s mögötte kullogott alázatosan a tányérszemű kutya.
 
@@ -783,7 +783,7 @@ Hát bizony egy kicsit elszomorodva lépkedett fel a társaság a palota lépcs�
 
 Nosza, a tündér fiúk s lányok is kedvet kaptak a táncra, a muzsikásokat felrendelték a palotába, szólt a zene, ropták a táncot, lett nagy heje-huja, dinom-dánom. Táncolt a királykisasszony is, még mosolygott is, de hiába táncolt, hiába mosolygott, nem volt igazi jó kedve s szüntelen bujdosott az elméje: Oh Istenem, Istenem, vajjon hová tünhetett a csudafáról az a csudálatos szemű, értem síró csunya Bűbájos?
 
-**訳**
+### 日本語訳
 
 大魔法使いの魔法の部屋の窓から、朝の日の光がほの白くさしこんできました。ヒバナは深い眠りからだんだんに目を覚まし、あたりを見まわして、目をこすって眠気を払いました。自分がどこにいるのか、今度は分かりました。すぐにかまどの縁から飛び下り、部屋を何度も何度も見まわしました。目はひたすら大魔法使いを捜しましたが、ゆうべ大魔法使いが坐っていた大きな肘掛け椅子はからっぽで、扉も窓も閉まっていて、部屋の中はあまりに深く静まり返っていたので、ヒバナは怖くて本当に震えました。怖いばかりか、ひどくおなかもすいていましたが、壺や鍋にいくら鼻を突っこんでも、食べ物はどこにも見つかりません。たくさんの鍋には、トカゲの皮が水につけてありました。それから、ネズミの牙にスペアミントの葉をかぶせた鍋もいくつもあり、コウモリの羽でいっぱいの鍋も、ずらりと並んでいました。残りの鍋に何が入っていたか、神のみぞ知るです。ヒバナはもう、残りはのぞきもしませんでした。胸がむかむかして、本当に世界がぐるぐる回ったのです。悲しくかまどの縁に坐りなおし、苦しさのあまり爪をかじりはじめたとき、突然、重い足音が外から聞こえ、それから扉が大きな音を立ててさっと開いて、大魔法使いが入ってきました。後ろからは、お皿の目をした犬が、うやうやしくとぼとぼとついてきました。
 
@@ -1035,7 +1035,7 @@ Nosza, a tündér fiúk s lányok is kedvet kaptak a táncra, a muzsikásokat fe
 
 ## 第7話　鈴のこだま
 
-**原文**
+### 原文
 
 Mióta világ a világ, nem tartott oly sokáig a dinom-dánom a tündérkirálynő palotájában, mint most, amikor Mirkó király és a királyné eljöttek a leányuk után. Nap nap után, hét hét után elröppent, hogy észre se vették. Minden nap úgy tetszett, mintha csak tegnap érkeztek volna ide. Már a vége felé járt a nyár, amikor egy reggel Mirkó király Isten tudja micsoda álmot látott, elég az hozzá, így szólt a feleségéhez:
 
@@ -1221,7 +1221,7 @@ Most a királykisasszony szép gyöngén felemelte Bűbájost, kéz a kézben an
 
 Hej, lett erre nagy csudálkozás, elképpedés! Hát ezért küldték a lányukat hét esztendőre Tündérországba? Ezért ültették, nevelték a csudafát? Ezért siratták annyit a leányukat, őriztették messze földön? Ezért nem láthatták teljes hét esztendeig, hogy végül is a Bűbájosé legyen? De csak egy-két pillanatig tartott ez a bánkódás, ez a szomorúság, mert Bűbájosnak arca, szeme, oly szép volt, hogy aki látta, bizony megszerette, s megszerette a király is, a királyné is. Most aztán sietve siettek fel a palotába, elől a királykisasszony Bűbájossal, csakúgy repültek, utánuk Retek, nagy morgolódással, de csak afféle tréfás morgolódással, hogy így meg úgy, lám, hiába őrizte a királykisasszonyt, hiába szaladgált annyit utána, mégis csak a Bűbájos felesége lesz. Mögöttük tipegett az öreg király meg a felesége, s nyomukban felvonult az egész udvar népe, de még a szomszédságból is rengeteg sokan összeverődtek. Annyian csődültek össze, hogy majd kinyomták a palota falát. A palota hetvenhét ablakában egyszerre gyult ki ezer meg ezer gyertya, ragyogó fényesség borult a kertre is a csudafa ezer virágának fényétől. Boldogság ragyogott, sugárzott ki a csudafa ezer virágából, amely még télen is büszkén, virágosan tekintett az égre fel.
 
-**訳**
+### 日本語訳
 
 この世が始まって以来、妖精の女王の宮殿で、飲めや歌えの宴がこれほど長く続いたことはありませんでした。ミルコー王とお妃さまが娘を迎えに来た、このときほど長く。一日また一日、一週また一週と、気づかないうちに飛び去りました。どの日もどの日も、ついきのう着いたばかりのように思われたのです。もう夏も終わりに近づいたある朝、ミルコー王は神のみぞ知るどんな夢を見たのか、とにかく、お妃さまにこう言いました。
 
@@ -1417,7 +1417,7 @@ Hej, lett erre nagy csudálkozás, elképpedés! Hát ezért küldték a lányuk
 
 ## 第8話　終わりよければすべてよし
 
-**原文**
+### 原文
 
 Éjfélt kondított az óra a palotában, szólt a zene, közbe-közbe vidám dalokat énekeltek, Mirkó király is fehér bajusza alatt el-elzümmögött egy-egy dalt, s egyszerre csak nyilt az ajtó, belépett az egyik ajtónálló.
 
@@ -1545,7 +1545,7 @@ Hét nap s hét éjjel tartott a lakodalom, én is ott voltam, egyet nagyot tán
 
 VÉGE.
 
-**訳**
+### 日本語訳
 
 宮殿の時計が真夜中を打ちました。音楽が鳴り、その合間に陽気な歌が歌われ、ミルコー王も白い口ひげの下で、ときどき歌を口ずさんでいました。すると突然、扉が開いて、門番の一人が入ってきました。
 

@@ -40,7 +40,7 @@
 
 ## 物語の分析（一）　第1話〜第11話
 
-**原文**
+### 原文
 
 ANALYSIS OF THE TALES ON THE PLAN ADOPTED BY THE FOLKLORE SOCIETY OF ENGLAND
 
@@ -154,7 +154,7 @@ Incidental circumstances, nil.
 
 Where published, Indian Antiquary, vol. ix. p. 207 ff. Nature of collection: (1) Original or translation, original, collected by F. A. Steel; (2) Narrator's name, not given; (3) Other particulars, very common tale in the Firozpur, Sialkot, and Lahore districts.
 
-**訳**
+### 日本語訳
 
 英国民俗学会の採用した方式による、物語の分析
 
@@ -276,7 +276,7 @@ Where published, Indian Antiquary, vol. ix. p. 207 ff. Nature of collection: (1)
 
 ## 物語の分析（二）　第12話〜第22話
 
-**原文**
+### 原文
 
 XII
 
@@ -388,7 +388,7 @@ Incidental circumstances: (1) she is a lamia, and says she is a slave of the kin
 
 Where published, Indian Antiquary, vol. xi. p. 230 ff. Nature of collection: (1) Original or translation, original, collected by F. A. Steel; (2) Narrator's name, Pandit Nana Beo, at Khrû, near Srinagar. Other particulars, nil.
 
-**訳**
+### 日本語訳
 
 第12話
 
@@ -508,7 +508,7 @@ Where published, Indian Antiquary, vol. xi. p. 230 ff. Nature of collection: (1)
 
 ## 物語の分析（三）　第23話〜第32話
 
-**原文**
+### 原文
 
 XXIII
 
@@ -610,7 +610,7 @@ Incidental circumstances: (1) she accuses him of attempt at rape; (2) finds the 
 
 Where published, Legends of the Panjab, vol. i. p. I. Nature of collection: (1) Original or translation, translation by R. C. Temple; (2) Narrator's name, not given, a village accountant from Rawal Pindi; (3) Other particulars, translated from original MSS. in possession of Mr. J. G. Delmerick.
 
-**訳**
+### 日本語訳
 
 第23話
 
@@ -720,7 +720,7 @@ Where published, Legends of the Panjab, vol. i. p. I. Nature of collection: (1) 
 
 ## 物語の分析（四）　第33話〜第43話
 
-**原文**
+### 原文
 
 XXXIII
 
@@ -832,7 +832,7 @@ Incidental circumstances: (1) he meets an old woman, whose son is to be given up
 
 Where published, new. Nature of collection: (1) Original or translation, original, collected by F. A. Steel; (2) Narrator's name, not given, a Jatt boy of Dobuldan in Rhotak district; (3) Other particulars, current in different forms.
 
-**訳**
+### 日本語訳
 
 第33話
 
@@ -952,7 +952,7 @@ Where published, new. Nature of collection: (1) Original or translation, origina
 
 ## 近代インド民話の出来事の概観（一）　序論
 
-**原文**
+### 原文
 
 A SURVEY OF THE INCIDENTS IN MODERN INDIAN FOLK-TALES
 
@@ -970,7 +970,7 @@ The books now under examination are Wide-awake Stories, 1884 (W.A.S.), Indian Fa
 
 Our European readers should bear in mind the immense distances which separate these different parts of India, and their complete isolation from each other until quite recent times. It is barely forty years ago, and easily within the memory of living persons, since a Kashmiri meditating a journey even into the neighbouring Panjâb had the funeral ceremonies of his race performed over him, so small was his chance of returning home again. We are apt to look upon India, with the help especially of native 'reformers,' who speechify to us sheer nonsense about 'united India' and the 'Indian nation,' as one country, but to the natives Bombay, Bengal Proper, Oudh, the Panjâb, and even parts of these, are as different 'countries,' as France and England, and as Norway and Germany are to us Europeans. So that in comparing the tales of these collections we are investigating the common heritage of peoples who have now very little sympathy one with the other, and are obtaining a fair notion of what modern Indian Aryan folk-tales, as a whole, really are.
 
-**訳**
+### 日本語訳
 
 近代インド民話の出来事の概観
 
@@ -997,7 +997,7 @@ Our European readers should bear in mind the immense distances which separate th
 
 ## 近代インド民話の出来事の概観（二）　分類表
 
-**原文**
+### 原文
 
 The incidents have been divided into four classes: — (I.) into those connected with the Actors; (II.) with the Progress of the tale; (III.) with the Means necessary to ensure the progress of the tale; and (IV.) Miscellaneous incidents. Each class is divided into major and minor heads and sub-heads. Thus, in Class I., Actors, the major heads are — (1) the stepmother, (2) saints and holy personages, (3) witches, (4) ogres, (5) calumniated persons, (6) substituted persons, (7) the son of seven mothers, (8) the sleeping beauty, (9) the egg hero, (10) minor actors, (11) the hero's companions, and (12) special points in the personal appearance of the heroine. Class II., Progress, is thus divided — (1) seeking fortune, (2) dreams, (3) the life-index, (4) tricks, (5) living in animals' bellies. In Class III. the major heads are — (1) deus ex machinâ, (2) devices for summoning the absent, (3) forbidden things, (4) story-telling to explain the situation, (5) proofs of identity, (6) temporary death, (7) enchantments, (8) metamorphosis, (9) disguises, (10) invisibility, (11) the inexhaustible pot, (12) the snake-jewel (mani), (13) Solomon's judgment, (14) miraculous vehicle. Class IV., Miscellaneous, has the following divisions — (1) Miscellaneous points, (2) points in marriages, (3) modes of vengeance, (4) numbers. So that the four classes of incidents are divisible into 35 major heads.
 
@@ -1013,7 +1013,7 @@ Class IV., Miscellaneous: (1) Miscellaneous points: (a) the cat's nine lives: (b
 
 The above sub-heads and minor heads number 304, so that the incidents in the collections under review may be divided in 4 classes with 35 major heads and 304 minor and sub-heads. It is not improbable that the incidents in folk-tales generally will fall under one or other of these, so that they very likely will not require much adding to as research proceeds. In the following pages the details on which the above grouping is based are given categorically, and every statement referred chapter and verse to the place whence they came.
 
-**訳**
+### 日本語訳
 
 出来事は四つの部類に分けた。（Ⅰ）登場人物にかかわるもの、（Ⅱ）話の進行にかかわるもの、（Ⅲ）話の進行を確かにするのに必要な手だてにかかわるもの、（Ⅳ）雑多な出来事、である。それぞれの部類は、大項目、中項目、小項目に分かれる。まず部類一「登場人物」の大項目は、（一）継母、（二）聖者と聖なる人々、（三）魔女、（四）人食い鬼、（五）中傷される人々、（六）すりかえられる人々、（七）七人の母の息子、（八）眠れる美女、（九）卵の主人公、（十）脇役、（十一）主人公の仲間、（十二）女主人公の容姿の特別な点、である。部類二「進行」は、（一）運だめし、（二）夢、（三）命のありか、（四）はかりごと、（五）獣の腹の中で暮らすこと、に分かれる。部類三の大項目は、（一）急場を救う神、（二）いない者を呼び寄せるくふう、（三）禁じられたもの、（四）事情を明かすために物語をすること、（五）本人であるあかし、（六）かりそめの死、（七）魔法、（八）変身、（九）変装、（十）姿を消すこと、（十一）尽きない壺、（十二）蛇の宝石（マニ）、（十三）ソロモンの裁き、（十四）不思議な乗り物、である。部類四「雑」には、（一）雑多な事項、（二）結婚にかかわる事項、（三）仕返しのしかた、（四）数、の区分がある。こうして四部類の出来事は、三十五の大項目に分けられる。
 
@@ -1037,7 +1037,7 @@ The above sub-heads and minor heads number 304, so that the incidents in the col
 
 ## 近代インド民話の出来事の概観（三）　部類一　登場人物
 
-**原文**
+### 原文
 
 CLASS I.— ACTORS
 
@@ -1161,7 +1161,7 @@ CLASS I.— ACTORS
 
 (c) Eyes of Heroine: (1) Blue. (I.F.T. 62, 98.) (2) Brown. (I.F.T. 73.) (3) Black. (I.F.T. 96.)
 
-**訳**
+### 日本語訳
 
 部類一　登場人物（典拠の略号とページは直前の原文に掲げ、以下の訳では省く）
 
@@ -1293,7 +1293,7 @@ CLASS I.— ACTORS
 
 ## 近代インド民話の出来事の概観（四）　部類二　話の進行
 
-**原文**
+### 原文
 
 CLASS II.— PROGRESS
 
@@ -1383,7 +1383,7 @@ Tale: successful roguery to the end of life, barber's son who begins by selling 
 
 (c) Voracity varied as extraordinary strength, tale: heroine packs 160 camels, their food, a farmer and his fields, crops, oxen, and house, a whole town, and everything she met, puts them in a melon rind, floats them down a river on to a sandbank, where they upset and populate the place. (I.F.T. 108 ff.—W.A.S. 223 ff.—I.A. II., 271.)
 
-**訳**
+### 日本語訳
 
 部類二　話の進行
 
@@ -1481,7 +1481,7 @@ Tale: successful roguery to the end of life, barber's son who begins by selling 
 
 ## 近代インド民話の出来事の概観（五）　部類三　手だて
 
-**原文**
+### 原文
 
 CLASS III.— MEANS
 
@@ -1677,7 +1677,7 @@ Variant of the idea: tiger judges between cat and dog as to their prowess, matte
 
 (d) As possession of a charm: the jôgi's ointment-box makes possessor traverse the earth at lightning speed. (W.A.S. 190.)
 
-**訳**
+### 日本語訳
 
 部類三　手だて
 
@@ -1881,7 +1881,7 @@ Variant of the idea: tiger judges between cat and dog as to their prowess, matte
 
 ## 近代インド民話の出来事の概観（六）　部類四　雑
 
-**原文**
+### 原文
 
 CLASS IV.— MISCELLANEOUS
 
@@ -1989,7 +1989,7 @@ CLASS IV.— MISCELLANEOUS
 
 (2) Two and half: hero gives two and half kaṛors of rupees to his minister to buy the enchanted horses with, two and a half families only remain alive after vengeance on the Nâgs. (L.P. 212, 250, 253, 255, 282, 428, 447, 472, 518.—W.A.S. 281.)
 
-**訳**
+### 日本語訳
 
 部類四　雑
 

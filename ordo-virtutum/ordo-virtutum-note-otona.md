@@ -51,7 +51,11 @@
 
 ### 発話1　族長と預言者たち（Patriarchae et Prophetae）
 
+### 原文
+
 Qui sunt hi qui ut nubes [volant, et quasi columbae ad fenestras suas?]
+
+### 日本語訳
 
 雲のように［飛び来る］この者たちは誰か。［巣の窓へ帰る、鳩のように。］
 
@@ -59,7 +63,11 @@ Qui sunt hi qui ut nubes [volant, et quasi columbae ad fenestras suas?]
 
 ### 発話2　諸徳目（Virtutes）
 
+### 原文
+
 O antiqui sancti, quid admiramini in nobis? Verbum Dei clarescit in forma hominis, et ideo fulgemus cum illo, aedificantes membra sui pulchri corporis.
+
+### 日本語訳
 
 おお、いにしえの聖なる方々よ、私たちの何に驚いておられるのですか。神の言葉が人の姿をとって、明るく輝き出ています。だから私たちも、その方と共に光を放ち、その方の美しい体の肢体を築いているのです。
 
@@ -67,7 +75,11 @@ O antiqui sancti, quid admiramini in nobis? Verbum Dei clarescit in forma homini
 
 ### 発話3　族長と預言者たち（ピトラ版では前の発話の続き）
 
+### 原文
+
 Nos sumus radices et vos rami; fructus viventis oculi, et nos umbra in illo fuimus.
+
+### 日本語訳
 
 我らは根、あなたがたは枝、生ける眼の結ぶ実である。そして我らは、その方のうちにあって、影であった。
 
@@ -83,7 +95,11 @@ Nos sumus radices et vos rami; fructus viventis oculi, et nos umbra in illo fuim
 
 ### 発話4　肉体に置かれた魂たちの嘆き（Querelae animarum in carne positarum）
 
+### 原文
+
 O nos peregrinae sumus. Quid fecimus, ad peccata deviantes? Filiae regni esse debuimus, sed in umbram peccatorum cecidimus. O vivens sol, porta nos in humeris tuis in justissimam haereditatem, quam in Adam perdidimus. O rex regum, in tuo praelio pugnamus.
+
+### 日本語訳
 
 おお、私たちは、異郷をさまよう者です。
 
@@ -99,7 +115,11 @@ O nos peregrinae sumus. Quid fecimus, ad peccata deviantes? Filiae regni esse de
 
 ### 発話5　幸いな魂（Felix anima）
 
+### 原文
+
 O dulcis Divinitas, et o suavis vita, in qua perferam vestem praeclaram, illud accipiens quod perdidi in prima apparitione, ad te suspiro, et omnes virtutes invoco.
+
+### 日本語訳
 
 おお、甘美なる神性よ、おお、快い命よ。そのうちで私は輝かしい衣をまとい通し、はじめにこの世へ現れた時に失ったものを、受け取るのです。あなたを慕って私はため息をつき、すべての徳に呼びかけます。
 
@@ -107,7 +127,11 @@ O dulcis Divinitas, et o suavis vita, in qua perferam vestem praeclaram, illud a
 
 ### 発話6　諸徳目（Virtutes）
 
+### 原文
+
 O felix anima, et o dulcis creatura Dei, quae edificata es in profunda altitudine sapientiae Dei, multum amas.
+
+### 日本語訳
 
 おお、幸いな魂よ、おお、神の愛らしい被造物よ。神の知恵の、底知れぬ高みのうちに築かれたあなたは、多くを愛しています。
 
@@ -115,7 +139,11 @@ O felix anima, et o dulcis creatura Dei, quae edificata es in profunda altitudin
 
 ### 発話7　幸いな魂（Felix anima）
 
+### 原文
+
 O libenter veniam ad vos, ut praebeatis mihi osculum cordis.
+
+### 日本語訳
 
 おお、喜んで、あなたがたのもとへ参ります。どうか私に、心の口づけを与えてくださいますように。
 
@@ -123,7 +151,11 @@ O libenter veniam ad vos, ut praebeatis mihi osculum cordis.
 
 ### 発話8　諸徳目（Virtutes）
 
+### 原文
+
 Nos debemus militare tecum, o filia regis.
+
+### 日本語訳
 
 私たちは、あなたと共に戦わねばなりません、おお、王の娘よ。
 
@@ -139,7 +171,11 @@ Nos debemus militare tecum, o filia regis.
 
 ### 発話9　しかし重荷を負った魂は嘆く（Sed gravata anima conqueritur）
 
+### 原文
+
 O gravis labor, et o durum pondus quod habeo, in veste hujus vitae, quia nimis grave mihi est contra carnem pugnare.
+
+### 日本語訳
 
 おお、重い労苦よ。おお、この命の衣をまとって私が負う、つらい重荷よ。肉に逆らって戦うのは、私にはあまりに重すぎるのです。
 
@@ -147,7 +183,11 @@ O gravis labor, et o durum pondus quod habeo, in veste hujus vitae, quia nimis g
 
 ### 発話10　諸徳目、その魂に（Virtutes ad animam illam）
 
+### 原文
+
 O anima, voluntate Dei constituta, et o felix instrumentum, quare tam debilis es contra hoc quod Deus contrivit in virginea natura? Tu debes in nobis superare Diabolum.
+
+### 日本語訳
 
 おお、神の意志によって立てられた魂よ、おお、幸いな楽器よ。神が処女の本性において打ち砕かれたものに対して、なぜあなたは、それほど弱いのですか。
 
@@ -159,7 +199,11 @@ O anima, voluntate Dei constituta, et o felix instrumentum, quare tam debilis es
 
 ### 発話11　その魂（Anima illa）
 
+### 原文
+
 Succurrite mihi adjuvando, ut possim stare:
+
+### 日本語訳
 
 駆け寄って、私を助けてください、立っていられるように。
 
@@ -167,7 +211,11 @@ Succurrite mihi adjuvando, ut possim stare:
 
 ### 発話12　神の知識、その魂に（Scientia Dei ad animam illam）
 
+### 原文
+
 Vide quid illud sit quo es induta, filia salvationis, et esto stabilis, et numquam cades.
+
+### 日本語訳
 
 あなたが身にまとっているものが何であるかを見なさい、救いの娘よ。揺るがずにいなさい。そうすれば、決して倒れることはありません。
 
@@ -175,7 +223,11 @@ Vide quid illud sit quo es induta, filia salvationis, et esto stabilis, et numqu
 
 ### 発話13　不幸な魂（Infelix anima）
 
+### 原文
+
 O nescio quid faciam, aut ubi fugiam. O vae mihi non possum perficere hoc quo sum induta. Certe illud volo abjicere.
+
+### 日本語訳
 
 おお、どうすればよいのか、どこへ逃げればよいのか、私には分かりません。
 
@@ -187,7 +239,11 @@ O nescio quid faciam, aut ubi fugiam. O vae mihi non possum perficere hoc quo su
 
 ### 発話14　諸徳目（Virtutes）
 
+### 原文
+
 O infelix conscientia, o misera anima, quare abscondis faciem tuam coram Creatore tuo?
+
+### 日本語訳
 
 おお、不幸な良心よ、おお、哀れな魂よ。なぜあなたは、自分の造り主の前で顔を隠すのですか。
 
@@ -195,7 +251,11 @@ O infelix conscientia, o misera anima, quare abscondis faciem tuam coram Creator
 
 ### 発話15　神の知識（Scientia Dei）
 
+### 原文
+
 Tu nescis, nec vides, nec sapis illum qui te constituit.
+
+### 日本語訳
 
 あなたは、自分を立ててくださった方を知らず、見もせず、味わいもしない。
 
@@ -203,7 +263,11 @@ Tu nescis, nec vides, nec sapis illum qui te constituit.
 
 ### 発話16　その魂（Anima illa）
 
+### 原文
+
 Deus creavit mundum, non facio illi injuriam, sed volo uti illo.
+
+### 日本語訳
 
 世界は、神が造ったものです。私は神に不正をはたらくのではなく、ただ世界を使いたいだけなのです。
 
@@ -211,7 +275,11 @@ Deus creavit mundum, non facio illi injuriam, sed volo uti illo.
 
 ### 発話17　その魂に向けた悪魔のわめき声（Strepitus Diaboli ad animam illam）
 
+### 原文
+
 Fatue! fatue! quid prodest tibi laborare? Respice mundum, et amplectetur te magno honore.
+
+### 日本語訳
 
 愚か者、愚か者め。苦労して、何の得がある。世界のほうを振り向いてみろ。大いなる栄誉で、お前を抱きしめてくれるぞ。
 
@@ -227,7 +295,11 @@ Fatue! fatue! quid prodest tibi laborare? Respice mundum, et amplectetur te magn
 
 ### 発話18　諸徳目（Virtutes）
 
+### 原文
+
 O plangens vox est haec maximi doloris. Ach! Ach! quaedam mirabilis victoria in mirabili desiderio Dei surrexit, in qua delectatio carnis se latenter abscondit. Heu! heu! ubi voluntas crimina nescivit, et ubi desiderium hominis lasciviam fugit? Euge! euge ergo in his, innocentia, quae in pudore bono integritatem non amisisti, et quae avaritiam gutturis antiqui serpentis ibi non devorasti.
+
+### 日本語訳
 
 おお、これは最も大きな悲しみに泣く声です。ああ、ああ。神への驚くべき憧れのうちにある、驚くべき勝利が立ち上がっていました。けれども、そこには、肉の喜びが、ひそかに身を隠していたのです。悲しいかな、悲しいかな。意志が罪を知らず、人の望みが放縦を逃れていたあの場所は、どこにあるのでしょう。それゆえ、これらのことのうちにあって、よくぞ、よくぞ、無垢よ。あなたは、良い恥じらいのうちに純潔を失わず、いにしえの蛇の喉の貪りを、そこで飲み込むことがありませんでした。
 
@@ -237,7 +309,11 @@ O plangens vox est haec maximi doloris. Ach! Ach! quaedam mirabilis victoria in 
 
 ### 発話19　悪魔（Diabolus）
 
+### 原文
+
 Quae est haec potestas, quod nullus sit praeter Dominum? Ego autem dico: Qui voluerit me et voluntatem meam sequi, dabo illi omnia. Tu vero tuis sequacibus nihil habes quod dare possis, quia etiam vos omnes nescitis quid sitis.
+
+### 日本語訳
 
 主のほかに誰もいないとは、いったい、どんな権力だ。俺はこう言おう。俺と俺の意志に従いたい者がいれば、そいつに、すべてを与えてやる。だがお前は付き従う者たちに与えられるものを、何ひとつ持っていない。そもそも、お前たちは全員、自分が何者なのかさえ知らないのだからな。
 
@@ -245,7 +321,11 @@ Quae est haec potestas, quod nullus sit praeter Dominum? Ego autem dico: Qui vol
 
 ### 発話20　謙遜（Humilitas）
 
+### 原文
+
 Ego cum meis sodalibus bene scio quod tu es ille antiquus draco, qui super summum volare voluisti; sed ipse Deus in abyssum projecit te.
+
+### 日本語訳
 
 私も私の仲間たちも、よく知っています。お前が、あのいにしえの竜であることを。お前は、至高の方よりも高く飛ぼうとした。しかし、神ご自身が、お前を深淵へ投げ落とされたのです。
 
@@ -253,7 +333,11 @@ Ego cum meis sodalibus bene scio quod tu es ille antiquus draco, qui super summu
 
 ### 発話21　諸徳目（Virtutes）
 
+### 原文
+
 Nos autem omnes in excelsis habitamus.
+
+### 日本語訳
 
 けれども私たちは、皆、高いところに住んでいます。
 
@@ -269,7 +353,11 @@ Nos autem omnes in excelsis habitamus.
 
 ### 発話22　謙遜（Humilitas）
 
+### 原文
+
 Ego humilitas, regina virtutum, dico: Venite ad me, virtutes, et enutriam vos ad requirendam perditam dragmam, et ad coronandum in perseverantia felicem.
+
+### 日本語訳
 
 私は謙遜、諸徳目の女王。私は言います。私のもとへ来なさい、徳たちよ。私は、あなたがたを養い育てましょう。失われた銀貨を探し出し、耐え抜いた幸いな者に、冠を授けるために。
 
@@ -277,7 +365,11 @@ Ego humilitas, regina virtutum, dico: Venite ad me, virtutes, et enutriam vos ad
 
 ### 発話23　諸徳目（Virtutes）
 
+### 原文
+
 O gloriosa regina, et o suavissima mediatrix, libenter venimus.
+
+### 日本語訳
 
 おお、栄光の女王よ、おお、この上なく優しい仲立ちの方よ、喜んで参ります。
 
@@ -285,7 +377,11 @@ O gloriosa regina, et o suavissima mediatrix, libenter venimus.
 
 ### 発話24　謙遜（Humilitas）
 
+### 原文
+
 Ideo, dilectissimae filiae, teneo vos in regali thalamo.
+
+### 日本語訳
 
 それゆえ、最愛の娘たちよ、私は、あなたがたを、王の婚礼の間に迎え入れておくのです。
 
@@ -293,7 +389,11 @@ Ideo, dilectissimae filiae, teneo vos in regali thalamo.
 
 ### 発話25　慈愛（Charitas）
 
+### 原文
+
 Ego charitas, flos amabilis, venite ad me, virtutes, et perducam vos in candidam lucem floris virgae.
+
+### 日本語訳
 
 私は慈愛、愛すべき花。私のもとへ来なさい、徳たちよ。若枝に咲く花の、白く輝く光の中へ、あなたがたを導きましょう。
 
@@ -301,7 +401,11 @@ Ego charitas, flos amabilis, venite ad me, virtutes, et perducam vos in candidam
 
 ### 発話26　諸徳目（Virtutes）
 
+### 原文
+
 O dilectissime flos, ardenti desiderio currimus ad te.
+
+### 日本語訳
 
 おお、最愛の花よ、燃える憧れをもって、私たちはあなたのもとへ走ります。
 
@@ -309,7 +413,11 @@ O dilectissime flos, ardenti desiderio currimus ad te.
 
 ### 発話27　神への畏れ（Timor Dei）
 
+### 原文
+
 Ego timor Dei, vos felicissimas filias praeparo, ut inspiciatis in Deum vivum, et non pereatis.
+
+### 日本語訳
 
 私は、神への畏れ。この上なく幸いな娘たちよ、あなたがたが、生ける神を真っすぐに見つめ、しかも滅びることのないように、私が支度を整えます。
 
@@ -317,7 +425,11 @@ Ego timor Dei, vos felicissimas filias praeparo, ut inspiciatis in Deum vivum, e
 
 ### 発話28　諸徳目（Virtutes）
 
+### 原文
+
 O timor, valide utilis es nobis: habemus enim perfectum studium nunquam a te separari.
+
+### 日本語訳
 
 おお、畏れよ、あなたは、私たちにとって大きな助けです。私たちは、決してあなたから離れまいと、ひたすらに願っているのですから。
 
@@ -325,7 +437,11 @@ O timor, valide utilis es nobis: habemus enim perfectum studium nunquam a te sep
 
 ### 発話29　悪魔（Diabolus）
 
+### 原文
+
 Euge! euge! quis est tantus timor? Et quis est tantus amor? Ubi est pugnator? Et ubi est remunerator? Vos nescitis quid colitis.
+
+### 日本語訳
 
 結構、結構。それほどの畏れとは、何だ。
 
@@ -341,7 +457,11 @@ Euge! euge! quis est tantus timor? Et quis est tantus amor? Ubi est pugnator? Et
 
 ### 発話30　諸徳目（Virtutes）
 
+### 原文
+
 Tu autem exterritus es per summum judicem, quia inflatus superbia morsus es in gehennam.
+
+### 日本語訳
 
 お前こそ、至高の裁き手の前に、震え上がったではないか。高慢に膨れ上がり、地獄へ沈められたのだから。
 
@@ -351,7 +471,11 @@ Tu autem exterritus es per summum judicem, quia inflatus superbia morsus es in g
 
 ### 発話31　従順（Obedientia）
 
+### 原文
+
 Ego lucida obedientia, venite ad me, pulcherrimae filiae, et reducam vos ad patriam et ad osculum regis.
+
+### 日本語訳
 
 私は、光り輝く従順。私のもとへ来なさい、この上なく美しい娘たちよ。あなたがたを故郷へ、王の口づけへと連れ帰りましょう。
 
@@ -359,7 +483,11 @@ Ego lucida obedientia, venite ad me, pulcherrimae filiae, et reducam vos ad patr
 
 ### 発話32　諸徳目（Virtutes）
 
+### 原文
+
 O dulcissima vocatrix, nos decet in magno studio pervenire ad te.
+
+### 日本語訳
 
 おお、この上なく甘美な声で呼ぶ方よ、大いなる熱意をもって、あなたのもとに至ることこそ、私たちに相応しいのです。
 
@@ -367,7 +495,11 @@ O dulcissima vocatrix, nos decet in magno studio pervenire ad te.
 
 ### 発話33　信仰（Fides）
 
+### 原文
+
 Ego fides, speculum vitae: venerabiles filiae, venite ad me, et ostendo vobis fontem salientem.
+
+### 日本語訳
 
 私は信仰、命の鏡。敬うべき娘たちよ、私のもとへ来なさい。ほとばしる泉を、あなたがたに示しましょう。
 
@@ -375,7 +507,11 @@ Ego fides, speculum vitae: venerabiles filiae, venite ad me, et ostendo vobis fo
 
 ### 発話34　諸徳目（Virtutes）
 
+### 原文
+
 O serena speculata, habemus fiduciam pervenire ad verum fontem per te.
+
+### 日本語訳
 
 おお、澄みわたる鏡の方よ、あなたを通して、まことの泉へたどり着けると、私たちは信じています。
 
@@ -383,7 +519,11 @@ O serena speculata, habemus fiduciam pervenire ad verum fontem per te.
 
 ### 発話35　希望（Spes）
 
+### 原文
+
 Ego sum dulcis conspectrix viventis oculi, quam fallax torpor non decipit: unde vos, o tenebrae, non potestis me obnubilare.
+
+### 日本語訳
 
 私は生ける眼を見つめる、甘美な者。人を欺くけだるさも、私を惑わすことはありません。だから、おお、闇よ、お前たちは、私を曇らせることができない。
 
@@ -391,7 +531,11 @@ Ego sum dulcis conspectrix viventis oculi, quam fallax torpor non decipit: unde 
 
 ### 発話36　諸徳目（Virtutes）
 
+### 原文
+
 O vivens vita, et o suavis consolatrix, tu mortifera mortis vincis, et vidente oculo, clausuram coeli aperis.
+
+### 日本語訳
 
 おお、生ける命よ、おお、優しく慰める方よ。あなたは、死のもたらす死の力に打ち勝ち、見る眼をもって、天の閉ざされた扉を開きます。
 
@@ -399,7 +543,11 @@ O vivens vita, et o suavis consolatrix, tu mortifera mortis vincis, et vidente o
 
 ### 発話37　貞潔（Castitas）
 
+### 原文
+
 O virginitas, in regali thalamo stas. O quam dulciter ardes in amplexibus regis, cum te sol perfulget, ita quod nobilis flos tuus nunquam cadet. O virgo nobilis te nunquam inveniet umbra in cadente flore.
+
+### 日本語訳
 
 おお、処女性よ、あなたは、王の婚礼の間に立っています。おお、太陽が、あなたをくまなく照らす時、あなたは王の腕に抱かれて、なんと甘やかに燃えることでしょう。だからこそ、あなたの気高い花は、決して散ることがありません。おお、気高いおとめよ、影が花の散ったあなたを見いだすことは、決してないのです。
 
@@ -407,7 +555,11 @@ O virginitas, in regali thalamo stas. O quam dulciter ardes in amplexibus regis,
 
 ### 発話38　諸徳目（Virtutes）
 
+### 原文
+
 Flos campi cadit vento, pluvia spargit eum. O virginitas, tu permanes in symphoniis supernorum civium: unde es suavis flos qui nunquam aresces.
+
+### 日本語訳
 
 野の花は風に落ち、雨に散らされます。おお、処女性よ、あなたは、天上の市民たちの、響き合う歌の中にとどまり続けます。だから、あなたは、決して枯れることのない、香り優しい花なのです。
 
@@ -423,7 +575,11 @@ Flos campi cadit vento, pluvia spargit eum. O virginitas, tu permanes in symphon
 
 ### 発話39　無垢（Innocentia）
 
+### 原文
+
 Fugite, oves, spurcitias Diaboli.
+
+### 日本語訳
 
 逃れなさい、羊たちよ、悪魔の汚れから。
 
@@ -431,7 +587,11 @@ Fugite, oves, spurcitias Diaboli.
 
 ### 発話40　諸徳目（Virtutes）
 
+### 原文
+
 Has te succurrente fugiemus.
+
+### 日本語訳
 
 あなたの助けがあれば、私たちはそれを逃れます。
 
@@ -439,7 +599,11 @@ Has te succurrente fugiemus.
 
 ### 発話41　世への軽蔑（Contemptus mundi）
 
+### 原文
+
 Ego contemptus mundi sum, candor vitae. O misera terrae peregrinatio, in multis laboribus te dimitto. O virtutes, venite ad me, et ascendamus ad fontem vitae.
+
+### 日本語訳
 
 私は世への軽蔑、命の白い輝き。おお、惨めな地上の旅路よ、多くの労苦のうちに、私はお前を手放す。おお、徳たちよ、私のもとへ来なさい。共に、命の泉へ登りましょう。
 
@@ -447,7 +611,11 @@ Ego contemptus mundi sum, candor vitae. O misera terrae peregrinatio, in multis 
 
 ### 発話42　諸徳目（Virtutes）
 
+### 原文
+
 O gloriosa domina, tu semper habes certamina Christi. O magna virtus, quae mundum conculcas, unde etiam victoriose in coelo habitas.
+
+### 日本語訳
 
 おお、栄光の女主人よ、あなたは、いつもキリストの戦いを戦っています。おお、世界を踏みしだく大いなる徳よ、だからこそあなたは、勝利者として天に住んでいるのです。
 
@@ -455,7 +623,11 @@ O gloriosa domina, tu semper habes certamina Christi. O magna virtus, quae mundu
 
 ### 発話43　天の愛（Amor coelestis）
 
+### 原文
+
 Ego aurea porta, in coelo fixa sum: qui per me transit, nunquam amaram petulantiam in mente sua gustabit.
+
+### 日本語訳
 
 私は黄金の門、天に据えられている。私を通って行く者が、その心に放埒の苦さを味わうことは、決してありません。
 
@@ -463,7 +635,11 @@ Ego aurea porta, in coelo fixa sum: qui per me transit, nunquam amaram petulanti
 
 ### 発話44　諸徳目（Virtutes）
 
+### 原文
+
 O filia regis, tu semper es in amplexibus quos mundus fugit. O quam suavis est tua dilectio in summo Deo.
+
+### 日本語訳
 
 おお、王の娘よ、あなたは、いつも、世が避けて逃げる抱擁のうちにいます。おお、至高の神のうちにあるあなたの愛は、なんと快いことでしょう。
 
@@ -471,7 +647,11 @@ O filia regis, tu semper es in amplexibus quos mundus fugit. O quam suavis est t
 
 ### 発話45　貞潔〔話者名は写本では消えているという〕（Castitas）
 
+### 原文
+
 Ego sum amatrix simplicium morum, qui turpia opera nesciunt; sed semper in rege regum aspicio, et amplector eum in honore altissimo.
+
+### 日本語訳
 
 私は恥ずべき行いを知らない、素朴な生き方を愛する者。私はいつも、王の中の王を見つめ、この上なく高い誉れのうちに、その方を抱きしめます。
 
@@ -481,7 +661,11 @@ Ego sum amatrix simplicium morum, qui turpia opera nesciunt; sed semper in rege 
 
 ### 発話46　諸徳目（Virtutes）
 
+### 原文
+
 O tu, angelica socia, tu es valde ornata in regalibus nuptiis.
+
+### 日本語訳
 
 おお、天使たちの友よ、あなたは、王の婚礼にあって、まことに美しく装っています。
 
@@ -489,7 +673,11 @@ O tu, angelica socia, tu es valde ornata in regalibus nuptiis.
 
 ### 発話47　慎み（Verecundia）
 
+### 原文
+
 Ego obtenebro et fugo atque conculco omnes spurcitias Diaboli.
+
+### 日本語訳
 
 私は悪魔のあらゆる汚れを、闇に沈め、追い払い、踏みにじる。
 
@@ -497,7 +685,11 @@ Ego obtenebro et fugo atque conculco omnes spurcitias Diaboli.
 
 ### 発話48　諸徳目（Virtutes）
 
+### 原文
+
 Tu es in aedificatione coelestis Jerusalem, florens in candidis liliis.
+
+### 日本語訳
 
 あなたは、天のエルサレムを築くものの中にいて、白く輝く百合に囲まれて咲いています。
 
@@ -505,7 +697,11 @@ Tu es in aedificatione coelestis Jerusalem, florens in candidis liliis.
 
 ### 発話49　憐れみ（Misericordia）
 
+### 原文
+
 O quam amara est illa duritia, quae non cedit in mentibus, misericorditer dolori succurrens! ego autem omnibus dolentibus manum porrigere volo.
+
+### 日本語訳
 
 おお、心の中で和らぐことなく、憐れみをもって痛みに駆け寄ろうともしない、あの頑なさは、なんと苦いことか。けれども私は苦しむすべての人に、手を差し伸べたい。
 
@@ -513,7 +709,11 @@ O quam amara est illa duritia, quae non cedit in mentibus, misericorditer dolori
 
 ### 発話50　諸徳目（Virtutes）
 
+### 原文
+
 O laudabilis mater peregrinorum, tu semper erigis illos, atque ungis pauperes et debiles.
+
+### 日本語訳
 
 おお、異郷をさまよう者たちの、讃えられるべき母よ。あなたは、いつも彼らを助け起こし、貧しい者と弱い者に油を塗って、癒やします。
 
@@ -521,7 +721,11 @@ O laudabilis mater peregrinorum, tu semper erigis illos, atque ungis pauperes et
 
 ### 発話51　勝利（Victoria）
 
+### 原文
+
 Ego victoria, velox et fortis pugnatrix sum, in lapide pugnans, serpentem antiquum conculco.
+
+### 日本語訳
 
 私は勝利、速く強い女戦士。石をもって戦い、いにしえの蛇を踏みにじる。
 
@@ -531,7 +735,11 @@ Ego victoria, velox et fortis pugnatrix sum, in lapide pugnans, serpentem antiqu
 
 ### 発話52　諸徳目（Virtutes）
 
+### 原文
+
 O dulcissima bellatrix, in torrente fonte qui absorbuit lupum rapacem. O gloriosa coronata, nos libenter militamus tecum contra illusorem hunc.
+
+### 日本語訳
 
 おお、この上なく甘美な女戦士よ、貪る狼を飲み込んだ、ほとばしる泉の中に立つ方よ。おお、栄光の冠を戴く方よ、私たちは喜んで、あなたと共に、この欺く者と戦います。
 
@@ -539,7 +747,11 @@ O dulcissima bellatrix, in torrente fonte qui absorbuit lupum rapacem. O glorios
 
 ### 発話53　分別（Discretio）
 
+### 原文
+
 Ego discretio sum, lux et dispensatrix omnium creaturarum in differentia Dei, quam Adam a se fugavit per lasciviam morum.
+
+### 日本語訳
 
 私は分別、神による区別のうちに、すべての被造物を照らし、それぞれの分を配る者。アダムは放縦な生き方によって、これを自分のもとから追い払ったのです。
 
@@ -547,7 +759,11 @@ Ego discretio sum, lux et dispensatrix omnium creaturarum in differentia Dei, qu
 
 ### 発話54　諸徳目（Virtutes）
 
+### 原文
+
 O pulcherrima mater quam dulcis, et quam suavis es, quia nemo confunditur in te.
+
+### 日本語訳
 
 おお、この上なく美しい母よ、あなたは、なんと甘美で、なんと優しいことでしょう。あなたのうちにあって、恥を受ける者は誰もいないのですから。
 
@@ -555,7 +771,11 @@ O pulcherrima mater quam dulcis, et quam suavis es, quia nemo confunditur in te.
 
 ### 発話55　忍耐（Patientia）
 
+### 原文
+
 Ego sum columna quae molliri non potest, quia fundamentum meum in Deo est.
+
+### 日本語訳
 
 私は柱、軟らかくされることのない柱。私の土台は、神のうちにあるのだから。
 
@@ -563,7 +783,11 @@ Ego sum columna quae molliri non potest, quia fundamentum meum in Deo est.
 
 ### 発話56　諸徳目（Virtutes）
 
+### 原文
+
 O firma quae stas in caverna petrae, et o gloriosa bellatrix quae suffers omnia.
+
+### 日本語訳
 
 おお、岩の洞に立つ、揺るがぬ方よ、おお、すべてを耐え忍ぶ、栄光の女戦士よ。
 
@@ -571,7 +795,11 @@ O firma quae stas in caverna petrae, et o gloriosa bellatrix quae suffers omnia.
 
 ### 発話57　謙遜（Humilitas）
 
+### 原文
+
 O filiae Israel, sub arbore suscitavit vos Deus; unde in hoc tempore recordamini plantationis suae; gaudete ergo, filiae Sion.
+
+### 日本語訳
 
 おお、イスラエルの娘たちよ、神は木の下で、あなたがたを目覚めさせた。だから今、この時、神が植えられたことを思い起こしなさい。喜びなさい、シオンの娘たちよ。
 
@@ -587,7 +815,11 @@ O filiae Israel, sub arbore suscitavit vos Deus; unde in hoc tempore recordamini
 
 ### 発話58　諸徳目（Virtutes）
 
+### 原文
+
 Heu! heu! nos virtutes, plangamus et lugeamus, quia ovis Domini fugit vitam.
+
+### 日本語訳
 
 悲しいかな、悲しいかな。私たち徳は、嘆き悼みましょう。主の羊が、命から逃げてしまったのですから。
 
@@ -595,7 +827,11 @@ Heu! heu! nos virtutes, plangamus et lugeamus, quia ovis Domini fugit vitam.
 
 ### 発話59　悔い改め、諸徳目を呼ぶ魂の嘆き（Querela animae poenitentis et virtutes invocantis）
 
+### 原文
+
 O vos regales virtutes, quam speciosae et quam fulgentes estis in summo sole, [et quam dulcis est vestra mansio, et ideo o vae mihi, quia a vobis fugi.
+
+### 日本語訳
 
 おお、王なる徳たちよ、至高の太陽のうちにあって、あなたがたは、なんと美しく、なんと輝いていることでしょう。［あなたがたの住まいは、なんと甘美なことでしょう。だからこそ、おお、災いなるかな、私は、あなたがたのもとから逃げたのです。
 
@@ -605,7 +841,11 @@ O vos regales virtutes, quam speciosae et quam fulgentes estis in summo sole, [e
 
 ### 発話60　諸徳目（Virtutes）
 
+### 原文
+
 O fugitive, veni, veni ad nos, et Deus suscipiet te.
+
+### 日本語訳
 
 おお、逃げた者よ、来なさい、私たちのもとへ来なさい。神が、あなたを受け入れてくださいます。
 
@@ -613,7 +853,11 @@ O fugitive, veni, veni ad nos, et Deus suscipiet te.
 
 ### 発話61　その魂（Anima illa）
 
+### 原文
+
 Ach! Ach! fervens dulcedo absorbuit me in peccatis, et ideo non ausa sum intrare.
+
+### 日本語訳
 
 ああ、ああ。煮えたつ甘さが、罪の中で私を飲み込みました。だから私には、入っていく勇気がなかったのです。
 
@@ -621,7 +865,11 @@ Ach! Ach! fervens dulcedo absorbuit me in peccatis, et ideo non ausa sum intrare
 
 ### 発話62　諸徳目（Virtutes）
 
+### 原文
+
 Noli timere, nec fugere, quia pastor bonus quaerit in te perditam ovem suam.
+
+### 日本語訳
 
 恐れてはいけません、逃げてはいけません。善い羊飼いは、あなたのうちに、失われた自分の羊を探しておられるのですから。
 
@@ -629,7 +877,11 @@ Noli timere, nec fugere, quia pastor bonus quaerit in te perditam ovem suam.
 
 ### 発話63　その魂（Anima illa）
 
+### 原文
+
 Nunc est mihi necesse ut suscipiatis me, quoniam in vulneribus feteo, quibus antiquus serpens me contaminavit.
+
+### 日本語訳
 
 今、私は、あなたがたに受け入れてもらわねばなりません。いにしえの蛇が私を汚した、その傷が腐って臭っているのです。
 
@@ -637,7 +889,11 @@ Nunc est mihi necesse ut suscipiatis me, quoniam in vulneribus feteo, quibus ant
 
 ### 発話64　諸徳目（Virtutes）
 
+### 原文
+
 Curre ad nos, et sequere vestigia illa, in quibus nunquam cades in societate nostra, et Deus curabit te.
+
+### 日本語訳
 
 私たちのもとへ、走っていらっしゃい。あの足跡をたどりなさい。その上を行くかぎり、私たちの仲間のうちにあって、あなたが倒れることは、決してありません。そして神が、あなたを癒やしてくださるでしょう。
 
@@ -645,7 +901,11 @@ Curre ad nos, et sequere vestigia illa, in quibus nunquam cades in societate nos
 
 ### 発話65　悔い改めた魂、諸徳目に（Ad virtutes poenitens anima）
 
+### 原文
+
 Ego peccator, qui fugi vitam, plenus ulceribus, veniam ad vos, ut praebeatis mihi scutum redemptionis. O tu omnis militiae regina, et o vos, candida lilia ipsius, cum rosea purpura, inclinate vos ad me, quia peregrina a vobis exulavi, et adjuvate me, ut in sanguine filii Dei possim surgere.
+
+### 日本語訳
 
 私は罪びと、命から逃げた者。膿んだ傷に覆われたまま、あなたがたのもとへ参ります。どうか私に、贖いの盾を与えてくださいますように。おお、全軍の女王よ、おお、薔薇色の緋をまとう、女王の、白く輝く百合たちよ、私のほうへ身をかがめてください。私は異郷の者となって、あなたがたのもとを離れ、さすらっていました。私を助けてください、神の子の血によって、立ち上がることができるように。
 
@@ -655,7 +915,11 @@ Ego peccator, qui fugi vitam, plenus ulceribus, veniam ad vos, ut praebeatis mih
 
 ### 発話66　諸徳目（Virtutes）
 
+### 原文
+
 O anima fugitiva, esto robusta et indue te arma lucis.
+
+### 日本語訳
 
 おお、逃げていた魂よ、強くありなさい。光の武具を、身にまといなさい。
 
@@ -663,7 +927,11 @@ O anima fugitiva, esto robusta et indue te arma lucis.
 
 ### 発話67　その魂（Anima illa）
 
+### 原文
+
 Et o vera medicina, humilitas, praebe mihi auxilium, quia superbia in multis vitiis fregit me, multas cicatrices mihi imponens: nunc fugio ad te, et ideo suscipe me.
+
+### 日本語訳
 
 そして、おお、まことの薬よ、謙遜よ、私に助けを与えてください。高慢が数々の悪徳のうちに私を打ち砕き、多くの傷跡を負わせました。今、私は、あなたのもとへ逃げて行きます。だから、私を受け入れてください。
 
@@ -671,7 +939,11 @@ Et o vera medicina, humilitas, praebe mihi auxilium, quia superbia in multis vit
 
 ### 発話68　謙遜（Humilitas）
 
+### 原文
+
 O omnes virtutes, suscipite lugentem peccatorem, in suis cicatricibus, propter vulnera Christi, et perducite eum ad me.
+
+### 日本語訳
 
 おお、すべての徳たちよ、嘆くこの罪びとを、傷跡のあるまま、キリストの傷のゆえに、受け入れなさい。そして、私のもとへ連れて来なさい。
 
@@ -679,7 +951,11 @@ O omnes virtutes, suscipite lugentem peccatorem, in suis cicatricibus, propter v
 
 ### 発話69　諸徳目（Virtutes）
 
+### 原文
+
 Volumus te reducere, et nolumus te deserere, et omnis celestis militia gaudet super te: ergo decet nos in symphonia sonare.
+
+### 日本語訳
 
 私たちは、あなたを連れ帰りたい。あなたを見捨てたくはありません。天の全軍が、あなたのことで喜んでいます。だから私たちは、響きを合わせて歌うのが相応しいのです。
 
@@ -687,7 +963,11 @@ Volumus te reducere, et nolumus te deserere, et omnis celestis militia gaudet su
 
 ### 発話70　謙遜（Humilitas）
 
+### 原文
+
 O misera filia, volo te amplecti, quia magnus medicus dura et amara vulnera propter te passus est.
+
+### 日本語訳
 
 おお、哀れな娘よ、私は、あなたを抱きしめたい。大いなる医者が、あなたのために、むごく苦い傷を受けてくださったのだから。
 
@@ -695,7 +975,11 @@ O misera filia, volo te amplecti, quia magnus medicus dura et amara vulnera prop
 
 ### 発話71　諸徳目（Virtutes）
 
+### 原文
+
 O vivens fons, quam magna est suavitas tua, qui faciem istorum in te non amisisti, sed acute praevidisti quomodo eos de angelico casu abstraheres, qui se aestimabant illud habere quod non licet sic stare: unde gaude, filia Sion, quia Deus tibi multos reddit, quos serpens de te abscidere voluit, qui nunc in majori luce fulgent quam prius illorum causa fuisset.
+
+### 日本語訳
 
 おお、生ける泉よ、あなたの優しさは、なんと大きいことでしょう。あなたは、この者たちの顔を、ご自身のうちから失うことがありませんでした。それどころか、どのようにして、彼らを天使の堕落から引き離すかを、鋭く見通しておられました。彼らは、そのように立つことを許されないものを、自分が持っていると思い込んでいたのです。だから、喜びなさい、シオンの娘よ。蛇が、あなたから切り離そうとした多くの者を、神は、あなたに返してくださる。彼らは今、かつての身の上よりも、さらに大きな光の中で輝いているのです。
 
@@ -711,7 +995,11 @@ O vivens fons, quam magna est suavitas tua, qui faciem istorum in te non amisist
 
 ### 発話72　悪魔（Diabolus）
 
+### 原文
+
 Quae es, aut unde venis? tu amplexata es me, et ego foras eduxi te. Sed nunc in reversione tua confundis me; ego autem pugna mea dejiciam te.
+
+### 日本語訳
 
 お前は誰だ、どこから来た。お前は俺を抱きしめ、俺は、お前を外へ連れ出してやった。それなのに今、引き返して、俺に恥をかかせる。だが俺は戦って、お前を打ち倒してやる。
 
@@ -719,7 +1007,11 @@ Quae es, aut unde venis? tu amplexata es me, et ego foras eduxi te. Sed nunc in 
 
 ### 発話73　悔い改めた魂（Poenitens anima）
 
+### 原文
+
 Ego omnes vias meas malas esse cognovi, et ideo fugi a te; modo autem, o illusor, pugno contra te.
+
+### 日本語訳
 
 私は自分の歩いた道が、すべて悪い道であったと知りました。だから、お前のもとから逃げたのです。けれども今は、おお、欺く者よ、私は、お前と戦う。
 
@@ -727,7 +1019,11 @@ Ego omnes vias meas malas esse cognovi, et ideo fugi a te; modo autem, o illusor
 
 ### 発話74　その魂（Anima illa）
 
+### 原文
+
 Inde tu, o regina humilitas, tuo medicamine adjuva me.
+
+### 日本語訳
 
 ですから、おお、女王である謙遜よ、あなたの薬で私を助けてください。
 
@@ -735,7 +1031,11 @@ Inde tu, o regina humilitas, tuo medicamine adjuva me.
 
 ### 発話75　謙遜、勝利に（Humilitas ad Victoriam）
 
+### 原文
+
 O victoria, quae istum in coelo superasti, curre cum militibus tuis, et omnes ligate diabolum hunc.
+
+### 日本語訳
 
 おお、天でこの者を打ち負かした勝利よ、あなたの兵士たちと共に走りなさい。そして皆で、この悪魔を縛り上げなさい。
 
@@ -743,7 +1043,11 @@ O victoria, quae istum in coelo superasti, curre cum militibus tuis, et omnes li
 
 ### 発話76　勝利、諸徳目に（Victoria ad virtutes）
 
+### 原文
+
 O fortissimi et gloriosissimi milites, venite et adjuvate me istum fallacem vincere.
+
+### 日本語訳
 
 おお、この上なく強く、栄えある兵士たちよ、来なさい。この嘘つきを打ち破るために、私に力を貸しなさい。
 
@@ -751,7 +1055,11 @@ O fortissimi et gloriosissimi milites, venite et adjuvate me istum fallacem vinc
 
 ### 発話77　諸徳目（Virtutes）
 
+### 原文
+
 O dulcissima bellatrix... (v. supra pag. 462)
+
+### 日本語訳
 
 おお、この上なく甘美な女戦士よ……（上の462ページを見よ）
 
@@ -761,7 +1069,11 @@ O dulcissima bellatrix... (v. supra pag. 462)
 
 ### 発話78　謙遜（Humilitas）
 
+### 原文
+
 Ligate ergo istum, o virtutes praeclarae.
+
+### 日本語訳
 
 さあ、この者を縛りなさい、おお、輝かしい徳たちよ。
 
@@ -769,7 +1081,11 @@ Ligate ergo istum, o virtutes praeclarae.
 
 ### 発話79　諸徳目（Virtutes）
 
+### 原文
+
 O regina nostra, tibi parebimus, et praecepta tua in omnibus adimplebimus.
+
+### 日本語訳
 
 おお、私たちの女王よ、あなたに従います。あなたの命じることを、すべてにおいて成し遂げます。
 
@@ -777,7 +1093,11 @@ O regina nostra, tibi parebimus, et praecepta tua in omnibus adimplebimus.
 
 ### 発話80　勝利（Victoria）
 
+### 原文
+
 Gaudete, o socii, quia antiquus serpens ligatus est.
+
+### 日本語訳
 
 喜びなさい、おお、仲間たちよ。いにしえの蛇は縛られた。
 
@@ -785,7 +1105,11 @@ Gaudete, o socii, quia antiquus serpens ligatus est.
 
 ### 発話81　諸徳目（Virtutes）
 
+### 原文
+
 Laus tibi, Christe, rex angelorum.
+
+### 日本語訳
 
 あなたに讃美をキリストよ、天使たちの王よ。
 
@@ -801,7 +1125,11 @@ Laus tibi, Christe, rex angelorum.
 
 ### 発話82　貞潔（Castitas）
 
+### 原文
+
 In mente altissimi, o Satana, caput tuum conculcavi, et in virginea forma, dulce miraculum colui, ubi Filius Dei venit in mundum: unde dejectus es in omnibus spoliis tuis, et nunc gaudeant omnes qui habitant in coelis, quia venter tuus confusus est.
+
+### 日本語訳
 
 至高の方の御心のうちで、おお、サタンよ、私は、お前の頭を踏み砕いた。そして、処女の姿のうちに、甘美な奇跡を育んだ。そこで、神の子が世に来られたのだ。だからお前は奪い取ったすべてのものもろとも、打ち倒された。今こそ、天に住むすべての者が、喜ぶがよい。お前の腹は、辱められたのだから。
 
@@ -809,7 +1137,11 @@ In mente altissimi, o Satana, caput tuum conculcavi, et in virginea forma, dulce
 
 ### 発話83　悪魔（Diabolus）
 
+### 原文
+
 Tu nescis quid colis, quia venter tuus vacuus est; pulchra forma de viro sumpta est. Ubi transis praeceptum quod Deus in suavi copula praecepit? unde nescis quid sis.
+
+### 日本語訳
 
 お前は、自分が何を育んでいるのかも知らない。お前の腹は、空っぽなのだからな。美しい姿は、男から取られるものだ。神が快い交わりについて命じた掟を、お前は、どこで踏み越えているのか。だからお前は、自分が何者なのかも知らないのだ。
 
@@ -819,7 +1151,11 @@ Tu nescis quid colis, quia venter tuus vacuus est; pulchra forma de viro sumpta 
 
 ### 発話84　貞潔（Castitas）
 
+### 原文
+
 Quomodo posset me hoc tangere, quod tua suggestio polluit per immunditiam incestus? Unum virum protuli, qui genus humanum ad se congregat contra te per nativitatem suam.
+
+### 日本語訳
 
 お前のそそのかしが、汚れた不貞によって穢したものが、どうして私に触れることができよう。私は、ひとりの男を世に送り出した。その方は自らの誕生によって、お前に抗して、人類をご自分のもとに集めるのだ。
 
@@ -835,7 +1171,11 @@ Quomodo posset me hoc tangere, quod tua suggestio polluit per immunditiam incest
 
 ### 発話85　諸徳目（Virtutes）
 
+### 原文
+
 O Deus, quis es tu, qui in temetipso hoc magnum consilium habuisti, quod destruxit infernalem haustum in publicanis et peccatoribus, qui nunc lucent in superna bonitate? Unde, o rex, laus sit tibi!
+
+### 日本語訳
 
 おお、神よ、あなたは、どのような方なのでしょう。ご自身のうちに、この大いなる計らいを抱いておられたとは。その計らいは、徴税人や罪びとたちが飲んだ、地獄の一口を打ち消し、彼らは今、天上の善さのうちに輝いています。それゆえ、おお、王よ、あなたに讃美がありますように。
 
@@ -845,7 +1185,11 @@ O Deus, quis es tu, qui in temetipso hoc magnum consilium habuisti, quod destrux
 
 ### 発話86　〔諸徳目〕（[Virtutes.]）
 
+### 原文
+
 O pater omnipotens, ex te fluit fons in igneo amore: perduc filios tuos in rectum ventum velorum aquarum, ita ut et nos eos hoc modo perducamus in coelestem Jerusalem.
+
+### 日本語訳
 
 おお、全能の父よ、火のような愛のうちに、あなたから泉が流れ出ます。あなたの子らを、水の上の帆を押す、真っすぐな風の中へ導いてください。私たちもまた、そのようにして、彼らを天のエルサレムへ導くことができるように。
 
@@ -853,7 +1197,11 @@ O pater omnipotens, ex te fluit fons in igneo amore: perduc filios tuos in rectu
 
 ### 発話87　〔神の子か〕（[Filius Dei?]）
 
+### 原文
+
 In principio omnes creaturae viruerunt, in medio flores floruerunt; postea viriditas descendit, et istud vir praeliator vidit, et dixit: Hoc [tempus] scio, sed aureus numerus nondum est plenus. Tu ergo, Paternum speculum, aspice; in corpore meo fatigationem sustineo, parvuli etiam mei deficiunt. Nunc memor esto quod plenitudo quae in primo facta est, arescere non debuit, et tunc in te habuisti quod oculus tuus nunquam cederet, usque dum corpus meum videres plenum gemmarum. Nam me fatigat quod omnia membra mea in irrisionem vadunt. Pater, vide, vulnera mea tibi ostendo. Ergo nunc, omnes homines, genua vestra ad patrem vestrum flectite, ut vobis manum suam porrigat.
+
+### 日本語訳
 
 はじめに、すべての被造物は緑に萌えた。中ごろに、花々が咲いた。その後、緑の力は衰えていった。戦う男は、それを見て言った。「この［時］を、私は知っている。だが、黄金の数は、まだ満ちていない。だから、父の鏡よ、ご覧ください。私は、この体に疲れを負い、私の幼い者たちも、力尽きていきます。今、思い起こしてください。はじめに造られた、満ちあふれるものは、枯れるはずではなかったことを。あの時、あなたは、宝石に満ちた私の体を見る日まで、決して目を逸らすまいと、ご自身のうちに定めておられたことを。私の体の、すべての肢体が嘲りにさらされていることが、私を疲れさせるのです。父よ、ご覧ください、私の傷を、あなたにお見せします。」
 

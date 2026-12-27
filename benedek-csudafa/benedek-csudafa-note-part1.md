@@ -57,7 +57,7 @@
 
 ## 第1話　ミルコー王と魔法使い
 
-**原文**
+### 原文
 
 Hét ország ura volt Mirkó király, minden országban hét palotája, minden palotának hetvenhét ablaka, minden palota pincéjében temérdek kincs, arany, ezüst, gyémánt, mindenféle drágakövek s még sem vala boldog, mert nem volt gyermeke. Bú volt éjjele, bú volt nappala, neki is, a királynénak is, reménytelenül néztek a jövendőbe, mert mindaketten öregek voltak s emésztette szivüket a gondolat, hogy haláluk után szerte züllik mind a hét ország. A királynét alig látta emberi szem, ki nem mozdult a palotából, Mirkó király is ritkán mutatkozott népe közt, rendszerint az erdőben bolyongott. Ha itt-ott vadat látott, fel-felhuzta ijját, de aztán erőtlenül hullott le a keze, nem bántotta az életét.
 
@@ -185,7 +185,7 @@ Magánkivül kiabált, aztán szaladgált össze-vissza a szobában, leakasztott
 
 S ismét sujtásra emelte ostorát. De, amint a kezét ütésre emelte, Bűbájos belecsongolyodott a sötét fellegbe, belerejtette a rideg visszautasítástól eltorzult arcát, szeméből hullott a könny, végigcsurgott megsebzett arcán, s eltünt nyomtalan. Mire a szobába becsődültek az őrök s a belső leányok, a nap ismét bemosolygott az ablakon, mert a fekete felhővel úgy eltünt Bűbájos, mintha föld nyelte volna el.
 
-**訳**
+### 日本語訳
 
 ミルコー王は七つの国の主でした。どの国にも七つの宮殿があり、どの宮殿にも七十七の窓があって、どの地下蔵にも金、銀、ダイヤモンド、ありとあらゆる宝石が山のように積まれていました。それでも王さまは幸せではありませんでした。子どもがいなかったのです。夜も嘆き、昼も嘆き、王さまもお妃さまも、望みのない目で行く末を見つめていました。二人とももう年をとっていて、自分たちが死んだら七つの国はみな散り散りに滅びてしまうだろうと思うと、胸が焼けるようでした。お妃さまは宮殿から一歩も出ず、その姿を目にする者はほとんどいません。ミルコー王もめったに民の前へ現れず、たいていは森をさまよっていました。ときおり獣を見かけて弓を引きかけても、力なく手が落ちてしまい、その命を奪うことはありませんでした。
 
@@ -321,7 +321,7 @@ S ismét sujtásra emelte ostorát. De, amint a kezét ütésre emelte, Bűbájo
 
 ## 第2話　大魔法使い
 
-**原文**
+### 原文
 
 Bűbájos szédítő gyorsasággal repült át Mirkó király palotája felett, a fekete fellegbe burkolózva s látatlanul tünt el a rengeteg erdőben, ahol egy kicsi, csudálatos házikó mellett ereszkedett le. Ebben a kis házikóban lakott egymagában Bűbájos, idetért megpihenni, valahányszor el-elcsatangolt egy-egy különös növény után, amelyre szüksége volt a varázsitalok és a gyógyító balzsamok készítéséhez. Kert vette körül a házikót, de ebben a kertben a virágoknak olyan szine és illata volt, amilyen szine és illata a virágnak sehol sem volt a föld kerekségén. Ezer meg ezer virág nyilt és illatozott az ő kertjében. Ismerte valamennyit névszerint, nevükről szólítgatta őket, kényeztette, becézgette, cirókálta-morókálta, hogyha velük beszélhetett, ez volt a legnagyobb boldogsága. Amelyik virág elhervadott, kiásta, más földbe ültette, s tavasszal még szinesebben, még illatosabban keltek új életre. Ezek a virágok voltak az ő igazi barátai, aztán az állatok, nevezetesen: a baglyok, a kuvikok, a varangyosok és a kigyók, akik egyetlen füttyentésére megjelentek nála, s elmeséltek neki mindent, ami történt szerteszét a nagy világban.
 
@@ -526,7 +526,7 @@ Mélységes csend borult a házikóra, mélységes csend borult a kertre is, csa
 
 Közben elővánszorgott a hold a fellegek mögül, lepislantott a kertbe, s kövér arca, mintha még kövérebb lett volna, egészen neki gömbölyödött. Úgy látszott, mosolygott a két bagoly beszélgetésén, aztán tovább ment, mendegélt, folytatta útját szépen, csendesen.
 
-**訳**
+### 日本語訳
 
 魔法使いは黒い雲にくるまり、目のくらむ速さでミルコー王の宮殿の上を飛び越えて、誰にも見られずに果てしない森へ消え、小さな不思議な家のそばに下り立ちました。この小さな家に、魔法使いはたった一人で住んでいました。魔法の飲み物や傷を癒やす香油を作るのに要る珍しい草を求めて、あちこち歩きまわっては、ここへ戻って休むのです。家のまわりには庭がありましたが、この庭の花は、広い世界のどこにもない色と香りをしていました。幾千もの花がこの庭に咲き、匂っていました。魔法使いは花の一つ一つを名前で知っていて、名前を呼んで話しかけ、かわいがり、甘い言葉をかけ、なでさすってやります。花と話をするときが、いちばんの幸せでした。しおれた花は掘り上げて別の土に植えてやると、春にはもっと色鮮やかに、もっと香り高く、新しい命によみがえりました。この花たちが魔法使いの本当の友だちで、そのほかに動物の友だちもいました。フクロウ、コキンメフクロウ、ヒキガエルに蛇。みな口笛一つでそばへやって来て、広い世界のあちこちで起きたことを、残らず話して聞かせるのでした。
 
@@ -741,7 +741,7 @@ Közben elővánszorgott a hold a fellegek mögül, lepislantott a kertbe, s kö
 
 ## 第3話　妖精の国で
 
-**原文**
+### 原文
 
 Nagy volt a felfordulás Mirkó király palotájában, össze-vissza szaladgáltak, kiabáltak inasok, belső leányok, katonák s voltaképen senki sem tudta a királykisasszonyon kívül, hogy mi történt. Nem is tudhatta senki más, mert amikor Bűbájos a királykisasszony ablakánál megjelent, egyetlen egy belső-leány sem volt a szobában. Csak a királykisasszony rémült sikoltozására szaladtak be, de akkor már híre-nyoma sem volt Bűbájosnak. Amikor Mirkó király megtudta, hogy Bűbájos ott járt, nosza, összedoboltatta mind a katonákat, s ki gyalog, ki lóháton, ki jobbra, ki balra, rohanva-rohant, hogy elfogja Bűbájost, de hiszen rohanhattak, mert Bűbájos már rég otthon volt a rengeteg erdőben, az ő kicsi házikójában.
 
@@ -837,7 +837,7 @@ A felhő jó sokáig szótlanul gomolygott a ház felett, aztán így felelt:
 
 Ebben a pillanatban a teli hold lecsúszott a hegyek mögé. Hajnalkisasszony piros ruhája kivillant az ég alján, a bölcs baglyok nyugalomra tértek a jegenyefa odvába, csak Bűbájos nem tért nyugalomra: ott ült az asztal mellett, tenyerébe hajtott fejjel, szomorúan, végtelen szomorúan.
 
-**訳**
+### 日本語訳
 
 ミルコー王の宮殿は上を下への大騒ぎでした。召使いも侍女も兵士も、駆けまわったり叫んだりしましたが、王女のほかには、何が起きたのか本当のところを知る者はいませんでした。知っているはずもなかったのです。魔法使いが王女の窓に現れたとき、部屋には侍女が一人もいなかったのですから。王女のおびえた悲鳴を聞いて駆けこんだときには、もう魔法使いは影も形もありませんでした。魔法使いが来たと知ると、ミルコー王は、それっとばかり太鼓を打たせて兵を残らず集め、ある者は歩き、ある者は馬で、右へ左へ、まっしぐらに魔法使いを捕まえに走らせました。けれども、走るだけなら走れたでしょうが、魔法使いはとうの昔に、果てしない森の、自分の小さな家に帰っていたのです。
 
@@ -943,7 +943,7 @@ Ebben a pillanatban a teli hold lecsúszott a hegyek mögé. Hajnalkisasszony pi
 
 ## 第4話　ヒバナ
 
-**原文**
+### 原文
 
 Amióta Mirkó király a leányát Tündérországba vitte, beköltözött a szomorúság Méz király udvarába is. Bűbájos sem vette észre a királykisasszony eltünését, ugyan hogyan vette volna észre a Méz király. Sejtelme sem volt arról, hová, merre tünt el a királykisasszony, hiába szállt mindennap az ő gyémántos hintócskáján, amelybe tizenkét aranyszárnyú pillangó volt fogva, Mirkó király udvarába, hiába röpködött a palota körül, kukkintott be minden ablakon, — búsan kellett haza térnie: volt királykisasszony, nincs királykisasszony.
 
@@ -1204,7 +1204,7 @@ A virágok búsan bólogattak a kertben, a kuvik elfeledte kuvikolni, hogy hány
 
 Szikra is bement a házba, szomorúan, igen-igen szomorúan ült le a kemence mellé, ahonnét tegnap oly vigan penderült ki a szoba közepére.
 
-**訳**
+### 日本語訳
 
 ミルコー王が娘を妖精の国へ連れていってからというもの、蜂蜜王の宮廷にも悲しみが住みつきました。魔法使いでさえ王女がいなくなったのに気づかなかったのですから、蜂蜜王が気づくはずもありません。王女がどこへ、どの方角へ消えたのか、思い当たることは何もありませんでした。金の羽の蝶を十二匹つないだダイヤモンドの小さな馬車で、毎日ミルコー王の宮廷へ飛んでいっても、宮殿のまわりを飛びまわり、窓という窓からのぞいてみても無駄でした。悲しく家へ帰るほかはありません。王女はいたのに、王女はもういない。
 

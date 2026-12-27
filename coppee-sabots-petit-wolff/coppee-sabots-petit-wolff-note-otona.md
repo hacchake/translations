@@ -41,7 +41,11 @@
 
 ### 段落1
 
+### 原文
+
 Il était une fois, — il y a si longtemps que tout le monde a oublié la date, — dans une ville du nord de l’Europe, — dont le nom est si difficile à prononcer que personne ne s’en souvient, — il était une fois un petit garçon de sept ans, nommé Wolff, orphelin de père et de mère et resté à la charge d’une vieille tante, personne dure et avaricieuse, qui n’embrassait son neveu qu’au Jour de l’An et qui poussait un grand soupir de regret chaque fois qu’elle lui servait une écuellée de soupe.
+
+### 日本語訳
 
 昔、昔——あまり昔のことなので、それがいつだったか、もう誰も覚えていない。——ヨーロッパの北のある町に——その町の名はあまりに発音しにくいので、もう誰も思い出せない。——昔、昔、ヴォルフという名の、七つの男の子がいた。父も母も亡くし、年老いた伯母のもとに残されていた。この伯母というのが、情の強い、欲深な人で甥に口づけをするのは元日だけ、スープを一椀よそってやるたびに、惜しそうに、大きなため息をつくのだった。
 
@@ -49,7 +53,11 @@ Il était une fois, — il y a si longtemps que tout le monde a oublié la date,
 
 ### 段落2
 
+### 原文
+
 Mais le pauvre petit était d’un si bon naturel qu’il aimait tout de même la vieille femme, bien qu’elle lui fît grand’peur et qu’il ne pût regarder sans trembler la grosse verrue, ornée de quatre poils gris, qu’elle avait au bout du nez.
+
+### 日本語訳
 
 けれども、かわいそうなこの子は、生まれつき大層心が優しかったので、それでもやはり、この年寄りを愛していた。もっとも、伯母のことはひどく怖かったし、鼻の先にある、灰色の毛が四本生えた大きないぼを見ると、震えずにはいられなかったのだが。
 
@@ -57,7 +65,11 @@ Mais le pauvre petit était d’un si bon naturel qu’il aimait tout de même l
 
 ### 段落3
 
+### 原文
+
 Comme la tante de Wolff était connue de toute la ville pour avoir pignon sur rue et de l’or plein un vieux bas de laine, elle n’avait pas osé envoyer son neveu à l’école des pauvres ; mais elle avait tellement chicané, pour obtenir un rabais, avec le magister chez qui le petit Wolff allait en classe, que ce mauvais pédant, vexé d’avoir un élève si mal vêtu et payant si mal, lui infligeait très souvent, et sans justice aucune, l’écriteau dans le dos et le bonnet d’âne, et excitait même contre lui ses camarades, tous fils de bourgeois cossus, qui faisaient de l’orphelin leur souffre-douleur.
+
+### 日本語訳
 
 ヴォルフの伯母は、表通りに自分の家を構え、古い毛糸の靴下いっぱいに金貨をため込んでいることを、町じゅうに知られていた。だから、さすがに、甥を貧民学校へやるわけにはいかなかった。しかしその代わり、幼いヴォルフが通う塾の先生を相手に、月謝をまけさせようと、散々値切った。
 
@@ -67,7 +79,11 @@ Comme la tante de Wolff était connue de toute la ville pour avoir pignon sur ru
 
 ### 段落4
 
+### 原文
+
 Le pauvre mignon était donc malheureux comme les pierres du chemin et se cachait dans tous les coins pour pleurer, quand arrivèrent les fêtes de Noël.
+
+### 日本語訳
 
 こうして、かわいそうなこの子は、道端の石ころのように惨めな身の上で、あちらこちらの隅に隠れては泣いていた。そこへ、クリスマスの祝いがめぐってきた。
 
@@ -75,7 +91,11 @@ Le pauvre mignon était donc malheureux comme les pierres du chemin et se cachai
 
 ### 段落5
 
+### 原文
+
 La veille du grand jour, le maître d’école devait conduire tous ses élèves à la messe de minuit et les ramener chez leurs parents.
+
+### 日本語訳
 
 その大切な日の前の晩、先生は生徒たち全員を真夜中のミサへ連れて行き、それから、親たちの家へ送り届けることになっていた。
 
@@ -91,7 +111,11 @@ La veille du grand jour, le maître d’école devait conduire tous ses élèves
 
 ### 段落6
 
+### 原文
+
 Or, comme l’hiver était très rigoureux, cette année-là, et comme, depuis plusieurs jours, il était tombé une grande quantité de neige, les écoliers vinrent tous au rendez-vous chaudement empaquetés et emmitouflés, avec bonnets de fourrure enfoncés sur les oreilles, doubles et triples vestes, gants et mitaines de tricot et bonnes grosses bottines à clous et à fortes semelles. Seul, le petit Wolff se présenta grelottant sous ses habits de tous les jours et des dimanches, et n’ayant aux pieds que des chaussons de Strasbourg dans de lourds sabots.
+
+### 日本語訳
 
 さて、その年の冬はことのほか厳しく、何日も前から、雪がどっさり降り積もっていたので、生徒たちは皆、ぬくぬくと着膨れて、待ち合わせの場所へやって来た。毛皮の帽子を耳まで深くかぶり、上着を二枚も三枚も重ね、編んだ手袋や指なし手袋をはめ、鋲を打った底の厚い、丈夫で立派な編み上げ靴を履いて。
 
@@ -101,7 +125,11 @@ Or, comme l’hiver était très rigoureux, cette année-là, et comme, depuis p
 
 ### 段落7
 
+### 原文
+
 Ses méchants camarades, devant sa triste mine et sa dégaine de paysan, firent sur son compte mille risées ; mais l’orphelin était tellement occupé à souffler sur ses doigts et souffrait tant de ses engelures, qu’il n’y prit pas garde. — Et la bande de gamins, marchant deux par deux, magister en tête, se mit en route pour la paroisse.
+
+### 日本語訳
 
 意地悪な同級生たちは、そのしょんぼりした顔と、田舎者めいた格好を見て、散々に笑いものにした。けれども、みなしごは、自分の指に息を吹きかけるのに精いっぱいで、しもやけがあまりに痛かったので、気にも留めなかった。——こうして、子どもたちの一団は、二人ずつ並び、先生を先頭に教区の教会へと出発した。
 
@@ -109,7 +137,11 @@ Ses méchants camarades, devant sa triste mine et sa dégaine de paysan, firent 
 
 ### 段落8
 
+### 原文
+
 Il faisait bon dans l’église, qui était toute resplendissante de cierges allumés ; et les écoliers, excités par la douce chaleur, profitèrent du tapage de l’orgue et des chants pour bavarder à demi-voix. Ils vantaient les réveillons qui les attendaient dans leurs familles. Le fils du bourgmestre avait vu, avant de partir, une oie monstrueuse, que des truffes tachetaient de points noirs comme un léopard. Chez le premier échevin, il y avait un petit sapin dans une caisse, aux branches duquel pendaient des oranges, des sucreries et des polichinelles. Et la cuisinière du tabellion avait attaché derrière son dos, avec une épingle, les deux brides de son bonnet, ce qu’elle ne faisait que dans ses jours d’inspiration, quand elle était sûre de réussir son fameux plat sucré.
+
+### 日本語訳
 
 教会の中は暖かく、灯されたろうそくで、隅々まで輝いていた。生徒たちは、心地よい暖かさに浮き立ち、オルガンと歌の音が響き渡るのをいいことに、ひそひそ声でおしゃべりを始めた。家で待っている、クリスマスの夜のごちそうを自慢し合ったのだ。
 
@@ -119,7 +151,11 @@ Il faisait bon dans l’église, qui était toute resplendissante de cierges all
 
 ### 段落9
 
+### 原文
+
 Et puis, les écoliers parlaient aussi de ce que leur apporterait le petit Noël, de ce qu’il déposerait dans leurs souliers, que tous auraient soin, bien entendu, de laisser dans la cheminée avant d’aller se mettre au lit ; — et dans les yeux de ces galopins, éveillés comme une poignée de souris, étincelait par avance la joie d’apercevoir, à leur réveil, le papier rose des sacs de pralines, les soldats de plomb rangés en bataillon dans leur boîte, les ménageries sentant le bois verni et les magnifiques pantins habillés de pourpre et de clinquant.
+
+### 日本語訳
 
 それから、また、生徒たちは、小さなノエルさまが何を持ってきてくださるか、靴の中に何を置いていってくださるか、ということも話した。靴はもちろん、寝床に入る前に皆が忘れずに暖炉に置いておくのだ。
 
@@ -129,7 +165,11 @@ Et puis, les écoliers parlaient aussi de ce que leur apporterait le petit Noël
 
 ### 段落10
 
+### 原文
+
 Le petit Wolff, lui, savait bien, par expérience, que sa vieille avare de tante l’enverrait se coucher sans souper ; mais, naïvement, et certain d’avoir été, toute l’année, aussi sage et aussi laborieux que possible, il espérait que le petit Noël ne l’oublierait pas, et il comptait bien, tout à l’heure, placer sa paire de sabots dans les cendres du foyer.
+
+### 日本語訳
 
 幼いヴォルフのほうは、これまでの経験から、年寄りでけちな伯母が、晩ごはん抜きで自分を寝床へ追いやるだろうと、よく分かっていた。それでも無邪気に、そして、この一年ずっと、できるかぎりおとなしく、できるかぎり勤勉にしてきたという自信があったので、小さなノエルさまは、自分のことを忘れはしないだろうと望みをかけていた。そして、もう少ししたら、自分の木靴をひと組、暖炉の灰の中に置くつもりでいた。
 
@@ -145,7 +185,11 @@ Le petit Wolff, lui, savait bien, par expérience, que sa vieille avare de tante
 
 ### 段落11
 
+### 原文
+
 La messe de minuit terminée, les fidèles s’en allèrent, impatients du réveillon, et la bande des écoliers, toujours deux par deux et suivant le pédagogue, sortit de l’église.
+
+### 日本語訳
 
 真夜中のミサが終わると、信者たちは、夜のごちそうを待ちきれずに帰って行った。生徒たちの一団も、やはり二人ずつ並び、先生の後について教会を出た。
 
@@ -153,7 +197,11 @@ La messe de minuit terminée, les fidèles s’en allèrent, impatients du réve
 
 ### 段落12
 
+### 原文
+
 Or, sous le porche, assis sur un banc de pierre surmonté d’une niche ogivale, un enfant était endormi, un enfant couvert d’une robe de laine blanche, et pieds nus malgré la froidure. Ce n’était point un mendiant, car sa robe était propre et neuve, et, près de lui, sur le sol, on voyait, liés dans une serge, une équerre, une hache, une bisaiguë, et les autres outils de l’apprenti charpentier. Éclairé par la lueur des étoiles, son visage aux yeux clos avait une expression de douceur divine, et ses longs cheveux bouclés, d’un blond roux, semblaient allumer une auréole autour de son front. Mais ses pieds d’enfant, bleuis par le froid de cette nuit cruelle de Décembre, faisaient mal à voir.
+
+### 日本語訳
 
 ところが、玄関の屋根の下、尖ったアーチ形の壁龕の下に据えられた石の腰掛けに、ひとりの子どもが、座ったまま眠っていた。白い毛織りの長い衣を着て、この寒さだというのに、裸足の子どもだった。物乞いではなかった。衣は清潔で、新しかったからだ。それに、そのそばの地面には、粗い毛織りの布にくるんで縛った、直角定規と斧と両刃ののみと、そのほか、大工の見習いが使う道具が見えた。
 
@@ -163,7 +211,11 @@ Or, sous le porche, assis sur un banc de pierre surmonté d’une niche ogivale,
 
 ### 段落13
 
+### 原文
+
 Les écoliers, si bien vêtus et chaussés pour l’hiver, passèrent indifférents devant l’enfant inconnu ; quelques-uns même, fils des plus gros notables de la ville, jetèrent sur ce vagabond un regard où se lisait tout le mépris des riches pour les pauvres, des gras pour les maigres.
+
+### 日本語訳
 
 冬に備えてたっぷり着込み、立派な靴を履いた生徒たちは、見知らぬ子どもの前を、知らん顔で通り過ぎた。中には、町でも指折りの名士の息子で、この宿なしに目を投げた者さえいた。そのまなざしには、貧しい者に対する富める者の、痩せた者に対する太った者の、ありったけの軽蔑が読み取れた。
 
@@ -171,7 +223,11 @@ Les écoliers, si bien vêtus et chaussés pour l’hiver, passèrent indiffére
 
 ### 段落14
 
+### 原文
+
 Mais le petit Wolff, sortant de l’église le dernier, s’arrêta tout ému devant le bel enfant qui dormait.
+
+### 日本語訳
 
 けれども、最後に教会を出てきた幼いヴォルフは、眠っている美しい子どもの前で、すっかり心を動かされて立ち止まった。
 
@@ -179,7 +235,11 @@ Mais le petit Wolff, sortant de l’église le dernier, s’arrêta tout ému de
 
 ### 段落15
 
+### 原文
+
 — « Hélas ! — se dit l’orphelin, — c’est affreux ! ce pauvre petit va sans chaussures par un temps si rude... Mais, ce qui est encore pis, il n’a même pas, ce soir, un soulier ou un sabot à laisser devant lui, pendant son sommeil, afin que le petit Noël y dépose de quoi soulager sa misère ! »
+
+### 日本語訳
 
 ——「ああ！——と、みなしごは心の中で言った。——なんてひどいことだろう！　かわいそうに、この子は、こんなに厳しい寒さの中を、靴もなしに歩いているんだ……。でも、もっとひどいのは、今夜、この子には、眠っている間、自分の前に置いておく靴も、木靴さえもないことだ。小さなノエルさまが、そこに、この子のつらさを軽くしてくれるものを入れてくださるのに！」
 
@@ -187,7 +247,11 @@ Mais le petit Wolff, sortant de l’église le dernier, s’arrêta tout ému de
 
 ### 段落16
 
+### 原文
+
 Et, emporté par son bon cœur, Wolff retira le sabot de son pied droit, le posa devant l’enfant endormi, et, comme il put, tantôt à cloche-pied, tantôt boitillant et mouillant son chausson dans la neige, il retourna chez sa tante.
+
+### 日本語訳
 
 そして、優しい心に突き動かされて、ヴォルフは右足の木靴を脱ぎ、眠っている子どもの前に置いた。それから、片足でぴょんぴょん跳んだり、布の上履きを雪で濡らしながら、足を引きずったりして、どうにかこうにか、伯母の家へ帰って行った。
 
@@ -203,7 +267,11 @@ Et, emporté par son bon cœur, Wolff retira le sabot de son pied droit, le posa
 
 ### 段落17
 
+### 原文
+
 — « Voyez le vaurien ! — s’écria la vieille, pleine de fureur au retour du déchaussé. — Qu’as-tu fait de ton sabot, petit misérable ? »
+
+### 日本語訳
 
 ——「まあ、このろくでなしをごらん！——片方裸足で帰ってきたのを見て、年寄りは怒り狂って叫んだ。——木靴をどうしたんだい、この惨めな小僧め？」
 
@@ -211,7 +279,11 @@ Et, emporté par son bon cœur, Wolff retira le sabot de son pied droit, le posa
 
 ### 段落18
 
+### 原文
+
 Le petit Wolff ne savait pas mentir et, bien qu’il grelottât de terreur en voyant se hérisser les poils gris sur le nez de la mégère, il essaya, tout en balbutiant, de conter son aventure.
+
+### 日本語訳
 
 幼いヴォルフは、嘘をつくことを知らなかった。だから、鬼婆の鼻の上で灰色の毛が逆立つのを見て、恐ろしさにがたがた震えながらも、口ごもり、口ごもり、自分の身に起こったことを話そうとした。
 
@@ -219,7 +291,11 @@ Le petit Wolff ne savait pas mentir et, bien qu’il grelottât de terreur en vo
 
 ### 段落19
 
+### 原文
+
 Mais la vieille avare partit d’un effrayant éclat de rire.
+
+### 日本語訳
 
 しかし、けちな年寄りは、ぞっとするような高笑いを上げた。
 
@@ -227,7 +303,11 @@ Mais la vieille avare partit d’un effrayant éclat de rire.
 
 ### 段落20
 
+### 原文
+
 — « Ah ! monsieur se déchausse pour les mendiants ! Ah ! monsieur dépareille sa paire de sabots pour un va-nu-pieds !... Voilà du nouveau, par exemple !... Eh bien, puisqu’il en est ainsi, je vais laisser dans la cheminée le sabot qui te reste, et le petit Noël y mettra cette nuit, je t’en réponds, de quoi te fouetter à ton réveil... Et tu passeras la journée de demain à l’eau et au pain sec... Et nous verrons bien si, la prochaine fois, tu donnes encore tes chaussures au premier vagabond venu ! »
+
+### 日本語訳
 
 ——「おやおや！　この旦那さまは、物乞いのために靴をお脱ぎになる！　おやおや！　この旦那さまは、裸足の宿なしのために、ひと組の木靴を片方だけになさる！……まったく、こいつは初耳だよ！……よろしい、そういうことなら、残った片方の木靴を、暖炉に置いてやろうじゃないか。小さなノエルさまが今夜、そこへ、請け合ってもいい、目を覚ましたお前をひっぱたくための物を入れてくださるよ……。それから、明日は一日、水と乾いたパンだけで過ごすんだ……。そうすりゃ、この次も行きずりの宿なしに靴をくれてやるかどうか、よく分かるだろうさ！」
 
@@ -235,7 +315,11 @@ Mais la vieille avare partit d’un effrayant éclat de rire.
 
 ### 段落21
 
+### 原文
+
 Et la méchante femme, après avoir donné au pauvre petit une paire de soufflets, le fit grimper dans la soupente où se trouvait son galetas. Désespéré, l’enfant se coucha dans l’obscurité et s’endormit bientôt sur son oreiller trempé de larmes.
+
+### 日本語訳
 
 そして、意地悪な女は、かわいそうな子に平手打ちを二つ食らわせると、粗末な寝床のある屋根裏へ、はい上がらせた。望みを失った子どもは、暗がりの中で横になり、まもなく、涙でびっしょり濡れた枕の上で眠ってしまった。
 
@@ -243,7 +327,11 @@ Et la méchante femme, après avoir donné au pauvre petit une paire de soufflet
 
 ### 段落22
 
+### 原文
+
 Mais, le lendemain matin, quand la vieille, réveillée par le froid et secouée par son catarrhe, descendit dans sa salle basse, — ô merveille ! — elle vit la grande cheminée pleine de jouets étincelants, de sacs de bonbons magnifiques, de richesses de toutes sortes ; et, devant ce trésor, le sabot droit, que son neveu avait donné au petit vagabond, se trouvait à côté du sabot gauche, qu’elle avait mis là, cette nuit même, et où elle se disposait à planter une poignée de verges.
+
+### 日本語訳
 
 ところがあくる朝、年寄りが寒さに目を覚まし、咳に揺さぶられながら、階下の部屋へ降りてみると——おお、なんという不思議！——大きな暖炉は、きらきら光るおもちゃや、素晴らしいお菓子の袋や、ありとあらゆる豪華な品でいっぱいだった。そして、その宝の山の前に、甥が、あの小さな宿なしにやった右の木靴が、左の木靴と並んで置いてあった。左のほうは、彼女がゆうべそこに置いて、ひと束の鞭の小枝を差しておくつもりだったものだ。
 
@@ -251,7 +339,11 @@ Mais, le lendemain matin, quand la vieille, réveillée par le froid et secouée
 
 ### 段落23
 
+### 原文
+
 Et, comme le petit Wolff, accouru aux cris de sa tante, s’extasiait ingénument devant les splendides présents de Noël, voilà que de grands rires éclatèrent au dehors. La femme et l’enfant sortirent pour savoir ce que cela signifiait, et virent toutes les commères réunies autour de la fontaine publique. Que se passait-il donc ? Oh ! une chose bien plaisante et bien extraordinaire ! Les enfants de tous les richards de la ville, ceux que leurs parents voulaient surprendre par les plus beaux cadeaux, n’avaient trouvé que des verges dans leurs souliers.
+
+### 日本語訳
 
 そして、伯母の叫び声を聞いて駆けつけた幼いヴォルフが、クリスマスの見事な贈り物の前で、あどけなく見とれていると、その時、外で、どっと大きな笑い声が上がった。女と子どもは、いったい何ごとかと外へ出て、町のおかみさんたちが皆、共同の泉の周りに集まっているのを見た。何が起こったというのだろう。ああ、それは、ひどく愉快で、まことに不思議なことだった！
 
@@ -261,7 +353,11 @@ Et, comme le petit Wolff, accouru aux cris de sa tante, s’extasiait ingénumen
 
 ### 段落24
 
+### 原文
+
 Alors, l’orphelin et la vieille femme, songeant à toutes les richesses qui étaient dans leur cheminée, se sentirent pleins d’épouvante. Mais, tout à coup, on vit arriver M. le curé, la figure bouleversée. Au-dessus du banc placé près la porte de l’église, à l’endroit même où, la veille, un enfant, vêtu d’une robe blanche et pieds nus, malgré le grand froid, avait posé sa tête ensommeillée, le prêtre venait de voir un cercle d’or, incrusté dans les vieilles pierres.
+
+### 日本語訳
 
 それを聞いて、みなしごと年寄りの女は、自分たちの家の暖炉にあるたくさんの豪華な品を思い、恐ろしさでいっぱいになった。ところがそこへ、突然、司祭さまが顔色を変えてやって来るのが見えた。教会の扉のそばに据えられた腰掛けの上のほう、前の晩、白い衣をまとい、ひどい寒さなのに裸足だった子どもが、眠たげな頭をもたせかけていた、ちょうどその場所に、司祭は、たった今、古い石にはめ込まれた、金の輪を見たのである。
 
@@ -269,7 +365,11 @@ Alors, l’orphelin et la vieille femme, songeant à toutes les richesses qui é
 
 ### 段落25
 
+### 原文
+
 Et tous se signèrent dévotement, comprenant que ce bel enfant endormi, qui avait auprès de lui des outils de charpentier, était Jésus de Nazareth en personne redevenu pour une heure tel qu’il était quand il travaillait dans la maison de ses parents, et ils s’inclinèrent devant ce miracle que le bon Dieu avait voulu faire pour récompenser la confiance et la charité d’un enfant.
+
+### 日本語訳
 
 そこで皆は、恭しく十字を切った。大工の道具を傍らに置いて眠っていた、あの美しい子どもこそ、ナザレのイエスその人であり、両親の家で働いていた頃の姿に、ひとときの間、戻られたのだと悟ったからである。そして人々は、ひとりの子どもの信じる心と思いやりに報いようと、神さまが起こしてくださったこの奇跡の前に、頭を垂れた。
 

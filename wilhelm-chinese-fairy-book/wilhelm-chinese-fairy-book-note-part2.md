@@ -41,7 +41,7 @@
 
 ## 第27話　聖者の後光
 
-**原文**
+### 原文
 
 The true gods all have halos around their heads. When the lesser gods and demons see these halos, they hide and dare not move. The Master of the Heavens on the Dragon-Tiger Mountain meets the gods at all times. One day the God of War came down to the mountain while the mandarin of the neighboring district was visiting the Master of the Heavens. The latter advised the mandarin to withdraw and hide himself in an inner chamber. Then he went out to receive the God of War. But the mandarin peeped through a slit in the door, and he saw the red face and green garment of the God of War as he stood there, terrible and awe-inspiring. Suddenly a red halo flashed up above his head, whose beams penetrated into the inner chamber so that the mandarin grew blind in one eye. After a time the God of War went away again, and the Master of the Heavens accompanied him. Suddenly Guan Di said, with alarm: "Confucius is coming! The halo he wears illumines the whole world. I cannot endure its radiance even a thousand miles away, so I must hurry and get out of the way!" And with that he stepped into a cloud and disappeared. The Master of the Heavens then told the mandarin what had happened, and added: "Fortunately you did not see the God of War face to face! Whoever does not possess the greatest virtue and the greatest wisdom, would be melted by the red glow of his halo." So saying he gave him a pill of the elixir of life to eat, and his blind eye gradually regained its sight.
 
@@ -59,7 +59,7 @@ The scholar was mortified and began to scold him; but the fox disappeared with a
 
 Note: This tale is told as traditionally handed down. The Master of the Heavens, Tian Schi, who dwells on the Lung Hu Schan, is the so-called Taoist pope.
 
-**訳**
+### 日本語訳
 
 ほんとうの神々は、みな頭のまわりに後光がさしています。位の低い神や鬼は、この後光を見ると、かくれて、身動きもできなくなります。竜虎山の天師は、いつでも神々と会っています。ある日、となりの地方の役人が天師をたずねているときに、戦の神が山へおりてきました。天師は、役人に、席をはずして奥の部屋にかくれるようにすすめました。それから、戦の神をむかえに出ました。ところが役人は戸のすきまからのぞいて、戦の神の、赤い顔と緑の着物を見ました。神は、おそろしくおごそかに立っていました。とつぜん頭の上に、赤い後光がぱっと光り、その光が奥の部屋までさしこんだので、役人は片方の目が見えなくなりました。しばらくすると、戦の神は帰り、天師は見送りに出ました。するとふいに、関帝が、おどろいたようすで言いました。「孔子がおいでになる！　あの方の後光は世界じゅうを照らす。わしは千里はなれていてさえ、あの輝きにはたえられぬ。いそいで道をよけなければならぬ！」そう言って雲の中へふみこんで、消えてしまいました。天師は役人にこのことを話して、つけくわえました。「さいわい、あなたは、戦の神を、真正面からは見なかった！　もっとも高い徳と、もっとも深い知恵をそなえた者でなければ、あの後光の赤い光に、とかされてしまうところです」そう言って不老不死の薬を一粒のませました。すると、見えなくなった目は、だんだんまた見えるようになりました。
 
@@ -85,7 +85,7 @@ Note: This tale is told as traditionally handed down. The Master of the Heavens,
 
 ## 第28話　老子
 
-**原文**
+### 原文
 
 Laotsze is really older than heaven and earth put together. He is the Yellow Lord or Ancient, who created this world together with the other four. At various times he has appeared on earth, under various names. His most celebrated incarnation, however, is that of Laotsze, "The Old Child," which name he was given because he made his appearance on earth with white hair.
 
@@ -95,7 +95,7 @@ When they came to the house of the guardian of the pass, red clouds appeared in 
 
 Note: The Taoists like to assert that Laotsze's journey to the West was undertaken before the birth of Buddha, who, according to many, is only a reincarnation of Laotsze. The guardian of the Han-Gu pass is mentioned by the name of Guan Yin Hi, in the Lia Dsi and the Dschuang Dsi.
 
-**訳**
+### 日本語訳
 
 老子は、じつは天と地とを合わせたよりも、もっと年をとっています。ほかの四人といっしょに、この世界を造った、黄帝、すなわち黄老なのです。いろいろな時代に、いろいろな名で地上にあらわれました。けれども、いちばん名高い化身は、「年とった子」という意味の、老子です。白い髪をしてこの世にあらわれたので、そう名づけられたのです。
 
@@ -113,13 +113,13 @@ Note: The Taoists like to assert that Laotsze's journey to the West was undertak
 
 ## 第29話　大昔の人
 
-**原文**
+### 原文
 
 Once upon a time there was a man named Huang An. He must have been well over eighty and yet he looked like a youth. He lived on cinnabar and wore no clothing. Even in winter he went about without garments. He sat on a tortoise three feet long. Once he was asked: "About how old might this tortoise be?" He answered: "When Fu Hi first invented fish-nets and eel-pots he caught this tortoise and gave it to me. And since then I have worn its shield quite flat sitting on it. The creature dreads the radiance of the sun and moon, so it only sticks its head out of its shell once in two thousand years. Since I have had the beast, it has already stuck its head out five times." With these words he took his tortoise on his back and went off. And the legend arose that this man was ten thousand years old.
 
 Note: Cinnabar is frequently used in the preparation of the elixir of life (comp. No. 30). Fu Hi is "the life-breeding breath." Tortoises live to a great age.
 
-**訳**
+### 日本語訳
 
 昔、黄安という名の男がいました。八十はとうにすぎていたはずなのに、若者のように見えました。朱砂を食べて生き、着物は着ませんでした。冬でも、はだかで歩いていました。いつも長さ三尺の亀の上にすわっていました。あるとき、人がたずねました。「この亀はいくつくらいでしょうか」黄安は答えました。「伏羲が、はじめて魚をとる網と、うなぎをとる籠を発明したとき、この亀をつかまえてわしにくれたのじゃ。それからというもの、わしがずっとすわっているので、甲羅がすっかり平らになってしまった。この獣は日と月の光をこわがって、二千年に一度しか、甲羅から頭を出さない。わしのものになってから、もう五回、頭を出したよ」そう言うと、亀を背中にしょって行ってしまいました。そこで、この人は一万歳だという言いつたえが、できたのです。
 
@@ -133,7 +133,7 @@ Note: Cinnabar is frequently used in the preparation of the elixir of life (comp
 
 ## 第30話　八仙（一）
 
-**原文**
+### 原文
 
 There is a legend which declares that Eight Immortals dwell in the heavens. The first is named Dschung Li Kuan. He lived in the time of the Han dynasty, and discovered the wonderful magic of golden cinnabar, the philosopher's stone. He could melt quicksilver and burn lead and turn them into yellow gold and white silver. And he could fly through the air in his human form. He is the chief of the Eight Immortals.
 
@@ -184,7 +184,7 @@ The eighth Immortal is a girl and was called Ho Sian Gu. She was a peasant's dau
 
 Note: The legends of the Eight Immortals, regarded as one group, do not go back further than the Manchu dynasty, though individual ones among them were known before. Some of the Immortals, like Han Siang Dsi, are historic personages, others purely mythical. In the present day they play an important part in art and in the art-crafts. Their emblems also occur frequently: Dschung Li Kuan is represented with a fan. Dschang Go has a bamboo drum with two drum-sticks (and his donkey). Lu Dung Bin has a sword and a flower-basket on his back. Tsau Guo Gui has two small boards, (Yin Yang Ban), which he can throw into the air. Li Tia Guai has the bottle-gourd, out of which emerges a bat, the emblem of good fortune. Lan Tsai Ho, who is also pictured as a woman, has a flute. Han Siang Dsi has a flower-basket and a dibble. Ho Sian Gu has a spoon, usually formed in the shape of a lotus-flower.
 
-**訳**
+### 日本語訳
 
 天には、八人の仙人が住んでいるという伝説があります。一番めは鍾離権という名です。漢の世に生き、ふしぎな金丹の術、つまり賢者の石を見つけました。水銀をとかし、鉛を焼いて、黄色い金と白い銀に変えることができました。そして人間の姿のままで、空を飛ぶこともできました。八仙のかしらです。
 
@@ -243,7 +243,7 @@ Note: The legends of the Eight Immortals, regarded as one group, do not go back 
 
 ## 第31話　八仙（二）
 
-**原文**
+### 原文
 
 Once upon a time there was a poor man, who at last had no roof to shelter him and not a bite to eat. So, weary and worn, he lay down beside a little temple of the field-god that stood by the roadside and fell asleep. And he dreamed that the old, white-bearded field-god came out of his little shrine and said to him: "I know of a means to help you! To-morrow the Eight Immortals will pass along this road. Cast yourself down before them and plead to them!"
 
@@ -255,7 +255,7 @@ When the man examined the stone in his hand more closely, he saw that it was the
 
 Note: Little field-god temples, Tu Di Miau, are miniature stone chapels which stand before every village. As regards the field-god, see No. 51.
 
-**訳**
+### 日本語訳
 
 昔、ひとりの貧しい男がいました。とうとう、雨風をしのぐ屋根も、ひと口の食べ物もなくなりました。つかれはてて道ばたの、土地神の小さな祠のそばに横になり、眠ってしまいました。すると夢を見ました。白いひげの、年とった土地神が、小さなお堂から出てきて言うのです。「おまえを助ける道を、わしは知っているぞ！　あす、八人の仙人が、この道を通る。その前にひれふして、お願いしてみるがよい！」
 
@@ -275,7 +275,7 @@ Note: Little field-god temples, Tu Di Miau, are miniature stone chapels which st
 
 ## 第32話　ふたりの学者
 
-**原文**
+### 原文
 
 Once upon a time there were two scholars. One was named Liu Tschen and the other Yuan Dschau. Both were young and handsome. One spring day they went together into the hills of Tian Tai to gather curative herbs. There they came to a little valley where peach-trees blossomed luxuriantly on either side. In the middle of the valley was a cave, where two maidens stood under the blossoming trees, one of them clad in red garments, the other in green. And they were beautiful beyond all telling. They beckoned to the scholars with their hands.
 
@@ -333,7 +333,7 @@ As to the other of the two scholars, Yuan Dschau, he was not so fortunate. When 
 
 Note: This tale is placed in the reign of the Emperor Ming Di (A.D. 58-75). Its motive is that of the legend of the Seven Sleepers, and is often found in Chinese fairy tales.
 
-**訳**
+### 日本語訳
 
 昔、ふたりの学者がいました。ひとりは劉晨、もうひとりは阮肇という名でした。ふたりとも若くて美しい人でした。ある春の日、いっしょに、天台の山へ薬草をつみに行きました。すると、両側に桃の花が咲きみだれている、小さな谷に来ました。谷のまんなかに、洞穴があって花の咲いた木の下に、ふたりの娘が立っていました。ひとりは赤い着物、もうひとりは緑の着物を着ていました。そして、口では言えないほど美しいのでした。娘たちは、手をあげて学者たちをまねきました。
 
@@ -399,7 +399,7 @@ Note: This tale is placed in the reign of the Emperor Ming Di (A.D. 58-75). Its 
 
 ## 第33話　けちなお百姓
 
-**原文**
+### 原文
 
 Once upon a time there was a farmer who had carted pears to market. Since they were very sweet and fragrant, he hoped to get a good price for them. A bonze with a torn cap and tattered robe stepped up to his cart and asked for one. The farmer repulsed him, but the bonze did not go. Then the farmer grew angry and began to call him names. The bonze said: "You have pears by the hundred in your cart. I only ask for one. Surely that does you no great injury. Why suddenly grow so angry about it?"
 
@@ -413,7 +413,7 @@ When the bonze had begun to make his magic, the farmer, too, had mingled with th
 
 Note: The axle in China is really a handle, for the little Chinese carts are one-wheel push-carts with two handles or shafts.
 
-**訳**
+### 日本語訳
 
 昔、ひとりのお百姓が、梨を車に積んで市場へ持ってきました。たいそう甘くてかおりのよい梨だったので、高く売れるものと、あてにしていました。すると、やぶれた帽子をかぶり、ぼろぼろの衣を着た坊さんが、車のところへ来て、ひとつくださいとたのみました。お百姓は追いはらいましたが、坊さんは行きません。そこでお百姓は怒って、悪口を言いはじめました。坊さんは言いました。「車には何百という梨がある。わたしは、ひとつだけくださいと言っているのだ。それがたいした損になるわけでもない。なぜ急にそんなに怒るのだね」
 
@@ -435,7 +435,7 @@ Note: The axle in China is really a handle, for the little Chinese carts are one
 
 ## 第34話　東方朔
 
-**原文**
+### 原文
 
 Once upon a time there was a man who took a child to a woman in a certain village, and told her to take care of him. Then he disappeared. And because the dawn was just breaking in the sky when the woman took the child into her home, she called him Sky O'Dawn. When the child was three years old, he would often look up to the heavens and talk with the stars. One day he ran away and many months passed before he came home again. The woman gave him a whipping. But he ran away again, and did not return for a year. His foster-mother was frightened, and asked: "Where have you been all year long?" The boy answered: "I only made a quick trip to the Purple Sea. There the water stained my clothes red. So I went to the spring at which the sun turns in, and washed them. I went away in the morning and I came back at noon. Why do you speak about my having been gone a year?"
 
@@ -489,7 +489,7 @@ Then the Emperor looked up towards the skies and sighed: "For eighteen years Sky
 
 Note: The mother of Sky O'Dawn, (Dung Fang So) who makes so mysterious an appearance on earth, according to one tradition, is the third daughter of the Lord of the Heavens. (Comp. Note to No. 16). Dung Fang So is an incarnation of the Wood Star or Star of the Great Year (Jupiter). The King-Father of the East, one of the Five Ancients, is the representative of wood (comp. No. 15). Red chestnuts, like fire-dates, are fruits of the gods, and bestow immortality. Sky O'Dawn was an excellent whistler. Whistling is a famous means of magic among the Taoists. The Emperor Wu of the Han dynasty, was a prince who is reputed to have devoted much attention to the magic arts. He reigned from 140 to 86 B.C. The three-legged crow in the sun is the counterpart of the three-legged ram-toad in the moon. The Red River recalls the Weak River by the Castle of the Queen-Mother of the West.
 
-**訳**
+### 日本語訳
 
 （図版：赤い川を、靴を舟にして渡る青い着物の子ども。うしろに石の橋と楼閣。英文の題は「わたしは靴に乗って水を渡った」。底本90ページの対向（ニューヨーク公共図書館本の画像112）｜file: fig06.jpg）
 
@@ -553,7 +553,7 @@ Note: The mother of Sky O'Dawn, (Dung Fang So) who makes so mysterious an appear
 
 ## 第35話　周の穆王
 
-**原文**
+### 原文
 
 In the days of King Mu of Dschou a magician came out of the uttermost West, who could walk through water and fire, and pass through metal and stone. He could make mountains and rivers change place, shift about cities and castles, rise into emptiness without falling, strike against solid matter without finding it an obstruction; and he knew a thousand transformations in all their inexhaustible variety. And he could not only change the shape of things but he could change men's thoughts. The King honored him like a god, and served him as he would a master. He resigned his own apartments that the magician might be lodged in them, had beasts of sacrifice brought to offer him, and selected sweet singers to give him pleasure. But the rooms in the King's palace were too humble--the magician could not dwell in them; and the King's singers were not musical enough to be allowed to be near him. So King Mu had a new palace built for him. The work of bricklayers and carpenters, of painters and stainers left nothing to be desired with regard to skill. The King's treasury was empty when the tower had reached its full height. It was a thousand fathoms high, and rose above the top of the mountain before the capital. The King selected maidens, the loveliest and most dainty, gave them fragrant essences, had their eyebrows curved in lines of beauty, and adorned their hair and ears with jewels. He garbed them in fine cloth, and with white silks fluttering about them, and had their faces painted white and their eyebrows stained black. He had them put on armlets of precious stones and mix sweet-smelling herbs. They filled the palace and sang the songs of the ancient kings in order to please the magician. Every month the most costly garments were brought him, and every morning the most delicate food. The magician allowed them to do so, and since he had no choice, made the best of it.
 
@@ -577,7 +577,7 @@ And from that day on he was seen no more.
 
 Note: King Mu of Dschou reigned from 1001 to 946 B.C. With his name are associated the stories of the marvelous travels into the land of the far West, and especially to the Queen-Mother (who is identified by some with Juno). The peaches of immortality suggest the apples of the Hesperides. (Comp. with the story of "The Ape Sun Wu Kung.")
 
-**訳**
+### 日本語訳
 
 周の穆王の世に、はるか西の果てから、ひとりの幻術つかいがやってきました。水と火の中を歩き、金物や石を通りぬけることができました。山と川を入れかえ、町や城を動かし、なにもない空へのぼっても落ちず、かたいものにぶつかっても、さまたげられませんでした。数かぎりない、つきることのない、千の変化の術を知っていました。しかも、ものの形を変えるだけでなく、人の思いを変えることもできたのです。王さまは神のようにうやまい、師につかえるようにつかえました。自分の部屋をあけわたして幻術つかいを泊め、供え物の獣を運ばせてささげ、美しい声の歌い手を選んで、楽しませようとしました。けれども、王さまの御殿の部屋は、あまりにみすぼらしくて、幻術つかいには住めませんでした。王さまの歌い手も、そばに近よるのがゆるされるほど、じょうずではありませんでした。そこで穆王は幻術つかいのために、新しい御殿を建てさせました。煉瓦積みも大工も、絵師も塗り師も腕まえにかけては、申し分のない仕事をしました。塔が、いっぱいの高さにとどいたとき、王さまの宝の蔵は、からになりました。それは千尋の高さがあって、都の前の山の頂よりも、もっと高くそびえていました。王さまは、いちばん美しく、いちばんしとやかな娘たちを選び、かおりのよい香料をあたえ、眉を美しい線にえがかせ、髪と耳を宝石で飾りました。上等の布をまとわせ、白い絹をひらひらさせ、顔を白く眉を黒くそめさせました。宝石の腕輪をはめさせ、かおりのよい草をまぜあわせさせました。娘たちは御殿にみちあふれ、幻術つかいを喜ばせようと、いにしえの王たちの歌を歌いました。毎月、このうえなく高価な着物がとどけられ、毎朝、このうえなくおいしい食べ物が運ばれました。幻術つかいは、するにまかせてほかにしかたもないので、それでがまんしていました。
 
@@ -609,7 +609,7 @@ Note: King Mu of Dschou reigned from 1001 to 946 B.C. With his name are associat
 
 ## 第36話　淮南の王
 
-**原文**
+### 原文
 
 The King of Huai Nan was a learned man of the Han dynasty. Since he was of the blood royal the emperor had given him a kingdom in fee. He cultivated the society of scholars, could interpret signs and foretell the future. Together with his scholars he had compiled the book which bears his name.
 
@@ -629,7 +629,7 @@ One of the King's servants, however, followed him to an island in the sea, whenc
 
 Note: The King of Huai Nan was named Liu An. He belonged to the Han dynasty. He dabbled largely in magic, and drew to his court many magicians whose labors are collected in the philosophical work which bears his name. Liu An lived at the time of the Emperor Wu (see No. 34). The latter having no heirs, Liu An entered into a conspiracy which, however, was discovered. As a consequence he killed himself, 122 B.C. Our fairy-tale presents these events in their legendary transformation.
 
-**訳**
+### 日本語訳
 
 淮南王は、漢の世の、学問のある人でした。皇帝と血のつながりがあったので、皇帝から国をあたえられていました。学者たちとまじわるのを好み、しるしを読みといて、先のことを言いあてることができました。学者たちといっしょに、自分の名のついた書物を編みました。
 
@@ -657,7 +657,7 @@ Note: The King of Huai Nan was named Liu An. He belonged to the Han dynasty. He 
 
 ## 第37話　張老
 
-**原文**
+### 原文
 
 Once upon a time there was a man who went by the name of Old Dschang. He lived in the country, near Yangdschou, as a gardener. His neighbor, named Sir We, held an official position in Yangdschou. Sir We had decided that it was time for his daughter to marry, so he sent for a match-maker and commissioned her to find a suitable husband. Old Dschang heard this, and was pleased. He prepared food and drink, entertained the match-maker, and told her to recommend him as a husband. But the old match-maker went off scolding.
 
@@ -705,7 +705,7 @@ When several years had passed he once more came to Yangdschou, and was walking i
 
 Note: The match-maker, according to Chinese custom--and the custom of other oriental peoples--is an absolutely necessary mediator between the two families. There are old women who make their living at this profession.
 
-**訳**
+### 日本語訳
 
 昔、張老という名で通っている男がいました。揚州の近くのいなかで畑を作って野菜を売り、くらしていました。となりに住む韋さんは、揚州で役目についている人でした。韋さんは、もう娘を嫁にやるころだと考えて仲人を呼び、ふさわしい婿をさがしてくれとたのみました。張老はこれを聞いて喜びました。食べ物と飲み物を用意して、仲人をもてなし、自分を婿にすすめてくれと言いました。けれども年よりの仲人は、ぷりぷりして帰ってしまいました。
 
@@ -761,7 +761,7 @@ Note: The match-maker, according to Chinese custom--and the custom of other orie
 
 ## 第38話　情けぶかい仙人
 
-**原文**
+### 原文
 
 Once upon a time there was a man named Du Dsi Tschun. In his youth he was a spendthrift and paid no heed to his property. He was given to drink and idling. When he had run through all his money, his relatives cast him out. One winter day he was walking barefoot about the city, with an empty stomach and torn clothes. Evening came on and still he had not found any food. Without end or aim he wandered about the market place. He was hungry, and the cold seemed well nigh unendurable. So he turned his eyes upward and began to lament aloud.
 
@@ -851,7 +851,7 @@ Du Dsi Tschun saw that the oven had burst, and that instead of the philosopher's
 
 Note: The "pieces of copper" are the ancient Chinese copper coins, with a hole in the middle, usually hung on strings to the number of 500 or 1000. Money had a greater purchasing value in ancient China, however, than in the China of to-day. The "Persian Bazaar": During the reign of the Tang dynasty China maintained an active intercourse with the West, traces of which are at present being investigated in Central Asia. At that time Persian bazaars were no novelty in the city of Si-An-Fu, then the capital. "Herb-oven": a tripod kettle used for brewing the elixir of life, with which the fairies, dragon and tiger (both the last-mentioned star-incarnations) are connected. In order to prepare the elixir the master must have absolute endurance. It is for this reason that he had placed Du Dsi Tschun in his debt by means of kindness. The yellow cap which the master wears is connected with the teachings of the Yellow Ancient (comp. w. No. 15). The "prince of the nether world," Yan Wang, or Yan Lo Wang, is the Indian god Yama. There are in all ten princes of the nether world, of whom the fifth is the highest and most feared. "Obstinacy," literally; his real offense is reticence, or the keeping secret of a thing. This quality belongs to the Yin, the dark or feminine principle, and determines Du Dsi Tschun's reappearance on earth as a woman. "Purple flames rose wildly from the oven": Though Du Dsi Tschun had overcome his other emotions, so that fear and terror did not affect him, love, and love in its highest form, mother-love, still remained in him. This love created the flames which threatened to destroy the building. The highest point in Taoism--as in Buddhism--is, however, the absolute negation of all feeling.
 
-**訳**
+### 日本語訳
 
 昔、杜子春という名の男がいました。若いころは浪費家で財産のことなど、気にもとめませんでした。お酒とぶらぶら遊びとに、ふけっていました。お金をすっかり使いはたすと、親類の者たちは追いだしてしまいました。ある冬の日、からっぽのおなかをかかえ、やぶれた着物を着てはだしで、町を歩いていました。日が暮れても、まだ食べ物は見つかりません。あてもなく市場をさまよっていました。おなかはすくし、寒さは、もうがまんできないほどでした。そこで、天を見あげて、大声でなげきはじめました。
 
@@ -949,7 +949,7 @@ Note: The "pieces of copper" are the ancient Chinese copper coins, with a hole i
 
 ## 第39話　花の精たち
 
-**原文**
+### 原文
 
 Once upon a time there was a scholar who lived retired from the world in order to gain hidden wisdom. He lived alone and in a secret place. And all about the little house in which he dwelt he had planted every kind of flower, and bamboos and other trees. There it lay, quite concealed in its thick grove of flowers. With him he had only a boy servant, who dwelt in a separate hut, and who carried out his orders. He was not allowed to appear before his master unless summoned. The scholar loved his flowers as he did himself. Never did he set his foot beyond the boundaries of his garden.
 
@@ -1017,7 +1017,7 @@ The scholar did as they told him and ate the flowers. And his figure changed and
 
 Note. Salix: the names of the "Flower Elves" are given in the Chinese as family names, whose sound suggests the flower-names without exactly using them. In the translation the play on words is indicated by the Latin names. "Zephyr-aunts": In Chinese the name given the aunt is "Fong," which in another stylization means "wind."
 
-**訳**
+### 日本語訳
 
 昔、かくれた知恵を得ようと、世の中からはなれてくらす、ひとりの学者がいました。人に知られない場所に、ただひとり住んでいました。住んでいる小さな家のまわりには、ありとあらゆる花と竹や、ほかの木を植えていました。家は、びっしりと茂る花の林の中に、すっかりかくれていました。そばには、召し使いの男の子がひとりいるだけで、その子は別の小屋に住み、言いつけをはたしていました。呼ばれなければ、主人の前へ出ることは、ゆるされませんでした。学者は、花を、わが身のように愛していました。庭の境より外へは、一歩も足をふみだしたことがありませんでした。
 
@@ -1093,7 +1093,7 @@ Note. Salix: the names of the "Flower Elves" are given in the Chinese as family 
 
 ## 第40話　五蓮山の霊
 
-**原文**
+### 原文
 
 To the west of the gulf of Kiautschou is the Wu-Lian Mountain, where there are many spirits. Once upon a time a scholar who lived there was sitting up late at night, reading. And, as he stepped out before the house, a storm rose up suddenly, and a monster stretched out his claws and seized him by the hair. And he lifted him up in the air and carried him away. They passed by the tower which looks out to sea, a Buddhist temple in the hills. And in the distance, in the clouds, the scholar saw the figure of a god in golden armor. The figure looked exactly like the image of Weto which was in the tower. In its right hand it held an iron mace, while its left pointed toward the monster, and it looked at it with anger. Then the monster let the scholar fall, right on top of the tower, and disappeared. No doubt the saint in the tower had come to the scholar's aid, because his whole family worshiped Buddha dutifully.
 
@@ -1101,7 +1101,7 @@ When the sun rose the priest came and saw the scholar on his tower. He piled up 
 
 Note: This legend comes from Dschungschong, west of the gulf of Kiautschou. "The tower which looks out to sea," a celebrated tower which gives a view of the ocean. At present the people give this name to the Tsingtau Signal Station. Weto (Sanscrit, Veda), a legendary Boddhisatva, leader of the hosts of the four kings of heaven. His picture, with drawn sword, may be found at the entrance of every Buddhist temple. In China, he is often represented with a mace (symbolizing a thunderbolt) instead of a sword. When this is the case he has probably been confused with Vaisramana.
 
-**訳**
+### 日本語訳
 
 膠州湾の西に、五蓮山があって、そこにはたくさんの霊がいます。昔、そこに住んでいたひとりの学者が、夜おそくまで起きて本を読んでいました。そして家の前へ出たとたん、とつぜん嵐がおこって、一匹の怪物が爪をのばし、学者の髪をつかみました。そして空へ持ちあげて運び去りました。海を見わたす塔のそばを通りました。山の中の、仏教のお寺です。すると遠くの雲の中に、金の鎧を着た神の姿が見えました。その姿は塔にある韋駄天の像と、そっくりでした。右手に鉄の棒を持ち、左手は怪物を指さして、怒った目でにらんでいました。すると怪物は、学者をちょうど塔の真上に落として、消えてしまいました。きっと、学者の一家が、みな熱心に仏さまを拝んでいたので、塔の聖者が助けに来てくれたのでしょう。
 
@@ -1117,7 +1117,7 @@ Note: This legend comes from Dschungschong, west of the gulf of Kiautschou. "The
 
 ## 第41話　蟻の王
 
-**原文**
+### 原文
 
 Once upon a time there was a scholar, who wandered away from his home and went to Emmet village. There stood a house which was said to be haunted. Yet it was beautifully situated and surrounded by a lovely garden. So the scholar hired it. One evening he was sitting over his books, when several hundred knights suddenly came galloping into the room. They were quite tiny, and their horses were about the size of flies. They had hunting falcons and dogs about as large as gnats and fleas.
 
@@ -1143,7 +1143,7 @@ This angered the scholar, and he took his book and struck at them. And they all 
 
 Note: This charming tale is taken from the Tang Dai Tsung Schu.
 
-**訳**
+### 日本語訳
 
 昔、ひとりの学者が家をはなれてさまよい、蟻の村へやってきました。そこに、化け物が出るといわれる家がありました。けれども、よい場所にあって、美しい庭にかこまれていました。そこで学者は、その家を借りました。ある晩、本を前にしてすわっていると、とつぜん数百騎の騎士が、部屋の中へかけこんできました。たいそう小さくて、馬は蠅ほどの大きさでした。蚊や蚤くらいの、狩りの鷹や犬を連れていました。
 
@@ -1177,7 +1177,7 @@ Note: This charming tale is taken from the Tang Dai Tsung Schu.
 
 ## 第42話　小さな猟犬
 
-**原文**
+### 原文
 
 Once upon a time, in the city of Shansi, there lived a scholar who found the company of others too noisy for him. So he made his home in a Buddhist temple. Yet he suffered because there were always so many gnats and fleas in his room that he could not sleep at night.
 
@@ -1195,7 +1195,7 @@ But at any rate none of the vermin had survived it.
 
 Note: This tale is taken from the Liau Dschai ("Strange Stories") of P'u Sung Lang (b. 1622). It is a parallel of the preceding one and shows how the same material returns in a different working-out.
 
-**訳**
+### 日本語訳
 
 昔、山西の町に、人づきあいをさわがしく思う学者が住んでいました。そこで、仏教のお寺をすまいにしていました。けれども、部屋にはいつも、蚊や蚤がたいそうたくさんいて、夜も眠れないので、苦しんでいました。
 
@@ -1221,7 +1221,7 @@ Note: This tale is taken from the Liau Dschai ("Strange Stories") of P'u Sung La
 
 ## 第43話　冬ごもりからさめた竜
 
-**原文**
+### 原文
 
 Once there was a scholar who was reading in the upper story of his house. It was a rainy, cloudy day and the weather was gloomy. Suddenly he saw a little thing which shone like a fire-fly. It crawled upon the table, and wherever it went it left traces of burns, curved like the tracks of a rainworm. Gradually it wound itself about the scholar's book and the book, too, grew black. Then it occurred to him that it might be a dragon. So he carried it out of doors on the book. There he stood for quite some time; but it sat uncurled, without moving in the least.
 
@@ -1233,7 +1233,7 @@ The scholar then returned and looked to see which way the little creature had co
 
 Note: This tale is also from the "Strange Stories." The dragon, head of all scaled creatures and insects, hibernates during the winter according to the Chinese belief. At the time he is quite small. When the first spring storm comes he flies up to the clouds on the lightning. Here the dragon's nature as an atmospheric apparition is expressed.
 
-**訳**
+### 日本語訳
 
 昔、ひとりの学者が、家の二階で本を読んでいました。雨の降る曇った日で、うっとうしい天気でした。ふと見ると、蛍のように光る小さなものがいました。それは机の上にはいあがりましたが、行くさきざきに、みみずのはったあとのように曲がった、焼けこげを残していきました。だんだん学者の本の上にとぐろを巻き、本も黒くなりました。そこで学者は、これは竜かもしれないと思いつきました。そこで、本にのせたまま外へ運びだしました。そこにしばらく立っていましたが、竜はとぐろを巻いたまま、少しも動きませんでした。
 
@@ -1253,7 +1253,7 @@ Note: This tale is also from the "Strange Stories." The dragon, head of all scal
 
 ## 第44話　黄河の霊たち
 
-**原文**
+### 原文
 
 The spirits of the Yellow River are called Dai Wang--Great King. For many hundreds of years past the river inspectors had continued to report that all sorts of monsters show themselves in the waves of the stream, at times in the shape of dragons, at others in that of cattle and horses, and whenever such a creature makes an appearance a great flood follows. Hence temples are built along the river banks. The higher spirits of the river are honored as kings, the lower ones as captains, and hardly a day goes by without their being honored with sacrifices or theatrical performances. Whenever, after a dam has been broken, the leak is closed again, the emperor sends officials with sacrifices and ten great bars of Tibetan incense. This incense is burned in a great sacrificial censer in the temple court, and the river inspectors and their subordinates all go to the temple to thank the gods for their aid. These river gods, it is said, are good and faithful servants of former rulers, who died in consequence of their toil in keeping the dams unbroken. After they died their spirits became river-kings; in their physical bodies, however, they appear as lizards, snakes and frogs.
 
@@ -1307,7 +1307,7 @@ Said the captain: "He is so powerful that he can get to any place, and besides, 
 
 Note: "The Spirits of the Yellow River." The place of the old river-god Ho Be (Count of the Stream), also mentioned in No. 63, has to-day been taken by the Dai Wang in the popular belief. These spirits are thought to have placed many hindrances in the way of the erection of the railroad bridge across the Yellow River. The "spirit-tablet": images of the gods were first introduced in China by the Buddhists. The old custom, which Confucianism and ancestor-worship still follow, holds that the seat of the gods is a small wooden tablet on which the name of the god to be honored is written. Theatrical performances as religious services are as general in China as they were in ancient Greece. Dsiningdschou is a district capital on the Imperial Canal, near the Yellow River.
 
-**訳**
+### 日本語訳
 
 黄河の霊たちは大王と呼ばれています。何百年ものあいだ、川の見まわり役人たちは、川の波の中に、いろいろな怪物があらわれると報告してきました。あるときは竜の姿で、あるときは牛や馬の姿で出てきて、そういう生き物があらわれると、かならず大水になるというのです。そこで、川の岸には廟が建てられています。位の高い川の霊は王として、位の低い霊は将軍としてあがめられ、供え物やお芝居で敬われない日は、ほとんど一日もありません。堤が切れて、その切れ目がまたふさがれるたびに、皇帝は、供え物と、十本の大きなチベットの香とを持たせて、役人をつかわします。この香は、廟の庭の、大きな供養の香炉でたかれます。見まわり役人も、その下で働く者たちも、のこらず廟へ行って、神々の助けにお礼を言います。言いつたえによると、この川の神々は、昔の君主の、善良で忠実な家来で、堤を守ろうとして骨折ったために死んだ人たちなのです。死んでから、その霊は川の王になりました。けれども、目に見える体としては、とかげや、蛇や、蛙の姿であらわれます。
 
@@ -1369,7 +1369,7 @@ Note: "The Spirits of the Yellow River." The place of the old river-god Ho Be (C
 
 ## 第45話　竜の姫
 
-**原文**
+### 原文
 
 In the Sea of Dungting there is a hill, and in that hill there is a hole, and this hole is so deep that it has no bottom.
 
@@ -1421,7 +1421,7 @@ In the dragon-castle the messengers had enjoyed dainty fare, which tasted like f
 
 Note: As regards the Dragon-King of the Eastern Sea, see Nos. 18 and 74. The pearl under the dragon's chin comes from Dschuang Dsi. With regard to So Pi-Lo and Lo-Dsi-Tschun, see No. 46.
 
-**訳**
+### 日本語訳
 
 （図版：水の底へもぐる漁師の少年と、玉をかかえて眠る黒い竜。英文の題は「漁師の少年が水にもぐり、黒い竜のあごの下から真珠を取ってきた」。底本138ページの対向（カリフォルニア大学本の画像162）｜file: fig07.jpg）
 
@@ -1483,7 +1483,7 @@ Note: As regards the Dragon-King of the Eastern Sea, see Nos. 18 and 74. The pea
 
 ## 第46話　危急の助け
 
-**原文**
+### 原文
 
 Some twenty miles east of Gingdschou lies the Lake of the Maidens. It is several miles square and surrounded on all sides by thick green thickets and tall forests. Its waters are clear and dark-blue. Often all kinds of wondrous creatures show themselves in the lake. The people of the vicinity have erected a temple there for the Dragon Princess. And in times of drought all make pilgrimage there to offer up prayers.
 
@@ -1519,7 +1519,7 @@ That same day one of his officers was out walking. Suddenly he saw a heavy cloud
 
 Note: The expression: "Dschou Bau took the blame upon himself" is explained by the fact that the territorial mandarin is responsible for his district, just as the emperor is for the whole empire. Since extraordinary natural phenomena are the punishment of heaven, their occurrence supposed the guilt of man. This train of thought is in accord with the idea, as in this case, that differences occurring among the spirits of the air lead to misfortune, since where virtue is in the ascendant in the mortal world, the spirits are prevented from giving way to such demonstrations. "Drums and kettledrums sounded together": the kettledrums sounded the attack, and the drums the retreat. The simultaneous sounding of both signals was intended to throw the enemy's army into disorder.
 
-**訳**
+### 日本語訳
 
 涇州から東へ二十マイルほどのところに、娘たちの湖があります。何マイル四方もあってまわりをぐるりと、緑のびっしり茂ったやぶと、高い森とにかこまれています。水はすんで濃い青色をしています。湖の中には、よく、いろいろなふしぎな生き物が姿を見せます。近くの人々は、そこに竜の姫のための廟を建てました。日照りのときには、みんなでおまいりに行ってお祈りをします。
 
@@ -1563,7 +1563,7 @@ Note: The expression: "Dschou Bau took the blame upon himself" is explained by t
 
 ## 第47話　捨てられた姫
 
-**原文**
+### 原文
 
 At the time that the Tang dynasty was reigning there lived a man named Liu I, who had failed to pass his examinations for the doctorate. So he traveled home again. He had gone six or seven miles when a bird flew up in a field, and his horse shied and ran ten miles before he could stop him. There he saw a woman who was herding sheep on a hillside. He looked at her and she was lovely to look upon, yet her face bore traces of hidden grief. Astonished, he asked her what was the matter.
 
@@ -1699,7 +1699,7 @@ His cousin, however, retired from the world, and fifty years later, and when he 
 
 Note: The outcast princess is represented as "herding sheep." In Chinese the word sheep is often used as an image for clouds. (Sheep and goats are designated by the same word in Chinese.) Tsian Tang is the name of a place used for the name of the god of that place. The deluge is the flood which the great Yu regulated as minister of the Emperor Yau. It is here represented in an exaggerated sense, as a deluge.
 
-**訳**
+### 日本語訳
 
 唐の王朝が世を治めていたころ、柳毅という名の男がいました。進士の試験に落ちたので、また家へ帰るところでした。六、七マイル行ったとき、畑から鳥が一羽飛びたち、馬がおどろいて、十マイルも走ってから、やっととまりました。見るとそこに山の斜面で羊の番をしている、ひとりの女の人がいました。よく見ると、それは美しい人でしたが、顔には人知れぬ悲しみのあとがありました。柳毅はふしぎに思って、どうしたのかとたずねました。
 
@@ -1845,7 +1845,7 @@ Note: The outcast princess is represented as "herding sheep." In Chinese the wor
 
 ## 第48話　狐火
 
-**原文**
+### 原文
 
 Once upon a time there was a strong young farmer who came home late one evening from market. His way led him past the gardens of a wealthy gentleman, in which stood a number of tall buildings. Suddenly he saw something shining floating in the air inside the gardens, something which glowed like a ball of crystal. He was astonished, and climbed the wall around the gardens, but there was not a human being in sight; all he saw was, at a distance, something which appeared to be a dog, looking up at the moon. And whenever it blew its breath out a ball of fire came out of its mouth, and rose to the moon. And whenever it drew its breath in the ball sank down again, and it caught it in its jaws. And so it went on without a stop. Then the farmer realized that it was a fox, who was preparing the elixir of life. He hid in the grass and waited until the ball of fire came down again, at about the height of his own head. Then he stepped hastily from his hiding-place, took it away and at once swallowed it. And he could feel it glow as it passed down his throat into his stomach. When the fox saw what had happened he grew angry. He looked furiously at the farmer, but feared his strength. For this reason he did not dare attack him, but went angrily on his way.
 
@@ -1857,7 +1857,7 @@ Then the man knew what had happened, but the fox was gone.
 
 Note: The thought underlying the story is the belief that the fox prepares the elixir of life out of his own breath, which he allows to rise to the moon. If a thief can rob him of the elixir he gains supernatural powers.
 
-**訳**
+### 日本語訳
 
 昔、力の強い、若いお百姓がいてある晩おそく、市場から帰ってきました。帰り道は、金持ちの旦那の庭園のそばを通っていて、その中には、高い建物がいくつも立っていました。ふと見ると、庭園の中の空に、なにか光るものがうかんでいました。水晶の玉のように、赤々と光っていました。お百姓はふしぎに思って、庭園の塀によじのぼりましたが、人の姿はありません。ただ、遠くのほうに、犬のようなものがいて、月を見あげているのが見えました。それが息をはきだすたびに、口から火の玉が出て、月のほうへのぼっていきます。息を吸いこむたびに、火の玉は、またおりてきてそれを口でうけとめるのです。こうして休みなしにつづけていました。そこでお百姓は、これは不老不死の薬を作っている狐だと、気がつきました。草の中にかくれて、火の玉が、ちょうど自分の頭くらいの高さまで、おりてくるのを待ちました。それから、かくれ場所からさっと出て火の玉をうばい、すぐに飲みこんでしまいました。のどを通っておなかへ落ちていくとき、かっかと熱いのが分かりました。狐はこのありさまを見ると、怒りました。お百姓をにらみつけましたが、その力がおそろしかったので、おそいかかる勇気はなくぷりぷりしながら、行ってしまいました。
 

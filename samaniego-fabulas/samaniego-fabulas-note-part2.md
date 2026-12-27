@@ -40,7 +40,7 @@
 
 （図版：木の実を手にして座る猿。底本113ページ｜file: fig083.jpg）
 
-**原文**
+### 原文
 
 LIBRO CUARTO
 FÁBULA PRIMERA
@@ -91,7 +91,7 @@ Miro con desconfianza,
 Porque aprendo en la Mona
 Cuánto el ciego amor propio nos engaña.
 
-**訳**
+### 日本語訳
 
 作者からおのれの詩へ
 
@@ -143,7 +143,7 @@ Cuánto el ciego amor propio nos engaña.
 
 ### ろばとユピテル（第四の書 2）
 
-**原文**
+### 原文
 
 FÁBULA II
 EL ASNO Y JÚPITER
@@ -184,7 +184,7 @@ Remo, espada, cayado, esteva y pluma.
 ¿Pues á qué estado el hombre llama bueno?
 Al propio nunca, pero sí al ajeno.
 
-**訳**
+### 日本語訳
 
 「わからない。ひとかけらでも
 分別のあるろばが、
@@ -233,7 +233,7 @@ Al propio nunca, pero sí al ajeno.
 
 ### 猟師と鷓鴣（第四の書 3）
 
-**原文**
+### 原文
 
 FÁBULA III
 EL CAZADOR Y LA PERDIZ,
@@ -254,7 +254,7 @@ Muere, y paga la pena de traidora.
 La perdiz fué bien muerta, no es dudable;
 La traición, aun soñada, es detestable.
 
-**訳**
+### 日本語訳
 
 恋の呼び声に誘われた鷓鴣が、
 とうとう網にかかってしまった。
@@ -279,7 +279,7 @@ La traición, aun soñada, es detestable.
 
 （図版：重い薪を下ろした老人と、外套をまとった骸骨の死神。底本118ページ｜file: fig085.jpg）
 
-**原文**
+### 原文
 
 FÁBULA IV
 EL VIEJO Y LA MUERTE
@@ -304,7 +304,7 @@ Que aun en la situación más lamentable,
 Es la vida del hombre siempre amable:
 El Viejo de la leña nos la dice.
 
-**訳**
+### 日本語訳
 
 山あいの険しい道を、
 あちらの岩、こちらの岩につまずきながら、
@@ -329,7 +329,7 @@ El Viejo de la leña nos la dice.
 
 ### 病人と医者（第四の書 5）
 
-**原文**
+### 原文
 
 FÁBULA V
 EL ENFERMO Y EL MÉDICO
@@ -350,7 +350,7 @@ Aconseja en el tiempo conveniente;
 Que es hacer de la ciencia vano alarde,
 Dar el consejo cuando llega tarde.
 
-**訳**
+### 日本語訳
 
 哀れな病人が死にかけていると、
 うるさい医者がこう言った。
@@ -375,7 +375,7 @@ Dar el consejo cuando llega tarde.
 
 （図版：葡萄棚の下に集まる、人の服を着た狐と鳥たち。底本121ページ｜file: fig087.jpg）
 
-**原文**
+### 原文
 
 FÁBULA VI
 LA ZORRA Y LAS UVAS
@@ -396,7 +396,7 @@ Si te se frustra, Fabio, algún intento
 Aplica bien el cuento,
 Y dí, No están maduras, frescamente.
 
-**訳**
+### 日本語訳
 
 世に言われるところでは、正午もすぎたころ、
 朝から何も食べない狐が狩りをしていた。
@@ -429,7 +429,7 @@ Y dí, No están maduras, frescamente.
 
 （図版：葡萄の葉かげに隠れる鹿。底本123ページ｜file: fig089.jpg）
 
-**原文**
+### 原文
 
 FÁBULA VII
 LA CIERVA Y LA VIÑA
@@ -458,7 +458,7 @@ El justo cielo á la Cierva ingrata.
 ¿Mas qué puede esperar el que maltrata
 Al mismo que le está dando la vida?
 
-**訳**
+### 日本語訳
 
 敵の狩人から逃げる
 足の速い雌鹿が、
@@ -491,7 +491,7 @@ Al mismo que le está dando la vida?
 
 （図版：聖遺物を背負うろばに、ひざまずく人々。底本125ページ｜file: fig091.jpg）
 
-**原文**
+### 原文
 
 FÁBULA VIII
 EL ASNO CARGADO DE RELIQUIAS
@@ -518,7 +518,7 @@ Tema encontrar tal vez con quien le diga:
 Señor jumento, no se engría tanto,
 Que si besan la peana, es por el santo.
 
-**訳**
+### 日本語訳
 
 聖遺物を背に積んだ
 一頭のろばが、人々の拝礼を受けていた、
@@ -549,7 +549,7 @@ Que si besan la peana, es por el santo.
 
 （図版：荷を解かれて倒れたらばと、介抱する人。底本127ページ｜file: fig093.jpg）
 
-**原文**
+### 原文
 
 FÁBULA IX
 LOS DOS MACHOS
@@ -572,7 +572,7 @@ Si á estos riesgos exponen en el mundo
 Las riquezas, no quiero, á fe de Macho,
 Dinero, cascabeles, ni penacho.
 
-**訳**
+### 日本語訳
 
 二頭の騾馬が旅をしていた。先の一頭は
 金を積み、
@@ -607,7 +607,7 @@ Dinero, cascabeles, ni penacho.
 
 （図版：銃を構える猟師と、獲物を追う犬。底本129ページ｜file: fig095.jpg）
 
-**原文**
+### 原文
 
 FÁBULA X
 EL CAZADOR Y EL PERRO
@@ -640,7 +640,7 @@ Si no he de conseguir cosa ninguna?
 Es ladrar á la luna
 El alegar servicios al ingrato.
 
-**訳**
+### 日本語訳
 
 ムスタファは老いた犬、
 大物狩りに鍛えられた猟犬で、
@@ -673,7 +673,7 @@ El alegar servicios al ingrato.
 
 ### 亀と鷲（第四の書 11）
 
-**原文**
+### 原文
 
 FÁBULA XI
 LA TORTUGA Y EL ÁGUILA
@@ -702,7 +702,7 @@ Se la deja caer, y se revienta.
 Para que así escarmiente
 Quien desprecia el consejo del prudente.
 
-**訳**
+### 日本語訳
 
 一匹の亀が、一羽の鷲に頼んだ、
 飛び方を教えてください、と。こう言って。
@@ -735,7 +735,7 @@ Quien desprecia el consejo del prudente.
 
 （図版：縄にかかった獅子と、小さな鼠たち。底本132ページ｜file: fig097.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XII
 EL LEÓN Y EL RATÓN
@@ -762,7 +762,7 @@ Para los infelices ser piadoso:
 Tal vez se puede ver necesitado
 Del auxilio de aquel más desdichado.
 
-**訳**
+### 日本語訳
 
 小さな鼠が捕らえられていた、
 獅子の爪のあいだに。この不幸せ者が
@@ -801,7 +801,7 @@ Del auxilio de aquel más desdichado.
 
 （図版：猟師を見て跳びあがる兎と、水に飛びこむ蛙。底本134ページ｜file: fig099.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XIII
 LAS LIEBRES Y LAS RANAS
@@ -820,7 +820,7 @@ Conocieron sin más su desatino.
 Así la suerte adversa es tolerable,
 Comparada con otra miserable.
 
-**訳**
+### 日本語訳
 
 大きな物音におびえた兎たちが、
 いっせいに駆けだして、口々に言った。
@@ -843,7 +843,7 @@ Comparada con otra miserable.
 
 （図版：木の上の雄鶏と、下から話しかける狐。底本136ページ｜file: fig101.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XIV
 EL GALLO Y EL ZORRO
@@ -882,7 +882,7 @@ El astuto engañador:
 Á un engaño hay otro engaño,
 Á un pícaro otro mayor.
 
-**訳**
+### 日本語訳
 
 たいそう分別のある雄鶏が、
 年を重ね、蹴爪も固く、
@@ -921,7 +921,7 @@ El astuto engañador:
 
 ### 獅子と山羊（第四の書 15）
 
-**原文**
+### 原文
 
 FÁBULA XV
 EL LEÓN Y LA CABRA
@@ -948,7 +948,7 @@ Y él se fué sin replicar palabra.
 Lo paga la infeliz con el pellejo,
 Si toma sin examen el consejo.
 
-**訳**
+### 日本語訳
 
 獅子の旦那が、犬のようにうろつき回っていた、
 谷から山へ、森から丘へと。
@@ -985,7 +985,7 @@ Si toma sin examen el consejo.
 
 （図版：森で斧をふるう男と木々。底本139ページ｜file: fig102.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XVI
 LA HACHA Y EL MANGO
@@ -1004,7 +1004,7 @@ Y mientras los mejores elegía,
 Dijo la triste Encina al Fresno: Amigo,
 ¡Infeliz del que ayuda á su enemigo!
 
-**訳**
+### 日本語訳
 
 森にいた男が、手もとの斧に
 柄がないので、
@@ -1025,7 +1025,7 @@ Dijo la triste Encina al Fresno: Amigo,
 
 ### 豹と羊飼いたち（第四の書 17）
 
-**原文**
+### 原文
 
 FÁBULA XVII
 LA ONZA Y LOS PASTORES
@@ -1068,7 +1068,7 @@ Que me ofendieron, no á mis bienhechores.
 Quien hace agravios, tema la venganza:
 Quien hace bien, al fin el premio alcanza.
 
-**訳**
+### 日本語訳
 
 うっかりした豹が、罠に
 みじめに落ちこんだ。
@@ -1115,7 +1115,7 @@ Quien hace bien, al fin el premio alcanza.
 
 （図版：額に入れた孔雀の絵の前に座る絵描き。底本143ページ｜file: fig105.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XVIII
 EL GRAJO VANO
@@ -1128,7 +1128,7 @@ Todos le pican, burlan, y lo envían,
 ¿Cuánto ha que repetimos este cuento,
 Sin que haya en los plagiarios escarmiento?
 
-**訳**
+### 日本語訳
 
 孔雀の羽根で
 烏が身を飾り、もったいぶって、威勢よく
@@ -1149,7 +1149,7 @@ Sin que haya en los plagiarios escarmiento?
 
 ### 男と鼬（第四の書 19）
 
-**原文**
+### 原文
 
 FÁBULA XIX
 EL HOMBRE Y LA COMADREJA
@@ -1174,7 +1174,7 @@ Vender como fineza lo que ha hecho
 Sin mirar á más fin que á su provecho,
 Sabra que hay en el mundo quien lo entienda.
 
-**訳**
+### 日本語訳
 
 一匹の鼬が、
 自分を捕らえた男にこう言っていた。
@@ -1203,7 +1203,7 @@ Sabra que hay en el mundo quien lo entienda.
 
 （図版：丘の上から見おろす、鼠と鼬の合戦。底本145ページ｜file: fig106.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XX
 BATALLA DE LAS COMADREJAS Y LOS RATONES
@@ -1240,7 +1240,7 @@ Sus rayos á la tierra,
 Antes que á las cabañas,
 Á los palacios y á las torres llegan.
 
-**訳**
+### 日本語訳
 
 負けいくさの鼠たちが、
 大急ぎで逃げていた、
@@ -1279,7 +1279,7 @@ Antes que á las cabañas,
 
 （図版：獅子の顔。底本147ページ｜file: fig107.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XXI
 EL LEÓN Y LA RANA
@@ -1304,7 +1304,7 @@ El charlatán con su manía loca;
 ¿Mas qué logra, si al fin verá el prudente,
 Que no es sino una Rana, todo boca?
 
-**訳**
+### 日本語訳
 
 ある暗く静かな夜、
 恐ろしい獅子が、
@@ -1341,7 +1341,7 @@ Que no es sino una Rana, todo boca?
 
 （図版：牛小屋で話す牧夫たちと、藁かげの鹿。底本149ページ｜file: fig109.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XXII
 EL CIERVO Y LOS BUEYES
@@ -1384,7 +1384,7 @@ Se celebró la fiesta de matanza.
 Esto quiere decir, que el Amo bueno
 No se debe fiar del ojo ajeno.
 
-**訳**
+### 日本語訳
 
 命もあやうく、
 一頭の鹿が狩りの追い手を逃れ、
@@ -1431,7 +1431,7 @@ No se debe fiar del ojo ajeno.
 
 （図版：帆を張って進む大型帆船。底本152ページ｜file: fig111.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XXIII
 LOS NAVEGANTES
@@ -1448,7 +1448,7 @@ Tanto en la tempestad como en bonanza;
 Pues sabe que lo malo y que lo bueno
 Está sujeto á súbita mudanza.
 
-**訳**
+### 日本語訳
 
 悲しい旅の客たちが泣いていた、
 哀れな船が、
@@ -1469,7 +1469,7 @@ Está sujeto á súbita mudanza.
 
 （図版：着飾った女と、犬の顔をした紳士。底本154ページ｜file: fig113.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XXIV
 EL TORRENTE Y EL RÍO
@@ -1506,7 +1506,7 @@ De designios secretos,
 Que el ruidoso aparato,
 Si no se desvanece, anuncia el riesgo.
 
-**訳**
+### 日本語訳
 
 そびえる山から
 なだれ落ちる急流が、
@@ -1545,7 +1545,7 @@ Si no se desvanece, anuncia el riesgo.
 
 （図版：病の獅子王の寝台を囲む獣たち。底本156ページ｜file: fig114.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XXV
 EL LEÓN, EL LOBO Y LA ZORRA
@@ -1606,7 +1606,7 @@ Lleguen á la privanza, en hora buena;
 Mas labren su fortuna
 Sin cimentarla en la desgracia ajena.
 
-**訳**
+### 日本語訳
 
 震え、病み、
 年の力に押されて、一頭の獅子がいた。
@@ -1679,7 +1679,7 @@ Sin cimentarla en la desgracia ajena.
 
 （図版：梁からぶらさがる猫と、下に集まる鼠たち。底本159ページ｜file: fig116.jpg）
 
-**原文**
+### 原文
 
 LIBRO QUINTO
 FÁBULA PRIMERA
@@ -1733,7 +1733,7 @@ Que puede algnas veces
 El huir de sus trazas y dobleces,
 Valernos nada menos que la vida.
 
-**訳**
+### 日本語訳
 
 マラマキスという大猫が、
 鼻は低いが、嗅ぎつける力は遠くまで届くのが、
@@ -1788,7 +1788,7 @@ Valernos nada menos que la vida.
 
 ### ろばと狼（第五の書 2）
 
-**原文**
+### 原文
 
 FÁBULA II
 EL ASNO Y EL LOBO
@@ -1827,7 +1827,7 @@ En mi oficio de Lobo carnicero;
 Hablemos en razón: no tiene juicio
 Quien deja el propio por ajeno oficio.
 
-**訳**
+### 日本語訳
 
 足の悪いろばが、狩りをする狼に
 追われているのに気づき、逃げられないと見て、
@@ -1870,7 +1870,7 @@ Quien deja el propio por ajeno oficio.
 
 （図版：荷車を引く馬と、連れの男。底本164ページ｜file: fig119.jpg）
 
-**原文**
+### 原文
 
 FÁBULA III
 EL ASNO Y EL CABALLO
@@ -1899,7 +1899,7 @@ Y él, cuando tú las tengas, déte ayuda.
 Si no lo hacéis así, temed sin duda
 Que seréis el Caballo y el Pollino.
 
-**訳**
+### 日本語訳
 
 どこへ行くのか確かなことは知らないが、
 馬とろばとが連れだって歩いていた。
@@ -1940,7 +1940,7 @@ Que seréis el Caballo y el Pollino.
 
 （図版：樫の木の下で空を見あげる農夫。底本166ページ｜file: fig121.jpg）
 
-**原文**
+### 原文
 
 FÁBULA IV
 EL LABRADOR Y LA PROVIDENCIA
@@ -1985,7 +1985,7 @@ Todo está repartido;
 Preso el pez en su concha,
 Y libre por el aire el pajarillo.
 
-**訳**
+### 日本語訳
 
 疲れた農夫が
 焼けつく夏に、
@@ -2034,7 +2034,7 @@ Y libre por el aire el pajarillo.
 
 （図版：獅子の皮をはがされるろばと、農夫たち。底本169ページ｜file: fig123.jpg）
 
-**原文**
+### 原文
 
 FÁBULA V
 EL ASNO VESTIDO DE LEÓN
@@ -2059,7 +2059,7 @@ De andar con el disfraz de caballero,
 A vueltas del vestido y el sombrero;
 Que le han de ver la punta de la oreja.
 
-**訳**
+### 日本語訳
 
 一頭のろばが、
 大きな獅子の皮で姿を変えて歩き回った。
@@ -2088,7 +2088,7 @@ Que le han de ver la punta de la oreja.
 
 （図版：井戸のそばで鶏を抱いて座る男。底本171ページ｜file: fig125.jpg）
 
-**原文**
+### 原文
 
 FÁBULA VI
 LA GALLINA DE LOS HUEVOS DE ORO
@@ -2111,7 +2111,7 @@ Cuando se contemplaban ya marqueses,
 Contando sus millones,
 Se vieron en la calle sin calzones!
 
-**訳**
+### 日本語訳
 
 昔、一羽の鶏がいて、
 毎日ひとつずつ、飼い主に金の卵を産んでいた。
@@ -2144,7 +2144,7 @@ Se vieron en la calle sin calzones!
 
 ### 蟹（第五の書 7）
 
-**原文**
+### 原文
 
 FÁBULA VII
 LOS CANGREJOS
@@ -2195,7 +2195,7 @@ Cuando ellos no sabían ser la norma.
 Y es así, que la fuerza de las leyes
 Suele ser el ejemplo de los reyes.
 
-**訳**
+### 日本語訳
 
 いちばん権威のある、いちばん年寄りの
 蟹たちが集まって、
@@ -2246,7 +2246,7 @@ Suele ser el ejemplo de los reyes.
 
 ### 渇いた蛙（第五の書 8）
 
-**原文**
+### 原文
 
 FÁBULA VIII
 LAS RANAS SEDIENTAS
@@ -2279,7 +2279,7 @@ Entra en la nasa el pez incautamente;
 El pájaro sencillo en la red queda;
 ¡Y en qué lazos el hombre no se enreda!
 
-**訳**
+### 日本語訳
 
 いっしょに暮らす二匹の蛙が、
 焼けつく夏に
@@ -2316,7 +2316,7 @@ El pájaro sencillo en la red queda;
 
 （図版：木の上の烏に、切り株の上から話しかける狐。底本177ページ｜file: fig128.jpg）
 
-**原文**
+### 原文
 
 FÁBULA IX
 EL CUERVO Y EL ZORRO
@@ -2357,7 +2357,7 @@ Mientras digiero el queso.
 Quien oye aduladores,
 Nunca espere otro premio.
 
-**訳**
+### 日本語訳
 
 一本の木の枝の上に、
 得意満面、大喜びで、
@@ -2406,7 +2406,7 @@ Nunca espere otro premio.
 
 ### 足の悪い男と悪たれ（第五の書 10）
 
-**原文**
+### 原文
 
 FÁBULA X
 UN COJO Y UN PICARÓN
@@ -2432,7 +2432,7 @@ Porque al hombre sólo afrenta,
 Lo que supo merecer,
 Padecer.
 
-**訳**
+### 日本語訳
 
 足の悪い善良な男を、無作法な者が
 あつかましくも侮辱した。
@@ -2460,7 +2460,7 @@ Padecer.
 
 （図版：泥にはまった車の前に立つ荷車引き。底本180ページ｜file: fig129.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XI
 EL CARRETERO Y HÉRCULES
@@ -2479,7 +2479,7 @@ Salió Juan con su carro del suceso.
 Si haces lo que estuviese de tu parte,
 Pide al cielo favor: ha de ayudarte.
 
-**訳**
+### 日本語訳
 
 ぬかるみに
 フアン・レガーニャの荷車がはまりこんだ。
@@ -2498,7 +2498,7 @@ Pide al cielo favor: ha de ayudarte.
 
 ### 狐と山羊（第五の書 12）
 
-**原文**
+### 原文
 
 FÁBULA XII
 LA ZORRA Y EL CHIBO
@@ -2523,7 +2523,7 @@ Quedó el pobre atollado: cosa dura!
 Cuando el hombre, aun á costa de su amigo,
 Del peligro mayor salir procura?
 
-**訳**
+### 日本語訳
 
 狐が狩りをしていた。
 子兎を追い、
@@ -2560,7 +2560,7 @@ Del peligro mayor salir procura?
 
 （図版：裁判官姿の猿の前で争う狼と狐。底本183ページ｜file: fig131.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XIII
 EL LOBO, LA ZORRA Y EL MONO JUEZ
@@ -2577,7 +2577,7 @@ La dijo el docto Mono con malicia.
 Al perverso su fama le condena,
 Aun cuando alguna vez pida justicia.
 
-**訳**
+### 日本語訳
 
 狼が、ずる賢い狐に物を盗まれたと
 訴え出た。
@@ -2596,7 +2596,7 @@ Aun cuando alguna vez pida justicia.
 
 （図版：空を見あげて勝ち誇る雄鶏と、倒れた相手。底本184ページ｜file: fig132.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XIV
 LOS DOS GALLOS
@@ -2613,7 +2613,7 @@ Sirva también el ejemplo á los mortales
 Que se juzgan exentos de los males,
 Cuando se ven en próspera bonanza.
 
-**訳**
+### 日本語訳
 
 競争相手を負かした一羽の雄鶏は、
 雌鶏たちのあいだで勝ち誇り、
@@ -2630,7 +2630,7 @@ Cuando se ven en próspera bonanza.
 
 ### 猿と狐（第五の書 15）
 
-**原文**
+### 原文
 
 FÁBULA XV
 LA MONA Y LA ZORRA
@@ -2655,7 +2655,7 @@ Sea para pedir al avariento,
 Este será de superior talento
 Para negarse á dar, de lo sobrado.
 
-**訳**
+### 日本語訳
 
 ある日、猿が
 狐を訪ねてきて、
@@ -2684,7 +2684,7 @@ Para negarse á dar, de lo sobrado.
 
 （図版：床にうずくまる猫娘と、寝台のそばの男。底本187ページ｜file: fig134.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XVI
 LA GATA MUJER
@@ -2715,7 +2715,7 @@ Inconstante nos mude la Fortuna,
 La propensión del natural es una
 En todo estado, y más con la costumbre.
 
-**訳**
+### 日本語訳
 
 美しいサパキルダは
 乙女の猫で、
@@ -2758,7 +2758,7 @@ En todo estado, y más con la costumbre.
 
 （図版：洞穴の前で雌獅子に説く熊。底本189ページ｜file: fig136.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XVII
 LA LEONA Y EL OSO
@@ -2789,7 +2789,7 @@ Que de esta ley una excepción merece.
 Así nos conformamos con la pena,
 No cuando es propia, si cuando es ajena.
 
-**訳**
+### 日本語訳
 
 暗く静かな森の中で、
 夜のさなかに響きわたる
@@ -2824,7 +2824,7 @@ No cuando es propia, si cuando es ajena.
 
 （図版：門のそばに座る犬。底本191ページ｜file: fig138.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XVIII
 EL LOBO Y EL PERRO FLACO
@@ -2873,7 +2873,7 @@ Que es de mayor aprecio
 Un pájaro en la mano,
 Que por el aire ciento.
 
-**訳**
+### 日本語訳
 
 村から離れたところで
 犬が狩りをしていた。
@@ -2924,7 +2924,7 @@ Que por el aire ciento.
 
 ### 羊と鹿（第五の書 19）
 
-**原文**
+### 原文
 
 FÁBULA XIX
 LA OVEJA Y EL CIERVO
@@ -2945,7 +2945,7 @@ Antes de dar prestado se examina,
 Será menor, sin otra medicina,
 La peste de los malos pagadores.
 
-**訳**
+### 日本語訳
 
 麦を一枡、
 鹿が羊に借りたいと言って、こう話した。
@@ -2966,7 +2966,7 @@ La peste de los malos pagadores.
 
 ### 振り分け袋（第五の書 20）
 
-**原文**
+### 原文
 
 FÁBULA XX
 LA ALFORJA
@@ -2978,7 +2978,7 @@ Esto hacen todos;
 Así ven los ajenos,
 Mas no los propios.
 
-**訳**
+### 日本語訳
 
 肩にかけた振り分け袋に
 悪徳を入れて歩く。
@@ -3000,7 +3000,7 @@ Mas no los propios.
 
 （図版：子どもに棒で追われるろば。底本196ページ｜file: fig140.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XXI
 EL ASNO INFELIZ
@@ -3019,7 +3019,7 @@ Al son de su pellejo vaqueteado.
 Quien por su mala estrella es infelice,
 Aun muerto lo será: Fedro lo dice.
 
-**訳**
+### 日本語訳
 
 私の知っているろばは、
 たいそう満足して死んでいった。
@@ -3038,7 +3038,7 @@ Aun muerto lo será: Fedro lo dice.
 
 ### 猪と狐（第五の書 22）
 
-**原文**
+### 原文
 
 FÁBULA XXII
 EL JABALÍ Y LA ZORRA
@@ -3055,7 +3055,7 @@ Que en la paz se prepara el buen guerrero,
 Así como en la calma el marinero,
 Y que vale por dos el prevenido.
 
-**訳**
+### 日本語訳
 
 一頭の猪が、樫の幹で
 恐ろしい牙を研いでいた。
@@ -3072,7 +3072,7 @@ Y que vale por dos el prevenido.
 
 ### 犬と鰐（第五の書 23）
 
-**原文**
+### 原文
 
 FÁBULA XXIII
 EL PERRO Y EL COCODRILO
@@ -3089,7 +3089,7 @@ Yo venero su sentir
 En esto de no seguir 
 Del enemigo el consejo.
 
-**訳**
+### 日本語訳
 
 犬がナイル川で水を飲みながら、
 同時に走っていた。
@@ -3114,7 +3114,7 @@ Del enemigo el consejo.
 
 ### 鼬と鼠（第五の書 24）
 
-**原文**
+### 原文
 
 FÁBULA XXIV
 LA COMADREJA Y LOS RATONES
@@ -3151,7 +3151,7 @@ Es un feliz ingenio interesante:
 Y al ver lo que pasó á la Comadreja,
 ¿Quién no aguzará el suyo en adelante?
 
-**訳**
+### 日本語訳
 
 弱ってやせた一匹の鼬が、
 もうすっかり年老いて、
@@ -3192,7 +3192,7 @@ Y al ver lo que pasó á la Comadreja,
 
 （図版：散歩しながら話す、紳士姿の狼と犬。底本201ページ｜file: fig142.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XXV
 EL LOBO Y EL PERRO
@@ -3261,7 +3261,7 @@ Aunque tú comas tan glotonamente,
 Pan, tajadas y huesos, porque al cabo
 No hay bocado en sazón para un esclavo.
 
-**訳**
+### 日本語訳
 
 食べ物を探して
 たいそうやせて、たいそう飢えた狼が歩いていた。
@@ -3340,7 +3340,7 @@ No hay bocado en sazón para un esclavo.
 
 （図版：書物を手にした哲学者の半身像。底本204ページ｜file: fig143.jpg）
 
-**原文**
+### 原文
 
 LIBRO SEXTO
 FÁBULA PRIMERA
@@ -3440,7 +3440,7 @@ Así quien sus verdades examina
 Con la meditación y la experiencia,
 Llegará á conocer virtud y ciencia.
 
-**訳**
+### 日本語訳
 
 さわがしい人々の里を離れて、
 ひとりの老いた羊飼いが小屋に暮らしていた。
@@ -3549,7 +3549,7 @@ Llegará á conocer virtud y ciencia.
 
 ### 男と幽霊（第六の書 2）
 
-**原文**
+### 原文
 
 FÁBULA II
 EL HOMBRE Y LA FANTASMA
@@ -3612,7 +3612,7 @@ Digo que es un solemne majadero
 Todo aquel que pretende
 Vivir en este mundo sin su duende.
 
-**訳**
+### 日本語訳
 
 身持ちの悪い若者が、
 恥ずべきありさまに陥って、
@@ -3685,7 +3685,7 @@ Vivir en este mundo sin su duende.
 
 ### 猪と雄羊（第六の書 3）
 
-**原文**
+### 原文
 
 FÁBULA III
 EL JABALÍ Y EL CARNERO
@@ -3710,7 +3710,7 @@ Para hacer pergaminos y tambores:
 Mira cómo los hombres malhechores
 Labran en su maldad su propia ruina.
 
-**訳**
+### 日本語訳
 
 木の枝に一頭の雄羊が、
 のどを切られてぶらさがっていた。
@@ -3735,7 +3735,7 @@ Labran en su maldad su propia ruina.
 
 ### 狐と女と雄鶏（第六の書 4）
 
-**原文**
+### 原文
 
 FÁBULA IV
 EL RAPOSO, LA MUJER Y EL GALLO
@@ -3770,7 +3770,7 @@ Muy zorros en sus tretas,
 Por hablar á destiempo,
 Los vi peder la presa.
 
-**訳**
+### 日本語訳
 
 耳を垂れ、
 しっぽを股にはさんで、
@@ -3807,7 +3807,7 @@ Los vi peder la presa.
 
 ### 哲学者と田舎者（第六の書 5）
 
-**原文**
+### 原文
 
 FÁBULA V
 EL FILÓSOFO Y EL RÚSTICO
@@ -3850,7 +3850,7 @@ Mientras por su sentencia cada día
 Muere (viviendo él mismo impunemente)
 Por menores delitos otra gente.
 
-**訳**
+### 日本語訳
 
 夜の明けるころであったろうか、
 ひとりの哲学者が、
@@ -3905,7 +3905,7 @@ Por menores delitos otra gente.
 
 （図版：台所で腕まくりをする料理人。底本217ページ｜file: fig148.jpg）
 
-**原文**
+### 原文
 
 FÁBULA VI
 LA PAVA Y LA HORMIGA
@@ -3972,7 +3972,7 @@ Es un pecado horrendo;
 Pero el delito propio
 No más que pasatiempo.
 
-**訳**
+### 日本語訳
 
 くびきにつないだ家畜を連れて、
 ペドロの下男たちは出かけ、
@@ -4039,7 +4039,7 @@ No más que pasatiempo.
 
 ### 病人と幻（第六の書 7）
 
-**原文**
+### 原文
 
 FÁBULA VII
 EL ENFERMO Y LA VISIÓN
@@ -4084,7 +4084,7 @@ Te anuncio que tu muerte está cercana. —
 Me muero?... Pues que esperen á mañana. —
 La Visión se volvió sin un ochavo.
 
-**訳**
+### 日本語訳
 
 「なんと、おまえのみごとな処方も」
 （と病人は叫んだ）「ひとつとして効かぬのか」。
@@ -4139,7 +4139,7 @@ La Visión se volvió sin un ochavo.
 
 ### 駱駝と蚤（第六の書 8）
 
-**原文**
+### 原文
 
 FÁBULA VIII
 EL CAMELLO Y LA PULGA
@@ -4158,7 +4158,7 @@ Del peso te libro yo.
 El Camello respondió:
 Gracias, señor elefante.
 
-**訳**
+### 日本語訳
 
 良くも悪くも、何の働きもできないほどの
 力しか持たないくせに、
@@ -4179,7 +4179,7 @@ Gracias, señor elefante.
 
 （図版：荷車に乗せられた豚と羊と山羊。底本223ページ｜file: fig150.jpg）
 
-**原文**
+### 原文
 
 FÁBULA IX
 EL CERDO, EL CARNERO Y LA CABRA
@@ -4218,7 +4218,7 @@ Nada, sino sentirla de antemano.
 El dolor ni los ayes es seguro
 Que no remediarán el mal futuro.
 
-**訳**
+### 日本語訳
 
 小さな子羊は、死ぬ少し前に、
 嬉しそうに手と刃とをなめる、
@@ -4265,7 +4265,7 @@ Que no remediarán el mal futuro.
 
 ### 獅子と虎と旅人（第六の書 10）
 
-**原文**
+### 原文
 
 FÁBULA X
 EL LEÓN, EL TIGRE Y EL CAMINANTE
@@ -4313,7 +4313,7 @@ Que por el mundo todo
 No reinan los humanos de otro modo:
 Tú lo sabrás mejor: dime, ¿y es cierto?
 
-**訳**
+### 日本語訳
 
 その猛々しい爪のあいだに、
 虎が旅人を押さえつけていた。
@@ -4363,7 +4363,7 @@ Tú lo sabrás mejor: dime, ¿y es cierto?
 
 （図版：地下の広間で開かれる死神の宮廷。底本227ページ｜file: fig151.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XI
 LA MUERTE
@@ -4388,7 +4388,7 @@ Consideró la reina su importancia;
 Y después de maduras reflexiones,
 El empleo ocupó la intemperancia.
 
-**訳**
+### 日本語訳
 
 死の女神は考えていた、
 大臣をひとり選ぼうと。
@@ -4417,7 +4417,7 @@ El empleo ocupó la intemperancia.
 
 （図版：目隠しをした愛神の手を引く狂気の女神。底本229ページ｜file: fig153.jpg）
 
-**原文**
+### 原文
 
 FÁBULA XII
 EL AMOR Y LA LOCURA.
@@ -4450,7 +4450,7 @@ Desde este instante mismo,
 Que eternamente sea
 De Amor el lazarillo.
 
-**訳**
+### 日本語訳
 
 狂気の女神が
 愛の神とけんかをして、

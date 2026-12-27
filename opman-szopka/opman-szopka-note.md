@@ -42,7 +42,7 @@
 
 （図版：扉。出版社の印がある。底本7コマ｜file: fig01.jpg）
 
-**原文**
+### 原文
 
 （表紙）
 SZOPKA
@@ -63,7 +63,7 @@ LUBLIN, NAMIESTNIKOWSKA 23
 Geprüft und auch für die Asfuhr freigegeben durch die Kais. Deutsche Presseabteilung Warschau, den 4/VII. 1916. T.-Nº 1631. Dr. Nº 110.
 DRUKARNIA M. ARCTA W WARSZAWIE, NOWY-ŚWIAT 41.
 
-**訳**
+### 日本語訳
 
 （表紙）
 ショプカ
@@ -92,7 +92,7 @@ A・ピョトロフスキの挿絵つき
 
 （図版：楽器を奏でる天使たちの飾り絵と「ショプカ」の冒頭。底本9コマ、本文3ページ｜file: fig02.jpg）
 
-**原文**
+### 原文
 
 SZOPKA.
 
@@ -145,7 +145,7 @@ Przyszło, by cnotę czynić na świecie.
 　A wy też Bogu pokłon oddajcie
 　I z pastuszkami pieśń zaśpiewajcie.
 
-**訳**
+### 日本語訳
 
 もっとお寄りよ、かわいい子どもたち！
 ごらん、小屋の上に星が光るよ。
@@ -211,7 +211,7 @@ Przyszło, by cnotę czynić na świecie.
 
 （図版：はだしで川岸に立つ砂売りの少年。底本13コマ、本文7ページ｜file: fig03.jpg）
 
-**原文**
+### 原文
 
 PIASKARZ.
 
@@ -254,7 +254,7 @@ Kupcie piasku białego!
 
 （挿絵の文字）PIASKARZ
 
-**訳**
+### 日本語訳
 
 　ほら、灰色のヴィスワの川は、
 　着せてもくれる、食べさせもする、
@@ -306,7 +306,7 @@ Kupcie piasku białego!
 
 （図版：舟「ヴァンダ」で竿をさす渡し守。底本15コマ、本文9ページ｜file: fig04.jpg）
 
-**原文**
+### 原文
 
 PRZEWOŹNIK.
 
@@ -343,7 +343,7 @@ Taką wielką i wspaniałą.
 
 （挿絵の文字）PRZEWOŹNIK（舟の名）WANDA
 
-**訳**
+### 日本語訳
 
 ヘイ！　頼もしいおれの櫂（かい）よ、
 　　ホー、ホー！
@@ -391,7 +391,7 @@ Taką wielką i wspaniałą.
 
 （図版：窓辺の人から食べ物をもらう書生。底本17コマ、本文11ページ｜file: fig05.jpg）
 
-**原文**
+### 原文
 
 ŻAK.
 
@@ -437,7 +437,7 @@ Zostanę niemylnie.
 
 （挿絵の文字）ŻAK
 
-**訳**
+### 日本語訳
 
 　歩いて歩いて、
 　小なべをさげて、
@@ -489,7 +489,7 @@ Zostanę niemylnie.
 
 （図版：倒れた竜を王に見せるスクバ。底本21コマ、本文15ページ｜file: fig06.jpg）
 
-**原文**
+### 原文
 
 KRAKOWIACZEK SKUBA.
 
@@ -541,7 +541,7 @@ Dzielnego konika.
 
 （挿絵の文字）KRAKOWIACZEK SKUBA
 
-**訳**
+### 日本語訳
 
 ヴァヴェルの岩の、その下に、
 　竜の化け物が住んでいた。
@@ -603,7 +603,7 @@ Dzielnego konika.
 
 （図版：ほうきをかつぎ屋根に立つ煙突掃除の少年。底本23コマ、本文17ページ｜file: fig07.jpg）
 
-**原文**
+### 原文
 
 KOMINIARCZYK.
 
@@ -642,7 +642,7 @@ Bo uznania za swą służbę
 
 （挿絵の文字）KOMINIARCZYK
 
-**訳**
+### 日本語訳
 
 やっと十二になったばかりでも、
 　おれはたいしたやつなんだ！
@@ -694,7 +694,7 @@ Bo uznania za swą służbę
 
 （図版：にわとりの足の家から飛び立つ魔女。底本25コマ、本文19ページ｜file: fig08.jpg）
 
-**原文**
+### 原文
 
 CZAROWNICA.
 
@@ -729,7 +729,7 @@ Jestem stara czarownica
 
 （挿絵の文字）CZAROWNICA
 
-**訳**
+### 日本語訳
 
 わたしは年寄り魔女なのさ、
 　　ばあさま、ひいばあさまの代からの。
@@ -768,7 +768,7 @@ Jestem stara czarownica
 
 （図版：笛を吹く羊飼いの少年と犬、羊の群れ。底本27コマ、本文21ページ｜file: fig09.jpg）
 
-**原文**
+### 原文
 
 OWCZAREK.
 
@@ -811,7 +811,7 @@ Płynie stamtąd mój paciorek
 
 （挿絵の文字）OWCZAREK
 
-**訳**
+### 日本語訳
 
 　道のほとりに十字架が立つ、
 　　よく知っている十字架だ。
@@ -863,7 +863,7 @@ Płynie stamtąd mój paciorek
 
 （図版：海辺にひざまずき、水平線へ手を伸ばす移民。底本31コマ、本文25ページ｜file: fig10.jpg）
 
-**原文**
+### 原文
 
 EMIGRANT.
 
@@ -902,7 +902,7 @@ Tożbym leciał ku wschodowi
 
 （挿絵の文字）EMIGRANT
 
-**訳**
+### 日本語訳
 
 海のかなた、山のかなた、
 　よその国をさまよって、
@@ -954,7 +954,7 @@ Tożbym leciał ku wschodowi
 
 （図版：雪の中から窓をのぞくみなしごの少女。底本33コマ、本文27ページ｜file: fig11.jpg）
 
-**原文**
+### 原文
 
 SIEROTKA.
 
@@ -993,7 +993,7 @@ I zabawek swych parę,
 
 （挿絵の文字）SIEROTKA
 
-**訳**
+### 日本語訳
 
 母さんはお墓に寝ています、
 わたしはひとり旅をして、
@@ -1045,7 +1045,7 @@ I zabawek swych parę,
 
 （図版：しとめたくまのそばで角笛を吹く狩人。底本35コマ、本文29ページ｜file: fig12.jpg）
 
-**原文**
+### 原文
 
 MYŚLIWY.
 
@@ -1086,7 +1086,7 @@ MYŚLIWY.
 
 （挿絵の文字）MYŚLIWY
 
-**訳**
+### 日本語訳
 
 　あたりは荒れた原始の森、
 　けものの吠える声がする。
@@ -1140,7 +1140,7 @@ MYŚLIWY.
 
 （図版：子どもを抱いてはしごを下りる消防士。底本37コマ、本文31ページ｜file: fig13.jpg）
 
-**原文**
+### 原文
 
 STRAŻAK.
 
@@ -1179,7 +1179,7 @@ Więc krzyknijcie: Niechaj żyją
 
 （挿絵の文字）STRAŻAK
 
-**訳**
+### 日本語訳
 
 夕やみがワルシャワを包もうと、
 　朝焼けが金に染めようと、
@@ -1231,7 +1231,7 @@ Więc krzyknijcie: Niechaj żyją
 
 （図版：野菜かごの前に立つマルチノヴァ。底本41コマ、本文35ページ｜file: fig14.jpg）
 
-**原文**
+### 原文
 
 PRZEKUPKA MARCINOWA
 
@@ -1269,7 +1269,7 @@ PRZEKUPKA MARCINOWA
 
 （挿絵の文字）PRZEKUPKA MARCINOWA
 
-**訳**
+### 日本語訳
 
 　わたしはマルチノヴァ、
 　ご用ならいつでもどうぞ！
@@ -1313,7 +1313,7 @@ PRZEKUPKA MARCINOWA
 
 （図版：おんどりにまたがるトファルドフスキ。底本43コマ、本文37ページ｜file: fig15.jpg）
 
-**原文**
+### 原文
 
 TWARDOWSKI.
 
@@ -1344,7 +1344,7 @@ Czas, kogutku na waszeci,
 
 （挿絵の文字）TWARDOWSKI
 
-**訳**
+### 日本語訳
 
 おんどりの背にまたがって、
 　　悪魔の力で乗り回す。
@@ -1383,7 +1383,7 @@ Czas, kogutku na waszeci,
 
 （図版：長靴をかかげる靴屋。底本45コマ、本文39ページ｜file: fig16.jpg）
 
-**原文**
+### 原文
 
 SZEWC.
 
@@ -1414,7 +1414,7 @@ Wiwat buty nad butami
 
 （挿絵の文字）SZEWC
 
-**訳**
+### 日本語訳
 
 ワルシャワの靴屋はね、いいかい兄弟、
 　へぼな職人とはわけがちがう。
@@ -1456,7 +1456,7 @@ Wiwat buty nad butami
 
 （図版：教会の前で手を差し出すじいさん。底本47コマ、本文41ページ｜file: fig17.jpg）
 
-**原文**
+### 原文
 
 DZIADEK.
 
@@ -1495,7 +1495,7 @@ Dla tych biednych dzieci składa.
 
 （挿絵の文字）DZIADEK
 
-**訳**
+### 日本語訳
 
 もうお芝居はおしまいだ、
 すぐに舞台は空っぽだ。
@@ -1545,7 +1545,7 @@ Dla tych biednych dzieci składa.
 
 ## 巻末の広告　わたしの小さな本
 
-**原文**
+### 原文
 
 MOJE KSIĄŻECZKI
 
@@ -1570,7 +1570,7 @@ z obrazkami, w kolorowej okładce.
 ・157. Królewna Basia. Baśń w 3 odsłonach Z. Zacharkiewiczówny (3 dz., 6 chł.) — 20
 ・66. Królowa poziomek i paproci. Bajka W. Sulimy, z 2 rysunkami. Wyd. II. — 60
 
-**訳**
+### 日本語訳
 
 わたしの小さな本
 どの本にも、お話か短い詩が、絵つき、色刷りの表紙つきで入っています。（値段の単位はフェニギ）

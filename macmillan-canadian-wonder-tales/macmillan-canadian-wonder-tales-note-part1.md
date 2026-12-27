@@ -53,7 +53,7 @@
 
 ## 序文（ウィリアム・ピーターソン）
 
-**原文**
+### 原文
 
 THIS is the book of a soldier-student. Captain Macmillan interrupted his teaching work in Montreal to go overseas with one of our McGill Batteries, and from "Somewhere in France" he has asked me to stand sponsor for his volume.
 
@@ -67,7 +67,7 @@ Thus Mr. Macmillan's "Wonder Tales," while serving for the pleasure and delight 
 
 W. PETERSON October, 1917.
 
-**訳**
+### 日本語訳
 
 これは、兵士であり学徒でもある人の本です。マクミラン大尉は、モントリオールでの教職を中断し、わがマギル大学の砲兵隊の一つとともに海を渡りました。そして「フランスのどこか」から、この本の後見役をつとめてほしいと私に頼んできたのです。
 
@@ -89,7 +89,7 @@ W・ピーターソン　1917年10月
 
 ## まえがき（サイラス・マクミラン）
 
-**原文**
+### 原文
 
 THE tales in this collection have been gathered in various parts of Canada. They have been selected from a larger collection of folk-tales and folk-songs made by the writer for more academic and scientific purposes. They are not the product of the writer's imagination; they are the common possession of the "folk." Many of them are still reverently believed by the Canadian Indians, and all are still told with seriousness around camp fires in forests and on plains, upon the sea and by cottage hearths. The dress in which they now appear may be new, but the skeleton of each story has been left unchanged.
 
@@ -99,7 +99,7 @@ The writer's deepest thanks are here expressed to the nameless Indians and "habi
 
 It is perhaps but fair to explain that the proofs were corrected by the writer in the intervals between other duties on Vimy Ridge, France, and that to this fact and the consequent haste any minor errors may in part at least be attributed.
 
-**訳**
+### 日本語訳
 
 この本に収めた物語は、カナダのさまざまな土地で集めたものです。筆者がより学術的な目的のためにまとめた、もっと大きな民話と民謡の集成のなかから選びました。筆者の空想の産物ではありません。「民衆」が共に持つ財産です。その多くは、いまもカナダのインディアンが敬虔に信じており、どの話も、森や平原のたき火を囲んで、海の上で、また田舎家の炉ばたで、今なお真剣に語られています。いま着せられている衣装は新しいかもしれませんが、それぞれの話の骨組みは変えずにおきました。
 
@@ -117,7 +117,7 @@ It is perhaps but fair to explain that the proofs were corrected by the writer i
 
 ## パン屋の魔法の杖
 
-**原文**
+### 原文
 
 ONCE very long ago in the days when Canada was owned by the French there lived on the banks of a great river a wicked lawyer who was in love with a baker's wife. He tried in various ways to get rid of the baker, but without success. They lived not far from the Seigneur who owned all the land around and was very powerful. Now, in front of the Seigneur's palace there was a great lake of more than twelve thousand acres. One morning the lawyer went to the palace and knocked at the door. When the Seigneur came out, he said to him, "Sire, there is a man not far from here who boasts that in less than twice twenty-four hours he can change this lake into a beautiful meadow covered with grass that would give hay enough for all your horses and would be to the great advantage of the colony." Then the Seigneur said, "Who is this man?" The lawyer answered, "He is no less than the baker who furnishes your household with bread." So the Seigneur said, "I will send for him."
 
@@ -139,7 +139,7 @@ So they all went to the Seigneur's palace — the lawyer with the heavy wash-bas
 
 Then the Seigneur asked the baker what he would take to let him off. After a long time the baker said he would let him go if the Seigneur would give a great sum of money every year to himself and to each of his fifteen children. The Seigneur consented, but the baker said he must have a deed made by a notary. So they sent for the notary and the deed was made, and the Seigneur signed it on the wash-basin. The baker waved his wand backwards, the "tiens-bon-la" was broken, and they all went away happy again, and the baker's wife never again deceived her husband.
 
-**訳**
+### 日本語訳
 
 むかしむかし、カナダがフランス人のものだったころ、大きな川の岸に、悪い弁護士が住んでいて、パン屋のおかみさんに恋をしていました。弁護士はあの手この手でパン屋を追いはらおうとしましたが、うまくいきません。二人の家からほど近いところに、あたり一帯の土地を残らず持つ、とても力のある領主さまがいました。さて、領主さまの館の前には、一万二千エーカーをこえる大きな湖がありました。ある朝、弁護士は館へ行き、扉をたたきました。領主さまが出てくると、弁護士はこう言いました。「殿さま、ここから遠くないところに、二十四時間の二倍もかからずに、この湖を美しい牧場に変えてみせると自慢している男がおります。草がしげって、殿さまの馬ぜんぶに足りるほどの干し草がとれ、植民地にとっても大きな利益になりましょう。」すると領主さまは言いました。「その男とはだれだ。」弁護士は答えました。「ほかでもない、お屋敷にパンをお納めしているパン屋でございます。」そこで領主さまは言いました。「では、呼びにやろう。」
 
@@ -173,7 +173,7 @@ Then the Seigneur asked the baker what he would take to let him off. After a lon
 
 ## 星の子と太陽の踊り
 
-**原文**
+### 原文
 
 ONCE long ago when the Blackfeet Indians dwelt on the Canadian prairies, it happened that a band of the people were camped near the mountains. It was spring-time, and the warm winds blew over the prairies laden with the scent of wild flowers. One hot cloudless night two girls slept in the long prairie grass beside their tents with no covering but the sky. The elder awoke before dawn and saw the Morning Star just rising. Very beautiful and bright he looked in the clear morning air, with no smoke or dust to hide him. The girl looked long at the Star, and she had strange fancies, and imagined that he was her lover. At last she called her sister and said, "Look at the Morning Star. He is bright and wise. I love only the Morning Star for he is more beautiful than man."
 
@@ -199,7 +199,7 @@ Star-Boy lived in the home of the Sun and Moon with Morning Star. Once he went h
 
 So Star-Boy returned to his people, the Blackfeet of the plains, running along by the Milky Way, the short, bright path to the earth. When he had taught them the secret of the Sun Dance, he married the girl he loved, and the Sun took them back to live with him in the sky. And he made him bright and beautiful, just like his father Morning Star, and gave him work to do. Sometimes the father and son can be seen together in the sky; the people of earth sometimes call the father Venus, and the son Jupiter, but Indians call them Morning Star and Little Morning Star. And since that time, once a year, the Blackfeet of the plains hold the Sun Dance that their sick may all be healed, as it was promised to Star-Boy by the Sun God in the old days.
 
-**訳**
+### 日本語訳
 
 むかし、ブラックフット族のインディアンがカナダの大草原に住んでいたころ、その一団が山々の近くに野営していたことがありました。春のことで、暖かい風が野の花の香りをいっぱいに含んで、草原をわたっていました。ある暑い、雲ひとつない夜、二人の娘がテントのそばの、丈の高い草原の草のなかで、空のほかには何もかけずに眠っていました。姉のほうは夜明け前に目を覚まし、明けの明星がちょうどのぼってくるのを見ました。煙にも塵にもかくされず、澄んだ朝の空気のなかで、星はとても美しく、明るく見えました。娘は長いこと星を見つめていました。そして不思議な思いにとらわれ、あれはわたしの恋人なのだと空想しました。とうとう妹を呼んで言いました。「明けの明星をごらん。明るくて、賢そう。わたしは明けの明星だけを愛するわ。人間よりもずっと美しいのだもの。」
 
@@ -237,7 +237,7 @@ So Star-Boy returned to his people, the Blackfeet of the plains, running along b
 
 ## ジャックと魔法の宝もの
 
-**原文**
+### 原文
 
 THERE was once a poor widow who had but one child, a son, Jack by name. Her husband had left her money when he died, but in a few years it was all used up. Jack was a silly fellow; he was always doing stupid things and was of no help to his mother, although his father had said that some day he would do great deeds. Soon the widow became very poor. She lived on a large farm rented from a greedy landlord who lived in the town near by. The rent had to be paid once a year, and when pay day was drawing near, she found she had no money to give the landlord. She had several fine cows, so she thought she would sell one and get money to pay her rent.
 
@@ -263,7 +263,7 @@ Before Jack could claim her, her father heard what had happened, and he ordered 
 
 Meanwhile a very rich man had won the hand of the man's daughter. On the day of the wedding Jack went again to the man's house and waited. Just as the wedding ceremony was to begin, Jack went in; he sat behind a door in the corner and played a soft tune on his magic flute and called up a great swarm of wasps. The wasps could not be seen by any eyes but Jack's, but they swarmed into the room. Jack told them to sting the rich man waiting at the altar to be the girl's husband. At once the man, feeling them stinging, but unable to see anything, began to jump and scream like a madman. The people looked on in terror, believing that he had become suddenly crazy. The man jumped and yelled and slapped himself, until the girl declared that she would not marry a madman, and her father led her away and the people went out in great disorder. As the girl's father went out, he saw Jack sitting behind the door. He was surprised to see that he had escaped from the wild beasts' cage, for he believed that the beasts had eaten him up. He knew too that in some mysterious way Jack had been the cause of the uproar. Then the servants brought him word that the beasts in the cage were all tied up, and could not be set free. The man then knew that Jack had great power, so he sent for him and said, "You are a very wonderful man; you have won my daughter." So with great joy and splendour the wedding took place. Jack built a great house, and when the girl's father died, he received all his lands, and he lived happy ever afterwards with his bride, because of the magic dish and belt and flute he had taken in exchange for his cows.
 
-**訳**
+### 日本語訳
 
 むかし、ひとりの貧しい未亡人がいて、子どもはジャックという息子ひとりきりでした。夫は死ぬときにお金を残してくれましたが、何年かのうちにすっかり使ってしまいました。ジャックはまぬけな若者で、いつもばかなことばかりして、母親の役にはちっとも立ちませんでした。もっとも父親は、いつかこの子は大きなことをやりとげるだろうと言っていたのです。まもなく未亡人はたいそう貧しくなりました。住んでいるのは大きな農場で、近くの町に住む欲ばりな地主から借りていました。地代は年に一度払わなければならず、支払いの日が近づいてきたのに、地主に渡すお金がありません。りっぱな牝牛が何頭かいたので、一頭売って地代にあてようと思いました。
 
@@ -301,7 +301,7 @@ Meanwhile a very rich man had won the hand of the man's daughter. On the day of 
 
 ## 悪いインディアンの灰
 
-**原文**
+### 原文
 
 IN the old days when giants roamed along the North Pacific Coast, there lived on the banks of a great river a poor Indian woman. She was the daughter of a dead chief — a great man — but she had fallen on evil days. Against her parents' wishes, she had married a worthless fellow; he was lazy and useless, and she was very poor and unhappy. One night a son was born to her. It was a wild stormy night; the winds roared, the thunder crashed, and terrible lightnings forked the sky. The boy was born with strange marks upon him, and on his head were horns like sharp arrow-points. The wise men of the place shook their heads and said, "No good can come from him; he will come to a bad end."
 
@@ -317,7 +317,7 @@ For several nights "the arrow-headed-one" stayed in his cave waiting for his unc
 
 But his uncle resolved to put him to death because he had killed his mother and had so many notches on his spear. So he killed him and dragged his body outside and burned it. Then he went home. "Fear no longer," he said to the villagers, "'the arrow-headed-one' is dead." But the evil that the bad Indian had done lived after him. The four winds drove his ashes from the spot where his body was burned. The ashes blew everywhere, and were changed into the little black flies whose descendants to-day torment people in the summer in the northern woods of Canada. And the bad Indian's wickedness still lives in the black flies that came from his ashes.
 
-**訳**
+### 日本語訳
 
 巨人たちが北太平洋の岸辺を歩き回っていたむかし、大きな川の岸に、ひとりの貧しいインディアンの女が住んでいました。亡くなった酋長、りっぱな人物だったその酋長の娘でしたが、今は落ちぶれていました。両親の望みにそむいて、ろくでもない男と結婚したのです。男はなまけ者の役立たずで、女はとても貧しく、不幸せでした。ある夜、息子が生まれました。荒れ狂う嵐の夜で、風はほえ、雷がとどろき、恐ろしい稲妻が空を裂いていました。男の子の体には不思議なしるしがあって、頭には鋭い矢じりのような角が生えていました。その土地の賢者たちは首を振って言いました。「この子からよいことは生まれまい。悪い最期をとげるだろう。」
 
@@ -347,7 +347,7 @@ But his uncle resolved to put him to death because he had killed his mother and 
 
 ## マグダレン諸島の人魚
 
-**原文**
+### 原文
 
 FAR off the north-east coast of Canada is a group of rugged islands called the Magdalenes. They are a lonely, barren group, where grass and flowers and trees grow scantily. There, the northern storms rage with their wildest fury, and the sea breaks with its greatest force upon the bleak rocks. Numberless birds of strange cries and colours fly constantly about. On days when the storm dashes the sea white and angry against the coast, even the thunder of the surf is almost shut out by the screaming of countless gulls; and on clear days the sun is hidden when the birds rise in clouds from their nests. The "Isle of Birds," the Jesuits called one of the islands when they first visited the group hundreds of years ago, and it is an "Isle of Birds" still. It is a wild and rock-bound desolate land.
 
@@ -371,7 +371,7 @@ And open this box for me?"
 
 Then the Lobster remembered his oath at the great gathering of the fish. Unlike the skate-fish and the merman, he had no fear of the maiden, for he knew his power. He determined to punish her, and he resolved at once upon a crafty trick. He came out of his hiding place, and waving his claw politely he said, "Fair lady, I can open the box for you; give it to me and let me try." But when, in answer, she held the box out towards him in her hand, he grasped her by the wrist with his strong claw, and, holding her fast, he swam with her far out to sea. Where he went and what he did with her, no man knows. It is believed that he sold her to the merman who had long sought a shore-wife, and that she is still being slowly changed into a fish. One thing is certain, — she never came back to land. But on the first day of May she always appears on the water away off the coast of the Island; and if that day is fine and clear you can still always see her there. She holds in her hand a looking-glass in which in the sunlight she looks at herself to see if she is nearer to a fish than she was on May Day the year before when she last appeared in the sun; and she is combing her long hair which is now covered with pearls; and she looks with longing eyes to the shore and her old home. And sometimes on moonlight nights in May, when the wind is still and the sea is calm, the fishermen hear her strange sad song across the waters. They know then that she is lonely, and that she is singing her song to lure land-comrades for company to her side. And on these nights they stay on shore, for they know that if they venture out to sea she will seize them and carry them off for playmates to her home of bright shells far under the sea.
 
-**訳**
+### 日本語訳
 
 カナダの北東の沖はるかに、マグダレン諸島と呼ばれる、岩だらけの島々があります。さびしく荒れた島の群れで、草も花も木も、わずかしか育ちません。北の嵐はそこで一番激しく荒れ狂い、海は一番強い力で、わびしい岩に砕けます。奇妙な鳴き声とさまざまな色をした数えきれない鳥が、たえずあたりを飛び回っています。嵐が海を白く怒らせて岸にたたきつける日には、波のとどろきさえ、無数のカモメのさけびにほとんどかき消されます。晴れた日には、鳥たちが巣から雲のように舞いあがると、太陽がかくれてしまいます。何百年も前、はじめてこの島々を訪れたイエズス会の神父たちは、島の一つを「鳥の島」と呼びましたが、今もやはり「鳥の島」です。荒々しい岩に囲まれた、わびしい土地なのです。
 
@@ -407,7 +407,7 @@ Then the Lobster remembered his oath at the great gathering of the fish. Unlike 
 
 ## 少年と踊る妖精
 
-**原文**
+### 原文
 
 LONG ago two Indian boys lived in the Canadian forest with their parents. One boy was much older and larger and stronger than the other. He forced his little brother to do all the hard work about the place. He stole from him all the good things his parents gave him and often he beat him until he cried with pain. If the little boy told his parents of his brother's cruelty, his brother beat him all the harder, and the little boy found that it was more to his comfort not to complain. But at last he could stand the cruelty no longer, and he decided to run away from home. So one morning he took his bow and arrows and an extra pair of moccasins, and set out alone to seek his fortune and to find a kinder world.
 
@@ -429,7 +429,7 @@ Soon the hunters came back. They had taken much game. When the boy came to where
 
 After that, the boy and his wife lived happily. The boy never again left the box behind him; he kept it always with him. And when he wanted anything, the little fairy always brought it to him. Soon the old Chief died, and the boy became Chief in his place. He travelled the road of Long Life over which the wrinkled old man had come. When he grew old, he asked the fairy in the box to bring him back to the Land of Youth, but that was the one thing the dancing fairy could not do. So at the end of the long road the old man disappeared over the hill and left his box behind him with the great deeds it had done.
 
-**訳**
+### 日本語訳
 
 むかし、ふたりのインディアンの少年が、両親と一緒にカナダの森に住んでいました。ひとりは、もうひとりよりずっと年上で、大きくて強い子でした。その兄は、家のつらい仕事を何もかも弟に押しつけました。両親が弟にくれたよいものはみんな盗み、よく弟をぶって、痛さに泣かせました。弟が兄のひどい仕打ちを両親に言いつけると、兄はなおさらひどくぶつので、言いつけないほうがまだ楽だと弟は悟りました。けれども、とうとうそのむごさにがまんできなくなって、家出をしようと決めました。そこである朝、弓矢と替えのモカシンを一足持って、自分の運をさがし、もっとやさしい世界を見つけようと、ひとりで旅立ちました。
 
@@ -463,7 +463,7 @@ After that, the boy and his wife lived happily. The boy never again left the box
 
 ## ネズミと太陽
 
-**原文**
+### 原文
 
 LONG before the white men came to Canada, and when the animals ruled the earth, a little boy and his sister lived alone on the Canadian plains. Their father and mother died when the children were very young. The children had no relations, and they were left to look after themselves. They lived many miles from other people; indeed they had never seen any people but their parents, they lived so far away. The boy was very small; he was no bigger than a baby. The girl was large and strong, and she had to provide food for both of them and do all the work in the house. She had to take care of her little brother, and she took him with her wherever she went so that no harm would come to him. She made him a bow and a number of arrows to play with. One day in winter she went out to gather wood for the fire. She took her little brother with her. She told him to hide while she walked farther on. She said, "You will soon see a flock of snow birds passing near you if you watch. Shoot one of them and bring it home." The snow lay deep on the plains, and many snow birds were flying around looking for food. The boy tried to shoot them, but his aim was not good, and he was unable to hit any of them. When his sister came back to him, he had no bird and he was very much ashamed. But his sister said, "Never mind. Do not be discouraged. You will have better luck to-morrow."
 
@@ -477,7 +477,7 @@ That day there was no light upon the earth. It was twilight in all the land. The
 
 Then the animals called for a volunteer to undertake the task of cutting the snare. Mouse was at that time the largest and strongest animal in the world, and he thought that because of his great strength, it was his duty to attempt the hard and dangerous task. So he set out. When he reached the snare, he tried to cut the cord with his teeth, but the cord was strong and could not be cut easily. The heat was very great. Mouse would have run away, but he was so big and strong that he was ashamed to leave the task, for he thought that the smaller animals would laugh at him. So he stuck to his work and sawed the cord with his teeth, one hair at a time. Soon his back began to burn and scorch and smoke. But he stuck to his task. Then he began to melt away because of the great heat, and the whole top of his body was burned to ashes. But still he stuck to his task for a long time, cutting hair after hair. Finally he cut the last hair; the snare parted, and the sun was at last free to continue his day's journey and give light to the world. And the animals and birds rejoiced greatly over the success of Mouse. But poor Mouse had melted almost entirely away in the great heat. When he went up to the snare, he was the largest animal in the world; when he came down, he was the smallest. And his back was burned to ashes. And ever since, Mouse has been the smallest animal in the world, and his coat has always been the colour of gray ashes, because he was scorched when freeing the sun from a snare in the old days.
 
-**訳**
+### 日本語訳
 
 白人がカナダに来るずっと前、動物たちが地上をおさめていたころ、小さな男の子と姉が、カナダの平原に二人きりで暮らしていました。父と母は、子どもたちがまだとても幼いときに死にました。身寄りはなく、自分たちで暮らしていかなければなりませんでした。ほかの人たちからは何マイルも離れていました。それどころか、あまり遠くに住んでいたので、両親のほかには人を見たことがなかったのです。男の子はとても小さく、赤ん坊ほどの大きさしかありませんでした。姉のほうは大きくて強く、二人分の食べ物を手に入れ、家の仕事もみんなしなければなりませんでした。小さな弟の世話もあるので、あぶない目にあわないように、どこへ行くにも連れて歩きました。そして遊び道具に、弓とたくさんの矢を作ってやりました。冬のある日、姉はたきぎを集めに出かけました。小さな弟も連れていきました。自分がもっと先へ行くあいだ、弟にはかくれているように言いました。「見ていれば、じきにユキホオジロの群れがそばを通るわ。一羽射て、うちへ持って帰りましょう。」平原には雪が深く積もり、たくさんのユキホオジロが、食べ物をさがして飛び回っていました。
 
@@ -507,7 +507,7 @@ Then the animals called for a volunteer to undertake the task of cutting the sna
 
 ## グルースキャップの国
 
-**原文**
+### 原文
 
 IN far back times many centuries before the white men came from Europe to live in the New World, Eastern Canada was inhabited by Indians. They were a mighty race, great in size and strong in battle. Their descendants live in certain of these parts still, dwelling in settlements of their own apart from the white folk. You may still see them in their strange tents or wigwams, making arrows and baskets and garden-seats. Some of them are still fleet of foot and can run many miles without tiring. But their real greatness has long since gone. They have grown smaller in size, and they are no longer powerful as in the old days. In early times they were called the Children of Light, for of all the people in America they dwelt nearest to the sun-rise. Their great lord and creator was Glooskap. Where he was himself born, and when, no man knows. From the place of his birth he sailed across the sea in a great stone canoe to the part of America nearest to the rising sun. He landed on the eastern shores of Canada. Far out he anchored his canoe and it was so large that it became an island, and great trees grew upon it. When he needed it, it was always ready to do his bidding, but it always became an island when it was not in use. On the shore of the Atlantic Ocean, Glooskap dwelt many years — ages and ages — until one day he sailed away to the hunting grounds of his fathers far over the sea.
 
@@ -527,7 +527,7 @@ Glooskap was always kind to his people. He taught the men how to hunt and how to
 
 Glooskap and Dame Bear and the little boy lived together for many ages. Glooskap had a magic belt which gave him power over sickness and hunger and danger and death. And anyone on whom it was placed was given the same strange power. And while Glooskap was with them, his people lived very happily. They never wanted for food or clothing. For Glooskap was kind to his people and wished them to be contented and at peace.
 
-**訳**
+### 日本語訳
 
 遠い遠いむかし、白人が新世界で暮らそうとヨーロッパからやってくる何百年も前、カナダの東部にはインディアンが住んでいました。体が大きく、いくさに強い、力ある民でした。その子孫は今もこのあたりの土地に、白人とは離れた自分たちの集落を作って暮らしています。風変わりなテント、つまりウィグワムのなかで、矢やかごや庭のいすを作っている姿を、今でも見ることができます。今も足が速く、疲れもせずに何マイルも走れる人もいます。けれども、本当の偉大さはとうに失われました。体は小さくなり、むかしのような力はありません。はるかなむかし、この人たちは「光の子ら」と呼ばれていました。アメリカの民のなかで、日の出に一番近いところに住んでいたからです。その偉大な主であり、造り主だったのがグルースキャップです。グルースキャップがどこでいつ生まれたのか、だれも知りません。生まれた土地から、大きな石のカヌーに乗って海をわたり、アメリカのなかでも、のぼる太陽に一番近いところへやってきました。上陸したのはカナダの東の岸でした。カヌーは沖に錨でとめましたが、あまりに大きいので島になり、大きな木が茂りました。必要なときは、いつでも言うことをきく用意ができていましたが、使わないときにはいつも島になりました。グルースキャップは大西洋の岸に長い年月、幾時代も幾時代も暮らし、ある日、海のはるかかなたの、父祖の狩り場へと船出していきました。
 
@@ -559,7 +559,7 @@ Glooskap and Dame Bear and the little boy lived together for many ages. Glooskap
 
 ## ウサギはどうしてしっぽをなくしたか
 
-**原文**
+### 原文
 
 WHEN Glooskap first created the animals in Canada, he took good care that they should all be friendly to himself and to his people. They could all talk like men, and like them they had one common speech. Each had a special duty to do for Glooskap, and each did his best to help him in his work. Of all the animals, the gentlest and most faithful was Bunny the Rabbit. Now, in those first days of his life, Rabbit was a very beautiful animal, more beautiful than he is to-day. He had a very long bushy tail like a fox; he always wore a thick brown coat; his body was large and round and sleek; his legs were straight and strong; he walked and ran like other animals and did not hop and jump about as he does now. He was always very polite and kind of heart. Because of his beauty and his good qualities, Glooskap chose him as his forest guide, his Scout of the Woods. He gave him power that enabled him to know well all the land, so that he could lead people and all the other animals wherever they wished to go without losing their way.
 
@@ -579,7 +579,7 @@ He lingered many days in the new country, for he was ashamed to go back to his o
 
 And being deceived and envying Bunny because of the wonders he had seen, they asked him no more questions. But the descendants of Rabbit to this day wear a white coat in winter and a brown one in summer. They have also a split upper lip; their waist is still very slender; they have no tail; their hind legs are longer than their front ones; they hop and jump nimbly about, but they are unable to walk straight. And all these strange things are a result of old Bunny's accident at the man's wedding long ago.
 
-**訳**
+### 日本語訳
 
 グルースキャップがはじめてカナダの動物を造ったとき、動物たちがみな、自分にも人間たちにも友好的であるように、よく気を配りました。動物は人のように話ができて、人と同じ一つの言葉を使っていました。それぞれがグルースキャップのための特別なつとめを持ち、みな力をつくして仕事を助けました。動物のなかで、一番おとなしくて忠実なのは、ウサギのバニーでした。さて、この世に出たはじめのころ、ウサギはとても美しい動物で、今よりもっと美しかったのです。キツネのような、長くてふさふさのしっぽがありました。いつも厚い茶色の上着を着て、体は大きく丸く、つやつやしていました。足はまっすぐで強く、ほかの動物と同じように歩いたり走ったりして、今のようにぴょんぴょんはねることはありませんでした。いつもとても礼儀正しく、心のやさしい動物でした。その美しさとよい性質のために、グルースキャップはウサギを森の案内役、森の斥候に選びました。土地のすみずみまで知ることのできる力を与えたので、人間でもほかの動物でも、行きたいところへ、道に迷わず連れていくことができました。
 
@@ -611,7 +611,7 @@ And being deceived and envying Bunny because of the wonders he had seen, they as
 
 ## ヤマウズラと太鼓
 
-**原文**
+### 原文
 
 IN far back times when only Indians dwelt in Canada, Glooskap, who was Lord and Master of the tribes, chose Partridge from among all his creatures to be the boat-builder for the birds of the sea. Partridge was then a very wonderful bird, very different from what he is to-day. He dwelt always along the ocean shore, on the banks of great rivers, and he could swim like a duck or a gull. He could change his shape to that of a man. He knew all the country well, and often he wandered far through the woods looking for good trees from which to build his boats. Among all the people he was held in high regard because of his skill. He was always industrious and always busy, and at all hours of the day and late into the night, he could be heard hammering at his canoes, making a sound like a man tapping quickly on a drum. But he lost his reputation through no fault of his own. He no longer builds boats; the power to make the strange sound of his hammering is all that remains with him of his former greatness.
 
@@ -635,7 +635,7 @@ But from that day poor Partridge was never himself again. He sorrowed greatly fo
 
 Partridge's own canoe was the last to be launched. The people all watched for it in patience and eagerness, for they thought that because he had built such wonderful boats for the other birds, he would have a particularly good one for himself. Now, Partridge had built his own canoe last, while he sorrowed for his dead wife. His brain had been muddled by his great grief. He reasoned foolishly that since a boat with two ends could be rowed in two directions, a boat with no ends at all could be rowed in all directions. So he made his own boat round like a saucer. But when it was launched and he tried to paddle it, he made no headway, for it turned round and round but always stayed in one place. All the people and the birds when they saw it laughed heartily at him and called him "fool." Then poor Partridge's grief was increased. He knew that he had forever lost his reputation as a boat-builder among the birds of the sea. He had no wish to dwell longer among them, and he decided to leave them for ever. So he flew far away into the forest, and since that time he has never been seen upon the shore of the sea, nor near a river or lake. He stays on land, — far in the deep woods, and he has forgotten even how to fish and how to swim. But he still keeps one remnant of his old life. He still makes a drumming noise as if he is hammering a canoe, and deep in the forest you can still hear his strange sound. You know then that he is mindful of old times when he built boats upon the shore and all day long and far into the night tapped lightly with his hammer.
 
-**訳**
+### 日本語訳
 
 遠いむかし、カナダにインディアンだけが住んでいたころ、部族たちの主であるグルースキャップは、すべての生き物のなかからヤマウズラを選んで、海の鳥たちの舟大工にしました。そのころのヤマウズラは、今とはずいぶんちがう、とても不思議な鳥でした。いつも海辺や大きな川の岸に住み、鴨やカモメのように泳ぐことができました。人間の姿に変わることもできました。土地のことはどこもよく知っていて、舟を作るよい木をさがして、よく森の遠くまで歩き回りました。その腕前のために、みんなから尊敬されていました。いつも勤勉で、いつも忙しく、一日のどんなときにも、夜がふけるまで、カヌーを槌でたたく音が聞こえました。それは人がすばやく太鼓をたたくような音でした。けれどもヤマウズラは、自分のせいでもないのに名声を失いました。もう舟は作りません。もとの偉大さのうちで残っているのは、槌でたたくような、あの不思議な音を出す力だけなのです。
 
@@ -671,7 +671,7 @@ Partridge's own canoe was the last to be launched. The people all watched for it
 
 ## カナダに夏が来たわけ
 
-**原文**
+### 原文
 
 ONCE during Glooskap's lifetime and reign in Canada it grew very cold. Everywhere there was snow and ice, and in all the land there was not a flower nor a leaf left alive. The fires that the Indians built could not bring warmth. The food supply was slowly eaten up, and the people were unable to grow more corn because of the hard frozen ground. Great numbers of men and women and children died daily from cold and hunger, and it seemed as if the whole land must soon perish.
 
@@ -689,7 +689,7 @@ Glooskap knew that here at last was the Queen who by her charms could melt old W
 
 After many days, still holding Summer in his bosom — for she loved him because of his magic power — Glooskap reached the Northland. He found none of his people, for they were all asleep under the giant's power, and the whole country was cold and lonely. At last he came to the home of old Winter. The giant welcomed him and the beautiful girl, for he hoped to freeze them both and keep them with him always. For some time they talked together in the tent, but, although he tried hard, the giant was unable to put them to sleep. Soon old Winter felt that his power had vanished and that the charm of the Frost was broken. Large drops of sweat ran down his face; then his tent slowly disappeared, and he was left homeless. Summer used her strange power until everything that Winter had put to sleep awoke again. Buds came again upon the trees; the snow ran down the rivers, carrying away the dead leaves; and the grass and the corn sprang up with new life. And old Winter, being sorrowful, wept, for he knew that his reign was ended, and his tears were like cold rain. Summer, the Queen, seeing him mourn and wishing to stop his tears, said: "I have proved that I am more powerful than you; I give you now all the country to the far north for your own, and there I shall never disturb you; you may come back to Glooskap's country six months of every year and reign as of old, but you will be less severe; during the other six months, I myself will come from the south and rule the land." Old Winter could do nothing but accept this offer gracefully, for he feared that if he did not he would melt entirely away. So he built a new home farther north, and there he reigns without interruption. In the late autumn he comes back to Glooskap's country and reigns for six months, but his rule is softer than in olden times. And when he comes, Summer, following Glooskap's moose-hide cord, runs home with her birds to the Wilderness of Flowers. But at the end of six months she always comes back to drive old Winter away to his own land, to awaken the northern world, and to bring it the joys that only she, the Queen, can give. And so, in Glooskap's old country Winter and Summer, the hoary old giant and the beautiful Fairy Queen, divide the rule of the land between them.
 
-**訳**
+### 日本語訳
 
 グルースキャップがカナダに生きて国をおさめていたころ、あるとき、とても寒くなりました。どこもかしこも雪と氷で、国じゅうに、花も葉も、一つとして生き残っていませんでした。インディアンたちのおこす火も、暖かさをもたらしません。食べ物の蓄えは少しずつ食べつくされ、地面が固く凍っているので、新しくとうもろこしを育てることもできません。寒さと飢えで、毎日大勢の男や女や子どもが死に、国じゅうがまもなく滅びてしまうにちがいないと思われました。
 
@@ -717,7 +717,7 @@ After many days, still holding Summer in his bosom — for she loved him because
 
 ## カメはどうしてできたか
 
-**原文**
+### 原文
 
 ON the shores of a great water in Canada is a land where Indians once dwelt. In the days of French rule it was a garrisoned fort. The remains of the old moat and ramparts and stockade are still seen in the centre of what is now a large green meadow; but they are now overgrown with grass, and should you go there, on summer days you can see children playing upon them, picking wild flowers and making daisy chains, unmindful of the past fortunes of the spot on which they play. Behind you across the river which empties here is a city in modern dress. Before you is the sea with two little islands not far away resting in the summer haze upon its bosom. Moaning gas-buoys toss about in the gentle roll of the waters; by night red beacon lights lift their bright heads all about to light the sailor's road; summer cottages nestle on the beach before you; the hum of modern life is in your ears and the sight of it is in your eyes as you stand to-day upon the cliff.
 
@@ -737,7 +737,7 @@ The next day the old Indian's enemies, angry because he had escaped at the festi
 
 Glooskap before he left the island, used his magic power to change Flower of the Corn in the same way and he sent her into the sea to live with her husband. And he gave her power to lay eggs in the sand. And the two lived happily for many long years, and raised up a mighty race. But still the Turtle rolls sideways into the sea like his old ancestor if men come near him as he suns himself on the sand. And you can still see on his back the marks of Glooskap's smoke. When the white men came, he left the land of his creation, but his descendants to this day live to a great age and grow to a great size along the Atlantic coast.
 
-**訳**
+### 日本語訳
 
 カナダの大きな水の岸に、むかしインディアンが住んでいた土地があります。フランスのおさめていたころは、守備隊のいる砦でした。古い堀と土塁と柵のあとが、今は大きな緑の草原になっているまん中に、今でも見られます。けれども今は草におおわれていて、夏の日に行けば、その上で遊んでいる子どもたちが見えます。野の花をつんだり、ひなぎくの鎖を作ったりして、自分たちの遊ぶ場所のむかしのことなど、気にもとめていません。うしろには、ここに注ぐ川の向こうに、今風の装いをした都会があります。前には海があって、少し離れたところに小さな島が二つ、夏のもやのなか、その胸の上で憩っています。うなるガス浮標が、ゆるやかなうねりに揺れています。夜には、赤い灯台の明かりがあちこちに明るい頭をもたげて、水夫の道を照らします。目の前の浜には、夏の別荘が寄りそっています。今日その崖の上に立てば、近代の暮らしのざわめきが耳に入り、その眺めが目に入ります。
 
@@ -765,7 +765,7 @@ Glooskap before he left the island, used his magic power to change Flower of the
 
 ## はじめての蚊
 
-**原文**
+### 原文
 
 WHEN Glooskap lived with his people it happened once that the tribes grew jealous of his power. This jealousy was not because of any evil in themselves; it was prompted by a wicked sorceress who during the absence of Glooskap prevailed upon the people to do him harm. Some said that the sorceress was angry because she had once loved Glooskap and he had refused to return her love; others said that she was much older than Glooskap, that before his birth she had herself ruled the earth for a long time, and that when Glooskap came he had put an end to her reign. The truth of the matter no man knows, but it is certain that she was very powerful and that she always watched for a chance to harm Glooskap.
 
@@ -789,7 +789,7 @@ When Glooskap's people heard that he had come, they rejoiced greatly, for they w
 
 Then Glooskap gathered his people on the shore of the great ocean, and calling the whales, his sea carriers, he bade them carry him and his people from this land back to their old home. There they settled down again in peace. But to this day the wicked sorceress roams over the earth as a mosquito; and the pine tree in her side is a sharp sting. She is never at rest, but she shall always remain as she wished, a torment to mankind. The only thing on earth she dreads is fire and smoke, for she still remembers that the throwing of her baby into the fire long ago caused the outburst of anger that in the end deprived her of her strength. And by fire and smoke in the summer twilight men still drive her and her descendants from their dwellings.
 
-**訳**
+### 日本語訳
 
 グルースキャップが人々と一緒に暮らしていたころ、あるとき部族たちがその力をねたむようになったことがありました。このねたみは、人々のなかに悪い心があったからではありません。悪い魔女にそそのかされたのです。グルースキャップの留守に、魔女は、害を加えるようにと人々を説き伏せました。魔女が怒っていたのは、むかしグルースキャップを愛したのに、愛を返してもらえなかったからだと言う人もいます。魔女はグルースキャップよりずっと年上で、グルースキャップが生まれる前には長いこと自分が地上をおさめていたのに、グルースキャップが来てその世を終わらせたからだと言う人もいます。本当のところはだれも知りませんが、とても大きな力を持ち、いつもグルースキャップに害を加える機会をうかがっていたことは、たしかです。
 
@@ -825,7 +825,7 @@ Then Glooskap gathered his people on the shore of the great ocean, and calling t
 
 ## 月とカエルの妻
 
-**原文**
+### 原文
 
 WHEN Glooskap first reigned upon the earth, what is now the Moon shone by day and what is now the Sun shone by night. Their work was exactly opposite to what it is to-day, for the present Moon was then the Sun and the present Sun was then the Moon. The Moon was then very red and bright; the Sun was pale and silvery. At that time the Sun — the present Moon — kept very irregular hours, and was very careless about his work. Sometimes he rose very early in the morning and set very late at night; at other times he rose very late and went to bed very early. For weeks in the winter he refused to shine at all, and even when he did appear at his work he gave very little warmth and he might just as well have been covered in his clouds. The Moon — the present Sun — was, on the other hand, always faithful to his duties.
 
@@ -841,7 +841,7 @@ But Glooskap in his wisdom found a way out of the difficulty. He said: "Be not t
 
 So now when the Moon — the old Sun — first appears at his work, he holds away from the earth the side of his face to which his Frog-wife is hanging, for he is very much ashamed of his appearance. And when he turns his head full upon the earth, you can still see, when the sky is clear, his black Frog-wife hanging to his right eyelid and covering one side of his face. And always when his month's work is nearly done he turns his head abruptly in a frantic effort to shake her off, but he never succeeds. She hangs there always, and because of his Frog-wife's curiosity he shall never shine again by day.
 
-**訳**
+### 日本語訳
 
 グルースキャップがはじめて地上をおさめたころ、今の月が昼に輝き、今の太陽が夜に輝いていました。その仕事は、今とはまるで逆でした。今の月がそのころは太陽で、今の太陽がそのころは月だったからです。そのころの月はとても赤く明るく、太陽は青白く銀色でした。当時の太陽、つまり今の月は、時間がとても不規則で、仕事にひどくいいかげんでした。あるときはとても朝早くのぼって、夜とても遅く沈みました。またあるときは、とても遅くのぼって、とても早く寝てしまいました。冬には何週間もまったく輝こうとせず、仕事に出てきたときでさえ、わずかしか暖かさをくれないので、雲をかぶっているのと変わりませんでした。一方の月、つまり今の太陽は、いつもつとめに忠実でした。
 
@@ -865,7 +865,7 @@ So now when the Moon — the old Sun — first appears at his work, he holds awa
 
 ## グルースキャップと妖精
 
-**原文**
+### 原文
 
 ONE day Glooskap was in his tent with his old Grandmother. They heard a great noise. "A very big man is coming," said Glooskap, "I hear his footsteps." Time passed but no one came. Soon they heard a great noise again. "He must be a very big man," said Glooskap; "the earth is trembling under his tread, for the calves of my legs are shaking; he is coming nearer." Soon there was a knock at the door. "Come in," said Glooskap. In came a little fellow no bigger than a man's thumb. "You walk very heavily and make a great noise for so small a man," said Glooskap. "Yes," said the little fellow; but not another word would he say.
 
@@ -875,7 +875,7 @@ Then they went outside. It was blowing very hard. "It is a windy day," said Gloo
 
 When he came in, Glooskap said, "Did you have a good sail?" "Very good," replied the little man, "but I like stronger winds and a rougher sea." And Glooskap wondered much. Then they went outside again. It was still blowing hard. The little man blew through his nostrils, and the wind from them blew so hard that the grass fell down before it, and Glooskap was knocked head over heels and had to put his arms around a big tree and hold on tight to keep from blowing over the cliff. Then the little man stopped blowing, and they agreed to end their contest and to rest together. Glooskap knew that the little man was the strong Fairy of the forest of whom he had long heard. The Fairy gave him new power to overcome evil, and then went back to the land-of-little-people from which he had come.
 
-**訳**
+### 日本語訳
 
 ある日、グルースキャップは、年とったおばあさんと一緒にテントにいました。二人は大きな音を聞きました。「とても大きな人が来るぞ」とグルースキャップは言いました。「足音が聞こえる。」時がたちましたが、だれも来ませんでした。まもなくまた大きな音が聞こえました。「とても大きな人にちがいない」とグルースキャップは言いました。「歩くたびに地面が震えて、わたしのふくらはぎまで揺れている。近づいてくるぞ。」まもなく戸をたたく音がしました。「お入り」とグルースキャップは言いました。入ってきたのは、人の親指ほどもない小さな男でした。「そんなに小さいのに、ずいぶん重々しく歩いて、大きな音を立てるね」とグルースキャップは言いました。「うん」と小さな男は言いましたが、そのほかには、ひと言も言おうとしませんでした。
 

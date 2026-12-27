@@ -31,7 +31,7 @@
 
 ## 表紙
 
-**原文**
+### 原文
 
 巖谷小波編
 日本昔噺
@@ -39,7 +39,7 @@
 桃太郎
 （旗の文字）日本一
 
-**現代語訳**
+### 現代語訳
 
 巖谷小波編
 日本昔噺
@@ -51,7 +51,7 @@
 
 ## 校訂日本昔噺の序
 
-**原文**
+### 原文
 
 校訂日本昔噺の序
 
@@ -62,7 +62,7 @@
 　　明治三十六年四月
 　　　　　著者　小波
 
-**現代語訳**
+### 現代語訳
 
 校訂「日本昔噺」の序
 
@@ -88,7 +88,7 @@
 
 （図版：鋸歯の飾り枠で囲んだ和文の冒頭頁。底本4コマ左、和文1頁｜file: fig02.jpg）
 
-**原文**
+### 原文
 
 日本昔噺
 　　　　　巖谷小波編
@@ -99,7 +99,7 @@
 　婆さんは之を見て、『さて〱見事な桃ではある。　妾（わたし）も今年で六十に成るが、產れてからまだ此樣（こん）な大きな桃は、つひに見た事が無い。　然し喰べたらさぞ甘味（おいし）からう、一ばんあれを拾つて行つて、お爺さんの土產にしやう、それがよい〱』と、獨り點頭きながら、手を伸ばしたが屆きません。　四邊を見廻はしても竿はなし。　一寸途方に暮れましたが、やがて工夫を考へて、流れて來る桃に向ひ、『遠い水は辛（かアら）いぞ！　近い水は甘（あアま）いぞ！　辛い處は除けて來い！　甘い處へ寄て來い！』と、手拍子を面白く拍つて、二三遍繰り返して言ひました。　すると不思議にもその桃は、次第〱に寄て來て、婆さんの前で止まりました。
 　婆さんは急いで拾ひあげ、匆々に洗濯物を片付け件の桃を小脇にかゝへて、急いで吾家をさして歸りました。
 
-**現代語訳**
+### 現代語訳
 
 むかしむかし、あるところに、おじいさんとおばあさんがおりましたとさ。ある日のこと、おじいさんは山へ柴刈りに、おばあさんは川へ洗濯に、別々に出かけていきました。
 
@@ -113,7 +113,7 @@
 
 （図版：英文の冒頭頁。飾り罫と装飾頭文字Vがある。底本37コマ、英文1頁｜file: fig03.jpg）
 
-**英文**
+### 英文
 
 MOMOTARŌ.
 The Story of Peach-Boy.
@@ -127,7 +127,7 @@ Shun the bitter!
 Come to the sweet!”
 This she repeated two or three times. The peach came on little-by-little,—little-by-little, and, strange to say, when it got in front of the Old Woman,—it stopped!!! She picked it up quickly, hurriedly gathered together her washing, then putting the peach under her arm she hastened back to her own house and waited impatiently for her husband's return, thinking, “When my Old Man comes back how pleased he will be!”
 
-**英文の日本語訳**
+### 英文の日本語訳
 
 モモタロウ　桃の子の物語
 
@@ -152,7 +152,7 @@ This she repeated two or three times. The peach came on little-by-little,—litt
 
 ## 桃から生まれる
 
-**原文**
+### 原文
 
 　今にお爺さんが歸つて來たら、嘸喜ぶ事であらうと、待ちかまへて居りますと、やがて其日の夕方、爺さんは山で刈つた柴を、背中に負よつて歸つて來ました。
 　婆さんは走り出て、『お爺さん〱！　先刻からお前の歸るのを、何樣（どんな）に待つたか知れないよ。』『何だなァ連忙（せわしな）い、留守に何か用でも出來たのか。』『其樣（そん）な事ぢやないんだよ。　お前に見せて喜ばせやうと思つて、妾は好いお土產を取て置いたのだよ。』『さうか其奴は豪氣だナ。』と、是から足を洗つて上へ來ますと、婆さんは先刻の桃を重たさうに抱へ出して、『さァ此を御覽！』と、爺さんの前へ出しました。
@@ -161,7 +161,7 @@ This she repeated two or three times. The peach came on little-by-little,—litt
 　此体に驚くまい事か、爺さんも婆さんも、一つより無い肝玉を潰して、アッと云つて倒れましたが。　嬰兒はしづかに出て來て、『イヤ驚くまい〱、私は决して怪しい者ではない。　實ば天の神樣から、御命を蒙つて降つたもので、其方衆二人が此年頃、子供が無い迚嘆いて居るのを、神樣にも不憫に思召し、則ち私を授けるから、吾が子にして育てろとおつしやるのだ。』と陳べました。
 　爺さんも婆さんも、之を聞いて大喜び其儘この兒をわが手に育て、桃の中から產れたのだから、其名も桃太郞と付て、蝶よ花よと可愛がりました。
 
-**現代語訳**
+### 現代語訳
 
 「今におじいさんが帰ってきたら、さぞ喜ぶことだろう」と待ちかまえていると、やがてその日の夕方、おじいさんは山で刈った柴を背中にしょって帰ってきました。
 
@@ -175,7 +175,7 @@ This she repeated two or three times. The peach came on little-by-little,—litt
 
 おじいさんもおばあさんも、これを聞いて大喜び。そのままこの子をわが手で育て、桃の中から生まれたのだからと、名も桃太郎とつけて、蝶よ花よとかわいがりました。
 
-**英文**
+### 英文
 
 At last, towards evening, the Old Man came back bearing on his back the fire-wood which he had cut on the mountain.
 Then the Old Woman, running out cried, “My dear Old Man! my dear Old Man! you don't know how I have been waiting for you to come back for hours past!”
@@ -190,7 +190,7 @@ The Old Man and the Old Woman were both so astonished at this appearance, that t
 The Old Man and the Old Woman were both overjoyed on hearing this.
 In that way this child came to be brought up as their own, and as he was born from a peach, the name of “Peach-Boy” was given to him, and the utmost care which love could bestow was lavished upon him.
 
-**英文の日本語訳**
+### 英文の日本語訳
 
 とうとう夕方近くになって、おじいさんが、山で切ったたきぎを背負って帰ってきました。
 
@@ -226,13 +226,13 @@ In that way this child came to be brought up as their own, and as he was born fr
 
 ## 鬼が島へ行く願い
 
-**原文**
+### 原文
 
 　さて光陰（つきひ）の經つのは速いもので、桃太郞やがて十五に成りました。
 　すると或日の事で、桃太郞は父に向ひ、『さて阿父（おとつ）さん不圖した御緣で親子と成り、長の年月の御養育、御恩は艸刈る山よりも高く、又洗濯の川よりも深く、何と御禮の申樣も御座りません。』と改まつて申しますと。　爺は却て迷惑顏、『是はしたり、苟（かりそめ）にも親子となれば、子が親の世話になるに、何の不思議もない筈。　それを今更改つて、禮では此方が痛み入る。』『就きましては、其御恩も返さぬ中、かやうな御無理を申すのは、恐多い事では御座りますが、玆に一つの御願が御座ります、何とお聽き下さりませんか。』『余人と違つて其方の依賴、何なりと聞きましやう。』『それでは今から私に、何卒御暇を下さりませ！。』『何暇を・』『お暇と申しても霎時の間直きに歸つて參ります。』『シテそれは何處へ行くのぢや？』『仔細を申さなければ御解りには成りますまいか、元來此の日本の東北（うしとら）の方を遙かに隔てた處に、鬼の住む島が御座います。　其鬼共此の日本の國に寇を爲し、人を取り喰ひ、寶物を奪ひ取る、世にも憎くき奴で御座りますから、私只今から出陣致し、彼奴等を一挫に取て抑へ、寶を殘らず奪ひ取て歸つて來やうと思ひます。』と云ひました。
 　爺さんは之を聞いて年に似氣ない大膽な言葉に、一時は肝を消しましたが。　何を云ふにも天から授かつた小供ですから、滅多に怪我はあるまいと、賴もしく思ひまして、『ウン面白い、お前が左樣云ふ覺悟なら、何で私が止めやう。　願通り暇をやるから、一時も早く其鬼が嶋へ押渡り、鬼めを退治て來るがよい。』と、さも快く許しましたから、桃太郞も大喜びで、翌日とも云はず其日から、出陣の用意に取りかゝりました。
 
-**現代語訳**
+### 現代語訳
 
 さて、月日のたつのは早いもので、桃太郎はやがて十五になりました。
 
@@ -240,7 +240,7 @@ In that way this child came to be brought up as their own, and as he was born fr
 
 おじいさんは、年に似合わぬ大胆な言葉を聞いて、一時は肝をつぶしましたが、なにしろ天から授かった子どもですから、めったにけがはあるまいと頼もしく思い、「うん、おもしろい。おまえがそういう覚悟なら、なんでわたしが止めよう。願いどおりいとまをやるから、一刻も早くその鬼が島へ押し渡り、鬼めを退治してくるがよい」と、さも快く許しました。桃太郎も大喜びで、あすとも言わずその日から、出陣の用意に取りかかりました。
 
-**英文**
+### 英文
 
 Well! Time passes quickly! and Peach-Boy was soon fifteen years old. One day about then, Peach-Boy went to his Father and kneeling before him with great deference, said, “Father, we became parent and child in a very remarkable manner, and your goodness to me has been higher than the mountain from which you cut grass and deeper than the river in which the washing is done, and there is no way in which I can express my gratitude to you.”
 The Old Man was rather taken aback at this, and said, “Don't speak like that! If we became parent and child, even temporarily, there ought not to be anything very strange in a child receiving kindness from its parents. To offer such thanks in this formal way is too much for me.”
@@ -253,7 +253,7 @@ The Old Man replied, “You are an exception to other people whatever you like t
 The Old Man was astounded, for the moment, on hearing these brave words from one so young, but reflecting hopefully, that whatever one might say to the contrary, since this child had been given to him from heaven itself, no accident was likely to happen to him, he said, with a grunt, “That's capital! if you have such a plan, as that why should I stop you? And since I will set you free to go, according to your wish, push across the water to Ogres' Island, without further delay, and return when you have exterminated them.”
 Peach-Boy was so overjoyed because the Old Man gave his consent so truly graciously, that he could not wait till the morrow, but began to prepare to set out on that very day.
 
-**英文の日本語訳**
+### 英文の日本語訳
 
 さて、時のたつのは早いもの！　ピーチ・ボーイはほどなく十五歳になりました。そのころのある日、ピーチ・ボーイは父のもとへ行き、うやうやしくひざまずいて言いました。「お父さま、わたしたちはたいへん不思議なことから親子となりました。わたしへのご親切は、あなたが草を刈る山より高く、洗濯をする川より深く、感謝の気持ちを表す言葉もありません」
 
@@ -283,12 +283,12 @@ Peach-Boy was so overjoyed because the Old Man gave his consent so truly graciou
 
 ## 黍団子と別れ
 
-**原文**
+### 原文
 
 　爺さんは又兵粮の用意。　兼て貯へて置いた黍を持ち出し、勝手の土間に大きな臼を据えて、婆さんを相手にベッタラコ〱と、黍團子の製造に取り掛りました。
 　軈て黍團子も出來上る。　桃太郞の行裝（みごしらひ）も整ふ。　其處でイザ出陣と成ると、流石に離別（わかれ）は悲しいもの、爺さんも婆さんも、何時か兩眼は淚に曇つて、『コレ氣を付けて行きや！』『芽出度く歸りを待て居ますぞ。』と、云ふ聲さへも震へて居ます。　桃太郞も又た、それでは行て參ります。　何卒御無事で、御機嫌好う！』と跡は胸一杯。　思ひ切て吾家を出ました。　見送る爺婆見返る桃太郞………
 
-**現代語訳**
+### 現代語訳
 
 おじいさんは、また兵糧の用意です。かねてたくわえておいた黍を持ち出し、台所の土間に大きな臼を据え、おばあさんを相手に、ベッタラコ、ベッタラコと、黍団子づくりに取りかかりました。
 
@@ -296,14 +296,14 @@ Peach-Boy was so overjoyed because the Old Man gave his consent so truly graciou
 
 （図版：杵を振り上げる爺さんと、臼の団子を返す婆さん。底本29コマ、英文16〜17頁の見開き｜file: fig06.jpg）
 
-**英文**
+### 英文
 
 The Old Man also set about preparing suitable food for a warrior on a journey. He brought out millet which had been stored away some time before, and placed a big stone mortar on the earthen floor of the kitchen, then with the Old Woman's co-operation, the sound of “pet-ta-ra-ko!” “pet-ta-ra-ko!” soon announced that they had begun to make millet dumplings.
 At last the millet dumplings were finished and all Peach-Boy's personal preparations were completed. There was nothing now to hinder his immediate departure as a warrior.
 Notwithstanding all this, parting is a sorrowful thing;—and the Old Man and Old Woman, their eyes clouded with tears and with trembling voices, bade him farewell, saying, “Take care of yourself in your journeyings, dear one,” and, “We shall wait for your joyful return.” Peach-Boy too felt the parting deeply, but said only, “Well, I will start now, farewell! take good care of yourselves!” and turned his back on them with his heart full of emotion. Then summoning up all his determination went quickly out from his home.
 Ah! it was bitter! both for the old eyes which followed and for the young eyes which looked back!
 
-**英文の日本語訳**
+### 英文の日本語訳
 
 おじいさんも、旅に出る武者にふさわしい食べ物の用意を始めました。前からたくわえておいた黍を持ち出し、台所の土間に大きな石の臼を据えました。そしておばあさんと力を合わせると、まもなく「ペッタラコ！」「ペッタラコ！」という音が、黍団子づくりの始まりを告げました。
 
@@ -321,18 +321,18 @@ Ah! it was bitter! both for the old eyes which followed and for the young eyes w
 
 ## ぶち犬
 
-**原文**
+### 原文
 
 　さても桃太郞は、兩親に別れを吿げて、それから路次を急ぎましたが、丁度其の日の正午時分、腹も如何（どう）やら减つて參りましたので、路傍の木根に腰を掛け、用意の黍團子を取り出して、ムシャ〱遣つて居りますと、忽ち其の傍の艸原から、犢ほどある斑犬が一匹、ノッ〱と現はれ出で、桃太郞に向つて牙を剝き出し、『ウーわん〱！　己れ此斑殿の領分を、斷りも無く通らうとは不屆な奴、其の喰つて居る辨當を、殘らず置いて行けばよし。　異議に及べば此處で、頭から咬み殺してくれるぞ。　ウーわん〱！』と喝しかけました。
 　桃太郞は冷笑（あざわら）ひ、『何をぬかす野良犬奴！　吾こそは此度皇國の爲めに、鬼が嶋を征伐に參る、桃太郞と申す者だ。　邪魔立て致さば用捨はない、己こそ頭から眞二に切て棄てるぞ。』と反對（あべこべ）に叱りつけました。　すると犬は何思つたか、忽ち尾を股にはさんで、少さく成て蹲踞り、さも恐れ入つた体で、『さては兼て聞及ぶ、桃太郞樣で御座りましたか。　左樣とも知らず只今の御無禮、何卒御免下さりませ！』と尙も頭を地に摺りつけ、『さて此度は鬼が嶋御征伐とあつて。　此處を御通りの由、何卒私奴も御供仰せ付られましやうなら、難有い幸福に御座ります』『ウン所望とあらば只今より、供に連れるも苦うない。』『早速の御聞屆、この上の喜悅（よろこび）は御座りませぬ。　就ましては私も大分腹が减つて居りますから、只今召上りました其御品を、何卒一個頂かして下さりませぬか！』『是は日本一の黍團子、一個は遣られぬが半分やらう。』『それは有難う御座ります。』と、斑は此處で黍團子を半分貰ひ、それから桃太郞の供を致して、尙も路を急ぎました。
 
-**現代語訳**
+### 現代語訳
 
 さて桃太郎は、両親に別れを告げて、それから道を急ぎましたが、ちょうどその日の正午ごろ、腹もどうやら減ってきたので、道ばたの木の根に腰をかけ、用意の黍団子を取り出して、むしゃむしゃやっていました。するとたちまち、そばの草原から、子牛ほどもあるぶち犬が一匹、のっしのっしと現れ出て、桃太郎に向かって牙をむき出し、「ウー、わんわん！　おのれ、このぶち殿の領分を、断りもなく通ろうとは、ふとどきなやつ。その食っている弁当を、残らず置いていけばよし。文句を言うなら、ここで頭からかみ殺してくれるぞ。ウー、わんわん！」とおどしかけました。
 
 桃太郎はあざ笑い、「何をぬかす、野良犬め！　われこそは、このたび御国のために鬼が島を征伐しにまいる、桃太郎と申す者だ。じゃま立てするなら容赦はない。おのれこそ、頭からまっ二つに切って捨てるぞ」と、あべこべに叱りつけました。すると犬は何を思ったか、たちまち尾を股にはさんで、小さくなってうずくまり、さも恐れ入ったようすで、「さては、かねてうわさに聞く桃太郎さまでございましたか。そうとも知らず、ただ今のご無礼、どうかお許しくださいませ！」と、なおも頭を地にすりつけ、「さて、このたびは鬼が島をご征伐とのことで、ここをお通りになるとのお話。どうかわたくしめもお供に加えてくださいますなら、ありがたいしあわせにございます」「うん、望みとあれば、ただ今から供に連れてもかまわない」「さっそくのお聞き届け、この上の喜びはございません。つきましては、わたくしもだいぶ腹が減っておりますから、ただ今召しあがりましたそのお品を、どうか一ついただかせてくださいませんか！」「これは日本一の黍団子。一つはやれぬが、半分やろう」「それはありがとうございます」と、ぶちはここで黍団子を半分もらい、それから桃太郎の供をして、なおも道を急ぎました。
 
-**英文**
+### 英文
 
 Well, Peach-Boy having got over his parting with his parents, went rapidly on his way and just at noontide, being somewhat hungry, he sat down at the foot of a tree by the roadside and brought out one of the millet dumplings prepared for him and began to enjoy it. While thus pleasantly engaged, a spotted dog, as large as a calf, suddenly appeared from an adjacent meadow, and came along with a very arrogant air. He stopped opposite to Peach-Boy and showing his fangs, growled, and began to threaten him. “You are an audacious fellow,” he said, “to pass through the territory of the Lord Spotted Dog without even an apology! Leave every bit of the food you have there behind you and go! If you object to that I will kill you here on the spot, bite and you up with your head!” And again he beginning growled threateningly.
 Peach-Boy, laughing mockingly retorted, “You wild dog of the woods, what are you talking about! I am travelling for the sake of the country and am on my way to subjugate “Ogres' Island.” My name is Peach-Boy. If you try to hinder me in any way, there will be no mercy for you; I, myself, will cut you in half from your head downwards!”
@@ -342,7 +342,7 @@ At this, the dog, whatever he thought, suddenly put his tail between his legs, a
 “These,” said Peach-Boy, “are the best millet dumplings in Japan:—I cannot give you a whole one, I will give you half-a-one.”
 “I am grateful to you,” replied the dog, and then he accepted the half-dumpling and having eaten it he went on with Peach-Boy: and they hurried on as quickly as possible.
 
-**英文の日本語訳**
+### 英文の日本語訳
 
 さて、ピーチ・ボーイは両親との別れを乗りこえ、どんどん道を進みました。ちょうどお昼どき、少しおなかがすいたので、道ばたの木の根もとに腰をおろし、用意してもらった黍団子を一つ取り出して、おいしく食べはじめました。そうして楽しんでいると、突然、近くの草地から子牛ほどもあるぶち犬が現れ、ひどくいばったようすでやって来ました。犬はピーチ・ボーイの正面で立ち止まり、牙を見せてうなり、おどしにかかりました。「ずうずうしいやつめ」と犬は言いました。「このぶち犬卿の領地を、わびの一言もなしに通るとは！　そこにある食べ物を、ひとかけらも残さず置いて行け！　いやだと言うなら、この場で殺して、おまえを頭からかみ砕いてやるぞ！」。そしてまた、おどすようにうなりました。
 
@@ -366,15 +366,15 @@ At this, the dog, whatever he thought, suddenly put his tail between his legs, a
 
 ## 山猿
 
-**原文**
+### 原文
 
 　谷を越え山を越え段々遣て參りますと、忽ち前面の樹の枝から、一匹の獸がバサリと飛び下りて、桃太郞の前に平伏し、『これは〱桃太郞樣、好うこそ御出陣遊ばされました。　何卒私奴も御供に………』と云ひ升と、斑は皆迄聞かず眼を怒らし、『桃太郞樣の御供には此斑が付いて居る。　己等如き山猿が、軍の御用に立つものか。　其處退け〱、わん〱〱！』と吠えながら咬付かうとします。　根が仲の惡い犬の事だから、此方の猿も默つては居ません、何を小癪なと牙を剝き出し、爪を反らして、今にも咬合を初めやうとしますから、桃太郞は双方を押し分け、『ヤレ待つたはやまるな、斑も暫らく控へて居ろ。』『ぢやと申して彼樣（あん）な山猿が、君の御前を汚しますから。』『イヤよいわ、貴樣の知た事ではない。』トまづ犬を傍へ押しやり、更に又猿に向つて、『シテ其方は何者だ！』猿は兩手をつかへて、『ハッ私は此山に住む猿で御座ります。此度桃太郞樣、鬼が島御征伐の御樣子、何卒私も御供致し度うござります。』『それは近頃神妙な奴ぢや。　然らば其の志を愛でゝ、日本一の黍團子を半分わけて取らすから、供をして參るがよい。』と最前犬に遣つた團子の殘餘の半分を之に與へ、其儘家來に致しまして、犬には旗を持たせて先に立て、猿は太刀持にして後に置き、自分は其中央に立て、軍扇を使ひながら、悠々として遣て行きました。
 
-**現代語訳**
+### 現代語訳
 
 谷を越え山を越え、だんだんやって来ますと、たちまち向こうの木の枝から、一匹のけものがばさりと飛びおりて、桃太郎の前にひれ伏し、「これはこれは桃太郎さま、ようこそご出陣なさいました。どうかわたくしめもお供に………」と言いました。ぶちはみなまで聞かず目を怒らせ、「桃太郎さまのお供には、このぶちがついている。おまえらのような山猿が、いくさのお役に立つものか。そこのけ、そこのけ、わんわんわん！」とほえながら、かみつこうとします。もともと仲の悪い犬のことですから、こちらの猿も黙ってはいません。何をこしゃくなと牙をむき出し、爪をそらして、今にもかみ合いを始めようとします。桃太郎は両方を押し分け、「やれ待った、はやまるな。ぶちもしばらく控えておれ」「じゃと申して、あんな山猿が、殿さまの御前を汚しますから」「いや、よいわ。おまえの知ったことではない」と、まず犬をわきへ押しやり、今度は猿に向かって、「して、そのほうは何者だ！」。猿は両手をついて、「はっ、わたくしはこの山に住む猿でございます。このたび桃太郎さまは鬼が島をご征伐なさるごようす、どうかわたくしもお供いたしとうございます」「それは近ごろ感心なやつじゃ。それならば、その志をめでて、日本一の黍団子を半分分けてつかわすから、供をしてまいるがよい」と、さきほど犬にやった団子の残り半分を与え、そのまま家来にいたしました。そして犬には旗を持たせて先に立て、猿は太刀持ちにして後ろに置き、自分はその真ん中に立って、軍扇を使いながら、悠々と進んでいきました。
 
-**英文**
+### 英文
 
 They went on and on, through valleys and over mountains. Suddenly from the branches of a tree opposite to them, a monkey softly rustling among the leaves, came jumping down, and prostrating himself before Peach-Boy, said, “So this is the Lord Peach-Boy! how delightful! to see you making a warlike expedition! I pray you, let me your humble servant accompany you.....”
 The Spotted Dog, without waiting to hear all, stared fiercely at the monkey and growlingly said:—“I, Spotted Dog, am accompanying Lord Peach-Boy! of what use in making war are mountain monkeys like you? Clear out! clear out! I say!” and barking loudly made as though he would bite him.
@@ -384,7 +384,7 @@ From the beginning dogs have been on bad terms with monkeys, nor would this monk
 The monkey placing his hands on the ground in a respectful position said;—“I am The Monkey of this mountain. As I hear you Lord Peach-Boy are taking this journey in order to subjugate Ogres' Island, I also wish to be allowed to accompany you.”
 “You have certainly become a very praiseworthy fellow in these days!” “And, in that case” continued Peach-Boy, “in consideration of your good intention in the matter, I will give you half of one of the best millet dumplings in Japan, and you may follow me.” So saying, he gave to the monkey, the half which was left of the dumpling which he had previously given to the dog, and in that way, made the monkey his retainer. Then giving his banner to the dog, he placed him in front, and making the monkey his sword-bearer, he put him behind, then placing himself between them and carrying in his hand an iron fan, according to the custom of all high military officials in those days, they started peacefully on their way.
 
-**英文の日本語訳**
+### 英文の日本語訳
 
 一行は谷を通り、山を越え、どんどん進みました。すると突然、向かいの木の枝から、一匹の猿が葉をそっと鳴らしながら飛びおりてきて、ピーチ・ボーイの前にひれ伏して言いました。「この方がピーチ・ボーイさまですね！　ご出陣のお姿を拝見できるとは、なんとうれしいことでしょう！　どうかこのしもべにもお供を……」
 
@@ -408,14 +408,14 @@ The monkey placing his hands on the ground in a respectful position said;—“I
 
 ## 雉子
 
-**原文**
+### 原文
 
 　やがて或る野原へさし掛つて參りますと、唐突（だしぬけ）に足下から、一羽の鳥が飛び出しました。　見れば大きな雉子ですから、犬は直ぐに飛んで行つて、一ト口に咬ひ殺さうとしますと、雉子も嘴を尖らして、犬に向つて食つてかゝりました。
 　桃太郞は之を見て、此奴は大分面白い鳥だわィ、あゝ云ふ奴を味方に連れて行たら、又何ぞの役に立つだらうと、心の中に思ひましたから、急いで其の塲へ走りより、力味かへる犬を制しながら、雉子に向つて態と大音に、『己れは何と思つておれの出陣を妨げるのだ？　尋常に降參すれば家來にして召連れてやるが、尙も邪魔立致すならば、此斑犬をけしかけて、其素首を引千切て吳れるぞ。』ト一番虛喝（おど）しかけました。
 　すると鳥は驚いて、矢庭に其塲へ平伏し、『ハヽッ、さては兼て聞及ぶ、桃太郞樣で御座りましたか。私は此野に住む雉子で御座りまする。　さやうな大將の御通りとも存ぜず、御家來の犬と喧嘩をいたし、御詫の申樣が御座りませぬ。　御命に隨び只今から、改めて降參致します。どうぞ犬さんや猿さんの樣に、御供の役目仰付られますやう、偏へに願ひ奉ります。』とさも恐入つて陳べました。
 　桃太郞は片頰笑み、『早速の降參神妙々々。　此上は犬猿同樣、鬼が島征伐の供を申付ける、隨分共に忠義を致せ！』『ハッ。』とそれから雉子も供の列に加はり、例の黍團子を半分貰つて、嬉しよろこんで尾いて參りましたが。　大將の威勢はえらいもの、三匹共其後は大の仲好に成て、一圖に桃太郞の命令を守り、尙も路を急ぎました。
 
-**現代語訳**
+### 現代語訳
 
 やがてある野原へさしかかりますと、だしぬけに足もとから、一羽の鳥が飛び出しました。見れば大きな雉子ですから、犬はすぐに飛んでいって、ひと口に食い殺そうとします。雉子もくちばしをとがらせて、犬に向かって食ってかかりました。
 
@@ -427,7 +427,7 @@ The monkey placing his hands on the ground in a respectful position said;—“I
 
 （図版：飛び立つ雉子と、槌形の飾りを付けた長い竿を握る桃太郎、小手をかざす犬。底本24コマ、英文26〜27頁の見開き｜file: fig07.jpg）
 
-**英文**
+### 英文
 
 By-and-by as they were crossing a moor, all of a sudden, a bird flew out from under their feet. It was a large pheasant, and the dog immediately sprang after it with the intention of making one mouthful of it, but the pheasant thrusting forth its beak prepared to attack the dog.
 Peach-Boy seeing this, thought to himself, “Upon my word! this is a very highly interesting bird! if I can attach him to my interests he might prove useful!” So he ran to the spot where the contest was going on and checking the now swaggering dog, he said in a most threatening manner to the pheasant, purposely speaking in a very loud voice, “What do you mean by obstructing my expedition in this way?” If you honourably surrender, I will take you along with me as my servant; but if you create any further hindrance, I will set this Spotted Dog on to you and he will twist your head off your neck!”
@@ -436,7 +436,7 @@ Peach-Boy half-smiling replied, “Such prompt surrender compels my admiration! 
 “I agree,” said the pheasant, and then he also being now added to the ranks, and according to precedent, having received half of a millet dumpling, joyfully went on his way with the others.
 The influence of a great General is a wonderful thing! from that time forward, all three animals were on the most cordial terms and obeyed Peach-Boy's commands, heart and soul. And they went on even more rapidly than before.
 
-**英文の日本語訳**
+### 英文の日本語訳
 
 やがて荒れ野を横切っていると、不意に、一羽の鳥が足もとから飛び立ちました。大きな雉子でした。犬はすぐさま、ひと口にしてやろうと飛びかかりましたが、雉子はくちばしを突き出し、犬を攻めようと身構えました。
 
@@ -458,13 +458,13 @@ The influence of a great General is a wonderful thing! from that time forward, a
 
 ## 海を渡る
 
-**原文**
+### 原文
 
 　急ぐほどに來る程に、はや此處は陸の端です。　前面（むかふ）を見渡せば、只茫々とした大海で、更に眼に入る小島もありません。そこで桃太郞は、急いで船を拵へて、三匹の家來と一所に、鬼が島さして乘り出しました。
 　追風に帆を揚げましたから、船脚殊の外速く、何時の間にやら鬼が島は、前面の方に見えて來ました。
 　海の上から見渡しますと、斧で刪づる樣な岩の上に、鐵の門、鐵の垣根、中には又鐵の瓦を敷きつめた、大きな家が幾つもあつて、その要害の堅固さ、中々容易に入いれさうもありません。
 
-**現代語訳**
+### 現代語訳
 
 急ぎに急いで行くうちに、早くもここは陸のはてです。向こうを見渡せば、ただ広々とした大海で、小さな島ひとつ目に入りません。そこで桃太郎は、急いで船をこしらえて、三匹の家来といっしょに、鬼が島を指して乗り出しました。
 
@@ -472,13 +472,13 @@ The influence of a great General is a wonderful thing! from that time forward, a
 
 海の上から見渡しますと、斧で削ったような岩の上に、鉄の門、鉄の垣根、中にはまた鉄の瓦を敷きつめた大きな家がいくつもあって、その守りの堅さは、なかなかたやすく入れそうもありません。
 
-**英文**
+### 英文
 
 Always hurrying on and hurrying on, one day they found that they had, all unawares, reached the coast. Whichever way they looked there was only the boundless sea to meet their gaze, not even a little island was in sight.
 Then Peach-Boy rapidly built a boat, and set out in it with his three retainers for Ogres' Island. Putting up a sail in a fair wind, they progressed with unusual rapidity; and, in an incredibly short time, Ogres' Island appeared on the horizon.
 Looking at the island from the sea, it looked like a rock sharpened with an axe, and on it, was an iron fence with an iron gate:—and inside that were several large houses roofed with iron tiles. Truly it seemed an impregnable fortress.
 
-**英文の日本語訳**
+### 英文の日本語訳
 
 いつも急ぎに急いで行くうちに、ある日、一行は知らないうちに海岸に着いていることに気づきました。どちらを見ても、目に入るのは果てしない海ばかりで、小島ひとつ見えません。
 
@@ -494,13 +494,13 @@ Looking at the island from the sea, it looked like a rock sharpened with an axe,
 
 ## 雉子の先陣
 
-**原文**
+### 原文
 
 　桃太郞は舟の舳に立て、小手をかざして見てありましたが、やがて雉子を呼びまして、『其方は羽根があるから、是から彼處へ飛で行き、中の樣子を見て來い！』と云ひつけますと、雉子はハッと心得て、其儘身支度をなし勇み進んで飛んで參りました。
 　雉子は大將の命を受けて、急いで飛で參りましたが、やがて鬼が島の眞中の、城の屋根に降り立ちまして、羽ばたきを一ッしながら、『やァやァ此島の內に住居する鬼共確に承はれ、只今此處へ天つ神の御使、大日本の桃太郞將軍、征伐の爲めにお出向ひに成つたぞ。命が惜くば速に角を折り、寶を捧げて降參しろ。若し又刄向ふ時に於ては、かく云ふ雉子を初めとして、犬猿の猛將の面々、日頃鍛へた牙にかけて、片ッ端から汝等を、咬み殺して吳れるぞ！』と大音聲に呼はりました。
 　すると此島の鬼共は、之を聞いて大に笑ひ『シャ小賢かしい野雉子奴。　征伐呼はり片腹痛い、イデ此の鐵棒の味を見よ。』と虎の皮の犢尾褌を、〆め直しもせず飛び掛つて微塵に成れと打ち降ろす。　此方の雉子も元より去る者、小癪なと引ッ外づし、嘴を反らして鬼の腦天を、只一ト突に突倒す。　之を見て一匹の赤鬼、又も鐵棒で打つてかゝるのを、同じく胸板を突き破る。又來る鬼を爪で蹴返し、續いてかゝるを突飛ばし、此處を先途と鬪ひました。
 
-**現代語訳**
+### 現代語訳
 
 桃太郎は舟のへさきに立ち、小手をかざして見ていましたが、やがて雉子を呼んで、「おまえは羽があるから、これからあそこへ飛んでいき、中のようすを見てこい！」と言いつけました。雉子ははっと心得て、そのまま身支度をし、勇み進んで飛んでまいりました。
 
@@ -508,13 +508,13 @@ Looking at the island from the sea, it looked like a rock sharpened with an axe,
 
 するとこの島の鬼どもは、これを聞いて大いに笑い、「しゃ、小ざかしい野雉子め。征伐呼ばわりとは片腹痛い。いで、この鉄棒の味を見よ」と、虎の皮のふんどしを締め直しもせず飛びかかり、こっぱみじんになれと打ちおろします。こちらの雉子ももとよりさるもの、こしゃくなと引っぱずし、くちばしをそらして鬼の脳天を、ただひと突きに突き倒します。これを見て一匹の赤鬼が、またも鉄棒で打ってかかるのを、同じく胸板を突き破ります。また来る鬼を爪で蹴返し、続いてかかるのを突き飛ばし、ここが勝負どころと戦いました。
 
-**英文**
+### 英文
 
 Peach-Boy stood in the bow of the boat, and shading his eyes with his hand, was looking at the island. At last calling the pheasant, he said, “As you have wings, fly at once to the island and carefully investigate the state of the interior!”
 The Pheasant joyfully assented, and immediately preparing for the journey set off with great spirit. According to his General's commands, he flew on as quickly as he could, and at last dropped on to the roof of the castle in the centre of Ogres' Island, when flapping his wings he shouted in a loud voice:—“Take heed and listen! all ye ogres who live in this island. The god of Heaven has sent his messenger, General Peach-Boy of Great Japan, to subjugate this island! If you desire your lives, at once break off your horns, offer him your treasures and surrender! But! if you offer resistance, I, The Pheasant, who now speaks, to begin with, and a dog and a monkey, each of them gallant warriors and of long practice in the art of using their fangs, will come and bite you to death one by one!”
 The ogres on hearing this laughed loudly, and one of them said, “What nonsense! a shallow little moorland pheasant calling out about subjugating! Ho! ho! ho—!! it gives me a pain in my side! Come and try the taste of this iron club!” and without staying to arrange his loin-cloth of tiger's skin, he rushed upon the pheasant to strike him down and crush him to powder. Our pheasant was certainly a brave fellow; he foiled the blow without an effort and bending his beak, with one stroke of it on the crown of the ogre's head, stabbed and knocked him down. On seeing this, a red ogre again tried to strike the pheasant with an iron club, but the pheasant in just the same way, with one stroke of his beak, pierced and broke the ogre's breast-bone. Again, he kicked away with his claws, another ogre who was coming at him, and knocking down those who continued to attack him, he fought with the utmost zeal.
 
-**英文の日本語訳**
+### 英文の日本語訳
 
 ピーチ・ボーイは舟のへさきに立ち、手をかざして島をながめていました。やがて雉子を呼んで言いました。「おまえには翼があるから、すぐに島へ飛んでいき、中のようすをよく調べてくるのだ！」
 
@@ -530,14 +530,14 @@ The ogres on hearing this laughed loudly, and one of them said, “What nonsense
 
 ## 鬼が島の戦い
 
-**原文**
+### 原文
 
 　其中に犬と猿は、船からヒラリと陸（をか）へ飛び下り、はや大手の鐵門を破つて、ドッと斗りに踊り込みました。
 　敵は一羽の雉子ばかりと思つた處へ、又犬猿の二匹の者が、矢庭に踊り込で參りましたから、鬼も今は一生懸命、ソレ其奴を追ッ拂へ、彼奴を打ち取れッと、赤靑黑の小鬼共、三手に分れて拒ぎ鬪ひ、其鯨波（とき）の聲は浪の音と一緖に成て、天地も崩るゝ斗り、凄ましい有樣です。
 　其中にさすがの鬼も段々に弱りまして、見る〱中に追ひまくられ、海に溺れて死ぬもあれば、岩に落ちて碎けるもあり。　其他犬猿雉子の牙にかゝつて討たれる者數を知らず。　果は鬼が島に生殘る者は頭の大鬼斗りに成りました。
 　すると件の大鬼も、敵はぬ處と覺悟をしたか、やがて鐵棒をカラリと投げ棄て、自分で自分の角を折て、寶物と一所に桃太郞の前へ出し、蜘蛛の樣に平伏して、『ハヽッ恐入つた桃太郞樣の御威勢、此上は何しにお抵抗（てむかひ）致しましやう、今日限り心を改め降參致しまする程に、命斗りは御助け下さい！』と淚をポロ〱流しまして、意氣地なくも降參と來ました。
 
-**現代語訳**
+### 現代語訳
 
 そのうちに犬と猿は、船からひらりと陸へ飛びおり、早くも正面の鉄の門を破って、どっとばかりに躍りこみました。
 
@@ -549,7 +549,7 @@ The ogres on hearing this laughed loudly, and one of them said, “What nonsense
 
 （図版：鬼が島の合戦。中央で弓を引く桃太郎、空から襲う雉子、奥で戦う犬と猿。底本20コマ、英文34〜35頁の見開き｜file: fig08.jpg）
 
-**英文**
+### 英文
 
 Meanwhile, the dog and the monkey jumping nimbly from the boat and springing to land, at once broke down the large iron front-gates of the garrison and suddenly leaped in, pell-mell.
 Until now the ogres had thought that the enemy consisted of a single pheasant, but when the other two animals came suddenly leaping in, the ogres fought with desperation to drive them out and slay them. There were red, blue and black little ogres, and they divided into three companies and fought to defend themselves. Their war shouts mingling with the roar of the waves, was as though Heaven and Earth were crumbling into fragments.
@@ -557,7 +557,7 @@ However, even such ogres as these were becoming gradually weaker, and in the rou
 In the end, the only survivor on Ogres' Island was their Chief, the Giant Ogre.
 Whereupon, evidently convinced that it was of no use to resist, the aforesaid Giant Ogre forthwith threw away his iron-club, broke his own horns, and placed them before Peach-Boy together with his treasures, and prostrating himself like a spider, weakly surrendered. With the tears streaming down in heavy drops, he said abjectly,” I am filled with admiration at the great power of Lord Peach-Boy! To what purpose shall I offer any further resistance? To-day as the end of that! I surrender! and only beg of you to spare my life!
 
-**英文の日本語訳**
+### 英文の日本語訳
 
 その間に、犬と猿は身軽に舟から飛びおりて陸に躍りあがり、たちまちとりでの正面の大きな鉄門を打ち破ると、いきなりどっと飛びこみました。
 
@@ -577,12 +577,12 @@ Whereupon, evidently convinced that it was of no use to resist, the aforesaid Gi
 
 ## 宝物と凱旋
 
-**原文**
+### 原文
 
 　桃太郞はすぐに此の大鬼を繩でしばつて、猿に之を曳かせ、又犬と雉子には、ぶん取りの寶物。　まづ隱簑、隱笠を初めとして、打出小槌、如意寶珠、珊瑚、玳瑁眞珠の類を大きな凾に入れて擔がせ、再び以前の船に乘て、目出度凱陣を致しましたとさ。　待ち焦れた爺さん婆さんの喜悅は申し上る迄もない事。　いよ〱市が榮えましたとさ。　めでたし〱
 　　日本昔噺第一　桃太郞　終
 
-**現代語訳**
+### 現代語訳
 
 桃太郎はすぐにこの大鬼を縄でしばって、猿にこれを引かせ、また犬と雉子には、ぶん取った宝物を運ばせます。まず隠れ蓑、隠れ笠をはじめとして、打ち出の小槌、如意宝珠、珊瑚、玳瑁、真珠の類を大きな箱に入れてかつがせ、ふたたび前の船に乗って、めでたく凱旋いたしましたとさ。待ちこがれていたおじいさん、おばあさんの喜びは、申しあげるまでもないこと。いよいよ家は栄えましたとさ。めでたし、めでたし。
 
@@ -590,7 +590,7 @@ Whereupon, evidently convinced that it was of no use to resist, the aforesaid Gi
 
 （図版：凱旋の行列。宝の箱を背負う犬、槌を担ぐ猿、扇を持つ桃太郎、縄を引かれて歩く大鬼。底本17コマ、英文40〜41頁の見開き｜file: fig09.jpg）
 
-**英文**
+### 英文
 
 Peach-Boy at once bound this Giant Ogre with cords and made the monkey lead him: and to the Dog and the Pheasant he committed the care of the valuable spoil.
 In the first place there was a coat, which rendered the wearer invisible! and also a hat possessing the same property. They began by putting these into a large box, together with a mallet, every blow of which produced pieces of gold! and the sacred coral which the Empress Jingo obtained from the sea; and there were, besides tortoise-shell, and pearls and other vatuable things.
@@ -599,7 +599,7 @@ The Old Man and Old Woman had been waiting and pining for Peach-Boy's return, an
 They with Peach-Boy, became more and more influential, and they lived happily ever after, in the midst of their ever increasing dependents and retainers, the “cynosure of neighbouring eyes.”
 FINIS
 
-**英文の日本語訳**
+### 英文の日本語訳
 
 ピーチ・ボーイはすぐにこの大鬼を縄でしばり、猿に引かせました。そして犬と雉子には、大切な戦利品の番をまかせました。
 
@@ -625,7 +625,7 @@ FINIS
 
 （図版：桃色の紙に刷った英学新報社の出版広告。底本15コマ左｜file: fig11.jpg）
 
-**原文**
+### 原文
 
 英學新報社出版書類
 
@@ -657,7 +657,7 @@ FINIS
 海軍敎授　豐島定君譯註　英文譯註　帳中說法　正價金參拾錢　郵稅四錢
 英學新報社編輯部編纂　英文　學生日記　懷中便用（訂正再版）正價金貳拾五錢　郵稅四錢
 
-**現代語訳**
+### 現代語訳
 
 英学新報社の出版書類
 
@@ -701,7 +701,7 @@ FINIS
 
 （図版：続刊予告と奥付。続刊の題の上下にある黒点や丸は、のちの書き入れと見られる。底本16コマ右｜file: fig12.jpg）
 
-**原文**
+### 原文
 
 巖谷小波君原著校訂
 英國リツデル女史英譯
@@ -739,7 +739,7 @@ FINIS
 不許復製
 （日本昔噺桃太郞奧付）正價拾三錢
 
-**現代語訳**
+### 現代語訳
 
 巖谷小波 原著・校訂、英国 リデル女史 英訳、米国 グリーン女史 英訳、日本 津田梅子女史 英訳
 『日本昔噺』定価一冊 十三銭、郵税二銭
@@ -765,7 +765,7 @@ FINIS
 
 ## 英文の扉
 
-**英文**
+### 英文
 
 Iwaya's
 Fairy Talls of Old Japan
@@ -778,7 +778,7 @@ TOKYO
 EIGAKU-SHIMPO-SHA
 1903
 
-**英文の日本語訳**
+### 英文の日本語訳
 
 巌谷の日本昔話　第一号
 桃太郎　桃の子の物語

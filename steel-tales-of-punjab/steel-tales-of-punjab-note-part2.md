@@ -37,7 +37,7 @@
 
 ## 第12話　虎とバラモンとジャッカル
 
-**原文**
+### 原文
 
 Once upon a time a tiger was caught in a trap. He tried in vain to get out through the bars, and rolled and bit with rage and grief when he failed.
 
@@ -111,7 +111,7 @@ At this the tiger lost patience, and, jumping into the cage, cried, 'This way! N
 
 'Perfectly!' grinned the jackal, as he dexterously shut the door; 'and if you will permit me to say so, I think matters will remain as they were!'
 
-**訳**
+### 日本語訳
 
 昔あるとき、一頭の虎が罠の檻にかかりました。格子のあいだから出ようとしてもだめで、怒りとなさけなさに、ころげまわったり噛みついたりしていました。
 
@@ -195,7 +195,7 @@ At this the tiger lost patience, and, jumping into the cage, cried, 'This way! N
 
 ## 第13話　鰐の王
 
-**原文**
+### 原文
 
 Once upon a time a farmer went out to look at his fields by the side of the river, and found to his dismay that all his young green wheat had been trodden down, and nearly destroyed, by a number of crocodiles, which were lying lazily amid the crops like great logs of wood. He flew into a great rage, bidding them go back to the water, but they only laughed at him.
 
@@ -253,7 +253,7 @@ The farmer said he must first ask his wife, and returned home, taking several br
 
 His wife would not at first agree to live in the Crocodile Kingdom, but she consented to go there on a visit, and afterwards became so fond of the beautiful river country that she was constantly going to see her daughter the Queen; till at length the old couple never returned to shore, but lived altogether in Crocodile Kingdom with their son-in-law, the King of the Crocodiles.
 
-**訳**
+### 日本語訳
 
 （図版：第13話の冒頭。鰐の群れにかこまれ、手を合わせて命ごいをするお百姓。底本111ページ（画像134）｜file: fig28.jpg）
 
@@ -323,7 +323,7 @@ His wife would not at first agree to live in the Crocodile Kingdom, but she cons
 
 ## 第14話　小さなくるぶしの骨
 
-**原文**
+### 原文
 
 Once upon a time there was a little boy who lost his parents; so he went to live with his Auntie, and she set him to herd sheep. All day long the little fellow wandered barefoot through the pathless plain, tending his flock, and playing his tiny shepherd's pipe from morn till eve.
 
@@ -364,7 +364,7 @@ Poor Anklebone must leave his home.'
 
 And he sang so piercingly sweet that pity filled the King's heart, especially when he saw it was nothing but a bone after all. So he let it go again, and the little piper went back to his seat under the tree by the pond; and there he sits still, and plays his shepherd's pipe, while all the beasts of the forest, and birds of the air, and fishes of the pond, gather round and listen to his music. And sometimes, people wandering through the pathless plain hear the pipe, and then they say, 'That is Little Anklebone, who was eaten by a wolf ages ago!'
 
-**訳**
+### 日本語訳
 
 （図版：第14話の飾り文字O。膝を抱えてすわる男の子。底本118ページ（画像141）｜file: fig30.jpg）
 
@@ -417,7 +417,7 @@ And he sang so piercingly sweet that pity filled the King's heart, especially wh
 
 ## 第15話　固い同盟
 
-**原文**
+### 原文
 
 A TALE OF WOE
 
@@ -491,7 +491,7 @@ In vain the poor jackal howled and shrieked to the tiger to stop,--the noise beh
 
 Moral--Don't tie your tail to a coward's.
 
-**訳**
+### 日本語訳
 
 （図版：第15話の飾り文字O。虎とジャッカルの顔を、二匹の尾が輪になってかこむ。底本123ページ（画像146）｜file: fig32.jpg）
 
@@ -579,7 +579,7 @@ Moral--Don't tie your tail to a coward's.
 
 ## 第16話　ふたりの兄弟
 
-**原文**
+### 原文
 
 Once upon a time there lived a King who had two young sons; they were good boys, and sat in school learning all that kings' sons ought to know. But while they were still learning, the Queen their mother died, and their father the King shortly after married again. Of course the new wife was jealous of the two young Princes, and, as stepmothers usually do, she soon began to ill-use the poor boys. First she gave them barley-meal instead of wheaten cakes to eat, and then even these were made without salt. After a time, the meal of which the cakes were made was sour and full of weevils; so matters went on from bad to worse, until at last she took to beating the poor young Princes, and when they cried, she complained to the King of their disobedience and peevishness, so that he too was angry, and beat them again.
 
@@ -694,7 +694,7 @@ The very first thing the King did was to send ambassadors to the court of the ki
 
 So there were immense rejoicings, but the Scavenger-king was put to death, as he very well deserved.
 
-**訳**
+### 日本語訳
 
 （図版：第16話の飾り文字O。一頭の馬に乗る二人の王子。底本129ページ（画像152）｜file: fig35.jpg）
 
@@ -823,7 +823,7 @@ So there were immense rejoicings, but the Scavenger-king was put to death, as he
 
 ## 第17話　ジャッカルと大とかげ
 
-**原文**
+### 原文
 
 One moonlight night, a miserable, half-starved jackal, skulking through the village, found a worn-out pair of shoes in the gutter. They were too tough for him to eat, so, determined to make some use of them, he strung them to his ears like earrings, and, going down to the edge of the pond, gathered all the old bones he could find together, and built a platform with them, plastering it over with mud.
 
@@ -875,7 +875,7 @@ Whereupon the jackal let go, and the tail disappeared up the hole in a twinkling
 'Bones make up his daïs, with mud it's plastered o'er,
 Old shoes are his ear-drops:  a jackal, nothing more!'
 
-**訳**
+### 日本語訳
 
 （図版：第17話の飾り文字O。満月に向かって吠えるジャッカル。月が文字を兼ねる。底本144ページ（画像167）｜file: fig38.jpg）
 
@@ -938,7 +938,7 @@ Old shoes are his ear-drops:  a jackal, nothing more!'
 
 ## 第18話　かわいそうな雌雀の死と葬い
 
-**原文**
+### 原文
 
 Once upon a time there lived a cock-sparrow and his wife, who were both growing old. But despite his years the cock-sparrow was a gay, festive old bird, who plumed himself upon his appearance, and was quite a ladies' man. So he cast his eyes on a lively young hen, and determined to marry her, for he was tired of his sober old wife. The wedding was a mighty grand affair, and everybody as jolly and merry as could be, except of course the poor old wife, who crept away from all the noise and fun to sit disconsolately on a quiet branch just under a crow's nest, where she could be as melancholy as she liked without anybody poking fun at her.
 
@@ -1198,7 +1198,7 @@ The King strums the zither!'
 
 So they danced and sang till they were tired, and that was how every one mourned poor cock-sparrow's pretty bride.
 
-**訳**
+### 日本語訳
 
 昔あるとき、雀の夫婦が住んでいて、どちらも年をとりかけていました。けれども亭主の雀は、年はとっても、陽気で浮かれた鳥で、自分の男ぶりが自慢で、なかなかの女好きでした。そこで、ぴちぴちした若い雌に目をつけて、結婚しようと決めました。じみな年よりの女房には、もう飽きてしまったからです。婚礼はとても豪勢で、だれもかれも、このうえなく陽気に浮かれていました。もちろん、かわいそうな年よりの女房だけは別です。女房は、にぎやかなさわぎからそっと抜けだして、鴉の巣のすぐ下の静かな枝に、しょんぼりとまっていました。そこなら、だれにもからかわれずに、好きなだけふさぎこんでいられました。
 
@@ -1451,7 +1451,7 @@ So they danced and sang till they were tired, and that was how every one mourned
 
 ## 第19話　唐辛子姫
 
-**原文**
+### 原文
 
 A Bulbul once lived in a forest, and sang all day to her mate, till one morning she said, 'Oh, dearest husband! you sing beautifully, but I should so like some nice green pepper to eat!' The obedient bulbul at once flew off to find some, but though he flew for miles, peeping into every garden by the way, he could not discover a single green pepper. Either there was no fruit at all on the bushes, but only tiny white star-flowers, or the peppers were all ripe, and crimson red.
 
@@ -1521,7 +1521,7 @@ Then the King besought her to return home with him, vowing he would never again 
 
 Then he built the King and Queen a magnificent palace, where they lived very happily ever after; and as no one knew anything about it, no one was jealous of the beautiful Princess Pepperina.
 
-**訳**
+### 日本語訳
 
 （図版：第19話の飾り文字A。葉の茂みの中の、大きな唐辛子と二羽の鳥。底本159ページ（画像182）｜file: fig41.jpg）
 
@@ -1601,7 +1601,7 @@ Then he built the King and Queen a magnificent palace, where they lived very hap
 
 ## 第20話　えんどう嬢ちゃんといんげん嬢ちゃん
 
-**原文**
+### 原文
 
 Once upon a time there were two sisters, who lived together; but while the elder, Beansie by name, was a hard quarrelsome creature, apt to disagree with everybody, Peasie, the younger, was soft and most agreeable.
 
@@ -1677,7 +1677,7 @@ Yes, there it was, smelling most deliciously, and Beansie snatched at it so hast
 
 'At any rate, I'll have the plums!' cried miserable Beansie, setting off at a run, her mouth watering at the sight of the luscious yellow fruit on the topmost branches. First she held on to a lower branch with her left hand, and reached for the fruit with the right; then, when that was all scratched and torn by the thorns, she held on with her right, and tried to get the fruit with the left, but all to no avail; and when face and hands were all bleeding and full of prickles, she gave up the useless quest, and went home, bruised, beaten, wet, sore, hungry, and scratched all over, where I have no doubt her kind sister Peasie put her to bed, and gave her gruel and posset.
 
-**訳**
+### 日本語訳
 
 （図版：第20話の飾り文字O。姉妹の横顔。底本167ページ（画像190）｜file: fig42.jpg）
 
@@ -1765,7 +1765,7 @@ Yes, there it was, smelling most deliciously, and Beansie snatched at it so hast
 
 ## 第21話　ジャッカルとしゃこ
 
-**原文**
+### 原文
 
 A Jackal and a Partridge swore eternal friendship; but the Jackal was very exacting and jealous. 'You don't do half as much for me as I do for you,' he used to say, 'and yet you talk a great deal of your friendship. Now my idea of a friend is one who is able to make me laugh or cry, give me a good meal, or save my life if need be. You couldn't do that!'
 
@@ -1841,7 +1841,7 @@ On this the Jackal shivered and shook with fear, and when the crocodile, in a gr
 
 And the Jackal never went near the Partridge again.
 
-**訳**
+### 日本語訳
 
 （図版：第21話の飾り文字A。寄り添うジャッカルとしゃこ。底本173ページ（画像196）｜file: fig44.jpg）
 
@@ -1929,7 +1929,7 @@ And the Jackal never went near the Partridge again.
 
 ## 第22話　蛇女とアリー・マルダーン王
 
-**原文**
+### 原文
 
 Once upon a time King Ali Mardan went out a-hunting, and as he hunted in the forest above the beautiful Dal lake, which stretches clear and placid between the mountains and the royal town of Srinagar, he came suddenly on a maiden, lovely as a flower, who, seated beneath a tree, was weeping bitterly. Bidding his followers remain at a distance, he went up to the damsel, and asked her who she was, and how she came to be alone in the wild forest.
 
@@ -1987,7 +1987,7 @@ They waited until the oven grew cold, and then opened it, when not a trace of th
 
 But King Ali Mardan said such a treasure was more than any man's life was worth, since it must bring envy and battle and murder to its possessor; so when he went to Attock he threw the magical Snake-stone into the river, lest it should bring strife into the world.
 
-**訳**
+### 日本語訳
 
 （図版：第22話の飾り文字O。蛇のとぐろにかこまれてすわる女。底本178ページ（画像201）｜file: fig46.jpg）
 
@@ -2057,7 +2057,7 @@ But King Ali Mardan said such a treasure was more than any man's life was worth,
 
 ## 第23話　不思議な指輪
 
-**原文**
+### 原文
 
 Once upon a time there lived a King who had two sons, and when he died he left them all his treasures; but the younger brother began to squander it all so lavishly that the elder said, 'Let us divide what there is, and do you take your own share, and do what you please with it.'
 
@@ -2161,7 +2161,7 @@ However, when the parrot consulted the cat, which had accompanied the faithful b
 
 So that night the Princess had rice for supper, and instead of eating it all, she scattered some before the rat-hole. Then she went to bed, and slept soundly, and the wise woman snored beside her. By and by, when all was quiet, the rats came out to eat up the rice, when the cat, with one bound, pounced on the one which had the longest tail, and carrying it to where the wise woman lay snoring with her mouth open, thrust the tail up her nose. She woke with a most terrific sneeze, and the ring flew out of her mouth on to the floor. Before she could turn, the parrot seized it in his beak, and, without pausing a moment, flew back with it to his master the spendthrift Prince, who had nothing to do but make a holy place, lay the ring in the centre, sprinkle it with buttermilk, and say, 'O ring, I want my wife!' and there she was, as beautiful as ever, and overjoyed at seeing the golden palace and her dear husband once more.
 
-**訳**
+### 日本語訳
 
 （図版：第23話の飾り文字O。くちばしに指輪をくわえて飛ぶ鳥と、下に広がる都。底本185ページ（画像208）｜file: fig48.jpg）
 
@@ -2275,7 +2275,7 @@ So that night the Princess had rice for supper, and instead of eating it all, sh
 
 ## 第24話　ジャッカルと雌孔雀
 
-**原文**
+### 原文
 
 Once upon a time a Jackal and a Pea-hen swore eternal friendship. Every day they had their meals together, and spent hours in pleasant conversation.
 
@@ -2303,7 +2303,7 @@ The Jackal was bursting with rage, but she wouldn't take warning, and went on: '
 
 Moral--It is never safe to be wiser than one's friends.
 
-**訳**
+### 日本語訳
 
 昔あるとき、ジャッカルと雌孔雀が、永遠の友情を誓いました。毎日いっしょに食事をして、何時間も楽しくおしゃべりをしていました。
 
@@ -2341,7 +2341,7 @@ Moral--It is never safe to be wiser than one's friends.
 
 ## 第25話　ひと粒の麦
 
-**原文**
+### 原文
 
 Once upon a time a farmer's wife was winnowing corn, when a crow, flying past, swooped off with a grain from the winnowing basket and perched on a tree close by to eat it. The farmer's wife, greatly enraged, flung a clod at the bird with so good an aim that the crow fell to the ground, dropping the grain of corn, which rolled into a crack in the tree. The farmer's wife, seeing the crow fall, ran up to it, and seizing it by the tail, cried, 'Give me back my grain of corn, or I will kill you!'
 
@@ -2484,7 +2484,7 @@ The man began to cut the tree;
 So the crow got the grain of corn,
 And saved his life from the farmer's wife!'
 
-**訳**
+### 日本語訳
 
 （図版：第25話の冒頭の飾り絵。五つの窓に、女、男、王と妃、楽師、牛が並ぶ。底本198ページ（画像221）｜file: fig50.jpg）
 
@@ -2637,7 +2637,7 @@ And saved his life from the farmer's wife!'
 
 ## 第26話　お百姓と金貸し
 
-**原文**
+### 原文
 
 There was once a farmer who suffered much at the hands of a money-lender. Good harvests, or bad, the farmer was always poor, the moneylender rich. At last, when he hadn't a farthing left, the farmer went to the moneylender's house, and said, 'You can't squeeze water from a stone, and as you have nothing to get by me now, you might tell me the secret of becoming rich.'
 
@@ -2671,7 +2671,7 @@ At last there came a very dry season,--so dry that the farmer's crops withered f
 
 Now this true story shows that a farmer once got the better of a money-lender; but only by losing one of his eyes!
 
-**訳**
+### 日本語訳
 
 （図版：第26話の飾り文字T。向かいあう金貸しとお百姓。底本203ページ（画像226）｜file: fig51.jpg）
 
@@ -2715,7 +2715,7 @@ Now this true story shows that a farmer once got the better of a money-lender; b
 
 ## 第27話　死の王
 
-**原文**
+### 原文
 
 Once upon a time there was a road, and every one who travelled along it died. Some folk said they were killed by a snake, others said by a scorpion, but certain it is they all died.
 
@@ -2759,7 +2759,7 @@ But the Lord of Death shook his head, saying, 'Not so! I only give to those whos
 
 Then the old white-bearded man vanished, but whether he really was the Lord of Death, or a devil, who can tell?
 
-**訳**
+### 日本語訳
 
 （図版：第27話の飾り文字O。頭蓋骨。底本207ページ（画像230）｜file: fig52.jpg）
 
@@ -2813,7 +2813,7 @@ Then the old white-bearded man vanished, but whether he really was the Lord of D
 
 ## 第28話　力士たち
 
-**原文**
+### 原文
 
 A STORY OF HEROES
 
@@ -2879,7 +2879,7 @@ At last she came to a big water-melon, and being thirsty, she sat down to eat it
 
 Now, while she slept, a big flood arose, and carried off the water-melon, which, after floating down stream ever so far, stuck on a mud-bank. The top fell off, and out hopped the camels, the trees, the farmer, the oxen, the house, the town, and all the other things, until there was quite a new world on the mud-bank in the middle of the river.
 
-**訳**
+### 日本語訳
 
 豪傑の物語
 
@@ -2953,7 +2953,7 @@ Now, while she slept, a big flood arose, and carried off the water-melon, which,
 
 ## 第29話　氷河の心の女王グワーシュブラーリの伝説
 
-**原文**
+### 原文
 
 Once upon a time, ever so long ago, when this old world was young, and everything was very different from what it is nowadays, the mighty Westarwân was King of all the mountains. High above all other hills he reared his lofty head, so lofty, that when the summer clouds closed in upon his broad shoulders he was alone under the blue sky. And thus, being so far above the world, and so lonely in his dignity, he became proud, and even when the mists cleared away, leaving the fair new world stretched smiling at his feet, he never turned his eyes upon it, but gazed day and night upon the sun and stars.
 
@@ -2995,7 +2995,7 @@ And that is why great Westarwân stretches his long length across the valley of 
 
 And every night the star crown hangs in the heavens as of yore.
 
-**訳**
+### 日本語訳
 
 昔々、はるかな昔、この古い世界がまだ若く、なにもかもが、いまとはまるでちがっていたころ、力あるウェスタルワーンは、すべての山々の王でした。ほかのどの山よりも高く、気高い頭をもたげていました。あまりに高かったので、夏の雲が広い肩のあたりに押しよせると、青い空の下に、ただひとりになるのでした。こうして、世界からあまりに高く離れ、威厳の中で、あまりにさびしかったので、王はおごりたかぶるようになりました。霧が晴れて、美しい新しい世界が、足もとに、ほほえみながらひろがっても、けっして目をむけようとはせず、昼も夜も、太陽と星ばかりを見つめていました。
 

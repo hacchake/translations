@@ -54,13 +54,13 @@
 
 ## 序文
 
-**原文**
+### 原文
 
 The fairy tales and legends of olden China have in common with the "Thousand and One Nights" an oriental glow and glitter of precious stones and gold and multicolored silks, an oriental wealth of fantastic and supernatural action. And yet they strike an exotic note distinct in itself. The seventy-three stories here presented after original sources, embracing "Nursery Fairy Tales," "Legends of the Gods," "Tales of Saints and Magicians," "Nature and Animal Tales," "Ghost Stories," "Historic Fairy Tales," and "Literary Fairy Tales," probably represent the most comprehensive and varied collection of oriental fairy tales ever made available for American readers. There is no child who will not enjoy their novel color, their fantastic beauty, their infinite variety of subject. Yet, like the "Arabian Nights," they will amply repay the attention of the older reader as well. Some are exquisitely poetic, such as "The Flower-Elves," "The Lady of the Moon" or "The Herd Boy and the Weaving Maiden"; others like "How Three Heroes Came By Their Deaths Because Of Two Peaches," carry us back dramatically and powerfully to the Chinese age of Chivalry. The summits of fantasy are scaled in the quasi-religious dramas of "The Ape Sun Wu Kung" and "Notscha," or the weird sorceries unfolded in "The Kindly Magician." Delightful ghost stories, with happy endings, such as "A Night on the Battlefield" and "The Ghost Who Was Foiled," are paralleled with such idyllic love-tales as that of "Rose of Evening," or such Lilliputian fancies as "The King of the Ants" and "The Little Hunting Dog." It is quite safe to say that these Chinese fairy tales will give equal pleasure to the old as well as the young. They have been retold simply, with no changes in style or expression beyond such details of presentation which differences between oriental and occidental viewpoints at times compel. It is the writer's hope that others may take as much pleasure in reading them as he did in their translation.
 
 FREDRICK H. MARTENS.
 
-**訳**
+### 日本語訳
 
 いにしえの中国の昔話と伝説には、『千一夜物語』と同じように、宝石と黄金と色とりどりの絹の、東洋らしい輝きがあり、幻想と超自然のできごとの、東洋らしい豊かさがある。それでいて、ほかのどれともちがう、独特の異国の響きを奏でている。ここに原典にもとづいて語る七十三の物語は、「子どもの昔話」「神々の伝説」「聖者と仙術つかいの話」「自然と動物の話」「幽霊の話」「歴史の昔話」「文学の昔話」にわたり、アメリカの読者のために作られた東洋の昔話集としては、おそらくこれまででもっとも広く、もっとも変化に富んだものであろう。その目新しい色あい、幻想の美しさ、題材の限りない多様さを、楽しまない子どもはいないはずである。しかも『アラビアン・ナイト』と同じく、年上の読者が読んでも、じゅうぶんに報われる。「花の精たち」「月の女神」「牛飼いと織姫」のように、このうえなく詩情ゆたかなものもあり、「三人の勇士が二つの桃のために死んだ話」のように、中国の武侠の時代へ、劇的に力強く連れもどしてくれるものもある。「猿の孫悟空」と「哪吒」の、宗教劇ともいえる物語や、「情けぶかい仙人」にくりひろげられる不思議な術では、幻想の頂がきわめられる。「戦場の一夜」や「しくじった幽霊」のような、めでたく終わる楽しい幽霊話があるかと思えば、「晩霞」のような牧歌ふうの恋物語や、「蟻の王」「小さな猟犬」のような小人国ふうの空想もある。これらの中国の昔話が、若い人にも年老いた人にも、ひとしく喜びを与えることは、言いきってまちがいない。物語は簡素に語りなおし、東洋と西洋のものの見方のちがいから、ときにやむをえず手を加えた細部のほかは、文体にも表現にも変更を加えていない。わたしが訳しながら味わったのと同じ喜びを、ほかの人々もこれを読んで味わってくださることが、筆者の願いである。
 
@@ -74,7 +74,7 @@ FREDRICK H. MARTENS.
 
 ## 第1話　女の言葉が骨肉の仲を裂く
 
-**原文**
+### 原文
 
 Once upon a time there were two brothers, who lived in the same house. And the big brother listened to his wife's words, and because of them fell out with the little one. Summer had begun, and the time for sowing the high-growing millet had come. The little brother had no grain, and asked the big one to loan him some, and the big one ordered his wife to give it to him. But she took the grain, put it in a large pot and cooked it until it was done. Then she gave it to the little fellow. He knew nothing about it, and went and sowed his field with it. Yet, since the grain had been cooked, it did not sprout. Only a single grain of seed had not been cooked; so only a single sprout shot up. The little brother was hard-working and industrious by nature, and hence he watered and hoed the sprout all day long. And the sprout grew mightily, like a tree, and an ear of millet sprang up out of it like a canopy, large enough to shade half an acre of ground. In the fall the ear was ripe. Then the little brother took his ax and chopped it down. But no sooner had the ear fallen to the ground, than an enormous Roc came rushing down, took the ear in his beak and flew away. The little brother ran after him as far as the shore of the sea.
 
@@ -114,7 +114,7 @@ The Roc again urged him to make haste: "The sun will appear in a moment," said h
 
 Note: This fairy-tale is traditionally narrated. The Roc is called pong in Chinese, and the treasures on the island are spoken of as "all sorts of yellow and white objects" because the little fellow does not know that they are gold and silver.
 
-**訳**
+### 日本語訳
 
 昔あるところに、ひとつの家に住むふたりの兄弟がいました。兄さんは、おかみさんの言うことばかり聞いて、そのために弟と仲たがいをしていました。夏が来て、背の高いきびの種をまく時期になりました。弟は種を持っていなかったので、兄さんに貸してくださいとたのみました。兄さんは、おかみさんに、渡してやるように言いつけました。ところがおかみさんは、その種を大きな鍋に入れて、すっかり煮てしまってから弟に渡したのです。弟はなにも知らずに畑へ行ってまきました。けれども、煮てある種ですから、芽が出ません。たったひと粒だけ、煮えていないのがまじっていたので、たった一本だけ、芽が出ました。弟は生まれつき働き者でしたから、一日じゅう、その芽に水をやり、まわりの土を耕しました。すると芽は木のようにぐんぐん伸びて、天蓋のような穂が出ました。その陰は畑の半分をおおうほどでした。秋になると、穂が実りました。そこで弟は斧をとって切りたおしました。けれども、穂が地面に落ちたかと思うと、とほうもなく大きな鵬が、ごうっと舞いおりてきて、穂をくちばしにくわえ、飛んでいってしまいました。弟は海辺まで追いかけていきました。
 
@@ -162,7 +162,7 @@ Note: This fairy-tale is traditionally narrated. The Roc is called pong in Chine
 
 ## 第2話　三人の詩人
 
-**原文**
+### 原文
 
 Once there were three daughters in a family. The oldest one married a physician, the second one married a magistrate; but the third, who was more than usually intelligent and a clever talker, married a farmer.
 
@@ -205,7 +205,7 @@ Then the oldest son-in-law said: "Well scolded! Sister-in-law, you know how to t
 
 Note: This is also a fairy-tale traditionally handed down.
 
-**訳**
+### 日本語訳
 
 昔ある家に、三人の娘がいました。いちばん上は医者に、二番めは役人にとつぎましたが、人なみはずれて賢く、口も達者な三番めは、お百姓にとつぎました。
 
@@ -256,7 +256,7 @@ Note: This is also a fairy-tale traditionally handed down.
 
 ## 第3話　小利をむさぼって大義を失った男
 
-**原文**
+### 原文
 
 Once upon a time there was an old woman, who had two sons. But her older son did not love his parents, and left his mother and brother. The younger one served her so faithfully, however, that all the people spoke of his filial affection.
 
@@ -298,7 +298,7 @@ Then the older brother stamped on the ground, and said with a sigh: "Alas, I hav
 
 Note: In China--usually on festive days or because of some religious celebration--a provisional stage is erected before the village or temple, and a play given. Permanent theaters are to be found only in the large cities.
 
-**訳**
+### 日本語訳
 
 昔あるところに、ふたりの息子をもつお婆さんがいました。上の息子は親を大切にせず、母親と弟をおいて出ていってしまいました。けれども弟のほうは、それはまめまめしく母親につかえたので、だれもかれもが、その孝行ぶりをほめていました。
 
@@ -348,7 +348,7 @@ Note: In China--usually on festive days or because of some religious celebration
 
 ## 第4話　罪人はだれか
 
-**原文**
+### 原文
 
 Once upon a time there were ten farmers, who were crossing a field together. They were surprised by a heavy thunder-storm, and took refuge in a half-ruined temple. But the thunder drew ever nearer, and so great was the tumult that the air trembled about them, while the lightning flew around the temple in a continuous circle. The farmers were greatly frightened, and thought that there must be a sinner among them, whom the lightning would strike. In order to find out who it might be, they agreed to hang their straw hats up before the door, and he whose hat was blown away was to yield himself up to his fate.
 
@@ -358,7 +358,7 @@ The one whom the rest had thrust out, had been the only righteous one among them
 
 Note: A traditionally narrated fairy-tale.
 
-**訳**
+### 日本語訳
 
 昔あるとき、十人のお百姓が、いっしょに野原を渡っていました。すると、はげしい雷雨がおそってきたので、なかばくずれたお寺に逃げこみました。ところが雷は、だんだん近づいてきて、そのすさまじいとどろきに、あたりの空気はふるえ、稲妻は、お寺のまわりを、ぐるぐると輪をえがいて、ひっきりなしに飛びまわりました。お百姓たちは、すっかりおびえて、自分たちの中に罪人がひとりいて、雷はその者を打とうとしているにちがいないと思いました。それがだれかをつきとめるために、みんなの麦わら帽子を戸の外にかけておいて、帽子を吹き飛ばされた者が、運命に身をまかせることに決めました。
 
@@ -376,7 +376,7 @@ Note: A traditionally narrated fairy-tale.
 
 ## 第5話　ふしぎな甕
 
-**原文**
+### 原文
 
 Once upon a time there was a man who dug up a big, earthenware cask in his field. So he took it home with him and told his wife to clean it out. But when his wife started brushing the inside of the cask, the cask suddenly began to fill itself with brushes. No matter how many were taken out, others kept on taking their place. So the man sold the brushes, and the family managed to live quite comfortably.
 
@@ -386,7 +386,7 @@ Now the man had an old grandfather at home, who was weak and shaky. Since there 
 
 Note: "The Magic Cask" is a traditionally narrated tale. In Northern China wooden casks or barrels are unknown. Large vessels, open at the top, of earth or stone are used to hold water and other liquids.
 
-**訳**
+### 日本語訳
 
 昔あるところに、ひとりの男がいて畑から、大きな焼き物の甕を掘りだしました。家へ持って帰っておかみさんに、きれいに洗うように言いました。ところが、おかみさんが、甕の中を刷毛でこすりはじめると、甕の中は、とつぜん刷毛でいっぱいになりはじめました。いくら取りだしても、あとからあとから出てくるのです。そこで男は、その刷毛を売って、一家は、なかなか楽にくらせるようになりました。
 
@@ -404,7 +404,7 @@ Note: "The Magic Cask" is a traditionally narrated tale. In Northern China woode
 
 ## 第6話　運のよい男と運のわるい娘
 
-**原文**
+### 原文
 
 Once upon a time there was a proud prince who had a daughter. But the daughter was a child of ill luck. When it came time for her to marry, she had all her suitors assemble before her father's palace. She was going to throw down a ball of red silk among them, and whoever caught it was to be her husband. Now there were many princes and counts gathered before the castle, and in their midst there was also a beggar. And the princess could see dragons crawling into his ears and crawling out again from his nostrils, for he was a child of luck. So she threw the ball to the beggar and he caught it.
 
@@ -444,7 +444,7 @@ Yet his wife was a child of ill luck. When she had been empress no more than eig
 
 Note: "The Favorite of Fortune and the Child of Ill Luck" is a traditionally narrated fairy-tale. The dragon is the symbol of imperial rule, and the New Year's feasts, which old and young celebrate for weeks, is the greatest of Chinese festivals.
 
-**訳**
+### 日本語訳
 
 昔あるところに、ひとりの誇り高い王さまがいて、娘がありました。ところがその娘は、運のわるい星の下に生まれた子でした。お嫁に行く年ごろになると、姫は結婚を申しこむ者をのこらず、お父さまの御殿の前に集めさせました。その中へ赤い絹の毬を投げて受けとめた者を、お婿さんにするというのです。さて、お城の前には、たくさんの王子や貴族が集まりましたが、その中に、ひとりの物乞いがまじっていました。すると姫には、何匹もの竜が、その男の耳へはいこんでは、鼻の穴からはいだしてくるのが見えました。運のよい星の下に生まれた者だったからです。そこで姫は、物乞いに毬を投げ、物乞いはそれを受けとめました。
 
@@ -492,7 +492,7 @@ Note: "The Favorite of Fortune and the Child of Ill Luck" is a traditionally nar
 
 ## 第7話　九つ頭の鳥
 
-**原文**
+### 原文
 
 Long, long ago, there once lived a king and a queen who had a daughter. One day, when the daughter went walking in the garden, a tremendous storm suddenly came up and carried her away with it. Now the storm had come from the bird with nine heads, who had robbed the princess, and brought her to his cave. The king did not know whither his daughter had disappeared, so he had proclaimed throughout the land: "Whoever brings back the princess may have her for his bride!"
 
@@ -518,7 +518,7 @@ When the other youth had brought back the king's daughter, it was decided to hol
 
 Note: "The Bird With Nine Heads" is a traditionally narrated fairy-tale. The long hair needle is an example of the halved jewel used as a sign of recognition by lovers (see No. 68, "Yang Gui Fe"). The "Fish" in the cave is the dragon's son, for like East Indian Nagaradjas, the Chinese dragons are often sea-gods. Gourd flasks often occur as magic talismans in Chinese fairy-tales, and spirits who serve their owners are often imprisoned in them. See No. 81.
 
-**訳**
+### 日本語訳
 
 むかしむかし、王さまとお妃さまがいて、娘がひとりありました。ある日姫が庭を散歩していると、とつぜんものすごい嵐がおこって、姫をさらっていってしまいました。じつはこの嵐は九つ頭の鳥がおこしたもので、鳥は姫を盗んで、自分の洞穴へ連れていったのです。王さまは、娘がどこへ消えたのか分からないので、国じゅうにおふれを出しました。「姫を連れもどした者には姫を妻にあたえよう！」
 
@@ -552,7 +552,7 @@ Note: "The Bird With Nine Heads" is a traditionally narrated fairy-tale. The lon
 
 ## 第8話　けものの洞穴
 
-**原文**
+### 原文
 
 Once upon a time there was a family in which there were seven daughters. One day when the father went out to gather wood, he found seven wild duck eggs. He brought them home, but did not think of giving any to his children, intending to eat them himself, with his wife. In the evening the oldest daughter woke up, and asked her mother what she was cooking. The mother said: "I am cooking wild duck eggs. I will give you one, but you must not let your sisters know." And so she gave her one. Then the second daughter woke up, and asked her mother what she was cooking. She said: "Wild duck eggs. If you will not tell your sisters, I'll give you one." And so it went. At last the daughters had eaten all the eggs, and there were none left.
 
@@ -564,7 +564,7 @@ Then the girls lived happily for a number of days in the cave. But their father 
 
 Note: "The Cave of the Beasts" is traditionally narrated.
 
-**訳**
+### 日本語訳
 
 昔あるところに、七人の娘のいる一家がありました。ある日お父さんがたきぎを取りに出かけると、鴨の卵が七つ見つかりました。家へ持って帰りましたが、子どもたちにやろうとは思わず、おかみさんとふたりで食べてしまうつもりでいました。夜になって、いちばん上の娘が目をさまし、なにを煮ているのと、お母さんにたずねました。お母さんは言いました。「鴨の卵を煮ているのよ。ひとつあげるけれど、妹たちに教えてはいけないよ」そう言ってひとつやりました。すると二番めの娘が目をさまして、なにを煮ているのと、お母さんにたずねました。お母さんは言いました。「鴨の卵だよ。妹たちに言わないなら、ひとつあげよう」こんなふうに、つぎつぎとつづいて、とうとう娘たちは卵をみんな食べてしまい、ひとつも残りませんでした。
 
@@ -584,7 +584,7 @@ Note: "The Cave of the Beasts" is traditionally narrated.
 
 ## 第9話　豹
 
-**原文**
+### 原文
 
 Once upon a time there was a widow who had two daughters and a little son. And one day the mother said to her daughters: "Take good care of the house, for I am going to see grandmother, together with your little brother!" So the daughters promised her they would do so, and their mother went off. On her way a panther met her, and asked where she were going.
 
@@ -652,7 +652,7 @@ In the evening the panther came home. He sat down in the armchair in the room. T
 
 Note: "The Panther" in this tale is in reality the same beast as "the talking silver fox" in No. 49, and the fairy-tale is made up of motives to be found in "Little Red Riding-Hood," "The Wolf and the Seven Kids," and "The Vagabonds."
 
-**訳**
+### 日本語訳
 
 昔あるところに、ふたりの娘と小さな男の子のある、やもめがいました。ある日お母さんが娘たちに言いました。「よくお留守番をしているのよ。わたしは、弟を連れて、お祖母さんに会いに行ってくるからね！」娘たちは、そうすると約束し、お母さんは出かけました。途中で、一匹の豹が出てきて、どこへ行くのかとたずねました。
 
@@ -728,7 +728,7 @@ Note: "The Panther" in this tale is in reality the same beast as "the talking si
 
 ## 第10話　大洪水
 
-**原文**
+### 原文
 
 Once upon a time there was a widow, who had a child. And the child was a kind-hearted boy of whom every one was fond. One day he said to his mother: "All the other children have a grandmother, but I have none. And that makes me feel very sad!"
 
@@ -756,7 +756,7 @@ When the boy had grown up he came to a city of many people, and it was said that
 
 Note: "The Great Flood" is traditionally narrated and a diluvian legend seems to underlie it. Compare with Grimm's fairy-tale (No. 73) "The Queen of the Bees."
 
-**訳**
+### 日本語訳
 
 昔あるところに、ひとりの子どもをもつ、やもめがいました。その子は心のやさしい男の子で、だれからも好かれていました。ある日男の子がお母さんに言いました。「ほかの子には、みんなお祖母さんがいるのに、ぼくにはいないんだ。それがとてもさびしいよ！」
 
@@ -792,7 +792,7 @@ Note: "The Great Flood" is traditionally narrated and a diluvian legend seems to
 
 ## 第11話　狐と虎
 
-**原文**
+### 原文
 
 Once a fox met a tiger. The latter bared his teeth, stretched out his claws, and was about to devour him. But the fox spoke and said: "My dear sir, you must not think that you are the only king of beasts. Your courage does not compare with my own. Let us walk together, and do you keep behind me. And if men catch sight of me and do not fear me, then you may devour me." The tiger was willing, and so the fox led him along a broad highway. But the travelers, when they saw the tiger in the distance, were all frightened and ran away.
 
@@ -804,7 +804,7 @@ The tiger had remarked quite well that the men were afraid of the fox, but he ha
 
 Note: This universally known fable is traditionally narrated. Animal fables are very rare in China.
 
-**訳**
+### 日本語訳
 
 あるとき、一匹の狐が虎に出会いました。虎は歯をむきだし、爪をのばして食おうとしました。けれども狐は口をきいて言いました。「もしもし、あなたひとりが獣の王だと、思ってはいけませんよ。あなたの勇気なんぞ、わたしの勇気とは、くらべものになりません。いっしょに歩こうじゃありませんか。わたしのうしろに、ついていらっしゃい。人間がわたしを見てこわがらなかったら、わたしを食べてよろしい」虎は承知したので、狐は広い街道を連れて歩きました。ところが旅の人たちは遠くから虎を見ると、みなおどろいて逃げていきました。
 
@@ -824,13 +824,13 @@ Note: This universally known fable is traditionally narrated. Animal fables are 
 
 ## 第12話　虎の手引き
 
-**原文**
+### 原文
 
 That the fox borrowed the terror he inspired from the tiger is more than a simile; but that the tiger has his decoy is something we read about in the story books, and grandfathers talk about a good deal, too. So there must be some truth in it. It is said that when a tiger devours a human being, the latter's spirit cannot free itself, and that the tiger then uses it for a decoy. When he goes out to seek his prey, the spirit of the man he has devoured must go before him, to hide him, so that people cannot see him. And the spirit is apt to change itself into a beautiful girl, or a lump of gold or a bolt of silk. All sorts of deceptions are used to lure folk into the mountain gorges. Then the tiger comes along and devours his victim, and the new spirit must serve as his decoy. The old spirit's time of service is over and it may go. And so it continues, turn by turn. Probably that is why they say of people who are forced to yield themselves up to cunning and powerful men, in order that others may be harmed: "They are the tiger's decoys!"
 
 Note: This tale is traditionally narrated.
 
-**訳**
+### 日本語訳
 
 狐が虎から恐ろしさを借りたというのは、ただのたとえ話ではありません。けれども、虎に手引きをする者がいるということは、物語の本にも書いてありますし、お祖父さんたちも、よく話してくれます。ですから、いくらかは、ほんとうのことがあるにちがいありません。話によると、虎が人間を食べると、食べられた人の霊は自由になることができず、虎はそれを手引きに使うのだそうです。虎がえものをさがしに出かけるときには、食べられた人の霊が、その前を行って人の目に見えないように、虎をかくさなければなりません。そして霊は、美しい娘や、金のかたまりや、絹の反物によく姿を変えます。ありとあらゆる手を使って、人を山の谷間へさそいこむのです。すると虎がやってきて、えものを食べてしまい、今度は新しい霊が、手引きをつとめなければなりません。前の霊のつとめは終わり、行ってもよいのです。こうして、かわるがわる、つづいていきます。ずるくて力のある者にむりやり従わされて、ほかの人に害を加える手つだいをする人のことを、「あれは虎の手引きだ！」と言うのは、たぶんこのためなのでしょう。
 
@@ -844,7 +844,7 @@ Note: This tale is traditionally narrated.
 
 ## 第13話　狐と鴉
 
-**原文**
+### 原文
 
 The fox knows how to flatter, and how to play many cunning tricks. Once upon a time he saw a raven, who alighted on a tree with a piece of meat in his beak. The fox seated himself beneath the tree, looked up at him, and began to praise him.
 
@@ -858,7 +858,7 @@ The fox caught it up, devoured it and then said, laughing: "Make note of this, m
 
 Note: Traditionally narrated, it may be taken for granted that this is simply AEsop's fable in Chinese dress. The manner of presentation is characteristically Chinese. For "the wisdom of Laotzse" compare, p. 30, "The Ancient's Book of Wisdom and Life": "Who sees his light, yet dwells in darkness." Master Dsong was King Dsi's most faithful pupil, renowned for his piety. The raven is known in China as "the bird of filial love," for it is said that the young ravens bring forth the food they have eaten from their beaks again, in order to feed the old birds.
 
-**訳**
+### 日本語訳
 
 狐はおせじもじょうずなら、ずるい計略も、いろいろ心得ています。あるとき、鴉がくちばしに肉をくわえて、木にとまるのを見ました。狐は木の下にすわって鴉を見あげて、ほめはじめました。
 
@@ -880,7 +880,7 @@ Note: Traditionally narrated, it may be taken for granted that this is simply AE
 
 ## 第14話　犬と猫はなぜ仲が悪いか
 
-**原文**
+### 原文
 
 Once upon a time there was a man and his wife and they had a ring of gold. It was a lucky ring, and whoever owned it always had enough to live on. But this they did not know, and hence sold the ring for a small sum. But no sooner was the ring gone than they began to grow poorer and poorer, and at last did not know when they would get their next meal. They had a dog and a cat, and these had to go hungry as well. Then the two animals took counsel together as to how they might restore to their owners their former good fortune. At length the dog hit upon an idea.
 
@@ -900,7 +900,7 @@ And ever since that day cat and dog are enemies.
 
 Note: "Why Dog and Cat are Enemies." This fairy-tale is given in the current popular version.
 
-**訳**
+### 日本語訳
 
 昔あるところに、夫婦が住んでいて、金の指輪をひとつ持っていました。それは運をよぶ指輪で、持っている者は、いつでもくらしにこまらないのでした。けれどもふたりは、それを知らなかったので、わずかなお金で売ってしまいました。ところが、指輪がなくなるとすぐに、だんだん貧しくなりはじめ、とうとう、つぎのご飯がいつ食べられるかも、分からなくなりました。ふたりは犬と猫を飼っていましたが、この二匹も、おなかをすかせていなければなりませんでした。そこで二匹は、どうしたら主人たちに、もとのしあわせを取りもどしてやれるかと、相談しました。とうとう犬が、よいことを思いつきました。
 
@@ -928,7 +928,7 @@ Note: "Why Dog and Cat are Enemies." This fairy-tale is given in the current pop
 
 ## 第15話　五老が人となった話
 
-**原文**
+### 原文
 
 Before the earth was separated from the heavens, all there was was a great ball of watery vapor called chaos. And at that time the spirits of the five elemental powers took shape, and became the five Ancients. The first was called the Yellow Ancient, and he was the ruler of the earth. The second was called the Red Lord, and he was the ruler of the fire. The third was called the Dark Lord, and he was the ruler of the water. The fourth was known as the Wood Prince, and he was the ruler of the wood. The fifth was called the Mother of Metals, and ruled over them. These five Ancients set all their primal spirit into motion, so that water and earth sank down. The heavens floated upward, and the earth grew firm in the depths. Then they allowed the waters to gather into rivers and seas, and hills and plains made their appearance. So the heavens opened and the earth was divided. And there were sun, moon and all the stars, wind, clouds, rain, and dew. The Yellow Ancient set earth's purest power spinning in a circle, and added the effect of fire and water thereto. Then there came forth grasses and trees, birds and beasts, and the tribes of the serpents and insects, fishes and turtles. The Wood Prince and the Mother of Metals combined light and darkness, and thus created the human race as men and women. And thus the world gradually came to be.
 
@@ -938,7 +938,7 @@ The five Ancients withdrew after they had done their work, and thereafter lived 
 
 Note: "How the Five Ancients Became Men." This fairy-tale, the first of the legends of the gods, is given in the version current among the people. In it the five elemental spirits of earth, fire, water, wood and metal are brought into connection with a creation myth. "Prince of the Jasper Castle" or "The White Jade Ruler," Yu Huang Di, is the popular Chinese synonym for "the good lord." The phrase "White Jade" serves merely to express his dignity. All in all, there are 32 other Yu Huangs, among whom he is the highest. He may be compared to Indra, who dwells in a heaven that also comprises 33 halls. The astronomic relationship between the two is very evident.
 
-**訳**
+### 日本語訳
 
 地がまだ天からわかれていなかったころ、この世にあるのは、混沌と呼ばれる、水気をふくんだ大きな玉だけでした。そのころ、五つの根源の力の霊が形をとって、五老となりました。第一は黄老といって土をつかさどりました。第二は赤帝といって火をつかさどりました。第三は玄帝といって水をつかさどりました。第四は木公と呼ばれて木をつかさどりました。第五は金母と呼ばれて金をつかさどりました。この五老が、おのれの根源の気をのこらず動かすと、水と土とは下へしずみました。天は上へうかびあがり、地は底のほうでかたまりました。それから五老は水を川や海に集めたので、丘と平野とがあらわれました。こうして天はひらけ、地はわかれました。そして日と月とあらゆる星、風、雲、雨、露が生まれました。黄老は大地のもっとも清らかな力を、輪のようにぐるぐるまわし、それに火と水とのはたらきを加えました。すると、草や木、鳥や獣、蛇や虫、魚や亀のたぐいが生まれました。木公と金母とは光と闇とを合わせて、男と女とからなる人間を造りました。こうして世界は、しだいにできあがったのです。
 
@@ -956,7 +956,7 @@ Note: "How the Five Ancients Became Men." This fairy-tale, the first of the lege
 
 ## 第16話　牛飼いと織姫
 
-**原文**
+### 原文
 
 The Herd Boy was the child of poor people. When he was twelve years old, he took service with a farmer to herd his cow. After a few years the cow had grown large and fat, and her hair shone like yellow gold. She must have been a cow of the gods.
 
@@ -1019,7 +1019,7 @@ To the west of the Silver River is the constellation of the Weaving Maiden, cons
 
 Note: "The Herd Boy and the Weaving Maiden" is retold after an oral source. The Herd Boy is a constellation in Aquila, the Weaving Maiden one in Lyra. The Silver River which separates them is the Milky Way. The Seventh Day of the seventh month is the festival of their reunion. The Ruler of the Heavens has nine daughters in all, who dwell in the nine heavens. The oldest married Li Dsing (comp. "Notscha," No. 18); the second is the mother of Yang Oerlang (comp. No. 17); the third is the mother of the planet Jupiter (comp. "Sky O'Dawn," No. 34); and the fourth dwelt with a pious and industrious scholar, by name of Dung Yung, whom she aided to win riches and honor. The seventh is the Spinner, and the ninth had to dwell on earth as a slave because of some transgression of which she had been guilty. Of the fifth, the sixth and the eighth daughters nothing further is known.
 
-**訳**
+### 日本語訳
 
 牛飼いは貧しい家の子でした。十二のとき、お百姓に雇われて、牛の番をするようになりました。何年かたつと、その牛は大きくふとって、毛は黄色い金のようにかがやきました。きっと神さまの牛だったのでしょう。
 
@@ -1090,7 +1090,7 @@ Note: "The Herd Boy and the Weaving Maiden" is retold after an oral source. The 
 
 ## 第17話　楊二郎
 
-**原文**
+### 原文
 
 The second daughter of the Ruler of Heaven once came down upon the earth and secretly became the wife of a mortal man named Yang. And when she returned to Heaven she was blessed with a son. But the Ruler of Heaven was very angry at this desecration of the heavenly halls. He banished her to earth and covered her with the Wu-I hills. Her son, however, Oerlang by name, the nephew of the Ruler of Heaven, was extraordinarily gifted by nature. By the time he was full grown he had learned the magic art of being able to control eight times nine transformations. He could make himself invisible, or could assume the shape of birds and beasts, grasses, flowers, snakes and fishes, as he chose. He also knew how to empty out seas and remove mountains from one place to another. So he went to the Wu-I hills and rescued his mother, whom he took on his back and carried away. They stopped to rest on a flat ledge of rock.
 
@@ -1108,7 +1108,7 @@ Since that time Yang Oerlang has been honored as a god. He has oblique, sharply 
 
 Note: Yang Oerlang is a huntsman, as is indicated by his falcon and hound. His Hound of the Heavens, literally "the divine, biting hound" recalls the hound of Indra. The myth that there were originally ten suns in the skies, of whom nine were shot down by an archer, is also placed in the period of the ruler Yau. In that story the archer is named Hou I, or I (comp. No. 19). Here, instead of the shooting down of the suns with arrows, we have the Titan motive of destruction with the mountains.
 
-**訳**
+### 日本語訳
 
 天帝の二番めの娘が、あるとき地上におりてきて、楊という人間の男と、こっそり夫婦になりました。天へ帰ると、男の子がさずかりました。けれども天帝は天の御殿がけがされたことを、たいそう怒りました。そこで娘を地上へ追放して、武夷の山々の下敷きにしました。いっぽう、天帝の孫にあたる息子の二郎は、生まれつき、なみはずれた才をもっていました。おとなになるころには、八九、七十二とおりの変化の術を学びとっていました。姿をかくすことも鳥や獣、草や花、蛇や魚など、好きなものに化けることもできました。海の水をくみつくし、山をほかの場所へ動かすことも知っていました。そこで武夷の山々へ行って、お母さんを救いだし、背中におぶって運んでいきました。途中、平らな岩の上で、ひと休みしました。
 
@@ -1134,7 +1134,7 @@ Note: Yang Oerlang is a huntsman, as is indicated by his falcon and hound. His H
 
 ## 第18話　哪吒
 
-**原文**
+### 原文
 
 The oldest daughter of the Ruler of Heaven had married the great general Li Dsing. Her sons were named Gintscha, Mutscha and Notscha. But when Notscha was given her, she dreamed at night that a Taoist priest came into her chamber and said: "Swiftly receive the Heavenly Son!" And straightway a radiant pearl glowed within her. And she was so frightened at her dream that she awoke. And when Notscha came into the world, it seemed as though a ball of flesh were turning in circles like a wheel, and the whole room was filled with strange fragrances and a crimson light.
 
@@ -1172,7 +1172,7 @@ None could withstand their might. Only once did a sorcerer succeed in wounding N
 
 Note: Li Dsing, the Pagoda-bearing King of Heaven, may be traced back to Indra, the Hindoo god of thunder and lightning. The Pagoda might be an erroneous variant of the thunderbolt Vadjra. In such case Notscha would be a personification of the thunder. The Great One (Tai I), is the condition of things before their separation into the active and passive principles. There is a whole genealogy of mythical saints and holy men who took part in the battles between King Wu of Dschou and the tyrant Dschou-Sin. These saints are, for the most part, Buddhist-Brahminic figures which have been reshaped. The Dragon-King of the Eastern Sea also occurs in the tale of Sun Wu Kung (No. 74). "Dragon sinew" means the spinal cord, the distinction between nerves and sinews not being carefully observed. "Three spirits and seven souls": man has three spirits, usually above his head, and seven animal souls. "Notscha had been absent in the spirit upon that day": the idol is only the seat of the godhead, which the latter leaves or inhabits as he chooses. Therefore the godhead must be summoned when prayers are offered, by means of bells and incense. When the god is not present, his idol is merely a block of wood or stone. Pu Hain, the Buddha of the Lion, is the Indian Samantabharda, one of the four great Boddhisatvas of the Tantra School. Wen Dschu, the Buddha on the Golden-haired Mountain Lion, (Hou), is the Indian Mandjusri. The old Buddha of the Radiance of the Light, Jan Dong Go Fu, is the Indian Dipamkara.
 
-**訳**
+### 日本語訳
 
 天帝のいちばん上の娘は、大将軍の李靖にとつぎました。息子たちの名は、金吒、木吒、哪吒といいました。哪吒をさずかったとき、お母さんは、夜、夢を見ました。道士がひとり、部屋へ入ってきて、「いそいで天の子をうけとりなさい！」と言うのです。するとたちまち体の中で、かがやく真珠が光りました。お母さんは夢におどろいて目をさましました。そして哪吒が生まれてきたときには、肉の玉が車輪のようにくるくるまわっているように見え、部屋じゅうに、ふしぎな香りと、くれないの光がみちていました。
 
@@ -1218,7 +1218,7 @@ Note: Li Dsing, the Pagoda-bearing King of Heaven, may be traced back to Indra, 
 
 ## 第19話　月の女神
 
-**原文**
+### 原文
 
 In the days of the Emperor Yau lived a prince by the name of Hou I, who was a mighty hero and a good archer. Once ten suns rose together in the sky, and shone so brightly and burned so fiercely that the people on earth could not endure them. So the Emperor ordered Hou I to shoot at them. And Hou I shot nine of them down from the sky. Besides his bow, Hou I also had a horse which ran so swiftly that even the wind could not catch up with it. He mounted it to go a-hunting, and the horse ran away and could not be stopped. So Hou I came to Kunlun Mountain and met the Queen-Mother of the Jasper Sea. And she gave him the herb of immortality. He took it home with him and hid it in his room. But his wife who was named Tschang O, once ate some of it on the sly when he was not at home, and she immediately floated up to the clouds. When she reached the moon, she ran into the castle there, and has lived there ever since as the Lady of the Moon.
 
@@ -1226,7 +1226,7 @@ On a night in mid-autumn, an emperor of the Tang dynasty once sat at wine with t
 
 Note: This fairy-tale is traditional. The archer Hou I (or Count I, the Archer-Prince, comp. Dschuang Dsi), is placed by legend in different epochs. He also occurs in connection with the myths regarding the moon, for one tale recounts how he saved the moon during an eclipse by means of his arrows. The Queen-Mother is Si Wang Mu (comp. with No. 15). The Tang dynasty reigned 618-906 A.D. "The Spreading Halls of Crystal Cold": The goddess of the ice also has her habitation in the moon. The hare in the moon is a favorite figure. He grinds the grains of maturity or the herbs that make the elixir of life. The rain-toad Tschan, who has three legs, is also placed on the moon. According to one version of the story, Tschang O took the shape of this toad.
 
-**訳**
+### 日本語訳
 
 （図版：黄色い花をつけた大きな桂の木と、それを見上げる皇帝とふたりの術者。空に塔の影。英文の題は「そのそばに桂の木が立っていた」。底本54ページの対向（カリフォルニア大学本の画像76）｜file: fig05.jpg）
 
@@ -1244,13 +1244,13 @@ Note: This fairy-tale is traditional. The archer Hou I (or Count I, the Archer-P
 
 ## 第20話　明けの明星と宵の明星
 
-**原文**
+### 原文
 
 Once upon a time there were two stars, sons of the Golden King of the Heavens. The one was named Tschen and the other Shen. One day they quarreled, and Tschen struck Shen a terrible blow. Thereupon both stars made a vow that they would never again look upon each other. So Tschen only appears in the evening, and Shen only appears in the morning, and not until Tschen has disappeared is Shen again to be seen. And that is why people say: "When two brothers do not live peaceably with one another they are like Tschen and Shen."
 
 Note: Tschen and Shen are Hesperus and Lucifer, the morning and evening stars. The tale is told in its traditional form.
 
-**訳**
+### 日本語訳
 
 昔、ふたつの星がありました。天の金の王の息子たちです。ひとりは辰、もうひとりは参という名でした。ある日ふたりはけんかをして、辰が参をひどくなぐりました。そこで、どちらの星も、もう二度と、相手の顔を見ないと誓いを立てました。そういうわけで、辰は夕方にしか出てきませんし、参は朝にしか出てきません。辰がすっかり消えてしまわないと、参は見えないのです。だから人は、「兄弟が仲よくくらさないと、辰と参のようになる」と言うのです。
 
@@ -1264,7 +1264,7 @@ Note: Tschen and Shen are Hesperus and Lucifer, the morning and evening stars. T
 
 ## 第21話　馬の頭の娘、または蚕の女神
 
-**原文**
+### 原文
 
 In the dim ages of the past there once was an old man who went on a journey. No one remained at home save his only daughter and a white stallion. The daughter fed the horse day by day, but she was lonely and yearned for her father.
 
@@ -1290,7 +1290,7 @@ But the girl's relatives longed for her greatly. So one day the girl appeared ri
 
 Note: This tale is placed in the times of the Emperor Hau, and the legend seems to have originated in Setchuan. The stallion is the sign of the zodiac which rules the springtime, the season when the silkworms are cultivated. Hence she is called the Goddess with the Horse's Head. The legend itself tells a different tale. In addition to this goddess, the spouse of Schen Nung, the "Divine Husbandman," is also worshiped as the goddess of silkworm culture. The Goddess with the Horse's Head is more of a totemic representation of the silkworm as such; while the wife of Schen Nung is regarded as the protecting goddess of silk culture, and is supposed to have been the first to teach women its details. The spouse of the Yellow Lord is mentioned in the same connection. The popular belief distinguishes three goddesses who protect the silkworm culture in turn. The second is the best of the three, and when it is her year the silk turns out well.
 
-**訳**
+### 日本語訳
 
 はるか昔のおぼろな世に、旅に出たひとりの老人がいました。家に残っているのは、ひとり娘と一頭の白い牡馬だけでした。娘は、来る日も来る日も馬にえさをやりましたが、さびしくて、お父さんが恋しくてなりませんでした。
 
@@ -1324,7 +1324,7 @@ Note: This tale is placed in the times of the Emperor Hau, and the legend seems 
 
 ## 第22話　天の后
 
-**原文**
+### 原文
 
 The Queen of Heaven, who is also known as the Holy Mother, was in mortal life a maiden of Fukien, named Lin. She was pure, reverential and pious in her ways and died at the age of seventeen. She shows her power on the seas and for this reason the seamen worship her. When they are unexpectedly attacked by wind and waves, they call on her and she is always ready to hear their pleas.
 
@@ -1348,7 +1348,7 @@ Since then temples of the Queen of Heaven are to be found in all sea-port towns,
 
 Note: "The Queen of Heaven," whose name is Tian Hou, or more exactly, Tian Fe Niang Niang, is a Taoist goddess of seamen, generally worshiped in all coast towns. Her story is principally made up of local legends of Fukien province, and a variation of the Indian Maritschi (who as Dschunti with the eight arms, is the object of quite a special cult). Tian Hou, since the establishment of the Manchu dynasty, is one of the officially recognized godheads.
 
-**訳**
+### 日本語訳
 
 天の后は、聖母とも呼ばれ、この世に生きていたときは、林という名の、福建の娘でした。清らかで、つつしみぶかく信心のあつい人で、十七のときに亡くなりました。海の上で力をあらわすので、船乗りたちにあがめられています。風と波にふいにおそわれたとき、船乗りはその名を呼びます。すると天の后は、いつでも、その願いを聞いてくれるのです。
 
@@ -1380,7 +1380,7 @@ Note: "The Queen of Heaven," whose name is Tian Hou, or more exactly, Tian Fe Ni
 
 ## 第23話　火の神
 
-**原文**
+### 原文
 
 Long before the time of Fu Hi, Dschu Yung, the Magic Welder, was the ruler of men. He discovered the use of fire, and succeeding generations learned from him to cook their food. Hence his descendants were intrusted with the preservation of fire, while he himself was made the Fire-God. He is a personification of the Red Lord, who showed himself at the beginning of the world as one of the Five Ancients. The Fire-God is worshiped as the Lord of the Holy Southern Mountain. In the skies the Fiery Star, the southern quarter of the heavens and the Red Bird belong to his domain. When there is danger of fire the Fiery Star glows with a peculiar radiance. When countless numbers of fire-crows fly into a house, a fire is sure to break out in it.
 
@@ -1388,7 +1388,7 @@ In the land of the four rivers there dwelt a man who was very rich. One day he g
 
 Note: "The Fire-God" (comp. with No. 15). The Holy Southern Mountain is Sung-Schan in Huan. The Fiery Star is Mars. The constellations of the southern quarter of the heavens are grouped by the Chinese as under the name of the "Red Bird." The "land of the four rivers" is Setchuan, in the western part of present-day China.
 
-**訳**
+### 日本語訳
 
 伏羲の世よりもずっと前、祝融という、ふしぎな鍛冶の名人が人々を治めていました。祝融は火の使い方を見つけ、のちの世の人々は、食べ物を煮たり焼いたりすることを、祝融から学びました。それで、その子孫が火を守る役目をまかされ、祝融自身は火の神とされました。祝融は、世のはじめに五老のひとりとしてあらわれた、赤帝の化身です。火の神は聖なる南の山の主として、あがめられています。空では、火の星と、天の南の方角と、赤い鳥とがその領分です。火事の心配があるときには、火の星が、いつもとちがう光り方をします。火鴉が数えきれないほど家に飛びこむと、その家では、かならず火事がおこります。
 
@@ -1404,7 +1404,7 @@ Note: "The Fire-God" (comp. with No. 15). The Holy Southern Mountain is Sung-Sch
 
 ## 第24話　三官大帝
 
-**原文**
+### 原文
 
 There are three lords: in heaven, and on the earth and in the waters, and they are known as the Three Ruling Gods. They are all brothers, and are descended from the father of the Monk of the Yangtze-kiang. When the latter was sailing on the river he was cast into the water by a robber. But he did not drown, for a Triton came his way who took him along with him to the dragon-castle. And when the Dragon-King saw him he realized at once that there was something extraordinary about the Monk, and he married him to his daughter.
 
@@ -1416,7 +1416,7 @@ If you go into a temple you will find the Three Ruling Gods all seated on one pe
 
 Note: "The Three Ruling Gods" is set down as told by the people. It is undoubtedly a version of the Indian Trimurti. The meaning of the terrible appearance of the third godhead, evidently no longer understood by the people, points to Siva, and has given rise to the fairy-tale here told. As regards the Monk of the Yangtze-kiang, comp. with No. 69.
 
-**訳**
+### 日本語訳
 
 天と地と水の中に、三人の主がいて三官大帝と呼ばれています。三人はみな兄弟で、揚子江の坊さんのお父さんの子です。お父さんは、川を船で行くとき、盗賊に水の中へ投げこまれました。けれども、おぼれませんでした。夜叉が通りかかって、竜の城へ連れていってくれたのです。竜王はひと目見て、この人には、なみなみでないものがあるとさとり、自分の娘と結婚させました。
 
@@ -1436,7 +1436,7 @@ Note: "The Three Ruling Gods" is set down as told by the people. It is undoubted
 
 ## 第25話　孔子の伝説
 
-**原文**
+### 原文
 
 When Confucius came to the earth, the Kilin, that strange beast which is the prince of all four-footed animals, and only appears when there is a great man on earth, sought the child and spat out a jade whereon was written: "Son of the Watercrystal you are destined to become an uncrowned king!" And Confucius grew up, studied diligently, learned wisdom and came to be a saint. He did much good on earth, and ever since his death has been reverenced as the greatest of teachers and masters. He had foreknowledge of many things. And even after he had died he gave evidence of this.
 
@@ -1451,7 +1451,7 @@ Tsin Schi Huang was much alarmed, and had the grave closed again. But when he re
 
 Note: The Kilin is an okapi-like legendary beast of the most perfected kindness, prince of all the four-footed animals. The "Watercrystal" is the dark Lord of the North, whose element is water and wisdom, for which last reason Confucius is termed his son. Tsin Schi Huang (B.C. 200) is the burner of books and reorganizer of China famed in history. Schakiu (Sandhill) was a city in the western part of the China of that day.
 
-**訳**
+### 日本語訳
 
 孔子が地上に来たとき、麒麟が、その子をたずねてきました。麒麟とは四つ足の獣の王さまで、偉大な人が地上にいるときだけあらわれる、ふしぎな獣です。麒麟は一枚の玉をはきだしました。それにはこう書いてありました。「水晶の子よ、なんじは冠なき王となる定めである！」孔子は大きくなり、いっしょうけんめいに学び、知恵を身につけ、聖人となりました。この世でたくさんのよいことを行い、亡くなってからは、もっとも偉大な師としてあがめられています。孔子は、多くのことを前もって知っていました。死んでから後でさえ、その証拠を見せました。
 
@@ -1474,7 +1474,7 @@ Note: The Kilin is an okapi-like legendary beast of the most perfected kindness,
 
 ## 第26話　戦の神
 
-**原文**
+### 原文
 
 The God of War, Guan Di, was really named Guan Yu. At the time when the rebellion of the Yellow Turbans was raging throughout the empire, he, together with two others whom he met by the wayside, and who were inspired with the same love of country which possessed him, made a pact of friendship. One of the two was Liu Be, afterward emperor, the other was named Dschang Fe. The three met in a peach-orchard and swore to be brothers one to the other, although they were of different families. They sacrificed a white steed and vowed to be true to each other to the death.
 
@@ -1494,7 +1494,7 @@ When he heard this the Duke Guan bowed and disappeared. Since that time he has b
 
 Note: The Chinese God of War is a historical personality from the epoch of the three empires, which later joined the Han dynasty, about 250 A.D. Liu Be founded the "Little Han dynasty" in Setchuan, with the aid of Guan Yu and Dschang Fe. Guan Yu or Guan Di, i.e., "God Yuan," has become one of the most popular figures in Chinese legend in the course of time, God of War and deliverer in one and the same person. The talk of the monk with the God Guan Di in the clouds is based on the Buddhist law of Karma. Because Guan Di--even though his motives might be good--had slain other men, he must endure like treatment at their hands, even while he is a god.
 
-**訳**
+### 日本語訳
 
 戦の神である関帝は、ほんとうの名を関羽といいました。黄巾の乱が国じゅうに荒れくるっていたころ、関羽は、道で出会った、同じように国を愛する心に燃えるふたりの人と、友だちの約束をしました。ひとりは、のちに皇帝になった劉備で、もうひとりは張飛といいました。三人は、桃の園に集まって、家はちがっても兄弟となることを誓いました。白い馬をいけにえにささげて死ぬまで、たがいにまことを守ると約束したのです。
 

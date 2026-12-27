@@ -41,7 +41,7 @@
 
 ## 第30話　床屋の賢いおかみさん
 
-**原文**
+### 原文
 
 Once upon a time there lived a barber, who was such a poor silly creature that he couldn't even ply his trade decently, but snipped off his customers' ears instead of their hair, and cut their throats instead of shaving them. So of course he grew poorer every day, till at last he found himself with nothing left in his house but his wife and his razor, both of whom were as sharp as sharp could be.
 
@@ -185,7 +185,7 @@ Just then the barber's wife began flapping her veil and howling; whereupon, with
 
 After this, the thieves came to the conclusion that it was no use trying to gain their point by force, so they went to law to claim their share. But the barber's wife pleaded her own cause so well, bringing out the nose and tongue tips as witnesses, that the King made the barber his Wazîr, saying, 'He will never do a foolish thing as long as his wife is alive!'
 
-**訳**
+### 日本語訳
 
 （図版：第30話の冒頭の飾り絵。並んでのぞく七人の泥棒の顔。底本220ページ（画像243）｜file: fig53.jpg）
 
@@ -339,7 +339,7 @@ After this, the thieves came to the conclusion that it was no use trying to gain
 
 ## 第31話　ジャッカルと鰐
 
-**原文**
+### 原文
 
 Once upon a time, Mr. Jackal was trotting along gaily, when he caught sight of a wild plum-tree laden with fruit on the other side of a broad deep stream. He could not get across anyhow, so he just sat down on the bank, and looked at the ripe luscious fruit until his mouth watered with desire.
 
@@ -391,7 +391,7 @@ The Jackal winked a very big wink, and stealing in softly, stood at the doorway.
 
 On this, Miss Crocodile began to wag her tail very gently, and Mr. Jackal ran off, roaring with laughter, and saying, 'Oho!--oho! so dead folk always wag their tails!'
 
-**訳**
+### 日本語訳
 
 （図版：第31話の飾り文字O。岸にすわるジャッカルと、水から顔を出す鰐。底本230ページ（画像253）｜file: fig54.jpg）
 
@@ -453,7 +453,7 @@ On this, Miss Crocodile began to wag her tail very gently, and Mr. Jackal ran of
 
 ## 第32話　ラサールー王が生まれた話
 
-**原文**
+### 原文
 
 Once there lived a great Raja, whose name was Sâlbâhan, and he had two Queens. Now the elder, by name Queen Achhrâ, had a fair young son called Prince Pûran; but the younger, by name Lonâ, though she wept and prayed at many a shrine, had never a child to gladden her eyes. So, being a bad, deceitful woman, envy and rage took possession of her heart, and she so poisoned Raja Sâlbâhan's mind against his son, young Pûran, that just as the Prince was growing to manhood, his father became madly jealous of him, and in a fit of anger ordered his hands and feet to be cut off. Not content even with this cruelty, Raja Sâlbâhan had the poor young man thrown into a deep well. Nevertheless, Pûran did not die, as no doubt the enraged father hoped and expected; for God preserved the innocent Prince, so that he lived on, miraculously, at the bottom of the well, until, years after, the great and holy Guru Goraknâth came to the place, and finding Prince Pûran still alive, not only released him from his dreadful prison, but, by the power of magic, restored his hands and feet. Then Pûran, in gratitude for this great boon, became a faqîr, and placing the sacred earrings in his ears, followed Goraknâth as a disciple, and was called Pûran Bhagat.
 
@@ -475,7 +475,7 @@ So, when a fair young Prince was in due time born into the world, his parents hi
 
 So there the child lived, playing with his colt, and talking to his parrot, while the nurses taught him all things needful for a King's son to know.
 
-**訳**
+### 日本語訳
 
 （図版：第32話の飾り文字O。冠とかぶとをつけた王の横顔。底本234ページ（画像257）｜file: fig55.jpg）
 
@@ -507,7 +507,7 @@ So there the child lived, playing with his colt, and talking to his parrot, whil
 
 ## 第33話　ラサールー王が世の中へ出ていった話
 
-**原文**
+### 原文
 
 Young Rasâlu lived on, far from the light of day, for eleven long years, growing tall and strong, yet contented to remain playing with his colt and talking to his parrot; but when the twelfth year began, the lad's heart leapt up with desire for change, and he loved to listen to the sounds of life which came to him in his palace-prison from the outside world.
 
@@ -554,7 +554,7 @@ Dim the sunlight and darken the day;
 For the mother whose son is away
 Is as dust!'
 
-**訳**
+### 日本語訳
 
 （図版：第33話の飾り文字Y。すわって剣を手にするラサールーと、のぞきこむ馬。底本238ページ（画像261）｜file: fig56.jpg）
 
@@ -617,7 +617,7 @@ Is as dust!'
 
 ## 第34話　友がラサールー王を見捨てた話
 
-**原文**
+### 原文
 
 Now, on the first day, Raja Rasâlu journeyed far, until he came to a lonely forest, where he halted for the night. And seeing it was a desolate place, and the night dark, he determined to set a watch. So he divided the time into three watches, and the carpenter took the first, the goldsmith the second, and Raja Rasâlu the third.
 
@@ -662,7 +662,7 @@ Alone and houseless in a stranger's land!'
 
 So his friends forsook him, and Rasâlu journeyed on alone.
 
-**訳**
+### 日本語訳
 
 さて、最初の日、ラサールー王は遠くまで旅をして、さびしい森に着き、そこで夜をすごすことにしました。荒れはてた場所で、夜も暗かったので、見張りを立てることに決めました。そこで、時を三つに分けて、最初は大工、次は金細工師、三番めはラサールー王が受けもちました。
 
@@ -718,7 +718,7 @@ So his friends forsook him, and Rasâlu journeyed on alone.
 
 ## 第35話　ラサールー王が巨人を退治した話
 
-**原文**
+### 原文
 
 Now, after a time, Raja Rasâlu arrived at Nila city, and as he entered the town he saw an old woman making unleavened bread, and as she made it she sometimes wept, and sometimes laughed; so Rasâlu asked her why she wept and laughed, but she answered sadly, as she kneaded her cakes, 'Why do you ask? What will you gain by it?'
 
@@ -786,7 +786,7 @@ But the giantess, their sister, escaped, and fled to a cave in the Gandgari moun
 
 So this is how he killed the giants.
 
-**訳**
+### 日本語訳
 
 （図版：粉をこねながら、泣いて笑う老女。底本245ページ（画像268）｜file: fig57.jpg）
 
@@ -867,7 +867,7 @@ So this is how he killed the giants.
 
 ## 第36話　ラサールー王がヨーギーになった話
 
-**原文**
+### 原文
 
 Then, after a time, Rasâlu went to Hodinagari. And when he reached the house of the beautiful far-famed Queen Sundrân, he saw an old Jôgi sitting at the gate, by the side of his sacred fire.
 
@@ -973,7 +973,7 @@ Now he, vexed that she should come forth to ask for a stranger, when he had sat 
 
 And he, going thence, thought not of her, but fancying he would like to be king a while, he snatched the throne from Raja Hari Chand, and reigned in his stead.
 
-**訳**
+### 日本語訳
 
 （図版：第36話の飾り文字W。撞木の杖にもたれてすわる老いたヨーギー。底本250ページ（画像273）｜file: fig58.jpg）
 
@@ -1098,7 +1098,7 @@ And he, going thence, thought not of her, but fancying he would like to be king 
 
 ## 第37話　ラサールー王がサルカプ王の都へ旅した話
 
-**原文**
+### 原文
 
 Now, after he had reigned a while in Hodinagari, Rasâlu gave up his kingdom, and started off to play chaupur with King Sarkap. And as he journeyed there came a fierce storm of thunder and lightning, so that he sought shelter, and found none save an old graveyard, where a headless corpse lay upon the ground. So lonesome was it that even the corpse seemed company, and Rasâlu, sitting down beside it, said--
 
@@ -1130,7 +1130,7 @@ So the night passed on, dark and dreary, while Rasâlu sat in the graveyard and 
 
 So Rasâlu took some of the bones lying about, and fashioned them into dice, and these he put into his pocket. Then, bidding adieu to the headless corpse, he went on his way to play chaupur with the King.
 
-**訳**
+### 日本語訳
 
 さて、ホーディーナガリーをしばらく治めたあと、ラサールーは王国を捨てて、サルカプ王とチャウプルという盤遊びをしに出かけました。旅をしていくうちに、はげしい雷といなずまの嵐が来たので、雨やどりの場所をさがしましたが、見つかったのは、古い墓場だけで、そこには、首のない死骸がひとつ、地面に横たわっていました。あまりさびしいところだったので、死骸でさえ、話し相手になりそうに思われ、ラサールーは、そのそばにすわって言いました。
 
@@ -1174,7 +1174,7 @@ So Rasâlu took some of the bones lying about, and fashioned them into dice, and
 
 ## 第38話　ラサールー王が王の七十人の美しい娘をぶらんこに乗せた話
 
-**原文**
+### 原文
 
 Now, as Raja Rasâlu, tender-hearted and strong, journeyed along to play chaupur with the King, he came to a burning forest, and a voice rose from the fire saying, 'O traveller, for God's sake save me from the fire!'
 
@@ -1250,7 +1250,7 @@ So saying, he threw the sweetmeats to Raja Sarkap's dog, which had followed the 
 
 Then Rasâlu was very wroth, and said bitterly, 'Go back to Sarkap, slaves! and tell him that Rasâlu deems it no act of bravery to kill even an enemy by treachery.'
 
-**訳**
+### 日本語訳
 
 さて、やさしい心と強い力をもつラサールー王が、王とチャウプルをしようと旅をしていくと、燃えている森に来ました。すると火の中から、声がして言いました。「おお、旅のお方、どうかお願いです、火から救ってください！」
 
@@ -1337,7 +1337,7 @@ Then Rasâlu was very wroth, and said bitterly, 'Go back to Sarkap, slaves! and 
 
 ## 第39話　ラサールー王がサルカプ王とチャウプルをした話
 
-**原文**
+### 原文
 
 Now, when evening came, Raja Rasâlu went forth to play chaupur with King Sarkap, and as he passed some potters' kilns he saw a cat wandering about restlessly; so he asked what ailed her that she never stood still, and she replied, 'My kittens are in an unbaked pot in the kiln yonder. It has just been set alight, and my children will be baked alive; therefore I cannot rest!'
 
@@ -1407,7 +1407,7 @@ Then he went to the Murti Hills, and placed the new-born babe, Kokilan, in an un
 
 And after twelve years, the mango tree began to flower, and Raja Rasâlu married the Princess Kokilan, whom he won from Sarkap when he played chaupur with the King.
 
-**訳**
+### 日本語訳
 
 さて、夕方になると、ラサールー王は、サルカプ王とチャウプルをしに出かけました。焼物師の窯のそばを通りかかると、一匹の猫が、そわそわと歩きまわっているのが見えました。そこで、ちっともじっとしていないが、どうしたのかとたずねると、猫は答えました。「わたしの子猫が、あそこの窯の、まだ焼けていない壺の中にいるのです。たったいま火がつけられて、子どもたちは、生きたまま焼かれてしまいます。だから、じっとしていられないのです！」
 
@@ -1491,7 +1491,7 @@ And after twelve years, the mango tree began to flower, and Raja Rasâlu married
 
 ## 第40話　油で揚げられた王さま
 
-**原文**
+### 原文
 
 Once upon a time, a very long time ago indeed, there lived a King who had made a vow never to eat bread or break his fast until he had given away a hundredweight of gold in charity.
 
@@ -1583,7 +1583,7 @@ So King Karan set the wild swans at liberty, and as the pair of them flew away t
 
 Then King Karan hung his head, and said to himself, 'The swans' song is true!--Bikramâjît is more generous than I; for if I was fried for the sake of a hundredweight of gold and my breakfast, he was devilled in order to set a bird at liberty!'
 
-**訳**
+### 日本語訳
 
 （図版：第40話の飾り文字O。炎にかけた大鍋の前に立つ人の影。底本267ページ（画像290）｜file: fig59.jpg）
 
@@ -1685,7 +1685,7 @@ Then King Karan hung his head, and said to himself, 'The swans' song is true!--B
 
 ## 第41話　半分王子
 
-**原文**
+### 原文
 
 Once upon a time there was a King who had no children, and this disappointment preyed so dreadfully upon his mind that he chose the dirtiest and most broken-down old bed he could find, and lay down on it in the beautiful palace gardens. There he lay, amid the flowers and the fruit trees, the butterflies and the birds, quite regardless of the beauties around him;--that was his way of showing grief.
 
@@ -1775,7 +1775,7 @@ So they felt round, and when they came upon the six brothers, the demon ate them
 
 So that was an end of them, and Prince Half-a-son had the best of it, in spite of his only being half-a-boy.
 
-**訳**
+### 日本語訳
 
 昔あるとき、子どものない王さまがいました。がっかりした気持ちが、あまりひどく心を苦しめたので、見つかるかぎりでいちばんきたない、いちばんこわれかけた古い寝台を選んで、御殿の美しい庭で、その上に横になりました。花や果物の木、蝶や鳥に囲まれながら、まわりの美しいものには目もくれず、横になっていたのです――これが、この王さまの、悲しみのあらわし方でした。
 
@@ -1877,7 +1877,7 @@ So that was an end of them, and Prince Half-a-son had the best of it, in spite o
 
 ## 第42話　お日さまを拝んだ母と娘
 
-**原文**
+### 原文
 
 Once upon a time there lived a mother and a daughter who worshipped the Sun. Though they were very poor they never forgot to honour the Sun, giving everything they earned to it except two meal cakes, one of which the mother ate, while the other was the daughter's share, every day one cake apiece; that was all.
 
@@ -1935,7 +1935,7 @@ But the daughter fell on her knees, saying, 'My gracious prince, I have done not
 
 Then she told the whole story from beginning to end, and the prince was so well satisfied that from that day he too worshipped the Sun.
 
-**訳**
+### 日本語訳
 
 （図版：第42話の飾り文字O。日の光を仰いで立つ、母と娘の影。底本284ページ（画像307）｜file: fig62.jpg）
 
@@ -2003,7 +2003,7 @@ Then she told the whole story from beginning to end, and the prince was so well 
 
 ## 第43話　紅玉の王子
 
-**原文**
+### 原文
 
 Once upon a time a poor Brâhman was walking along a dusty road, when he saw something sparkling on the ground. On picking it up, it turned out to be a small red stone, so, thinking it somewhat curious, the Brâhman put it into his pocket and went on his way. By and by he came to a corn-merchant's shop, at the side of the road, and being hungry he bethought himself of the red stone, and taking it out, offered it to the corn-dealer in exchange for a bite and sup, as he had no money in his pocket.
 
@@ -2107,7 +2107,7 @@ Quick as thought, the princess seized Ruby Prince by the hand, dragged him beyon
 
 After that they lived very happily, and though the women still taunted her, the princess held her tongue, and never again asked her husband of what race he came.
 
-**訳**
+### 日本語訳
 
 （図版：第43話の飾り文字O。鎌首をもたげる大きな蛇。底本289ページ（画像312）｜file: fig63.jpg）
 
@@ -2223,7 +2223,7 @@ After that they lived very happily, and though the women still taunted her, the 
 
 ## 原注（一）　第1話〜第10話（R・C・テンプル）
 
-**原文**
+### 原文
 
 SIR BUZZ
 
@@ -2389,7 +2389,7 @@ Jôgi's wonderful cow, p. 96.--The jôgi is a Hindu ascetic, but like the word f
 
 Eighteen thousand demons, p. 96.--No doubt the modern representatives--the specific number given being, as is often the case, merely conventionally--of the guards of Indra, who were in ancient days the Maruts or Winds, and are in modern times his Court. See note.
 
-**訳**
+### 日本語訳
 
 【第1話　ぶんぶん卿】
 
@@ -2558,7 +2558,7 @@ Eighteen thousand demons, p. 96.--No doubt the modern representatives--the speci
 
 ## 原注（二）　第11話〜第20話（R・C・テンプル）
 
-**原文**
+### 原文
 
 THE SPARROW AND THE CROW
 
@@ -2763,7 +2763,7 @@ Peasie and Beansie, p. 167.--In the original Motho and Mûngo. Motho is a vetch,
 
 Plum-tree, p. 167.--Ber, Zizyphus jujuba.
 
-**訳**
+### 日本語訳
 
 【第11話　雀と鴉】
 
@@ -2935,7 +2935,7 @@ Plum-tree, p. 167.--Ber, Zizyphus jujuba.
 
 ## 原注（三）　第22話〜第31話（R・C・テンプル）
 
-**原文**
+### 原文
 
 THE SNAKE-WOMAN
 
@@ -3110,7 +3110,7 @@ That I may obtain my wants.
 
 The story has a parallel in most Indian collections, and two in Uncle Remus, in the stories of 'The Rabbit and the Wolf' and of 'The Terrapin and the Rabbit.'
 
-**訳**
+### 日本語訳
 
 【第22話　蛇女】
 
@@ -3239,7 +3239,7 @@ The story has a parallel in most Indian collections, and two in Uncle Remus, in 
 
 ## 原注（四）　第32話〜第43話（R・C・テンプル）
 
-**原文**
+### 原文
 
 HOW RAJA RASÂLU WAS BORN
 
@@ -3563,7 +3563,7 @@ Prince Ruby, p. 289.--La'ljî, Mr. Ruby, a common name: it can also mean 'belove
 
 Snake-stone, p. 290.--Mani the fabulous jewel in the cobra's hood, according to folklore all over India. See Panjâb Notes and Queries, vol. i. for 1883-84.
 
-**訳**
+### 日本語訳
 
 【第32話　ラサールー王が生まれた話】
 
