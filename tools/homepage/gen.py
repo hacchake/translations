@@ -22,7 +22,7 @@ GENRE_RULES = [
     # 笑い話は形式ジャンルなので伝統ジャンルより優先（ホジャ・アルロット等）
     ('笑い話', '笑話|笑い話|冗談|滑稽|とんち|愚者譚|ほら話|機知|愉快な話|愉快な物語|jests|facetiae|facezie|merry tales|mery talys|gotham|ホジャ|ナスレッディン|アルロット|arlotto|スコッギン|scoggin|ジョー・ミラー|joe miller|ラーレの書|lalebuch|シルト市民|ティモネダ|timoneda|宴会荒らし|けちんぼ|ジュハ|アブー・ナワース|シ・カバヤン|アルダル|テナーリ|ビールバル|ゴーパール|ハーシェレ|インジリ|ベクタシ|ミュンヒハウゼン|munchausen|広笑府|笑林|雪濤諧史|諧鐸|禦眠楯|村談解頤|フィグリキ|figliki|諧謔|いたずら|民衆の笑い|トールテール|サッケッティ|trecentonovelle|デ・ペリエ|デュ・ファイユ|庭の集い|gartengesellschaft|floresta española|ボンデソン|リーマスおじさん|uncle remus|マカーマート|悪漢譚'),
     # 単独の「仏」は「仏語」に一致し、「瞑想」はデカルト／ヴォルネー等の題名にも現れるため入れない（2026-12-23、ヴォルネー『廃墟』が仏教に誤判定された）。
-    ('仏教', '仏教|仏典|仏伝|仏陀|仏性|仏法|仏像|仏寺|仏塔|仏画|仏国|仏種|仏般|仏説|仏名|仏頂|仏心|経論|大蔵|菩薩|禅|密教|空海|瑜伽|唯識|中論|般若|法華|華厳|浄土|天台|真言|曼荼羅|金剛|理趣|起信|僧|寺|釈迦|釈尊|阿弥陀|観音|地蔵|弥勒|龍樹|世親|無著|玄奘|鳩摩羅什|ダルマ|サンガ|涅槃|悟り|ヨーガ|yoga|buddh|sutra|tantra.*buddh|zen|和尚|国師|上人|法語|行状記|開基'),
+    ('仏教', '仏教|仏典|仏伝|仏陀|仏性|仏法|仏像|仏寺|仏塔|仏画|仏国|仏種|仏般|仏説|仏名|仏頂|仏心|経論|大蔵|菩薩|禅|密教|空海|瑜伽|唯識|中論|般若|法華|華厳|浄土|天台|真言|曼荼羅|金剛|理趣|起信|僧|寺|釈迦|釈尊|阿弥陀|観音|観世音|地蔵|弥勒|龍樹|世親|無著|玄奘|鳩摩羅什|ダルマ|サンガ|涅槃|悟り|ヨーガ|yoga|buddh|sutra|tantra.*buddh|zen|和尚|国師|上人|法語|行状記|開基'),
     # 2026-12-26細分化: 旧「東アジア」から神道・修験を分離
     ('神道・修験', '神道|修験|山伏|神社|神宮|大祓|祓詞|祝詞|神祇|神代|天照|スサノオ|素戔嗚|大国主|伊勢|吉田兼倶|吉田兼見|平田篤胤|本居宣長|賀茂真淵|垂加|卜部|両部神道|唯一神道|神名|神号|牛頭天王|役行者|蔵王|熊野|英彦山|大峰|葛城|白山|shinto|shugen'),
     # 2026-12-28新設: 神仏習合・密教儀礼・神道儀礼（単独「仏」「神」「寺」は使わない）
@@ -941,7 +941,15 @@ def pick_manuscripts(folder_path):
             out.append(p)
     # prefer publish/note/final named files if present
     pref = [p for p in out if re.search(r"(publish|note|final|complete|honbun|本文)", os.path.basename(p), re.I)]
-    return pref if pref else out
+    chosen = pref if pref else out
+    # Claude-side childlike manuscripts: when an "-otona" (adult-register)
+    # rewrite exists beside the original, only the -otona version is the
+    # published text; the original must not become a duplicate body page
+    # (2026-12-28: pick returned both for 44 published works, whose pages
+    # had been kept single by hand).
+    otona_bases = {os.path.splitext(p)[0][:-len("-otona")]
+                   for p in chosen if os.path.splitext(p)[0].endswith("-otona")}
+    return [p for p in chosen if os.path.splitext(p)[0] not in otona_bases]
 
 def main():
     works = list(csv.DictReader(open(os.path.join(REPO, "ledger/works.csv"), encoding="utf-8")))
