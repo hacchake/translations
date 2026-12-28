@@ -1112,12 +1112,26 @@
   "license": "CC BY 2.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Bandana_and_black_flag.jpg"
  },
+ "inami-zuisenji-yurai": {
+  "caption": "瑞泉寺由来",
+  "credit": "",
+  "file": "inami-zuisenji-yurai.jpg",
+  "license": "Public domain",
+  "source_url": "https://assets.st-note.com/img/1798436798-HBQEg24Sj1vJn5zxPpt06AuX.jpg"
+ },
  "issai-chi-komyo-sennin-kyo": {
   "caption": "弥勒菩薩立像",
   "credit": "Metropolitan Museum of Art, New York (Public Domain)",
   "file": "issai-chi-komyo-sennin-kyo.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Standing_Bodhisattva_Maitreya_(Buddha_of_the_Future).jpg"
+ },
+ "iwaya-nihon-mukashibanashi-1": {
+  "caption": "巌谷小波編『日本昔噺 校訂 第一編』（桃太郎）",
+  "credit": "",
+  "file": "iwaya-nihon-mukashibanashi-1.jpg",
+  "license": "Public domain",
+  "source_url": "https://note.com/magic_pothos3723/n/n6b5b423c924f"
  },
  "iwaya-nihon-otogibanashi": {
   "caption": "表紙。赤い大理石模様の地に、恩地孝四郎の図案による馬の郷土玩具を中央へ据える。底本1コマ（原稿フォルダの図版画像 cover-front.jpg、note冒頭図版と同一ファイル）",
@@ -1812,6 +1826,13 @@
   "license": "free-license（京都大学貴重資料デジタルアーカイブ・二次利用自由）",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00036629"
  },
+ "motonari-yurai-kikigaki": {
+  "caption": "毛利元就由来聞書",
+  "credit": "",
+  "file": "motonari-yurai-kikigaki.jpg",
+  "license": "Public domain",
+  "source_url": "https://assets.st-note.com/img/1798437097-6zZxfOKVG7Dj9lUB8Sbo0PWT.jpg"
+ },
  "mubi-no-setsu": {
   "caption": "夢寐の説（原稿フォルダのヘッダー画像：mubi-no-setsu/mubi-no-setsu-header.jpg）",
   "credit": "京都大学貴重資料デジタルアーカイブ（大惣本 RB00036527） https://rmda.kulib.kyoto-u.ac.jp/item/rb00036527",
@@ -1966,12 +1987,26 @@
   "license": "PDM",
   "source_url": "https://github.com/hacchake/translations/tree/main/only-true-way"
  },
+ "opman-szopka": {
+  "caption": "オップマン『ショプカ（降誕劇）』",
+  "credit": "",
+  "file": "opman-szopka.jpg",
+  "license": "Public domain",
+  "source_url": "https://note.com/magic_pothos3723/n/nb6e838a4dd26"
+ },
  "ordo-virtutum": {
   "caption": "ピトラ編『アナレクタ・サクラ』第8巻（1882年）457ページ。下半分の「LXIX」から『諸徳目の秩序』が始まる（原稿フォルダの図版画像）",
   "credit": "J. B. Pitra, Analecta sacra 第8巻（1882年）",
   "file": "ordo-virtutum.jpg",
   "license": "Public domain",
   "source_url": "https://archive.org/details/analectasanctae00hildgoog"
+ },
+ "ouchi-yume-monogatari": {
+  "caption": "大内夢物語",
+  "credit": "",
+  "file": "ouchi-yume-monogatari.jpg",
+  "license": "Public domain",
+  "source_url": "https://assets.st-note.com/img/1798437204-9KhIafnqgJNkD7AQ6p3mcF1y.jpg"
  },
  "palacio-valdes-pajaro-nieve": {
   "caption": "雪の中のコマドリ（1917年、ウィリアム・マクドゥーガル・アンダーソン画）",
@@ -2287,6 +2322,13 @@
   "file": "sakunatari-jinja-ki.jpg",
   "license": "free-license（京都大学貴重資料デジタルアーカイブ自由利用）",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00006122"
+ },
+ "samaniego-fabulas": {
+  "caption": "サマニエーゴ『寓話集』",
+  "credit": "",
+  "file": "samaniego-fabulas.jpg",
+  "license": "Public domain",
+  "source_url": "https://assets.st-note.com/img/1798437222-SiV6b9IlsDv3XReHwokcE8tg.jpg"
  },
  "sanctum-regnum": {
   "caption": "魔女のサバトの準備（1610年頃）",
@@ -2862,6 +2904,13 @@
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Kyoto-Toji_Temple-xl.jpg"
  },
+ "todoke-oboegaki": {
+  "caption": "藤堂家覚書",
+  "credit": "",
+  "file": "todoke-oboegaki.jpg",
+  "license": "Public domain",
+  "source_url": "https://assets.st-note.com/img/1798437730-pv946BSFQaTLdXyHfGDRx20K.jpg"
+ },
  "tofuku-shoichi-kokushi-hogo": {
   "caption": "東福聖一国師法語（原稿フォルダのヘッダー画像：tofuku-shoichi-kokushi-hogo/tofuku-shoichi-kokushi-hogo-header.jpg）",
   "credit": "画像のみ: 京都大学貴重資料デジタルアーカイブ（大惣本） https://rmda.kulib.kyoto-u.ac.jp/item/rb00036569",
@@ -3114,6 +3163,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:CADAL02000800_%E9%9B%AA%E6%BF%A4%E8%AB%A7%E5%8F%B2.djvu"
  },
+ "yakushi-zuioden": {
+  "caption": "薬師如来瑞応伝",
+  "credit": "",
+  "file": "yakushi-zuioden.jpg",
+  "license": "Public domain",
+  "source_url": "https://assets.st-note.com/img/1798437747-hIGSJAekHM84rm5o1zLxTO3Q.jpg"
+ },
  "yamabushi-nijigi": {
   "caption": "大峯奥駈道を行く山伏（吉野）",
   "credit": "WolfgangMichel",
@@ -3127,6 +3183,13 @@
   "file": "yamato-katsuragi-hozanki.jpg",
   "license": "京都大学貴重資料デジタルアーカイブ 自由利用（Free License：営利・非営利問わず申請不要で二次利用可）",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/RB00019362"
+ },
+ "yambo-ciuffettino": {
+  "caption": "ヤンボ『チウフェッティーノの冒険』",
+  "credit": "",
+  "file": "yambo-ciuffettino.jpg",
+  "license": "Public domain",
+  "source_url": "https://note.com/magic_pothos3723/n/n1410ce07c0fe"
  },
  "yoshida-kanemi-jingi": {
   "caption": "神祇（吉田兼見答問聞書）（原稿フォルダのヘッダー画像：yoshida-kanemi-jingi/yoshida-kanemi-jingi-header.jpg）",

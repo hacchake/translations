@@ -1,0 +1,522 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>オップマン『ショプカ（降誕劇）』 — hacchake 翻訳アーカイブ</title>
+<meta name="description" content="オップマン『ショプカ（降誕劇）』。日本語訳・英語訳・原典・解説を切り替えて読めます。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="オップマン『ショプカ（降誕劇）』">
+<meta property="og:description" content="オップマン『ショプカ（降誕劇）』の現代語訳・解説。">
+<meta property="og:locale" content="ja_JP">
+<style>
+body{font-family:sans-serif;max-width:900px;margin:auto;padding:20px;line-height:1.8;color:#222}
+a{color:#5b2a86;text-decoration:none}a:hover{text-decoration:underline}
+.meta{color:#666;font-size:14px}.lab{display:inline-block;font-size:12px;color:#fff;background:#5b2a86;
+border-radius:3px;padding:0 6px;margin-right:8px;vertical-align:2px}
+.blk.orig{color:#333}.blk.en{color:#333}.blk.kana{color:#777;font-size:15px}.blk.ja{font-size:17px}
+.blk.comment{background:#f7f3fc;border-left:3px solid #b79ce0;padding:8px 14px}
+.controls{position:sticky;top:0;background:#fff;padding:10px 0;border-bottom:1px solid #ddd;z-index:5}
+.controls button{font-size:15px;padding:6px 14px;margin-right:8px;border:1px solid #5b2a86;
+background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer}
+.controls button.on{background:#5b2a86;color:#fff}
+body[data-mode=ja] .blk.orig,body[data-mode=ja] .blk.en,body[data-mode=ja] .blk.kana,
+body[data-mode=ja] .blk.heading.sec-orig,body[data-mode=ja] .blk.heading.sec-en,
+body[data-mode=ja] .blk.heading.sec-kana{display:none}
+body[data-mode=jaonly] .blk.orig,body[data-mode=jaonly] .blk.en,body[data-mode=jaonly] .blk.kana,
+body[data-mode=jaonly] .blk.comment,body[data-mode=jaonly] .blk.heading.sec-orig,
+body[data-mode=jaonly] .blk.heading.sec-en,body[data-mode=jaonly] .blk.heading.sec-kana,
+body[data-mode=jaonly] .blk.heading.sec-comment{display:none}
+body[data-mode=en] .blk.orig,body[data-mode=en] .blk.ja,body[data-mode=en] .blk.kana,
+body[data-mode=en] .blk.comment,body[data-mode=en] .blk.heading.sec-orig,
+body[data-mode=en] .blk.heading.sec-ja,body[data-mode=en] .blk.heading.sec-kana,
+body[data-mode=en] .blk.heading.sec-comment{display:none}
+body[data-mode=orig] .blk.ja,body[data-mode=orig] .blk.en,body[data-mode=orig] .blk.comment,
+body[data-mode=orig] .blk.heading.sec-ja,body[data-mode=orig] .blk.heading.sec-en,
+body[data-mode=orig] .blk.heading.sec-comment{display:none}
+footer{margin-top:40px;color:#666;font-size:14px;border-top:1px solid #ddd;padding-top:16px}
+</style><script data-goatcounter="https://hacchake.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head><body data-mode="parallel">
+<header><p class="meta"><a href="../../">← トップへ</a></p></header>
+<main><article lang="ja">
+<h1>オップマン『ショプカ（降誕劇）』</h1><p class="meta">note版: <a href="https://note.com/magic_pothos3723/n/nb6e838a4dd26">https://note.com/magic_pothos3723/n/nb6e838a4dd26</a></p>
+<figure class="header-image"><img src="../../assets/headers/opman-szopka.jpg" alt="オップマン『ショプカ（降誕劇）』" loading="lazy" style="max-width:100%"><figcaption class="meta">オップマン『ショプカ（降誕劇）』（／Public domain）</figcaption></figure>
+<nav class="controls" aria-label="表示と音読">
+<button data-mode="ja" onclick="setMode('ja')">日本語のみ</button>
+<button data-mode="jaonly" onclick="setMode('jaonly')">現代語訳のみ</button>
+<button data-mode="en" onclick="setMode('en')">英語のみ</button>
+<button data-mode="orig" onclick="setMode('orig')">原典のみ</button>
+<button data-mode="parallel" onclick="setMode('parallel')">並列</button>
+<select id="tts-voice" aria-label="音読の声"><option value="mio">声: mio</option><option value="yamato" selected>声: yamato</option><option value="torano">声: torano</option></select><select id="tts-speed" aria-label="音読の速度"><option value="0.8">0.8倍</option><option value="1" selected>1倍</option><option value="1.25">1.25倍</option><option value="1.5">1.5倍</option><option value="2">2倍</option></select><button id="tts-play" onclick="ttsPlay()">音読</button><button id="tts-stop" onclick="ttsHalt()">停止</button><span id="tts-status" class="meta"></span>
+</nav>
+<p class="blk other">『ショプカ』　ポーランドの降誕人形芝居の絵本　翻刻・全訳・解説——オップマン作、ピョトロフスキ画</p>
+<h3 class="blk heading sec-other">はじめに</h3>
+<p class="blk other">雪の降る季節、ポーランドの町や村では、子どもや若者が星をかかげ、小さな舞台の箱を持って家々を回った。箱の中には飼い葉おけに眠る幼子イエスがいて、その前で人形たちが歌い、踊る。この箱と人形芝居を、どちらもショプカと呼ぶ。</p>
+<p class="blk other">『ショプカ』は、その楽しみを一冊の小さな本に収めた詩の絵本である。作者のアルトゥル・オップマン（1867〜1931）は、オル＝オトの筆名で知られたワルシャワの詩人で、旧市街の暮らしと伝説を好んで歌った。絵のアントニ・ピョトロフスキ（1853〜1924）は、戦場や歴史の場面でも知られた画家で、ここでは細いペンの線で人形の役者たちに生き生きとした表情を与えている。</p>
+<p class="blk other">幕が開くと、まず降誕の場面が語られる。続いて砂売り、渡し守、貧しい書生、竜を退治した靴屋、煙突掃除の少年、魔女、羊飼い、移民、みなしご、狩人、消防士、物売りの女、魔術師、靴屋が次々に現れ、自分の歌を歌う。最後にじいさんが袋を持って出てくるが、その袋に入れてほしいものは、いつもの小銭だけではない。</p>
+<p class="blk other">底本は1918年にワルシャワで出た第二版である。扉の裏には、占領者だったドイツ軍の検閲済みの文がある。独立を目前にした国で、子どもたちが何を歌っていたのかを、絵とともに読んでいきたい。</p>
+<h3 class="blk heading sec-other">主な登場人物と用語</h3>
+<ul class="blk other"><li><strong>砂売り</strong>：ヴィスワ川の白い砂を売り歩く孤児の少年。</li><li><strong>渡し守</strong>：ワルシャワで舟をこぐ男。</li><li><strong>書生</strong>：町で施しを受けながら学ぶ若者。原語はジャク。</li><li><strong>スクバ</strong>：竜を退治したクラクフの靴屋。</li><li><strong>クラクス王</strong>：クラクフを築いたと伝える伝説の王。</li><li><strong>煙突掃除の小僧</strong>：十二歳の働き者。</li><li><strong>魔女</strong>：にわとりの足の上に立つ家に住む老婆。</li><li><strong>羊飼いの子</strong>：犬のクルチェクと羊の番をする少年。</li><li><strong>移民</strong>：よその国で故郷を恋しがる男。</li><li><strong>みなしごの女の子</strong>：本を読みたいと願う少女。</li><li><strong>狩人</strong>：くまを撃ち、角笛を吹く男。</li><li><strong>消防士</strong>：塔からワルシャワを見守る人。</li><li><strong>マルチノヴァ</strong>：旧市街の野菜売りの女。</li><li><strong>トファルドフスキ</strong>：おんどりに乗る伝説の魔術師。</li><li><strong>靴屋</strong>：ワルシャワの腕自慢の職人。</li><li><strong>じいさん</strong>：袋を持って幕切れに現れる物乞い。</li><li><strong>ショプカ</strong>：降誕の場面を飾る小屋形の舞台と、その人形芝居。</li><li><strong>コレンダ</strong>：降誕祭の歌。</li><li><strong>ヴィスワ</strong>：クラクフとワルシャワを流れる大河。</li></ul>
+<figure class="body-figure"><img src="images/cover-front.jpg" alt="原本の表紙。小屋形の舞台を人々が囲む。底本5コマ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：原本の表紙。小屋形の舞台を人々が囲む。底本5コマ）</figcaption></figure>
+<figure class="body-figure"><img src="images/binding-front.jpg" alt="図書館が付けた製本の表と背。底本1コマ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：図書館が付けた製本の表と背。底本1コマ）</figcaption></figure>
+<hr>
+<h3 class="blk heading sec-other">表紙と扉</h3>
+<figure class="body-figure"><img src="images/fig01.jpg" alt="扉。出版社の印がある。底本7コマ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：扉。出版社の印がある。底本7コマ）</figcaption></figure>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">（表紙）<br>SZOPKA<br>WYDAWNICTWO M. ARCTA W WARSZAWIE</p>
+<p class="blk orig">（扉）<br>MOJE KSIĄŻECZKI<br>SZOPKA<br>WIERSZ OR-OTA<br>Z RYSUNKAMI A. PIOTROWSKIEGO<br>WYDANIE II<br>（出版社の印）PRAWDĄ A PRACĄ　MA<br>1918<br>WYDAWNICTWO M. ARCTA W WARSZAWIE<br>LUBLIN, NAMIESTNIKOWSKA 23</p>
+<p class="blk orig">（扉の裏）<br>Geprüft und auch für die Asfuhr freigegeben durch die Kais. Deutsche Presseabteilung Warschau, den 4/VII. 1916. T.-Nº 1631. Dr. Nº 110.<br>DRUKARNIA M. ARCTA W WARSZAWIE, NOWY-ŚWIAT 41.</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">（表紙）<br>ショプカ<br>ワルシャワ、M・アルツト出版社</p>
+<p class="blk ja">（扉）<br>わたしの小さな本<br>ショプカ<br>オル＝オトの詩<br>A・ピョトロフスキの挿絵つき<br>第二版</p>
+<p class="blk ja">（出版社の印の中の文字）真実と労働によって　M・A</p>
+<p class="blk ja">1918年<br>ワルシャワ、M・アルツト出版社<br>ルブリン、ナミェストニコフスカ通り23</p>
+<p class="blk ja">（扉の裏、ドイツ語）検査済み。国外への持ち出しも許可する。帝国ドイツ報道局、ワルシャワ、1916年7月4日。T番号1631、Dr番号110。</p>
+<p class="blk ja">ワルシャワ、M・アルツト印刷所、ノヴィ・シフィャト通り41</p>
+<hr>
+<h3 class="blk heading sec-other">ショプカ　SZOPKA</h3>
+<figure class="body-figure"><img src="images/fig02.jpg" alt="楽器を奏でる天使たちの飾り絵と「ショプカ」の冒頭。底本9コマ、本文3ページ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：楽器を奏でる天使たちの飾り絵と「ショプカ」の冒頭。底本9コマ、本文3ページ）</figcaption></figure>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">SZOPKA.</p>
+<p class="blk orig">Chodźcieno bliżej, kochane dzieci!<br>Patrzcie! tu gwiazda nad szopką świeci,<br>Ona to, złocąc niebieskie stropy,<br>Wiodła trzech królów do biednej szopy;<br>Śpiących pasterzy blaskiem zbudziła,<br>Do stóp Jezuska zaprowadziła,<br>A teraz stoi i jasno świeci,<br>Więc pójdźcie tutaj, kochane dzieci!<br>W szopce, we żłobku, na miękkiem sianie<br>Leży Jezusek, świata kochanie;<br>On, co ma zbawić narody ziemi,<br>Leży, spowity szaty biednemi;<br>Nie ma sukienki, kolebki nie ma,<br>Lecz wesołemi patrzy oczyma,<br>Bo się raduje Święte biedactwo,<br>Że się do Niego zbiegło prostactwo.<br>Możni królowie składają dary:<br>Mirrę, kadzidło, złota bez miary;<br>Lecz Jezus, wdzięczny za ich ofiarę,<br>Woli poglądać na świtki szare,<br>Na tych pastuszków, których gromada<br>Przyszła do Niego od owiec stada<br>I w zachwyceniu patrzy na Dziecię,<br>Na swoje skarby największe w świecie.<br>Ten Mu dwa białe daje baranki,<br>Ów śliczną piosnkę ciągnie z multanki,<br>Trzeci zerwane w polu kwiatuszki<br>Kładzie z pokłonem pod drobne nóżki,<br>A jeszcze inny sukmankę zdziewa,<br>Pana Jezusa ciepło okrywa.<br>Dziecię z uśmiechem patrzy na niego<br>I łezki szczęścia z oczu mu biegą.<br>Najświętsza Matka i Józef święty<br>Nabrali trawy świeżutko zżętej,<br>Karmią osiołka, co razem z wołem<br>Przy żłobku Bożym stoją pospołem:<br>Ciepłym oddechem dobre zwierzęta<br>Ogrzały Dziecku nóżki, rączęta,<br>I one wiedzą, że owo Dziecię<br>Przyszło, by cnotę czynić na świecie.<br>Czekajcie, dzieci! zaraz w stajence<br>Zaczną pastuszki grać na lirence,<br>Będą śpiewali śliczne kolędy,<br>By się nowina rozeszła wszędy,<br>By ziemia cała o tem wiedziała,<br>Że wielka radość światu się stała.<br>A wy też Bogu pokłon oddajcie<br>I z pastuszkami pieśń zaśpiewajcie.</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">もっとお寄りよ、かわいい子どもたち！<br>ごらん、小屋の上に星が光るよ。<br>空の天井を金色に染めて、<br>三人の王さまを貧しい小屋へ導いた星、<br>眠る羊飼いを光で起こして、<br>イエスさまの足もとへ連れてきた星だ。<br>いまもここで明るく光っている。<br>だからおいで、かわいい子どもたち！</p>
+<p class="blk ja">小屋の飼い葉おけ、やわらかな干し草に、<br>世界の愛し子イエスさまが寝ている。<br>地上の民を救うはずのお方が、<br>貧しい布にくるまれて寝ている。<br>着物もなければ、ゆりかごもない。<br>それでも楽しそうな目で見ている。<br>とうとい貧しいこの子はうれしいのだ、<br>ふつうの人たちが集まってきたことが。</p>
+<p class="blk ja">力ある王たちは贈り物をささげる、<br>没薬、乳香、数えきれない黄金を。<br>イエスさまは、そのささげ物に感謝しながら、<br>灰色の上着のほうを見ていたい。<br>羊の群れを離れてやって来た、<br>あの羊飼いの子たちのほうを。<br>みんなうっとりと幼子を見つめている、<br>この世でいちばん大きな自分たちの宝を。</p>
+<p class="blk ja">ひとりは白い小羊を二匹あげる。<br>ひとりは笛できれいな歌を吹く。<br>三人目は野で摘んだ花を、<br>おじぎして小さな足もとに置く。<br>またひとりは自分の上着をぬいで、<br>イエスさまをあたたかく包んであげる。<br>幼子はほほえんでその子を見る。<br>しあわせの涙が目からこぼれる。</p>
+<p class="blk ja">聖なる母と聖ヨセフは、<br>刈ったばかりのみずみずしい草を取り、<br>ろばの子に食べさせる。ろばは牛といっしょに、<br>神さまの飼い葉おけのそばに並んで立っている。<br>やさしいけものたちは、あたたかい息で、<br>幼子の小さな足と手をあたためた。<br>けものたちも知っているのだ、この幼子は、<br>世によい行いをするために来たのだと。</p>
+<p class="blk ja">待っておいで、子どもたち！　もうすぐ小屋で、<br>羊飼いたちが琴をひき始めるよ。<br>きれいなコレンダを歌うだろう、<br>この知らせが、すみずみまで広まるように。<br>世界に大きな喜びが生まれたことを、<br>地上のみんなが知るように。<br>おまえたちも神さまにおじぎをして、<br>羊飼いといっしょに歌っておくれ。</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">ショプカは「小さな小屋」を意味し、イエスの降誕の場面を収めた箱形の舞台と、そこで演じる人形芝居の両方を指す。クラクフのものは塔をいくつも備えた華やかな作りで知られ、2018年にはユネスコの無形文化遺産に登録された。この冒頭の詩は、箱の前に子どもを集める口上に当たる。民俗学の目で見ると、王の黄金より羊飼いの古い上着のほうに幼子の目を向けさせる運びがおもしろい。遠いベツレヘムの出来事が、ポーランドの村の貧しい冬に引き寄せられている。コレンダは降誕祭の歌、上着の原語スクマナは農民が着る粗い毛織りの長衣である。</p>
+<hr>
+<h3 class="blk heading sec-other">砂売り　PIASKARZ</h3>
+<figure class="body-figure"><img src="images/fig03.jpg" alt="はだしで川岸に立つ砂売りの少年。底本13コマ、本文7ページ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：はだしで川岸に立つ砂売りの少年。底本13コマ、本文7ページ）</figcaption></figure>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">PIASKARZ.</p>
+<p class="blk orig">Ej, ta szara Wisełka<br>I odziewa i żywi,<br>Jakby matka serdeczna,<br>Jakby ludzie poczciwi.<br>Ona daje zarobek<br>Dla sieroty biednego,<br>Kupcie, panie, panowie,<br>Kupcie piasku białego.<br>Hej! hej! piasku białego!<br>Od poranka do zmroku<br>Po podwórkach wciąż chodzę,<br>Boć trza przynieść kęs chleba<br>Starej babce niebodze;<br>Lat już setka jej prawie<br>Zaciężyła na głowie.<br>Kupcie piasku białego,<br>Kupcie, panie, panowie.<br>Piasku wiślanego!<br>Oj, szczęśliwe te dzieci,<br>Co to uczą się w szkole;<br>Kiedy o tem pomyślę,<br>Żalę się na swą dolę:<br>Jabym czytał i nocą,<br>Aż do świtu jasnego;<br>Kupcie, panie, panowie,<br>Kupcie piasku białego!<br>Hej! piasku białego!<br>Gdy do snu się już kładę,<br>Nieraz sobie zamarzę,<br>Może da mi kto książkę<br>I litery pokaże.<br>Boć to z książek człek przecie<br>Pozna tyle dobrego.<br>Kupcie, panie, panowie,<br>Kupcie piasku białego!<br>Piasku wiślanego!</p>
+<p class="blk orig">（挿絵の文字）PIASKARZ</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">ほら、灰色のヴィスワの川は、<br>着せてもくれる、食べさせもする、<br>心やさしいお母さんのよう、<br>情けの深い人たちのよう。<br>貧しいみなしごのこのぼくに、<br>川は仕事をくれるのさ。<br>買ってください、奥さん、だんな、<br>買ってください、白い砂。<br>ヘイ、ヘイ！　白い砂だよ！</p>
+<p class="blk ja">朝から晩のうす暗がりまで、<br>中庭から中庭を歩きどおし。<br>かわいそうな年寄りのばあちゃんに、<br>パンのひときれ持って帰らにゃ。<br>もうかれこれ百という年が、<br>ばあちゃんの頭に重たいのさ。<br>買ってください、白い砂、<br>買ってください、奥さん、だんな。<br>ヴィスワの砂だよ！</p>
+<p class="blk ja">ああ、しあわせな子どもたち、<br>学校で勉強できる子は。<br>そのことを思うたびぼくは、<br>自分の身の上がうらめしい。<br>ぼくだったら夜も読むのに、<br>空が明るくなるまでも。<br>買ってください、奥さん、だんな、<br>買ってください、白い砂！<br>ヘイ！　白い砂だよ！</p>
+<p class="blk ja">さて寝ようと横になるとき、<br>よくこんな夢を見るんだよ。<br>だれかがぼくに本をくれて、<br>文字を教えてくれないかなと。<br>だって人は本の中から、<br>よいことをたくさん知るんだもの。<br>買ってください、奥さん、だんな、<br>買ってください、白い砂！<br>ヴィスワの砂だよ！</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">降誕の場面が終わると、舞台には町の人々が一人ずつ出て、歌で名乗る。最初は砂売りの少年である。川の白い砂は、板の床をみがいたり、床にまいたりするのに使われた。社会史の面から見ると、これは都市の暮らしを支えた、記録に残りにくい小さな商いの歌になる。呼び声の繰り返しは陽気だが、間にはさまる言葉は、百歳近い祖母を養う孤児の独り言である。文字を習う機会のない子の夢を、本を開いている読者に聞かせるところに、作者の静かなねらいがある。</p>
+<hr>
+<h3 class="blk heading sec-other">渡し守　PRZEWOŹNIK</h3>
+<figure class="body-figure"><img src="images/fig04.jpg" alt="舟「ヴァンダ」で竿をさす渡し守。底本15コマ、本文9ページ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：舟「ヴァンダ」で竿をさす渡し守。底本15コマ、本文9ページ）</figcaption></figure>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">PRZEWOŹNIK.</p>
+<p class="blk orig">Hej! poczciwe moje wiosło,<br>Ho! ho!<br>Już do ręki mi przyrosło!<br>Ho! ho!<br>Już bez niego żyć nie mogę,<br>Bo z niem codzień ruszam w drogę.<br>Ho! ho!<br>Ho! ho!<br>Fale Wisły ono pruje,<br>A łódź chyża w dal szybuje,<br>Na błękitnej, na głębinie,<br>Jak jaskółka lotna, płynie.<br>Stara Wisła, dobra macierz,<br>Szepce z cicha ranny pacierz,<br>Po kościołach dzwony dzwonią—<br>Głos ich leci ponad tonią.<br>Stare Miasto w słonku świeci,<br>A po falach łódka leci,<br>I omija wiry, piaski,<br>Mknąc do brzegów Kępy Saskiej.<br>Hej, ty Wisło! ty kochana!<br>Od małego tyś mi znana!<br>Kocham ciebie duszą całą<br>Taką wielką i wspaniałą.<br>Ty mnie żywisz i odziewasz,<br>Ty mi pieśni do snu śpiewasz,<br>Płyń swobodnie, płyń daleko,<br>Droga rzeko! nasza rzeko!</p>
+<p class="blk orig">(Po pierwszym, drugim i czwartym wierszu każdej strofki dodaje się: „ho! ho!”)</p>
+<p class="blk orig">（挿絵の文字）PRZEWOŹNIK（舟の名）WANDA</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">ヘイ！　頼もしいおれの櫂（かい）よ、<br>ホー、ホー！<br>もう手に生えてしまったみたい！<br>ホー、ホー！<br>これがなくてはもう生きられぬ、<br>毎日いっしょに出かけるからさ、<br>ホー、ホー！<br>ホー、ホー！</p>
+<p class="blk ja">ヴィスワの波を櫂が切り裂き、<br>すばやい舟は遠くへ走る。<br>青い流れを、深みの上を、<br>飛ぶつばめのように流れてゆく。</p>
+<p class="blk ja">年を取ったヴィスワ、よい母さんは、<br>小さな声で朝の祈りをささやく。<br>教会という教会で鐘が鳴り、<br>その声は水の上を飛んでゆく。</p>
+<p class="blk ja">旧市街（スターレ・ミャスト）が日に照り映えて、<br>波の上を小舟は飛んで、<br>渦も浅瀬もよけて通って、<br>サスカの中州の岸へと急ぐ。</p>
+<p class="blk ja">ヘイ、ヴィスワよ！　いとしい川よ！<br>小さいころから知っているとも！<br>心のすべてでおまえが好きだ、<br>こんなに大きく、みごとなおまえが。</p>
+<p class="blk ja">おまえはおれを食わせて着せて、<br>寝しなに歌も聞かせてくれる。<br>のびのび流れよ、遠くへ流れよ、<br>だいじな川よ！　おれらの川よ！</p>
+<p class="blk ja">（各節の一、二、四行目のあとに「ホー、ホー！」を加える）</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">ヴィスワ川はポーランドの南から北へ流れ、クラクフとワルシャワを結ぶ。渡し守が左岸の旧市街から向かう「サスカの中州」（サスカ・ケンパ）は右岸側の土地で、今はワルシャワの住宅街になっている。最初の節だけに書き込まれた「ホー、ホー」の掛け声は、後の節でも補って歌うよう、末尾に指示がある。音楽学では、舟こぎや綱引きの拍子をそろえる歌を労働歌と呼ぶ。この詩も目で読むより、櫂を引く動作をしながら声に出すように作られている。</p>
+<hr>
+<h3 class="blk heading sec-other">苦学生　ŻAK</h3>
+<figure class="body-figure"><img src="images/fig05.jpg" alt="窓辺の人から食べ物をもらう書生。底本17コマ、本文11ページ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：窓辺の人から食べ物をもらう書生。底本17コマ、本文11ページ）</figcaption></figure>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">ŻAK.</p>
+<p class="blk orig">Chodzę sobie, chodzę<br>Z garnuszkiem po mieście;<br>Żaczek nieboraczek<br>Wędruję po kweście.</p>
+<p class="blk orig">Do możnych i biednych<br>Pukam w imię Boże;<br>Kto ma dobre serce,<br>Ten mi dopomoże!</p>
+<p class="blk orig">Ciężko to się uczyć<br>O głodzie i chłodzie,<br>Ależ nie brak serca<br>W tym naszym narodzie.</p>
+<p class="blk orig">Jeden mnie nakarmi,<br>Drugi mnie odzieje,<br>A w głowinie żaka<br>Codzień zajaśnieje.</p>
+<p class="blk orig">A gdy już pokończę<br>Nauki najpierwsze,<br>Wejść do akademji<br>Chęci mam najszczersze.</p>
+<p class="blk orig">Sławną akademją<br>Słynie ten nasz Kraków,<br>Ona głosi światu<br>O chwale Polaków.</p>
+<p class="blk orig">Może też da Pan Bóg,<br>Że, pracując pilnie,<br>Z żaka—profesorem<br>Zostanę niemylnie.</p>
+<p class="blk orig">Wtedy, pamiętając<br>Przeszłość młodocianą,<br>Będę wspierał biednych,<br>Tak jak mnie wspierano.</p>
+<p class="blk orig">（挿絵の文字）ŻAK</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">歩いて歩いて、<br>小なべをさげて、<br>町から町角へ、<br>あわれな書生の物もらい。</p>
+<p class="blk ja">お金持ちにも貧しい人にも、<br>神のみ名によりノックする。<br>やさしい心のある人は、<br>きっとぼくを助けてくれる！</p>
+<p class="blk ja">ひもじく寒く学ぶのは、<br>まったくつらいことだけど、<br>ぼくらのこの国の人たちに、<br>心がないわけじゃない。</p>
+<p class="blk ja">ひとりはぼくに食べさせて、<br>ひとりはぼくに着せてくれ、<br>書生の小さな頭の中は、<br>日ごと明るくなってゆく。</p>
+<p class="blk ja">そしていちばん初めの学問を、<br>みんなおさめてしまったら、<br>大学に入りたいという、<br>まことの望みをもっている。</p>
+<p class="blk ja">ほまれも高い大学で、<br>われらのクラクフは名高いぞ。<br>ポーランド人の栄えある名を、<br>世界に告げる大学だ。</p>
+<p class="blk ja">まじめに励んでいたならば、<br>神さまがかなえてくださって、<br>書生のぼくが教授さまに、<br>まちがいなしになれるかも。</p>
+<p class="blk ja">そのときは若いころのこと、<br>忘れずに思い出しながら、<br>貧しい人を助けよう、<br>ぼくが助けてもらったように。</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">ジャクは、昔の学校に通った貧しい生徒や学生を指す言葉である。中世のヨーロッパには、施しを受けながら学ぶ若者が各地にいた。クラクフの大学は1364年に創立され、今はヤギェウォ大学という。天文学者コペルニクスも学んだ。教育史の観点では、奨学金の制度が整う前、学びは人々の施しという細い糸で支えられていたことになる。前の砂売りは文字を知る機会がなく、この書生は飢えながらも学んでいる。二人を並べることで、学ぶことの値打ちが二つの方向から示される。</p>
+<hr>
+<h3 class="blk heading sec-other">クラクフっ子のスクバ　KRAKOWIACZEK SKUBA</h3>
+<figure class="body-figure"><img src="images/fig06.jpg" alt="倒れた竜を王に見せるスクバ。底本21コマ、本文15ページ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：倒れた竜を王に見せるスクバ。底本21コマ、本文15ページ）</figcaption></figure>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">KRAKOWIACZEK SKUBA.</p>
+<p class="blk orig">Pod wawelską skałą<br>Mieszkał smok-potwora,<br>Czatował na ludzi<br>Z rana do wieczora.</p>
+<p class="blk orig">Czatował i ludzi<br>Zjadał tuzinami,<br>Aż kraj płakał cały<br>Gorącemi łzami.</p>
+<p class="blk orig">Tedym se pomyślał,<br>Że to sprawa kusa,<br>I poszedłem prosto<br>Do króla Krakusa.</p>
+<p class="blk orig">—Daj, królu, barana,<br>Daj mi worek siarki,<br>A ja Kraków zwolnię<br>Od tej gospodarki.—</p>
+<p class="blk orig">Do baraniej skóry<br>Siarki nałożyłem,<br>Potem mocną dratwą<br>Po szewcku zaszyłem.</p>
+<p class="blk orig">Buch! pod smoczą jamę<br>Kąsek smakowity—<br>I wyłazi potwór,<br>Jak zawdy, niesyty.<br>Już skórę ze siarką<br>Połknął smok przeklęty,<br>Już go srodze piecze<br>Ogień zażegnięty.<br>Poleciał do Wisły,<br>Wodą się zapija<br>I żłopie, i żłopie,<br>Aż pękła bestyja!<br>Gdy się król dowiedział<br>O zgonie szkodnika,<br>Dał mi złotą zbroję,<br>Dzielnego konika.<br>A lud, rad, że przyszła,<br>Na potwora zguba,<br>Wołał:—Niechaj żyje<br>Krakowiaczek Skuba!</p>
+<p class="blk orig">（挿絵の文字）KRAKOWIACZEK SKUBA</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">ヴァヴェルの岩の、その下に、<br>竜の化け物が住んでいた。<br>朝から晩まで一日じゅう、<br>人を待ちぶせしていたよ。</p>
+<p class="blk ja">待ちぶせては人間を、<br>何ダースも食べたので、<br>国じゅうみんなが泣いたとさ、<br>熱い涙をこぼしてね。</p>
+<p class="blk ja">そこでおいらは考えた、<br>こいつは困ったことだぞと。<br>まっすぐ出かけて行ったのさ、<br>クラクス王のところへと。</p>
+<p class="blk ja">「王さま、羊を一頭ください、<br>硫黄をひと袋くださいな。<br>そしたらおいらがクラクフを、<br>こんなありさまから救います。」</p>
+<p class="blk ja">羊の皮のその中に、<br>硫黄をぎゅうぎゅう詰めこんで、<br>それから丈夫な縫い糸で、<br>靴屋の手ぎわで縫い上げた。</p>
+<p class="blk ja">竜の穴の前へ、どさり！<br>おいしそうなひと口を。<br>するとのそのそ出た化け物、<br>いつものように腹ぺこだ。</p>
+<p class="blk ja">硫黄を詰めた皮ごと、<br>罰当たりの竜は飲みこんだ。<br>もう体の中でじりじりと、<br>ついた火が焼きこがす。</p>
+<p class="blk ja">ヴィスワの川へ飛んでゆき、<br>水をがぶがぶ飲みはじめ、<br>飲んで飲んで飲みまくり、<br>とうとうはじけた、けだものめ！</p>
+<p class="blk ja">悪さをするものが死んだと、<br>王さまの耳に入ったら、<br>金のよろいと元気な馬を、<br>おいらにくださったのさ。</p>
+<p class="blk ja">人々も、あの化け物に、<br>滅びの来たのを喜んで、<br>さけんだものさ、「ばんざい、<br>クラクフっ子のスクバ！」と。</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">クラクフの王城が立つヴァヴェルの丘には、竜が住んだという伝説がある。古い年代記では王の息子たちが退治したとされ、靴職人スクバの手柄とする形は、後の時代に広まった。口承文芸の研究では、力の弱い者が知恵で怪物を倒す筋は「トリックスター」の話として各地に見つかる。ここで武器になるのは剣ではなく、縫い針と丈夫な糸である。自分の仕事の技がそのまま国を救うという点が、いろいろな職業の人を順に登場させるこの本の構成とよく合っている。</p>
+<hr>
+<h3 class="blk heading sec-other">煙突掃除の小僧　KOMINIARCZYK</h3>
+<figure class="body-figure"><img src="images/fig07.jpg" alt="ほうきをかつぎ屋根に立つ煙突掃除の少年。底本23コマ、本文17ページ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：ほうきをかつぎ屋根に立つ煙突掃除の少年。底本23コマ、本文17ページ）</figcaption></figure>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">KOMINIARCZYK.</p>
+<p class="blk orig">Choć mam ledwo lat dwanaście,<br>Tęgi ze mnie zuch!<br>Umiem drapać się po dachu,<br>I wprost w komin buch!<br>Choć tam czarno, gdyby w piekle,<br>Nie boję się nic,<br>Tylko sznurem się opaszę<br>I odrazu hyc!<br>Z miotłą w ręku wnet tam jadę,<br>Ciasno, ciemno wkrąg,<br>Już szoruję brudne ściany,<br>Ile siły rąk.<br>Trzeba dobrze wytrzeć sadze,<br>Bo nuż zatlą się,<br>Może pożar wnet wybuchnąć,<br>I byłoby źle.<br>Chociem czarny, jak djabełek,<br>Przeciem z siebie rad,<br>Kto zna pracę kominiarza,<br>Ten powie, żem chwat!<br>Toć w kominie i na dachu<br>Nie tak łatwy trud,<br>Często życie swe naraża<br>Kominiarzów ród.<br>Więc nie śmiejcie się z biedaka,<br>Co pracować chce,<br>I nie z sukni, ale z czynów<br>Uszanujcie mnie.<br>Młodszych braci mną nie straszcie,<br>To bolesny żart,<br>Bo uznania za swą służbę<br>Kominiarczyk wart.</p>
+<p class="blk orig">（挿絵の文字）KOMINIARCZYK</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">やっと十二になったばかりでも、<br>おれはたいしたやつなんだ！<br>屋根をよじ登るのもお手のもの、<br>煙突の中へまっすぐ、ドボン！</p>
+<p class="blk ja">中は地獄のように暗いけど、<br>ちっともこわくなんかない。<br>綱を体に巻きつけたら、<br>すぐさまぴょんと飛びこむさ！</p>
+<p class="blk ja">ほうきを手にして、するすると、<br>狭くて暗い穴の底、<br>よごれた壁をごしごしこする、<br>両手に力をこめながら。</p>
+<p class="blk ja">すすはきちんと落とさなきゃ、<br>ひょっとくすぶりだしたなら、<br>たちまち火事になりかねない、<br>そうなったら大ごとだ。</p>
+<p class="blk ja">小鬼のように黒くても、<br>自分のことが好きなのさ。<br>煙突掃除を知る人は、<br>言ってくれるよ、でかしたと。</p>
+<p class="blk ja">だって煙突や屋根の上は、<br>なまやさしい仕事じゃない。<br>命を危険にさらすことも、<br>よくある煙突掃除の一族だ。</p>
+<p class="blk ja">だから笑ってくれるなよ、<br>働く気でいる貧しい子を。<br>着ているものより、することで、<br>おれを大事に見ておくれ。</p>
+<p class="blk ja">小さな弟をおどすのに、<br>おれを使うのはやめてくれ。<br>それは心の痛むじょうだんだ。<br>感謝されるだけのねうちがある、煙突小僧の役目には。</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">十二歳の子が、綱一本で煙突の中を下りていく。体の小さい子どもを煙突掃除に使うことは、ヨーロッパの各地で長く続き、けがや病気のもとになった。労働史では、児童労働が問題とされていく過程を示す代表的な職業の一つである。詩の少年は不満を言わず、腕前を誇る。だが終わりの二節では、黒い姿を笑うな、幼い子をおどす材料に使うなと、はっきり頼んでいる。言うことを聞かないと煙突掃除が来るよ、という大人の決まり文句に、呼び出される側から返事をした詩だ。</p>
+<hr>
+<h3 class="blk heading sec-other">魔女　CZAROWNICA</h3>
+<figure class="body-figure"><img src="images/fig08.jpg" alt="にわとりの足の家から飛び立つ魔女。底本25コマ、本文19ページ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：にわとりの足の家から飛び立つ魔女。底本25コマ、本文19ページ）</figcaption></figure>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">CZAROWNICA.</p>
+<p class="blk orig">Jestem stara czarownica<br>Z babki i prababki,<br>Mam brodate, brzydkie lica<br>A nos jak grabki.<br>Mieszkam w chacie, co to stoi<br>Na kurzej nodze;<br>Kto do puszczy trafi mojej,<br>Połknę go srodze.<br>Gdy miesiąca światło blade<br>Świeci ponure,<br>Na ożogu pędem jadę<br>Na Łysą górę.<br>Tam co piątek się zbierają<br>Złe jędze-baby,<br>Piją smołę, zajadają<br>Koty i żaby.<br>Lecz ty, dobre, pilne dziecię,<br>Spokojnie zaśnij,<br>Bo zła jędza żyje przecie<br>Jedynie w baśni.<br>Kto ma rozum, ten nie wierzy<br>W gusła i czary;<br>(zacina ożóg batem)<br>Hej! z kopyta, niech waść bieży,<br>Ożogu stary.<br>Jestem stara czarownica<br>Z babki i prababki.<br>(znika)</p>
+<p class="blk orig">（挿絵の文字）CZAROWNICA</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">わたしは年寄り魔女なのさ、<br>ばあさま、ひいばあさまの代からの。<br>ひげの生えた、みにくい顔、<br>鼻は熊手のようだとさ。<br>住んでいるのは一本足、<br>にわとりの足の上の家。<br>わたしの森に迷いこむ者は、<br>がぶりと飲んでしまうのさ。<br>月の光が青白く、<br>陰気に照らすその晩は、<br>火かき棒にまたがって、<br>はげ山めざして大急ぎ。<br>金曜ごとにそこへ集まる、<br>意地わる魔女のばばあたち。<br>飲むのはタール、食べるのは、<br>猫と、それからかえるだよ。<br>けれどもおまえ、よい子で、まじめな子は、<br>安心しておやすみよ。<br>だって意地わる魔女なんて、<br>おとぎ話にいるだけさ。<br>かしこい人は信じない、<br>まじないだとか魔法とか。<br>（火かき棒をむちで打つ）<br>ヘイ！　それ走れ、おまえさん、<br>年寄りの火かき棒。<br>わたしは年寄り魔女なのさ、<br>ばあさま、ひいばあさまの代からの。<br>（消える）</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">にわとりの足の上に立つ小屋は、東欧の昔話で森の老婆の住みかとしておなじみである。「はげ山」（ウィサ・グラ）は魔女が集まるとされた山で、同じ名の場所がポーランドの各地にあり、シフィェントクシスキ山地のものが特に名高い。オジュクは、かまどの火をかき立てる長い棒をいう。心理学の観点からは、怖いものを人形に演じさせ、安全な場所から眺める体験といえる。しかも魔女本人が、自分は作り話の中にしかいないと教えてくれる。怖がらせてすぐに安心させる、芝居の呼吸である。</p>
+<h3 class="blk heading sec-other">羊飼いの子　OWCZAREK</h3>
+<figure class="body-figure"><img src="images/fig09.jpg" alt="笛を吹く羊飼いの少年と犬、羊の群れ。底本27コマ、本文21ページ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：笛を吹く羊飼いの少年と犬、羊の群れ。底本27コマ、本文21ページ）</figcaption></figure>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">OWCZAREK.</p>
+<p class="blk orig">Kędy stoi krzyż przy drodze,<br>Co go dobrze znam,<br>Za owcami w polu chodzę,<br>Na fujarce gram.</p>
+<p class="blk orig">Piosnkę echo niesie<br>Po zielonym lesie,<br>Wtórzą jej skowronki<br>Z nad kwiecistej łąki.</p>
+<p class="blk orig">Skubią trawkę białe owce<br>Albo kwiatki pstre;<br>By nie poszły na manowce,<br>Kruczek strzeże je.<br>Poczciwości psisko<br>Wciąż się kręci blizko,<br>I patrzy co chwilka,<br>Czy nie widać wilka.</p>
+<p class="blk orig">Gdy południe się przybliża,<br>Słonko mocno lśni,<br>To w dwojakach Maryś chyża<br>Obiad niesie mi.<br>Od kaszy i mleka<br>Aż pachnie zdaleka,<br>Maryś wyśpiewuje,<br>A ja pałaszuję.</p>
+<p class="blk orig">A gdy schodzi już wieczorek,<br>W blaskach stoi krzyż,<br>Płynie stamtąd mój paciorek<br>Do stóp Boga wzwyż.<br>Proszę Matki Boskiej<br>O szczęście dla wioski,<br>Dla mojej rodziny<br>I całej krainy.</p>
+<p class="blk orig">（挿絵の文字）OWCZAREK</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">道のほとりに十字架が立つ、<br>よく知っている十字架だ。<br>野原で羊の番をして歩き、<br>笛を吹いているよ、ぼくは。</p>
+<p class="blk ja">こだまが歌を運んでゆく、<br>緑の森のその中へ。<br>ひばりもいっしょに声を合わせる、<br>花の咲いた草の上から。</p>
+<p class="blk ja">白い羊は草をはみ、<br>色とりどりの花も食べる。<br>おかしな道に迷わぬように、<br>黒犬クルチェクが見張ってる。</p>
+<p class="blk ja">気のいい犬はいつだって、<br>すぐ近くをぐるぐる回り、<br>ちょっとのあいだも目を離さない、<br>おおかみがいやしないかと。</p>
+<p class="blk ja">お昼の時が近づいて、<br>おひさまが強く照るころに、<br>すばしこいマリシが二つ組みの鍋で、<br>お昼を運んできてくれる。</p>
+<p class="blk ja">そばのおかゆと牛乳の、<br>においが遠くからしてくるよ。<br>マリシは歌を歌い続けて、<br>ぼくはもりもり平らげる。</p>
+<p class="blk ja">もう夕方が下りてきて、<br>十字架が光に包まれるころ、<br>ぼくの祈りは流れてゆく、<br>高い神さまの足もとへ。</p>
+<p class="blk ja">マリアさまにお願いするよ、<br>村のみんなのしあわせを、<br>ぼくの家族のしあわせを、<br>この国ぜんぶのしあわせを。</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">道端の十字架は、ポーランドの田舎の風景に欠かせないもので、村の境や辻に立てられた。羊飼いの一日が、朝の笛、昼の食事、夕べの祈りと、日の動きに沿って描かれる。二つ組みの鍋は、二つの小さな壺を持ち手でつないだ焼き物で、畑や牧場へ汁物と粥を一度に運ぶのに使われた。文化地理学の言葉でいえば、十字架、草地、森、村がひとつの「ふるさとの景観」を作っている。次の詩で遠い国へ渡った人が恋しがるのが、まさにこの景観である。原文の「粥」（カシャ）は何の穀物か書かれていない。</p>
+<hr>
+<h3 class="blk heading sec-other">移民　EMIGRANT</h3>
+<figure class="body-figure"><img src="images/fig10.jpg" alt="海辺にひざまずき、水平線へ手を伸ばす移民。底本31コマ、本文25ページ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：海辺にひざまずき、水平線へ手を伸ばす移民。底本31コマ、本文25ページ）</figcaption></figure>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">EMIGRANT.</p>
+<p class="blk orig">Za morzami, za górami,<br>Błądzę w obcej ziemi,<br>Smutne oczy mocząc łzami<br>W tęsknocie za swemi.<br>Kiedy spojrzę rozżalony<br>Ku rodzinnej stronie,<br>Serce bije jakby dzwony,<br>Płacze w biednem łonie.<br>Oj, ty wiosko, droga wiosko,<br>Na com ja cię rzucił?<br>I tę świętą Mękę Boską,<br>Gdziem pacierze nucił?<br>Ten kościołek pochylony,<br>Taki sercu miły,<br>I cmentarzyk ów zielony,<br>Gdzie ojców mogiły.<br>Tutaj spojrzeć dookoła<br>Aż się oczy boją;<br>Obcy ludzie, obce sioła<br>I duszy nieswojo.<br>Ni przemówić po naszemu,<br>Ni się uradować,—<br>Chyba przyjdzie nieszczęsnemu<br>Do grobu wędrować!<br>Oj, ty ziemio, ziemio droga,<br>Z tobą jakby w niebie!<br>Codzień kornie proszę Boga,<br>Bym zobaczył ciebie!<br>Tożbym leciał ku wschodowi<br>Na sokolich piórach!—<br>Żyć, umierać Mazurowi<br>Tylko na Mazurach!</p>
+<p class="blk orig">（挿絵の文字）EMIGRANT</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">海のかなた、山のかなた、<br>よその国をさまよって、<br>悲しい目を涙でぬらす、<br>うちの人たちが恋しくて。</p>
+<p class="blk ja">ふるさとのあるほうを向いて、<br>胸を痛めて眺めれば、<br>心は鐘を打つように鳴り、<br>あわれな胸の中で泣く。</p>
+<p class="blk ja">ああ村よ、だいじな村よ、<br>なぜおまえを捨てたのか。<br>お祈りの歌を口ずさんだ、<br>あの神さまの受難の像も。</p>
+<p class="blk ja">傾いたあの小さな教会、<br>心になじんだあの教会、<br>緑におおわれた小さな墓地、<br>先祖の墓のあるところ。</p>
+<p class="blk ja">ここではあたりを見まわすことさえ、<br>目がこわがってしまうのだ。<br>知らない人たち、知らない村々、<br>魂の落ちつくところがない。</p>
+<p class="blk ja">国の言葉で話もできず、<br>喜びあうこともできはせぬ。<br>ふしあわせなこの身はきっと、<br>墓へ旅してゆくほかない！</p>
+<p class="blk ja">ああ、大地よ、だいじな大地よ、<br>おまえといれば天国のようだ！<br>毎日つつしんで神に願う、<br>おまえをひと目見られるように！</p>
+<p class="blk ja">そうしたら東をめざして、<br>鷹の翼で飛んでゆこう！<br>生きるも死ぬも、マズルの者は、<br>マズルの地でなくてはならぬ！</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">19世紀の終わりから第一次世界大戦まで、ポーランドの土地から多くの人がアメリカや西ヨーロッパの炭鉱、工場、農園へ働きに出た。「東をめざして飛ぶ」とあるので、この人は西の国にいる。当時ポーランドという独立国はなく、土地はロシア、プロイセン、オーストリアに分けて治められていた。移民研究では、去った土地と着いた土地の両方で居場所が揺らぐ経験がよく論じられる。目が怖がる、という短い言い回しに、その心細さが表れている。マズルは、ワルシャワを含むマゾフシェ地方の人々を指す呼び名である。「神さまの受難の像」は、道や墓地に立つキリストの磔刑像を指す。</p>
+<hr>
+<h3 class="blk heading sec-other">みなしごの女の子　SIEROTKA</h3>
+<figure class="body-figure"><img src="images/fig11.jpg" alt="雪の中から窓をのぞくみなしごの少女。底本33コマ、本文27ページ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：雪の中から窓をのぞくみなしごの少女。底本33コマ、本文27ページ）</figcaption></figure>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">SIEROTKA.</p>
+<p class="blk orig">Matusia leży w grobie,<br>A ja wędruję sobie,<br>Do każdej chaty pukam<br>I dobrych ludzi szukam.<br>Na świecie sroga zima,<br>A tu kożuszka niema,<br>Nic prócz chusty, koszulki,<br>Oj, biada bez matulki.<br>Nieraz głód mnie przyciśnie,<br>Aż łza w oczach zabłyśnie.<br>Nieraz chłód mnie przejmuje,<br>Że rąk i nóg nie czuję.<br>Ogień płonie po chatkach,<br>Dzieci siedzą przy matkach,<br>A ja patrzę przez okno<br>I w łzach oczy mi mokną.<br>Uczyćbym się tak chciała!<br>Cały dzieńbym czytała!<br>Ale śliczne książeczki<br>Nie dla biednej dzieweczki!<br>Och, szczęśliwaś ty, dziatwo,<br>Gdy ci uczyć się łatwo,<br>Gdy literki twa mama<br>Pokazuje ci sama.<br>Panieneczki, chłopczyki,<br>Odkładajcie grosiki<br>I książeczki swe stare,<br>I zabawek swych parę,<br>Bo sierotek na świecie<br>Tyle biednych znajdziecie,<br>Którym dar ten wasz, dzieci,<br>Smutne życie rozświeci.</p>
+<p class="blk orig">（挿絵の文字）SIEROTKA</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">母さんはお墓に寝ています、<br>わたしはひとり旅をして、<br>家から家の戸をたたき、<br>やさしい人をさがします。</p>
+<p class="blk ja">世の中はきびしい冬なのに、<br>わたしに毛皮の上着はない。<br>あるのはショールと肌着だけ、<br>ああ、母さんがいないのはつらい。</p>
+<p class="blk ja">ときどきひもじさにしめつけられて、<br>目には涙が光ります。<br>ときどき寒さがしみとおり、<br>手足があるのもわからない。</p>
+<p class="blk ja">家々で火が燃えています、<br>子どもは母さんのそばにいる。<br>わたしは窓からのぞきこみ、<br>涙で目がぬれてゆきます。</p>
+<p class="blk ja">わたしもどんなに習いたいか！<br>一日じゅうでも読みたいのに！<br>だけどきれいなご本はみんな、<br>貧しい女の子のものじゃない！</p>
+<p class="blk ja">ああ、しあわせね、みなさんは、<br>らくらくと習うことができて、<br>母さんがじぶんで文字を、<br>教えてくれるのだから。</p>
+<p class="blk ja">お嬢さんがた、坊ちゃんがた、<br>小銭を取っておいてください、<br>それからご自分の古い本と、<br>おもちゃも二つか三つほど。</p>
+<p class="blk ja">だって世の中にはみなしごが、<br>こんなにたくさんいるのです。<br>みなさんのその贈り物が、<br>悲しい暮らしを照らすでしょう。</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">砂売りの少年と同じく、この少女も本を読みたがっている。どちらも親がなく、文字への道が閉ざされている。ただし少女は、終わりに読者へ直接、古い本とおもちゃを取っておいてほしいと頼む。この願いは、最後に出る物乞いのじいさんの歌で受け継がれ、実際の寄付の呼びかけになる。社会福祉の歴史から見ると、公の制度が乏しい時代に、子どもの本が子どもの慈善の入口を担っていたことが分かる。暖かい部屋を窓の外からのぞく構図は、アンデルセンの「マッチ売りの少女」とも響き合う。</p>
+<hr>
+<h3 class="blk heading sec-other">狩人　MYŚLIWY</h3>
+<figure class="body-figure"><img src="images/fig12.jpg" alt="しとめたくまのそばで角笛を吹く狩人。底本35コマ、本文29ページ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：しとめたくまのそばで角笛を吹く狩人。底本35コマ、本文29ページ）</figcaption></figure>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">MYŚLIWY.</p>
+<p class="blk orig">Wokół puszcza dzika,<br>Zwierza słychać ryk,<br>Niedźwiedź się przemyka,<br>Zdala biegnie dzik.<br>Nie dbam o to wcale,<br>Czy napadną mnie,<br>Zaraz z fuzji palę<br>I kulkę im ślę.<br>Hej, niema jak łowy!<br>Proszę wierzyć mi...<br>W mroźny dzień grudniowy,<br>Gdy śnieg srebrem lśni.<br>Las dokoła cały,<br>Jak zaklęty świat,<br>Promienieje biały<br>Od zimowych szat.<br>Ktoś gałęzie łamie,<br>Ryk przelata w dal,<br>Dalej! broń na ramię!<br>Baczność! celuj! pal!<br>Choć nie było blizko,<br>Kulka trafia w lot,<br>Padło niedźwiedzisko,<br>Aż się rozległ grzmot.<br>Więc jak Wojski*) stary,<br>Róg dobywam wnet,<br>Wesołe fanfary<br>Lecą het, het, het!<br>Wtórzy bór sosnowy,<br>Gdy gra lasu pan,—<br>Hej, niema jak łowy<br>I myśliwski stan!</p>
+<p class="blk orig">*) Wojski, opisany w „Panu Tadeuszu” A. Mickiewicza, słynął z pięknej gry na rogu.</p>
+<p class="blk orig">（挿絵の文字）MYŚLIWY</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">あたりは荒れた原始の森、<br>けものの吠える声がする。<br>くまがこっそり通り過ぎ、<br>遠くをいのししが駆けてゆく。</p>
+<p class="blk ja">襲われようとわしはまるで、<br>気にもとめたりしないのさ。<br>すぐに鉄砲をぶっぱなし、<br>弾をやつらに送るだけ。</p>
+<p class="blk ja">ヘイ、狩りにまさるものはない！<br>わしを信じてくださいよ……<br>凍えるような十二月の日、<br>雪が銀色に光るとき。</p>
+<p class="blk ja">まわりの森はどこもかも、<br>魔法をかけた国のよう、<br>冬の衣をまとって白く、<br>まぶしいほどに輝いて。</p>
+<p class="blk ja">だれかが枝を折っている、<br>吠え声が遠くへ飛んでゆく。<br>それ！　銃を肩に当てよ！<br>用意！　ねらえ！　それ、撃て！</p>
+<p class="blk ja">近くはなかったのだけれど、<br>弾はたちまち命中だ。<br>大きなくまがどうと倒れて、<br>とどろく音が響いたぞ。</p>
+<p class="blk ja">そこで年寄りヴォイスキのように、<br>すぐに角笛を取り出せば、<br>ゆかいなファンファーレの音は、<br>はるか、はるか、はるかへ飛ぶ！</p>
+<p class="blk ja">松の森も声を合わせる、<br>森のあるじの演奏に。<br>ヘイ、狩りにまさるものはない、<br>狩人の暮らしにまさるものは！</p>
+<p class="blk ja">（原注）ヴォイスキは、A・ミツキェヴィチの『パン・タデウシュ』に描かれた人で、角笛をみごとに吹くことで名高い。</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">『パン・タデウシュ』は、アダム・ミツキェヴィチが1834年にパリで出版した長編叙事詩で、ポーランドの国民文学とされる。ヴォイスキは古い役職の名で、くま狩りのあとに老人が角笛を吹き、森じゅうにこだまさせる場面が有名である。作者は脚注を付けて、子どもの読者を古典へ案内している。文学研究でいう「間テクスト性」、つまりある作品が別の作品を呼び込んで意味を厚くする働きの、分かりやすい例だ。くまを撃つことを誇る調子は、野生動物の保護が重んじられる今の感覚とは隔たりがある。</p>
+<hr>
+<h3 class="blk heading sec-other">消防士　STRAŻAK</h3>
+<figure class="body-figure"><img src="images/fig13.jpg" alt="子どもを抱いてはしごを下りる消防士。底本37コマ、本文31ページ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：子どもを抱いてはしごを下りる消防士。底本37コマ、本文31ページ）</figcaption></figure>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">STRAŻAK.</p>
+<p class="blk orig">Czy Warszawę zmrok osnuwa,<br>Czy ją złocą zorze,<br>Na wieżycy strażak czuwa,<br>Czuwa w imię Boże.<br>Niechno tylko ze swej wieży<br>Dojrzy odblask krwawy,<br>Wnet na sygnał w dzwon uderzy<br>Dla swej braci żwawej.<br>Błyszczą kaski, grzmi podkowa<br>Wśród Warszawian rzeszy,<br>Pędzi cwałem straż ogniowa,<br>Na ratunek śpieszy.<br>Zuchowate widać twarze,<br>Bez śladu obawy—<br>I już stoją przy pożarze<br>Strażacy Warszawy.<br>Ci kierują sikawkami,<br>Inni pną się w górę,<br>Płomień bucha wkrąg iskrami,<br>Pędzi chmury bure.<br>Lecz strażacy z butą znaną<br>Niczem się nie straszą,<br>I dopóty nie ustaną,<br>Aż pożar ugaszą.<br>Choć im nieraz grożą rany,<br>Tak jakby na wojnie,<br>Pod ich strażą gród kochany<br>Może spać spokojnie.<br>Dzielne serca w piersiach biją,<br>Szczerzy z nich junacy,<br>Więc krzyknijcie: Niechaj żyją<br>Warszawscy strażacy!</p>
+<p class="blk orig">（挿絵の文字）STRAŻAK</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">夕やみがワルシャワを包もうと、<br>朝焼けが金に染めようと、<br>見張りの塔で消防士は、<br>神のみ名により目を光らす。</p>
+<p class="blk ja">その塔の上から血のような、<br>赤い照りかえしを見たならば、<br>すぐに合図の鐘を鳴らす、<br>元気な仲間に知らせようと。</p>
+<p class="blk ja">かぶとが光り、ひづめが鳴って、<br>ワルシャワの人の群れの中、<br>消防隊は全速力で、<br>助けるために駆けてゆく。</p>
+<p class="blk ja">勇ましい顔、また顔に、<br>おそれの影はみじんもなく、<br>もう火事の前に立っている、<br>ワルシャワの消防士たち。</p>
+<p class="blk ja">こちらでは放水ポンプを向け、<br>あちらでは上へ登ってゆく。<br>炎は火の粉をまき散らし、<br>灰茶の煙を追い立てる。</p>
+<p class="blk ja">だが消防士は名高い意気で、<br>何があってもひるまない。<br>火を消し止めてしまうまで、<br>けっして手を止めはしない。</p>
+<p class="blk ja">ときには戦と同じように、<br>傷を負うこともあるけれど、<br>その守りがあるから愛する町は、<br>安らかに眠っていられるのだ。</p>
+<p class="blk ja">胸で打つのは勇気ある心、<br>まことの元気者たちだ。<br>だからさけぼう、ばんざいと、<br>ワルシャワの消防士に！</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">ワルシャワの消防隊は1836年に作られた。馬に引かせたポンプで駆けつけ、高い塔の上から火の手を見張るやり方は、電話が普及する前の都市に広く見られた。都市史の観点では、常設の消防隊は、人が密集して暮らす近代の町が、災害に組織で備えはじめたしるしである。扉裏の検閲の日付である1916年、町はドイツ軍の占領下にあった。戦の傷にたとえた「まるで戦のように」という言葉を、当時の子どもはただのたとえとは聞かなかったかもしれない。</p>
+<hr>
+<h3 class="blk heading sec-other">物売りのマルチノヴァ　PRZEKUPKA MARCINOWA</h3>
+<figure class="body-figure"><img src="images/fig14.jpg" alt="野菜かごの前に立つマルチノヴァ。底本41コマ、本文35ページ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：野菜かごの前に立つマルチノヴァ。底本41コマ、本文35ページ）</figcaption></figure>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">PRZEKUPKA MARCINOWA</p>
+<p class="blk orig">Jestem Marcinowa,<br>Do usług gotowa!<br>Uczciwa niewiasta<br>Ze Starego Miasta.</p>
+<p class="blk orig">Lubię się wykłócić,<br>Ale wolę nucić:<br>Oj, dana, dana, dana!<br>Warszawo kochana!</p>
+<p class="blk orig">Mam kramik niewielki,<br>Na nim kartofelki,<br>Świeże zieleninki<br>I różne jarzynki.</p>
+<p class="blk orig">Dla posłusznych dzieci<br>Jabłuszko się świeci,<br>Oj, dana, dana, dana!<br>Warszawo kochana!</p>
+<p class="blk orig">Język—niech Bóg broni!<br>Lecz serce na dłoni!...<br>Ręka pracowita<br>I tusza obfita.</p>
+<p class="blk orig">Przekupka prawdziwa,<br>Dobra, lecz swarliwa,<br>Oj, da dana, dana!<br>Warszawo kochana!</p>
+<p class="blk orig">7 i 8 wiersz każdej strofki powtarza się.</p>
+<p class="blk orig">（挿絵の文字）PRZEKUPKA MARCINOWA</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">わたしはマルチノヴァ、<br>ご用ならいつでもどうぞ！<br>旧市街のまっとうな、<br>働き者の女だよ。</p>
+<p class="blk ja">口げんかも好きだけど、<br>歌を歌うのがもっと好き。<br>オイ、ダナ、ダナ、ダナ！<br>いとしいワルシャワよ！</p>
+<p class="blk ja">わたしの店は小さいけれど、<br>台にはおいものおちびさん、<br>とれたて青菜に香り草、<br>いろんな野菜がならんでる。</p>
+<p class="blk ja">言うことをきくよい子には、<br>りんごがぴかぴか光ってる。<br>オイ、ダナ、ダナ、ダナ！<br>いとしいワルシャワよ！</p>
+<p class="blk ja">この口ときたら、くわばら、くわばら！<br>けれども心は手のひらの上！……<br>手はよく働く働き者、<br>体のほうはふっくらと。</p>
+<p class="blk ja">ほんものの物売り女だよ、<br>気はいいけれど、けんか好き。<br>オイ、ダ、ダナ、ダナ！<br>いとしいワルシャワよ！</p>
+<p class="blk ja">（各節の七行目と八行目は繰り返す）</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">マルチノヴァは「マルチンのおかみさん」というほどの呼び名である。市場で野菜を売り、口は悪いが情に厚い女性は、町の芝居や歌で人気のある人物だった。「心は手のひらの上」は、隠しごとのない親切な人を表すポーランド語の言い回しで、訳でもそのまま残した。「ダナ、ダナ」には意味がなく、歌の調子をとるはやし言葉である。言語学では、意味よりも人どうしの結びつきを作る言葉の働きを「交話的機能」と呼ぶ。口げんかもはやし言葉も、この女性にとっては客とつながるための道具なのだろう。</p>
+<hr>
+<h3 class="blk heading sec-other">トファルドフスキ　TWARDOWSKI</h3>
+<figure class="body-figure"><img src="images/fig15.jpg" alt="おんどりにまたがるトファルドフスキ。底本43コマ、本文37ページ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：おんどりにまたがるトファルドフスキ。底本43コマ、本文37ページ）</figcaption></figure>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">TWARDOWSKI.</p>
+<p class="blk orig">Jeżdżę sobie na kogucie<br>Zapomocą dyablą.<br>Kto mi kiwnie palcem w bucie,<br>Tego zaraz szablą!<br>Jem i piję, wesół żyję,<br>Bez wszelakiej troski.<br>Dobra nasza, w górę flasza!<br>Wiwat, pan Twardowski!<br>Djabeł drżący i struchlały,<br>Gdy mój głos go zmusza,<br>Wszystko srebro z ziemi całej<br>Przeniósł do Olkusza.<br>Jam przywołał cień Barbary<br>Na zamek krakowski,<br>Znam zaklęcia, leki, czary.<br>Wiwat, pan Twardowski!<br>A gdy bies mi spojrzy w ślepie<br>I w górę uniesie,<br>Do księżyca się uczepię:<br>Żegnaj, panie biesie!<br>Choć się z piekła ćma ich zleci,<br>Obetnę im noski,<br>Czas, kogutku na waszeci,<br>Wiwat, pan Twardowski!</p>
+<p class="blk orig">（挿絵の文字）TWARDOWSKI</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">おんどりの背にまたがって、<br>悪魔の力で乗り回す。<br>こっそりわしを笑うやつは、<br>すぐさまサーベルお見舞いだ！<br>食って、飲んで、楽しく生きる、<br>苦労なんぞはありゃしない。<br>こいつはいいぞ、酒びんを上げよ！<br>ばんざい、トファルドフスキさま！</p>
+<p class="blk ja">わしの声で命じられれば、<br>ふるえてちぢんだあの悪魔、<br>世界じゅうにある銀をみんな、<br>オルクシュへと運んだぞ。<br>わしはバルバラ妃の影も、<br>クラクフの城へ呼び出した。<br>呪文も薬も魔法も知るぞ、<br>ばんざい、トファルドフスキさま！</p>
+<p class="blk ja">悪魔がわしの目をのぞきこみ、<br>空へさらっていったなら、<br>わしはお月さまにぶらさがる、<br>さらばだ、悪魔どの、ごきげんよう！<br>地獄からうじゃうじゃ飛んで来ようと、<br>その小さな鼻を切ってやる。<br>時間だぞ、おんどりよ、おまえさんも、<br>ばんざい、トファルドフスキさま！</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">トファルドフスキは、16世紀のクラクフに住んだという伝説の魔術師で、悪魔と契約した人物として、ドイツのファウストとよく比べられる。国王ジグムント二世アウグストのために、亡き王妃バルバラの姿を呼び出した話、国じゅうの銀をオルクシュに集めさせた話、悪魔にさらわれる途中で月に引っかかって残った話が、三つの節にまとめられている。比較文学の目で見ると、重い悲劇になりがちな契約の物語が、ここでは陽気なほら話になっている。原文の「靴の中で指を曲げる」は、陰でこっそりばかにすることをいう言い回しと解した。</p>
+<hr>
+<h3 class="blk heading sec-other">靴屋　SZEWC</h3>
+<figure class="body-figure"><img src="images/fig16.jpg" alt="長靴をかかげる靴屋。底本45コマ、本文39ページ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：長靴をかかげる靴屋。底本45コマ、本文39ページ）</figcaption></figure>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">SZEWC.</p>
+<p class="blk orig">Szewc warszawski, miły bracie,<br>To nie partacz kiepski,<br>Siedzi sobie przy warsztacie<br>Wesoły i łebski.<br>Tak się zwija jakby fryga,<br>Choć praca niełatwa,<br>Jeno w ręku szydło miga,<br>Jeno skrzypi dratwa.<br>Szewckiej cnoty, mocium panie,<br>Nie trzeba dowodzić,<br>Bo nikt przecie w żadnym stanie<br>Nie rad boso chodzić.<br>Dobra kurtka i sukmana,<br>I kapelusz suty,<br>Ale z cholew poznać pana,—<br>Tedy grunt—to buty.<br>Na warszawskiem Starem Mieście,<br>Z wiary staroświeckiej,<br>Lat już słynie przeszło dwieście<br>Sławny cech szewiecki.<br>Więc wykrzyknie razem z nami,<br>Kto świadomy sprawy:<br>Wiwat buty nad butami<br>I szewcy z Warszawy!</p>
+<p class="blk orig">（挿絵の文字）SZEWC</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">ワルシャワの靴屋はね、いいかい兄弟、<br>へぼな職人とはわけがちがう。<br>仕事台の前にすわって、<br>陽気で、頭も切れるのさ。</p>
+<p class="blk ja">くるくる回ること、こまのよう、<br>たやすい仕事じゃないけれど、<br>手の中で錐（きり）はちらちら光り、<br>縫い糸がきゅっきゅと鳴るばかり。</p>
+<p class="blk ja">靴屋の徳は、なあだんな、<br>わざわざ証しを立てずとも、<br>どんな身分の人だって、<br>はだしで歩くのはごめんだろう。</p>
+<p class="blk ja">よい上着もけっこう、長衣もけっこう、<br>たっぷりとした帽子もだ。<br>だが長靴の胴を見りゃ、だんなが分かる。<br>つまり肝心なのは、靴なのさ！</p>
+<p class="blk ja">ワルシャワの旧市街では、<br>昔かたぎの誠実さで、<br>もう二百年あまりも名高い、<br>ほまれの靴屋の組合よ。</p>
+<p class="blk ja">ものごとの分かる人ならば、<br>いっしょにさけんでくれるだろう、<br>ばんざい、靴の中の靴、<br>ばんざい、ワルシャワの靴屋たち！</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">「長靴の胴を見れば、だんなが分かる」は、履き物で身分が知れるということわざを踏まえている。昔の町では、親方、職人、徒弟から成る同業組合が、品物の質と仕事の作法を守った。経済史では、組合は競争を抑える仕組みとして批判もされるが、この詩が歌うのは腕への誇りと仲間意識である。ワルシャワの靴屋といえば、1794年の蜂起で市民を率いた靴職人ヤン・キリンスキが有名で、読者は彼を思い浮かべたかもしれない。前に出たスクバも靴屋の手ぎわで竜を退治しており、二つの詩は糸でつながっている。</p>
+<hr>
+<h3 class="blk heading sec-other">じいさん　DZIADEK</h3>
+<figure class="body-figure"><img src="images/fig17.jpg" alt="教会の前で手を差し出すじいさん。底本47コマ、本文41ページ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：教会の前で手を差し出すじいさん。底本47コマ、本文41ページ）</figcaption></figure>
+<h4 class="blk heading sec-en">原文</h4>
+<p class="blk en">DZIADEK.</p>
+<p class="blk en">Już skończone przedstawienie,<br>Będzie pustka wnet na scenie,<br>Tylko jeszcze, państwo młodzi,<br>Dziadek z torbą swą wychodzi.<br>Nie trwóżcie się, mówię szczerze,<br>Dziad was w torbę nie zabierze,<br>Bo on woli wziąć bez krzyku<br>Od każdego po grosiku.<br>Zwiedziłem już kawał świata,<br>Bo przeżyłem długie lata.<br>Raz też kiedyś, w chmurny dzionek,<br>Wszedłem sobie do ochronek.<br>Co tam dziatwy, miły Boże!<br>Któż je wszystkie zliczyć może?<br>I chłopczyki, i dziewczynki;<br>Wszystkie mają smutne minki.<br>Czemu smutne? wiedzieć chcecie,<br>No, to powiem wam w sekrecie:<br>To są bardzo biedne dzieci,<br>Nie wesoło dzień im leci.<br>Choć to były wielkie święta,<br>O nich mało kto pamięta,<br>Ni zabawek, ni książeczek<br>Nie dostały od mateczek.<br>Więc wam powiem: książki stare<br>I zbytecznych cacek parę,<br>Co kto może, niech do dziada<br>Dla tych biednych dzieci składa.<br>Ja zaniosę im te dary,<br>Nie żałujcie więc ofiary,<br>Biedni za was, dziatwo droga,<br>Będą modlić się do Boga.</p>
+<p class="blk en">（挿絵の文字）DZIADEK</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">もうお芝居はおしまいだ、<br>すぐに舞台は空っぽだ。<br>けれどもう一人、若い衆よ、<br>袋をさげてじいさんが出る。</p>
+<p class="blk ja">こわがらないで、ほんとうだよ、<br>じじいは袋に子どもを入れぬ。<br>それより静かにひとりずつ、<br>小銭をひとつもらいたい。</p>
+<p class="blk ja">世界をずいぶん歩いてきたよ、<br>長い年月を生きたから。<br>あるとき、どんより曇った日に、<br>子どもの家に入ってみた。</p>
+<p class="blk ja">いるわいるわ、子どもがいっぱい！<br>だれに数えきれるだろう。<br>坊やもいれば、嬢ちゃんもいて、<br>みんな悲しい顔つきだ。</p>
+<p class="blk ja">なぜ悲しいか、知りたいかい？<br>それじゃあ、そっと教えよう。<br>とても貧しい子たちなのさ、<br>楽しくない日を送っている。</p>
+<p class="blk ja">大きなお祭りだったのに、<br>気にかける人はほとんどない。<br>おもちゃも小さなご本もみんな、<br>母さんからはもらえない。</p>
+<p class="blk ja">だからおまえたちに言うよ、古い本と、<br>余ったおもちゃを二つ三つ、<br>だれでも出せるものを、じじいに、<br>あの貧しい子らのためにおくれ。</p>
+<p class="blk ja">わしが届けてあげるから、<br>贈り物を惜しまないでおくれ。<br>貧しい子らはおまえたちのため、<br>神さまに祈ってくれるだろう。</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">ショプカの人形芝居では、終わりに物乞いのじいさんが袋を持って現れ、見物から小銭を集めるのが決まりだった。この詩はその型を生かし、集めたものを貧しい子どもの家へ届けるという筋に作り替えている。原語のオフロンカは、貧しい家の幼い子や孤児を預かった保育施設である。演劇学では、役者が観客に直接語りかけて、舞台と客席の境をなくすことを「第四の壁を破る」という。じいさんの袋は芝居の小道具でありながら、読者の家の本棚へ、本当に差し出されている。</p>
+<hr>
+<h3 class="blk heading sec-other">巻末の広告　わたしの小さな本</h3>
+<h4 class="blk heading sec-orig">原文</h4>
+<p class="blk orig">MOJE KSIĄŻECZKI</p>
+<p class="blk orig">Każda książeczka zawiera powiastki lub wierszyki,<br>z obrazkami, w kolorowej okładce.</p>
+<p class="blk orig">（fenigi）<br>・3. Jaś i Małgosia. Wierszem przez Or-Ota, z 5 rys. Wyd. IV. — 15<br>・31. Jaśkowe dzieciństwo. Opowiadanie przez Wilę, z 3 rysunkami. Wyd. III. — 32<br>・79. Józio Tkacz. Powiastka A. Grudzińskiej, z 3 rys. Wyd. II. — 22<br>・168. Karzeł wśród olbrzymów. Przerobiła z ang. M. A. G. — 25<br>・133. Klucz do nieba, przez J. Ciembroniewicza, z 2 rys. Wyd. II. — 20<br>・187. Kochaj Kościuszkę. Krótki życiorys Kościuszki, przez Al. Janowskiego. — 20<br>・122. Koniec świata Powiastka Antoszki, z 2 rys. Wyd. II. - -<br>・91. Konwalijki. Wybór wierszyków, przez Babcię Manię. Zt. I, z 10 rys. Wyd. II. — 20<br>・92. — — przez Babcię Manię, Zt. II, z 11 rys. Wyd. II. — 20<br>・93. — — przez Babcię Manię. Zt. III, z 7 rys. Wyd. II. — 20<br>・94. — — przez Babcię Manię. Zt. IV, z 7 rys. Wyd. II. — 20<br>・4. Kopciuszek. Wierszem, przez Or-Ota, z 5 rysunkami. Wyd. IV. - -<br>・5. Kot w butach. Wierszem, przez Or-Ota, z 5 rysunkami. Wyd. IV. — 15<br>・68. Królestwo złocieńców. Powiastka A. Osęki, z 3 rysunkami. Wyd. II. — 35<br>・157. Królewna Basia. Baśń w 3 odsłonach Z. Zacharkiewiczówny (3 dz., 6 chł.) — 20<br>・66. Królowa poziomek i paproci. Bajka W. Sulimy, z 2 rysunkami. Wyd. II. — 60</p>
+<h4 class="blk heading sec-ja">日本語訳</h4>
+<p class="blk ja">わたしの小さな本<br>どの本にも、お話か短い詩が、絵つき、色刷りの表紙つきで入っています。（値段の単位はフェニギ）</p>
+<p class="blk ja">・3番『ヤシとマウゴシャ』オル＝オトの詩。絵5枚。第4版。15<br>・31番『ヤシェクの子ども時代』ヴィラのお話。絵3枚。第3版。32<br>・79番『機織りのユジョ』A・グルジンスカのお話。絵3枚。第2版。22<br>・168番『巨人の国の小人』M・A・Gが英語から書き改めたもの。25<br>・133番『天国の鍵』J・チェンブロニェヴィチ作。絵2枚。第2版。20<br>・187番『コシチュシコを愛しなさい』コシチュシコの短い伝記。Al・ヤノフスキ作。20<br>・122番『世界の終わり』アントシュカのお話。絵2枚。第2版。（値段なし）<br>・91番『すずらん』マニャおばあちゃんの詩の選集。第1冊、絵10枚。第2版。20<br>・92番　同、マニャおばあちゃん作。第2冊、絵11枚。第2版。20<br>・93番　同、マニャおばあちゃん作。第3冊、絵7枚。第2版。20<br>・94番　同、マニャおばあちゃん作。第4冊、絵7枚。第2版。20<br>・4番『シンデレラ』オル＝オトの詩。絵5枚。第4版。（値段なし）<br>・5番『長靴をはいた猫』オル＝オトの詩。絵5枚。第4版。15<br>・68番『菊の王国』A・オセンカのお話。絵3枚。第2版。35<br>・157番『バシャ姫』三幕の童話劇。Z・ザハルキェヴィチュヴナ作（女の子3人、男の子6人）。20<br>・66番『野いちごとしだの女王』W・スリマの童話。絵2枚。第2版。60</p>
+<h4 class="blk heading sec-comment">解説</h4>
+<p class="blk comment">ヤシとマウゴシャは、グリムの「ヘンゼルとグレーテル」のポーランドでの呼び名である。シンデレラや長靴をはいた猫もオル＝オトが詩に書き直しており、外国の昔話が自国の詩人の手で子どもに届けられていたことが分かる。コシチュシコは1794年の蜂起を率いた国民的英雄で、その伝記が童話と同じ棚に並ぶ。人数を添えた劇の台本も売られていた。出版史の資料として読むと、一枚の広告が、当時の子どもの本の広がりを教えてくれる。</p>
+<figure class="body-figure"><img src="images/binding-back.jpg" alt="図書館が付けた製本の裏。底本54コマ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：図書館が付けた製本の裏。底本54コマ）</figcaption></figure>
+<figure class="body-figure"><img src="images/cover-back.jpg" alt="原本の裏表紙。出版社の印がある。底本50コマ" loading="lazy" style="max-width:100%"><figcaption class="meta">（図版：原本の裏表紙。出版社の印がある。底本50コマ）</figcaption></figure>
+<h3 class="blk heading sec-other">まとめ</h3>
+<p class="blk other">この小さな本は、救い主の誕生を告げる歌で始まり、一人の物乞いの袋で終わる。王の黄金から始まった贈り物は、羊飼いの小羊と花、書生に差し出された食べ物と着物を経て、読者の家にある古い本やおもちゃへと姿を変えていく。別々に見える十六の歌を、「だれかに何かを分ける」という一本の糸が結んでいる。</p>
+<p class="blk other">登場するのは、ほとんどが体を使って働く人である。砂を売り、舟をこぎ、煙突を掃除し、火を消し、靴を縫う。彼らは自分の仕事を誇り、時には不満ももらす。王や聖人だけでなく、こうした人々が同じ舞台に立つところに、ショプカという民衆の芝居の魅力がある。読み終えた子どもは、次に町へ出たとき、煙突掃除や野菜売りの顔を前よりも親しく眺めたのではないだろうか。</p>
+<p class="blk other">ピョトロフスキの絵も、その精神をよく伝える。舟の上で体をそらせる渡し守、すすだらけで屋根に立つ少年、窓をのぞくみなしごの後ろ姿など、どの人物も背景をしぼった画面の中にくっきり立ち、箱の舞台に出てきた人形のように見える。海辺で手を伸ばす移民の絵では、水平線の広さが、言葉より先に寂しさを語っている。</p>
+<p class="blk other">1918年の11月、ポーランドは百二十三年ぶりに独立を取り戻した。この版が書店に並んだのがその前か後かは、本からは分からない。だが、クラクフの大学、ワルシャワの旧市街、ヴィスワの流れ、国民的な叙事詩の名を次々に呼ぶこの本は、地図から消えていた国を、子どもの心の中に描き続けていた。人形芝居の箱は小さいが、その中には町も川も森も入っていたのである。</p>
+<h3 class="blk heading sec-other">深掘り</h3>
+<h4 class="blk heading sec-other">深掘り1 箱の中の世界——ショプカの歴史</h4>
+<p class="blk other">降誕の場面を人形や人の姿で再現する習慣は、イタリアのアッシジの聖フランチェスコが13世紀に始めたと伝えられ、修道会の活動とともに各地へ広まった。ポーランドでは、教会の中で行われた降誕の人形劇がしだいににぎやかになり、町の人々の手に移って、通りや家々を回る芸能になっていったとされる。</p>
+<p class="blk other">持ち運ぶ箱は、多くが上下二段になっていた。聖なる家族のいる場所と、王や兵士、町の人が出入りする場所が、一つの建物の中に収まる。クラクフの職人たちは、これを自分の町の教会の塔に似せて華やかに飾った。遠いユダヤの家畜小屋が、見慣れた故郷の建物に姿を変えたのである。</p>
+<p class="blk other">この絵本の表紙でも、わらぶき屋根の小屋に、とがった塔が付いている。まわりには音楽を奏でる者、手を上げる者、器を差し出すひげの老人がひしめく。よく見ると、その老人が本の最後に出てくるじいさんらしい。表紙が、すでに一つのショプカになっているのだ。ページをめくることは、箱の扉を開けることに等しい。</p>
+<h4 class="blk heading sec-other">深掘り2 本を読めない子が、本の中で歌う</h4>
+<p class="blk other">砂売りの少年は、だれかが本をくれて文字を教えてくれないかと夢を見る。みなしごの少女は、きれいな本は貧しい子のものではないと泣く。この二つの歌が、文字の読める子どものための本に載っていることは、考えてみれば皮肉である。歌われている当人には、この本は読めない。</p>
+<p class="blk other">19世紀後半から20世紀初めにかけて、ロシア領だったワルシャワでは、学校でロシア語による教育が進められ、ポーランド語で学ぶ場は限られた。家庭や秘密の教室で母語の読み書きを教える活動も行われた。読み書きは単なる技能ではなく、言葉と民族を守る営みでもあったのである。</p>
+<p class="blk other">そうした背景を思うと、「書生が教授になって、今度は貧しい人を助ける」という歌の筋には、個人の出世を越えた願いが読み取れる。学んだ者が、学べなかった者へ手を伸ばす。最後にじいさんが古い本を集めて回るのは、その橋を実際に架けるためだった。本の中の願いに、本を閉じた読者が答える仕掛けである。</p>
+<h4 class="blk heading sec-other">深掘り3 悪魔をからかう民話——トファルドフスキの陽気さ</h4>
+<p class="blk other">悪魔と契約した学者の物語といえば、ドイツのファウストが名高い。知識を求めて魂を売り、破滅へ向かう話は、多くの作家に重い主題を与えた。ポーランドのトファルドフスキは、同じ型に属しながら、ずいぶん印象が違う。</p>
+<p class="blk other">言い伝えでは、魂を渡す場所を「ローマ」と決めておき、自分は決してローマへ行かないつもりでいた。ところが「ローマ」という名の宿屋に入ってしまい、悪魔につかまる。空へさらわれる途中で聖母への歌を歌ったため、地獄へは落ちず、月に引っかかって今もそこにいるという。ミツキェヴィチはこの人物を滑稽な詩に書き、悪魔のほうが恐ろしい妻から逃げ出す結末を付けた。</p>
+<p class="blk other">オップマンの魔術師も、敵が飛んで来たら鼻を切ってやると息巻く。その姿は、大きなおんどりにまたがった、ひげの殿様である。恐怖の対象を笑いの種に変えてしまうのは、民話のもつ健やかな力だろう。魔女の歌で「意地わる魔女はおとぎ話にいるだけ」と教える、この本全体の態度とも通じている。</p>
+<h4 class="blk heading sec-other">深掘り4 西の海辺に立つ人——移民の絵を読む</h4>
+<p class="blk other">移民の歌に付けられた絵では、男が海辺の草の上にひざまずき、光のさす水平線へ腕を伸ばしている。船は小さく、空と海が画面の大半を占める。歌は「海のかなた、山のかなた」と始まるので、画家は言葉を忠実に絵にしたといえるが、男の顔を正面から見せず、体の向きだけで気持ちを表したところに工夫がある。</p>
+<p class="blk other">19世紀の終わりから、ポーランドの農村では、土地の不足や貧しさのために多くの人が国を出た。行き先は北アメリカやブラジル、ドイツやフランスの工業地帯などさまざまである。残された家族と交わした手紙は、後に社会学者のトマスとズナニエツキが『ヨーロッパとアメリカにおけるポーランド農民』で大規模に用い、移民研究の古典となった。その刊行が始まったのは、この絵本と同じ1918年である。</p>
+<p class="blk other">学者が手紙を集めて分析したのと同じころ、子どもの本は一人の男に歌わせることで、同じ経験を伝えていた。「目が怖がる」という一行は、統計には現れない。それでも、見知らぬ土地に立ったことのある人なら、すぐに分かる言葉である。</p>
+<h4 class="blk heading sec-other">深掘り5 占領下の小さな本——扉裏の一行</h4>
+<p class="blk other">扉の裏には、ポーランド語の本の中で唯一のドイツ語が印刷されている。検査を受け、国外への持ち出しも許可された、という当局の文である。日付は1916年7月4日で、番号も付いている。第一次世界大戦の中で、ワルシャワは1915年の夏にロシア軍が去り、ドイツ軍の占領下に入った。</p>
+<p class="blk other">巻末の広告にある値段の単位「フェニギ」も、時代の跡である。それまで使われていたロシアのルーブルとコペイカに代わり、占領下ではドイツの通貨にならった単位が使われるようになった。紙は薄く黄ばみ、装丁も簡素で、物の乏しい中で作られたことがうかがえる。それでも同じ叢書には、百冊を大きく超える番号が並んでいる。</p>
+<p class="blk other">書物の歴史を研究する人々は、本文だけでなく、奥付や値段、紙の質、検閲の印といった周辺の情報を大切にする。幼子イエスやおんどりに乗る魔術師の歌だけを読めば、戦争の影はほとんど見えない。しかし、ページの隅の一行が、この楽しい舞台のすぐ外に何があったのかを静かに教えてくれる。</p>
+<h3 class="blk heading sec-other">書誌・出典</h3>
+<ul class="blk other"><li>原書：アルトゥル・オップマン（筆名オル＝オト、Artur Oppman, Or-Ot、1867〜1931）詩、アントニ・ピョトロフスキ（Antoni Piotrowski、1853〜1924）画『ショプカ』（Szopka. Wiersz Or-Ota）。20世紀初めの作とみられるが、初版の年は確認していない。叢書「わたしの小さな本」（Moje książeczki）の一冊。</li><li>底本：第二版、ワルシャワ、M・アルツト出版社、1918年。40ページと、番号のない2ページ（最後の挿絵と広告）、高さ14センチ。ポーランド国立図書館（Biblioteka Narodowa）所蔵、請求記号 1.458.111 A、書誌番号 b0000001481114。電子図書館Polonaの公開画像55コマを使った。</li><li>底本の場所：https://polona.pl/item-view/c2deebb8-8d7a-4076-b145-2205aa702a40</li><li>翻刻のしかた：プロジェクト・グーテンベルクの電子テキスト（28009番、同じ図書館の画像から作られたもの）を下書きとし、Polonaの画像と全ページを見比べて直した。古いつづり（miękkiem、biednemi、blizko、dyablą など）は底本のままにした。字下げは全角の空白で表した。表紙、挿絵の題、舟の名、出版社の印、検閲の文、巻末の広告も翻刻した。〔読み不確か〕とした箇所はない。</li><li>直した主な箇所：電子テキストの「o tern」を底本どおり「o tem」に、「dzień grudniowy」の後の読点と「w drogę」の後の終止符を底本に従って補い、「sukmana」の後を底本どおり読点に改めた。</li><li>既訳の確認：2026年12月27日に、国立国会図書館サーチで「オップマン」「ショプカ」「Oppman Artur」「Or-Ot」を、CiNii Booksで著者名「Oppman, Artur」を検索し、あわせてウェブ検索を一度行った。この作品の日本語訳は見つからなかったが、存在しないことを証明するものではない。</li><li>著作権：作者は1931年、画家は1924年に没しており、どちらも没後70年を過ぎている。底本画像はPolonaで「パブリックドメイン（Domena Publiczna）。商用も含め、許可なく複製、改変、頒布できる」と表示されている（2026年12月27日確認）。</li><li>図版：総数21点（原本の表紙と裏表紙、扉、飾り絵1点、全ページ大の挿絵15点、図書館の製本の表と裏）を全部収録した。撮影台の黒い余白を切り取り、横向きに印刷された5点は読みやすいように90度回した。色の補正や描き直しはしていない。白紙の見返しと、後の人の鉛筆書きだけがある表紙裏は、図版にしていない。</li><li>訳者：翻刻・翻訳・解説はClaude Code（Claude Opus 5.6、effort medium）、noteへの公開はhacchakeが行った。</li><li>訳の性格：ポーランド語の原典からの翻刻と全訳。詩は行と節の対応を保ち、日本語で声に出しやすい調子を優先した。広告と刊記も訳した。</li><li>確認の範囲：本文は全ページを画像と一度見比べた。解説と深掘りに挙げた歴史や伝説は一般に知られた知識によるもので、個々の史料には当たっていない。</li><li>免責：翻刻・訳文・解説は人工知能によるもので、誤りを含む可能性があります。</li></ul>
+<p class="blk other">#絵本 #児童文学 #ポーランド #クリスマス #人形劇</p>
+<!-- related-works:start -->
+<section class="related-works" aria-label="関連作品"><style>
+.related-works{margin-top:48px;border-top:2px solid #d9c8ee;padding-top:8px}
+.related-works h2{font-size:22px;margin:12px 0 4px}
+.related-works h3{font-size:17px;margin:20px 0 8px;color:#5b2a86}
+.rel-parts{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.rel-parts li{margin:0}
+.rel-parts a,.rel-parts .rel-current{display:inline-block;padding:4px 14px;border:1px solid #5b2a86;border-radius:20px;font-size:15px}
+.rel-parts .rel-current{background:#5b2a86;color:#fff;font-weight:bold}
+.rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.rel-card{display:block;border:1px solid #ddd;border-radius:10px;padding:10px;color:#222;background:#fff}
+.rel-card:hover{border-color:#5b2a86;text-decoration:none;box-shadow:0 2px 8px rgba(91,42,134,.15)}
+.rel-card img{width:100%;height:110px;object-fit:cover;border-radius:6px;display:block;background:#eee}
+.rel-thumb-none{display:block;width:100%;height:110px;border-radius:6px;background:linear-gradient(135deg,#efe7f7,#d9c8ee)}
+.rel-title{display:block;font-weight:bold;margin-top:8px;line-height:1.5}
+.rel-meta{display:block;color:#666;font-size:13px;margin-top:2px;line-height:1.5}
+.rel-reason{display:inline-block;color:#5b2a86;background:#f3ecfb;border-radius:3px;padding:0 6px;font-size:12px;margin-top:6px}
+</style><h2>関連作品</h2><h3>関連する作品</h3><div class="rel-grid"><a class="rel-card" href="../konopnicka-na-jagody/part1.html"><img src="../../assets/headers/konopnicka-na-jagody.jpg" alt="" loading="lazy"><span class="rel-title">コノプニツカ『いちごつみへ！』</span><span class="rel-meta">Maria Konopnicka / Elsa Beskow画｜絵本・児童文学｜ポーランド｜20世紀</span><span class="rel-reason">同じジャンル（絵本・児童文学）／同じ地域（ポーランド）</span></a><a class="rel-card" href="../narbut-ukrainska-abetka/part1.html"><img src="../../assets/headers/narbut-ukrainska-abetka.jpg" alt="" loading="lazy"><span class="rel-title">ナルブト『ウクライナ文字絵本』</span><span class="rel-meta">Georgiy Narbut｜絵本・児童文学｜ウクライナ｜20世紀</span><span class="rel-reason">同じジャンル（絵本・児童文学）／近い地域（ウクライナ）</span></a><a class="rel-card" href="../yambo-ciuffettino/yambo-ciuffettino-note-part1.html"><img src="../../assets/headers/yambo-ciuffettino.jpg" alt="" loading="lazy"><span class="rel-title">ヤンボ『チウフェッティーノの冒険』</span><span class="rel-meta">Yambo｜絵本・児童文学｜イタリア｜20世紀</span><span class="rel-reason">同じジャンル（絵本・児童文学）</span></a><a class="rel-card" href="../iwaya-nihon-mukashibanashi-1/iwaya-nihon-mukashibanashi-1-note.html"><img src="../../assets/headers/iwaya-nihon-mukashibanashi-1.jpg" alt="" loading="lazy"><span class="rel-title">巌谷小波編『日本昔噺 校訂 第一編』（桃太郎）</span><span class="rel-meta">巌谷小波編 / 富岡永洗画｜絵本・児童文学｜日本｜20世紀</span><span class="rel-reason">同じジャンル（絵本・児童文学）</span></a><a class="rel-card" href="../wilhelm-chinese-fairy-book/part1.html"><img src="../../assets/headers/wilhelm-chinese-fairy-book.jpg" alt="" loading="lazy"><span class="rel-title">ヴィルヘルム編『中国のおとぎ話』</span><span class="rel-meta">Richard Wilhelm編 / George W. Hood画｜絵本・児童文学・昔話｜中国｜20世紀</span><span class="rel-reason">同じジャンル（絵本・児童文学）</span></a></div></section>
+<!-- related-works:end -->
+</article></main>
+<footer>翻訳・解説は人工知能によるもので、誤りを含む可能性があります。各記事に底本とライセンスを明記しています。</footer>
+<script>
+function setMode(m){if(m==='trans')m='ja';
+if(!document.querySelector('.controls button[data-mode="'+m+'"]'))m='parallel';
+document.body.dataset.mode=m;
+document.querySelectorAll('.controls button').forEach(function(b){
+b.classList.toggle('on',b.dataset.mode===m);});
+try{localStorage.setItem('viewMode',m);}catch(e){}}
+document.addEventListener('DOMContentLoaded',function(){
+var m='parallel';try{m=localStorage.getItem('viewMode')||'parallel';}catch(e){}
+setMode(m);});
+
+document.addEventListener('DOMContentLoaded',function(){try{
+var h=document.querySelector('h1');var title=h?h.textContent.trim():document.title;
+var url=location.pathname;var i=url.indexOf('/works/');if(i>=0)url=url.slice(i+1);
+var list=[];try{list=JSON.parse(localStorage.getItem('recentWorks')||'[]');}catch(e){}
+list=list.filter(function(x){return x&&x.url!==url;});
+list.unshift({title:title,url:url,at:Date.now()});
+localStorage.setItem('recentWorks',JSON.stringify(list.slice(0,20)));
+}catch(e){}});
+
+let ttsSpeakers={},ttsPlaying=false,ttsStop=false,ttsCtx=null,ttsSource=null;
+async function ttsLoad(voice){
+ const key=(voice==='torano')?'torano':'chibi-tts';
+ if(ttsSpeakers[key])return ttsSpeakers[key];
+ const m=await import('https://cdn.jsdelivr.net/npm/chibi-runtime@0.2.0/js/tts.mjs');
+ if(key==='torano'){
+  // torano: tlano/chibi-tts-torano (Apache-2.0) を int4 GGUF に変換したもの。詳細は models/README.md
+  const buf=await (await fetch(new URL('../../models/chibi-tts-torano-int4.gguf',location.href))).arrayBuffer();
+  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',buf))).map(function(b){return b.toString(16).padStart(2,'0');}).join('');
+  if(hash!=='5f86f2dc53b9ebe163b2ae590744608e18d3f6c9314e8fb6df25cd95285cc81b')throw new Error('torano model hash mismatch');
+  ttsSpeakers[key]=await m.load(new Uint8Array(buf));
+ }else{
+  ttsSpeakers[key]=await m.load('chibi-tts');
+ }
+ return ttsSpeakers[key];
+}
+function ttsTexts(fromEl){
+ let els=Array.from(document.querySelectorAll('.blk.ja, .blk.comment, .blk.other')).filter(function(el){return getComputedStyle(el).display!=='none';});
+ if(fromEl)els=els.filter(function(el){return !!(fromEl.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING);});
+ const out=[];
+ if(fromEl&&fromEl.dataset.ttsTitle)out.push(fromEl.dataset.ttsTitle);
+ els.forEach(function(el){
+   const t=el.innerText.replace(/^\s*(逐語訳|現代語訳|日本語訳|解説|語釈・解説)\s*/,'').trim();
+   if(t && /[぀-ヿ一-鿿]/.test(t)) out.push(t);
+ });
+ return out;
+}
+async function ttsPlay(fromEl){
+ const btn=document.getElementById('tts-play'),st=document.getElementById('tts-status');
+ if(ttsPlaying)return;
+ ttsPlaying=true;ttsStop=false;btn.disabled=true;
+ try{
+  st.textContent='音声モデルを読み込み中（初回のみ約10MB）…';
+  if(!ttsCtx)ttsCtx=new (window.AudioContext||window.webkitAudioContext)();
+  await ttsCtx.resume();
+  const texts=ttsTexts(fromEl);
+  for(let i=0;i<texts.length && !ttsStop;i++){
+   st.textContent='音読中 '+(i+1)+' / '+texts.length;
+   const parts=texts[i].split(/(?<=[。！？])/).filter(function(x){return x.trim();});
+   for(const part of parts){
+    if(ttsStop)break;
+    const v=(document.getElementById('tts-voice')||{}).value||'yamato';
+    const spd=parseFloat((document.getElementById('tts-speed')||{}).value||'1')||1;
+    const sp=await ttsLoad(v);
+    if(ttsStop)break;
+    const r=sp.speak(part,{voice:v,speed:spd});
+    const buf=ttsCtx.createBuffer(1,r.audio.length,r.sampleRate);
+    buf.copyToChannel(r.audio,0);
+    await new Promise(function(res){
+      ttsSource=ttsCtx.createBufferSource();ttsSource.buffer=buf;
+      ttsSource.connect(ttsCtx.destination);ttsSource.onended=res;ttsSource.start();
+    });
+   }
+  }
+  st.textContent=ttsStop?'停止しました':'音読完了';
+ }catch(e){st.textContent='音読エラー: '+e.message;}
+ ttsPlaying=false;btn.disabled=false;
+}
+function ttsHalt(){ttsStop=true;if(ttsSource){try{ttsSource.stop();}catch(e){}}}
+function ttsPlayFrom(h){if(ttsPlaying){ttsHalt();var n=0;var iv=setInterval(function(){if(!ttsPlaying||++n>50){clearInterval(iv);if(!ttsPlaying)ttsPlay(h);}},100);}else ttsPlay(h);}
+document.addEventListener('DOMContentLoaded',function(){
+ var sel=document.getElementById('tts-voice');if(!sel)return;
+ try{var v=localStorage.getItem('ttsVoice');if(v==='mio'||v==='yamato'||v==='torano')sel.value=v;}catch(e){}
+ sel.addEventListener('change',function(){try{localStorage.setItem('ttsVoice',sel.value);}catch(e){}});
+ var spd=document.getElementById('tts-speed');if(!spd)return;
+ try{var sv=localStorage.getItem('ttsSpeed');if(['0.8','1','1.25','1.5','2'].indexOf(sv)>=0)spd.value=sv;}catch(e){}
+ spd.addEventListener('change',function(){try{localStorage.setItem('ttsSpeed',spd.value);}catch(e){}});
+ document.querySelectorAll('h2.blk.heading.sec-other, h3.blk.heading.sec-other').forEach(function(h){
+  h.dataset.ttsTitle=h.innerText.trim();
+  var b=document.createElement('button');
+  b.textContent='ここから音読';b.className='tts-from';
+  b.style.cssText='font-size:13px;padding:2px 10px;margin-left:10px;border:1px solid #5b2a86;background:#fff;color:#5b2a86;border-radius:20px;cursor:pointer;vertical-align:middle';
+  b.addEventListener('click',function(){ttsPlayFrom(h);});
+  h.appendChild(b);
+ });
+});
+</script></body></html>

@@ -923,7 +923,9 @@ RIGVEDA_FILES = [
 # not be skipped. An earlier "-note.md" exclusion silently dropped 10
 # published works from body-page generation (2026-12-27). Only memo-like
 # names are skipped; "notes.md" stays skipped, "-note.md" does not match it.
-SKIP_NAME = re.compile(r"(readme|license|changelog|todo|memo|notes\.md$|index\.md$|ledger|format|sources|Muse|gemini|prompt|check|plan|draft-note)", re.I)
+# "todo" must not match work slugs like todoke-oboegaki (2026-12-28:
+# bare "todo" excluded 藤堂家覚書 manuscripts and generated fragment pages).
+SKIP_NAME = re.compile(r"(readme|license|changelog|todo(?![a-z])|memo|notes\.md$|index\.md$|ledger|format|sources|Muse|gemini|prompt|check|plan|draft-note)", re.I)
 
 def pick_manuscripts(folder_path):
     """Publish-like md/txt files in a work folder (mechanical heuristics)."""
