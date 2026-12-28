@@ -20,6 +20,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Kabbala_denudata_sefirot.jpg"
  },
+ "adler-ramsay-coffee-house": {
+  "caption": "19世紀末のコンスタンティノープルにおける伝統的なコーヒーハウスの風景",
+  "credit": "C. Biseo（挿絵）／Edmondo de Amicis『Constantinople』1883年版",
+  "file": "adler-ramsay-coffee-house.jpg",
+  "license": "Public domain (PD-Art / PD-1996; Wikimedia Commons)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_turc_-_De_Amicis_Edmondo_-_1883.jpg"
+ },
  "aesch-mezareph": {
   "caption": "フィリップ・ガレ（ピーテル・ブリューゲル原画）「錬金術師」（1558年）",
   "credit": "Philip Galle, after Pieter Bruegel / The Cleveland Museum of Art",
@@ -188,6 +195,13 @@
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/397333"
  },
+ "bateman-zanzibar-tales": {
+  "caption": "1901年版『ザンジバル物語』の初版表紙または標題紙",
+  "credit": "Walter Bobbett（挿絵）／George W. Bateman訳『Zanzibar Tales』1901年版 標題紙（scan p.9、枠内を切り抜き）",
+  "file": "bateman-zanzibar-tales.jpg",
+  "license": "Public domain (PD-scan; Wikimedia Commons)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Zanzibar_Tales_-_tr._Bateman_-_1901.djvu"
+ },
  "beloved-of-hathor": {
   "caption": "ハトホルの愛でし者／金の鷹の祠（原稿フォルダのヘッダー画像：beloved-of-hathor/images/00_cover.jpg）",
   "credit": "Florence Farr & O. Shakespear『The Beloved of Hathor / The Shrine of the Golden Hawk』（1902年ごろ）",
@@ -243,6 +257,13 @@
   "file": "bennett-wisdom-aryas.jpg",
   "license": "PDM",
   "source_url": "https://github.com/hacchake/translations/tree/main/bennett-wisdom-aryas"
+ },
+ "boas-folk-lore-eskimo": {
+  "caption": "1864年刊『Life with the Esquimaux』の雪原とイグルーの図版",
+  "credit": "Charles Francis Hall",
+  "file": "boas-folk-lore-eskimo.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Life_with_the_Esquimaux_-_1864_-_Volume_1_page_293.jpg"
  },
  "bonji-shittan-jimo": {
   "caption": "梵字阿弥陀三尊",
@@ -377,6 +398,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:NGC_4414_(NASA-med).jpg"
  },
+ "cowan-maori-port-hills": {
+  "caption": "語り手ホネ・ターレ・ティカオの肖像写真",
+  "credit": "Eileen Cowan (New Zealand illustrator, 1892–1968)",
+  "file": "cowan-maori-port-hills.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:H%C5%8Dne_Taare_T%C4%ABkao_(from_Cowan-Maori_Folk-tales_of_the_Port_Hills).jpg"
+ },
  "crane-babys-opera": {
   "caption": "ウォルター・クレイン『赤ちゃんのオペラ』 表紙（原稿フォルダの元画像：crane-babys-opera/images/cover-front.jpg）",
   "credit": "Walter Crane",
@@ -510,6 +538,13 @@
   "license": "PDM",
   "source_url": "https://github.com/hacchake/translations/tree/main/discovery-of-witches"
  },
+ "dittmer-te-tohunga": {
+  "caption": "老トフンガのフペネを描く本書の口絵",
+  "credit": "Wilhelm Dittmer",
+  "file": "dittmer-te-tohunga.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Te_Tohunga_-_Frontispiece.png"
+ },
  "dogen-irohauta-sho": {
   "caption": "仏徳開山道元和尚伊呂波歌抄（原稿フォルダのヘッダー画像：dogen-irohauta-sho/dogen-irohauta-sho-header.jpg）",
   "credit": "京都大学貴重資料デジタルアーカイブ 大惣本 RB00036559 (29コマ)",
@@ -593,6 +628,13 @@
   "file": "farr-enochian-experiments.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Enochian_letters_(1583_manuscript).png"
+ },
+ "fleeson-laos-folk-lore": {
+  "caption": "ラオスの少女たち",
+  "credit": "W. A. Briggs (photographer); Katherine Neville Fleeson (author)",
+  "file": "fleeson-laos-folk-lore.jpg",
+  "license": "Public domain (1899 publication; Project Gutenberg)",
+  "source_url": "https://www.gutenberg.org/ebooks/35564"
  },
  "fontenelle-histoire-des-oracles": {
   "caption": "フォントネルの肖像（イアサント・リゴー原画）",
@@ -1224,6 +1266,20 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Maitreya_Koryuji.JPG"
  },
+ "jo-ung-jeon": {
+  "caption": "朝鮮古小説『月鳳記』京板坊刻本（ハングル本）の本文頁。『趙雄伝』と同じ坊刻本古小説の版面の例",
+  "credit": "著者未詳",
+  "file": "jo-ung-jeon.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:CNTS-00060574842_%EC%9B%94%EB%B4%89%EA%B8%94._%EC%9D%BC-_-%E8%91%97%E8%80%85%E6%9C%AA%E8%A9%B3-.pdf"
+ },
+ "jochelson-koryak-mythology": {
+  "caption": "20世紀初頭のカムチャツカ半島北部・ペンジナ湾周辺に暮らすコリャークの人々と伝統的な住居",
+  "credit": "Vladimir Jochelson",
+  "file": "jochelson-koryak-mythology.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Korjack%C3%A1_osada.jpg"
+ },
  "joe-millers-jests": {
   "caption": "ジョー・ミラーのための興行チケット（ホガース原案）",
   "credit": "William Hogarth原案 / Metropolitan Museum of Art",
@@ -1545,6 +1601,13 @@
   "file": "lang-modern-mythology.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Andrew_Lang_by_Alvin_Langdon_Coburn,_August_27,_1904,_photogravure,_from_the_National_Portrait_Gallery_-_NPG-S-NPG_87_288_c.jpg"
+ },
+ "laufer-amoor-tribes": {
+  "caption": "ジェサップ北太平洋探検隊の広域民族分布図（アムール川・サハリンを含む）",
+  "credit": "Waldemar Jochelson",
+  "file": "laufer-amoor-tribes.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jesup_North_Pacific_Expedition.png"
  },
  "lead-enochian-walks": {
   "caption": "エノクの神との歩み（原稿フォルダのヘッダー画像：lead-enochian-walks/images/title-1694.jpg）",
@@ -2728,6 +2791,13 @@
   "file": "sibylline-oracles-11-14.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Delphic_Sibyl.jpg"
+ },
+ "sima-chengzhen-zuowang-lun": {
+  "caption": "郭熙「早春図」。幽玄な山水と隠棲の世界観を伝える中国古典山水画",
+  "credit": "Guo Xi",
+  "file": "sima-chengzhen-zuowang-lun.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Guo_Xi_-_Early_Spring_(large).jpg"
  },
  "simon-buche-de-noel": {
   "caption": "ユール・ログ（クリスマスの薪）を囲む夕べの挿絵",
