@@ -574,6 +574,29 @@ def md_to_blocks(text, figure_files=None):
         # Render the image (copied to docs/works/<id>/images/ by main)
         # above its caption. Without this the figures silently vanish
         # and only the caption text remains (2026-12-26 鎮宅霊符32点欠落).
+        # Gemini原稿はキャプション直後に「（図版出典候補：…）」行が
+        # 空行なしで続くことがある（2026-12-29）。候補行は作業メモなので
+        # ホームページでは出さず、キャプション単独段落として画像化する。
+        if len(para) > 1 and all(re.match(r"^[（(]図版出典候補[:：]", x) for x in para[1:]):
+            para = para[:1]
+        # キャプション行が空行なしで連続する場合も各行を画像化する（2026-12-29）
+        if len(para) > 1 and all(re.match(r"^[（(]図版[:：].*[）)]$", x) for x in para):
+            for _capline in para:
+                _fm = re.match(r"^[（(]図版[:：](.*?)[）)]$", _capline)
+                _cap = _fm.group(1).strip()
+                _filem = re.search(r"[｜|]\s*file:\s*([^\s｜|）)]+)", _cap)
+                if _filem:
+                    _fname = os.path.basename(_filem.group(1))
+                    if _fname in _fig_queue:
+                        _fig_queue.remove(_fname)
+                    _disp = re.sub(r"\s*[｜|]\s*file:\s*[^\s｜|）)]+", "", _cap).strip()
+                    blocks.append(("other",
+                        f'<figure class="body-figure"><img src="images/{esc(_fname)}" '
+                        f'alt="{esc(_disp)}" loading="lazy" style="max-width:100%">'
+                        f'<figcaption class="meta">（図版：{esc(_disp)}）</figcaption></figure>'))
+            continue
+        if len(para) == 1 and re.match(r"^[（(]図版出典候補[:：]", para[0]):
+            continue
         if len(para) == 1:
             fm = re.match(r"^[（(]図版[:：](.*?)[）)]$", para[0])
             if fm:
