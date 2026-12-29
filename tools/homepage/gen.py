@@ -1067,7 +1067,21 @@ def main():
             body = "\n".join(h for _, h in blocks)
             base = os.path.splitext(os.path.basename(ms))[0]
             slug = _reuse[idx - 1] if _reuse else (re.sub(r"[^A-Za-z0-9_-]+", "-", base).strip("-") or f"part{idx}")
-            title = w["title_ja"] + (f"（{base}）" if len(mss) > 1 else "")
+            # Page title: never expose the manuscript filename. For
+            # multi-part works use the manuscript's own title line
+            # (first non-empty line), which carries the part number;
+            # fall back to title_ja + part count (2026-12-29).
+            if len(mss) > 1:
+                _first = next((ln.strip().lstrip("#").strip()
+                               for ln in text.splitlines() if ln.strip()), "")
+                if (_first and len(_first) <= 250
+                        and not _first.startswith(("はじめに", "主な登場人物"))
+                        and base not in _first):
+                    title = _first
+                else:
+                    title = f"{w['title_ja']}（{idx}/{len(mss)}）"
+            else:
+                title = w["title_ja"]
             if slug in used_slugs:  # same-run collision only; stale files are overwritten
                 slug = f"{slug}-{idx}"
             used_slugs.add(slug)
