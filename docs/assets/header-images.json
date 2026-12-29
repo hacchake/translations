@@ -433,6 +433,13 @@
   "license": "Public domain",
   "source_url": "https://github.com/hacchake/translations/tree/main/crane-babys-opera"
  },
+ "czaplicka-environment-northern-asia": {
+  "caption": "ポーランド出身の人類学者マリア・アントニナ・チャプリツカの肖像",
+  "credit": "不明（Maria Czaplicka『My Siberian Year』1916年口絵。Wikimedia CommonsのArtist欄はMaria Antonina Czaplicka）",
+  "file": "czaplicka-environment-northern-asia.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Maria_Czaplicka_(96425723)_(cropped).jpg"
+ },
  "daemonologie": {
   "caption": "悪魔学（原稿フォルダのヘッダー画像：daemonologie/images/title-1597.jpg）",
   "credit": "James VI（James I）『Daemonologie, In Forme of a Dialogue』（1597年）と付録『Newes from Scotland』（1591年）（扉と木版画4点つき）",
@@ -530,6 +537,13 @@
   "file": "dangi-mairi.jpg",
   "license": "free-license（京都大学貴重資料デジタルアーカイブ・二次利用自由）",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00036615"
+ },
+ "daojiao-yishu": {
+  "caption": "明・正統十年内府刊『正統道藏』太平部『道教義樞』巻之一の冒頭ページ",
+  "credit": "不明（明・正統十年内府刊、中国国家図書館蔵）",
+  "file": "daojiao-yishu.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E6%AD%A3%E7%B5%B1%E9%81%93%E8%97%8F.23A-086.%E5%A4%AA%E5%B9%B3%E9%83%A8.%E8%AB%B8%E5%9B%9B.%E9%81%93%E6%95%99%E7%BE%A9%E6%A8%9E%E5%8D%B7%E4%B9%8B%E4%B8%80.%E6%98%8E%E6%AD%A3%E7%B5%B1%E5%8D%81%E5%B9%B4%E5%85%A7%E5%BA%9C%E5%88%8A%E6%9C%AC.pdf"
  },
  "dead-sea-scrolls": {
   "caption": "死海文書『大イザヤ書巻物』第53章",
@@ -1280,6 +1294,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:William_James_in_1890s.jpg"
  },
+ "jeon-uchi-jeon": {
+  "caption": "朝鮮後期の山林に佇む書生と古寺の情景をイメージしたヘッダー図版",
+  "credit": "鄭敾（Jeong Seon）",
+  "file": "jeon-uchi-jeon.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Gaehwasa_temple_by_Jeong_Seon.jpg"
+ },
  "jeu-dadam": {
   "caption": "アダムとエヴァ（中世写本挿絵）",
   "credit": "AnonymousUnknown author",
@@ -1721,6 +1742,13 @@
   "license": "Public domain",
   "source_url": "https://archive.org/details/hawaiisstorybyh00lili"
  },
+ "linh-nam-chich-quai": {
+  "caption": "15世紀末に校訂されたベトナムの漢文説話集『嶺南摭怪列傳』の世界を象徴する、紅河デルタと古都ハノイ周辺の伝統的風景",
+  "credit": "Jorge Láscar from Australia",
+  "file": "linh-nam-chich-quai.jpg",
+  "license": "CC BY 2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Lascar_West_Lake_(4550972010).jpg"
+ },
  "lobato-menina-narizinho": {
   "caption": "ロバート『つんと上向いた鼻の女の子』 表紙（原稿フォルダの元画像：lobato-menina-narizinho/images/cover-front.jpg）",
   "credit": "Monteiro Lobato / Voltolino画",
@@ -1777,6 +1805,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg"
  },
+ "maxwell-molecules": {
+  "caption": "ジェームズ・クラーク・マクスウェルの肖像",
+  "credit": "撮影者不詳（Smithsonian Institution）",
+  "file": "maxwell-molecules.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:James_Clerk_Maxwell_profile.jpg"
+ },
  "mckenna-archaic-revival": {
   "caption": "ミナミシビレタケ（Psilocybe cubensis）",
   "credit": "Alex Abair",
@@ -1818,6 +1853,13 @@
   "file": "mescal.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Peyote_Cactus.jpg"
+ },
+ "metelerkamp-outa-karels-stories": {
+  "caption": "南アフリカ・大カルー地方の町ボーフォート・ウェストの全景（手彩色絵はがき）",
+  "credit": "作者不明（MAS博物館コレクション）",
+  "file": "metelerkamp-outa-karels-stories.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Beaufort_West,_General_View,_asset_v2ZIdclbc4O8IWNHrts34ZZe.jpg"
  },
  "mideng-yinhua": {
   "caption": "『覓燈因話』古本小説集成版の表紙",
@@ -2098,6 +2140,10 @@
   "file": "nukemairi-yume-monogatari.jpg",
   "license": "原典PD。画像は所蔵表示とサイトへのリンクで二次利用自由（京都大学貴重資料デジタルアーカイブ free-license）",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00009170"
+ },
+ "nukemairi-yumemonogatari": {
+  "file": "nukemairi-yumemonogatari.jpg",
+  "source": "原稿フォルダの扉ヘッダー画像（京大・大惣本、free-license）"
  },
  "occult-medicine": {
   "caption": "惑星と黄道十二宮が人体に及ぼす影響（銅版画）",
@@ -2637,6 +2683,13 @@
   "file": "sekija-manpitsu.jpg",
   "license": "PD(free-license)",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/RB00036532"
+ },
+ "seo-dongji-jeon": {
+  "caption": "朝鮮の王陵の墓地石に刻まれた十二支の子（鼠）像",
+  "credit": "作者不詳（朝鮮・統一新羅）",
+  "file": "seo-dongji-jeon.jpg",
+  "license": "CC0",
+  "source_url": "https://clevelandart.org/art/1988.249"
  },
  "sepher-yetzirah": {
   "caption": "キルヒャー『エジプトのオイディプス』の生命の樹",
@@ -3394,6 +3447,20 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Zhang_Boduan_Wuzhen_pian_1-1.jpg"
  },
+ "xiaolin-guangji": {
+  "caption": "清代の市井や官衙の風俗を伝える版画・風俗画",
+  "credit": "Thomas Allom（画）／W. H. Capone（刻）",
+  "file": "xiaolin-guangji.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:A_Street_in_Canton.jpg"
+ },
+ "xuanzhu-lu": {
+  "caption": "『玄珠録』が成立した唐代の道教文化を象徴する、雲霞に包まれた山中の道観と老樹の風景",
+  "credit": "Dong Yuan",
+  "file": "xuanzhu-lu.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Dong_Yuan_Mountain_Hall.jpg"
+ },
  "xuetao-xieshi": {
   "caption": "江盈科『雪濤諧史』古本小説集成版の表紙",
   "credit": "江盈科著",
@@ -3512,9 +3579,5 @@
   "file": "zohar.png",
   "license": "パブリックドメイン",
   "source_url": "https://commons.wikimedia.org/wiki/File:Zohar.png"
- },
- "nukemairi-yumemonogatari": {
-  "file": "nukemairi-yumemonogatari.jpg",
-  "source": "原稿フォルダの扉ヘッダー画像（京大・大惣本、free-license）"
  }
 }
