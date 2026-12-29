@@ -986,6 +986,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Nicolai_Arbo_%E2%80%93_Gizur_challenges_the_Huns.png"
  },
+ "hierocles-golden-verses": {
+  "caption": "テトラクテュスの図（本稿のために作成）",
+  "credit": "本稿のために人工知能（Claude）がプログラムで作図",
+  "file": "hierocles-golden-verses.png",
+  "license": "作成図版（既存作品の複製ではない）",
+  "source_url": ""
+ },
  "hikosan-huchuki": {
   "caption": "彦山峰中記（原稿フォルダのヘッダー画像：hikosan-huchuki/hikosan-huchuki-header.jpg）",
   "credit": "京都大学貴重資料デジタルアーカイブ RB00009000 https://rmda.kulib.kyoto-u.ac.jp/item/rb00009000",
@@ -1126,6 +1133,13 @@
   "license": "Public domain",
   "source_url": "https://github.com/hacchake/translations/tree/main/hoytama-vogels-koning"
  },
+ "huangting-jing": {
+  "caption": "内経図（北京・白雲観の石刻、1886年）",
+  "credit": "Wikimedia Commons「File:NeijingTu2.jpg」",
+  "file": "huangting-jing.jpg",
+  "license": "Public domain (PD-Art)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:NeijingTu2.jpg"
+ },
  "hundred-merry-tales": {
   "caption": "ヘンリー8世の宮廷道化ウィル・ソマーズ",
   "credit": "Francis Delaram",
@@ -1167,6 +1181,13 @@
   "file": "iamblichus-mysteries.jpg",
   "license": "CC BY 3.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Ritratto_di_plotino,_da_ostia,_terme_del_filosofo,_250-300_ca._(museo_arch._ostia).JPG"
+ },
+ "ibn-arabi-fusus": {
+  "caption": "ダマスカスのイブン・アラビー廟を訪れたオスマン朝のスルタン・セリム1世（右）。『タージュ・アッタワーリーフ』写本の挿絵、1640〜1660年ごろ、フランス国立図書館 Supplément turc 524, fol. 173",
+  "credit": "フランス国立図書館 Supplément turc 524, fol. 173（Wikimedia Commons）",
+  "file": "ibn-arabi-fusus.jpg",
+  "license": "Public domain (PD-Art)",
+  "source_url": "https://commons.wikimedia.org/"
  },
  "ibn-taymiyya-jinn-treatise": {
   "caption": "マムルーク朝のコーラン写本葉（14世紀、エジプト）",
@@ -1624,10 +1645,10 @@
   "source_url": "https://www.metmuseum.org/art/collection/search/57576"
  },
  "kularnava-tantra": {
-  "caption": "シヴァとパールヴァティー（インド、パハーリー派、19世紀、紙に墨と透明水彩。メトロポリタン美術館蔵 2008.359.16、パブリックドメイン）",
-  "credit": "メトロポリタン美術館（The Metropolitan Museum of Art）所蔵品の画像。同館がパブリックドメインとして公開しているもの（第1部 2008.359.16「Shiva and Parvati」、第2部 2008.359.28「Shiva and Parvati in a Mountain Grotto」、第3部 1987.218.1「Shiva Seated with Parvati」）。",
+  "caption": "シヴァとパールヴァティー（インド、パハーリー派、19世紀、紙に墨と透明水彩。メトロポリタン美術館蔵 2008.359.16）",
+  "credit": "The Metropolitan Museum of Art 2008.359.16",
   "file": "kularnava-tantra.jpg",
-  "license": "PD",
+  "license": "CC0",
   "source_url": ""
  },
  "kyo-meisho-annaiki": {
@@ -2317,17 +2338,17 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Poggio_Bracciolini_florentinus.jpg"
  },
  "porphyry-cave-nymphs": {
-  "caption": "表紙：ジュゼッペ・ボッターニ《オデュッセウスにイタケーを示すアテナ》（18世紀、パヴィア市立美術館マラスピーナ絵画館蔵）",
-  "credit": "表紙：ジュゼッペ・ボッターニ《オデュッセウスにイタケーを示すアテナ》（18世紀、パヴィア市立美術館マラスピーナ絵画館蔵）",
+  "caption": "ジュゼッペ・ボッターニ《オデュッセウスにイタケーを示すアテナ》（18世紀、パヴィア市立美術館マラスピーナ絵画館蔵）",
+  "credit": "Giuseppe Bottani（Wikimedia Commons）",
   "file": "porphyry-cave-nymphs.jpg",
-  "license": "PD",
-  "source_url": ""
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Giuseppe_Bottani_-_Athena_revealing_Ithaca_to_Ulysses.jpg"
  },
  "proclus-elements-theology": {
-  "caption": "表紙：一者から物体までの存在の階梯と、留まり・発出・還帰の円環（本稿のために作成）",
-  "credit": "表紙：一者から物体までの存在の階梯と、留まり・発出・還帰の円環（本稿のために作成）",
+  "caption": "一者から物体までの存在の階梯と、留まり・発出・還帰の円環（本稿のために作成）",
+  "credit": "本稿のためにプログラムで作成（整形時に再作図）",
   "file": "proclus-elements-theology.png",
-  "license": "PD",
+  "license": "作成図版（既存作品の複製ではない）",
   "source_url": ""
  },
  "pronaos": {
@@ -2338,11 +2359,11 @@
   "source_url": "https://wellcomecollection.org/works/jzb66a56"
  },
  "pseudo-dionysius-ecclesiastical-hierarchy": {
-  "caption": "アレオパゴスのディオニュシオスを描いた17世紀ロシアの正教会イコン。Wikimedia Commons、パブリックドメイン",
-  "credit": "アレオパゴスのディオニュシオスを描いた17世紀ロシアの正教会イコン（作者不詳）。Wikimedia Commons（File:Areopagita.jpg）所収、パブリックドメイン（PD-Art）。整形時に、原稿で指定されていたClaude作成の表紙図案（cover.png、実ファイルなし）に代えて取得した。",
+  "caption": "アレオパゴスのディオニュシオスを描いた17世紀ロシアの正教会イコン",
+  "credit": "Wikimedia Commons「File:Areopagita.jpg」",
   "file": "pseudo-dionysius-ecclesiastical-hierarchy.jpg",
-  "license": "PD",
-  "source_url": ""
+  "license": "Public domain (PD-Art)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Areopagita.jpg"
  },
  "psychic-self-defense": {
   "caption": "著者ダイアン・フォーチュン（ヴァイオレット・ファース）",
@@ -2492,10 +2513,10 @@
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00006122"
  },
  "sallustius-gods-world": {
-  "caption": "ライオンの引く車に乗る神々の母キュベレの青銅像（ローマ時代、2世紀後半、メトロポリタン美術館所蔵 97.22.24、パブリックドメイン CC0）",
-  "credit": "ライオンの引く車に乗るキュベレの青銅像（ローマ時代、2世紀後半）、メトロポリタン美術館所蔵（97.22.24）。同館のオープンアクセスによりCC0（パブリックドメイン）。画像は Wikimedia Commons「Bronze statuette of Cybele on a cart drawn by lions MET DP307791.jpg」（fig01.jpg）。",
+  "caption": "ライオンの引く車に乗る神々の母キュベレの青銅像（ローマ時代、2世紀後半、メトロポリタン美術館所蔵 97.22.24）",
+  "credit": "The Metropolitan Museum of Art 97.22.24",
   "file": "sallustius-gods-world.jpg",
-  "license": "PD",
+  "license": "CC0",
   "source_url": ""
  },
  "samaniego-fabulas": {
@@ -2835,10 +2856,10 @@
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/RB00009250"
  },
  "shiva-sutra": {
-  "caption": "シヴァとパールヴァティー、その子カールッティケーヤとガネーシャ、子牛の姿の聖牛。9世紀、カシミール、石彫。メトロポリタン美術館蔵（1989.362）、パブリックドメイン",
-  "credit": "「Shiva and Parvati with their Sons Karttikeya and Ganesha and the Calf Bull」9世紀、カシミール、石。メトロポリタン美術館蔵（1989.362）。同館のオープンアクセス方針によりパブリックドメイン（https://www.metmuseum.org/art/collection/search/38256 ）。『シヴァ・スートラ』が世に出たのと同じ9世紀のカシミールで作られた、シヴァとその力（パールヴァティー）の一体性を表す像として選んだ。",
+  "caption": "シヴァとパールヴァティー、その子カールッティケーヤとガネーシャ、子牛の姿の聖牛。9世紀、カシミール、石彫。メトロポリタン美術館蔵（1989.362）",
+  "credit": "The Metropolitan Museum of Art 1989.362",
   "file": "shiva-sutra.jpg",
-  "license": "PD",
+  "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/38256"
  },
  "shoji-jissogi": {
@@ -2954,10 +2975,10 @@
   "source_url": "https://github.com/hacchake/translations/tree/main/sophic-hydrolith"
  },
  "spanda-karika": {
-  "caption": "『スパンダ・カーリカー』19世紀デーヴァナーガリー写本の一葉（全5葉、ペンシルベニア大学キスラック・センター所蔵 Ms. Coll. 390 Item 822、パブリックドメイン・マーク1.0）",
-  "credit": "『スパンダ・カーリカー』写本（19世紀インド、デーヴァナーガリー文字）、ペンシルベニア大学キスラック・センター所蔵 Ms. Coll. 390 Item 822。OPenn にてパブリックドメイン・マーク1.0で公開。https://openn.library.upenn.edu/Data/0002/html/mscoll390_item822.html",
+  "caption": "『スパンダ・カーリカー』19世紀デーヴァナーガリー写本の一葉（全5葉、ペンシルベニア大学キスラック・センター所蔵 Ms. Coll. 390 Item 822）",
+  "credit": "University of Pennsylvania Kislak Center Ms. Coll. 390 Item 822 (OPenn)",
   "file": "spanda-karika.jpg",
-  "license": "PD",
+  "license": "Public Domain Mark 1.0",
   "source_url": "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item822.html"
  },
  "spee-cautio-criminalis": {
@@ -3038,11 +3059,11 @@
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00008222"
  },
  "taipingjing": {
-  "caption": "『正統道蔵』の扉絵。三清（元始天尊・霊宝天尊・道徳天尊）を中心に神々が集う。左端の碑形には「天地定位、陰陽協和」に始まる御製の祈願文と正統十年十一月十一日の日付がある。『太平経』巻三十五を収める「受」字函の第一冊の巻頭（明・正統十年〈一四四五〉内府刊本）",
-  "credit": "『正統道藏』明正統十年（一四四五）内府刊本、中国国家図書館蔵。Wikimedia Commons「正統道藏.23A-011.太平部.受一.太平經卷之三十五」（パブリックドメイン表示）より。",
+  "caption": "『正統道蔵』の扉絵。三清（元始天尊・霊宝天尊・道徳天尊）を中心に神々が集う。『太平経』巻三十五を収める「受」字函の第一冊の巻頭（明・正統十年〈一四四五〉内府刊本、中国国家図書館蔵）",
+  "credit": "『正統道藏』明正統十年内府刊本、中国国家図書館蔵（Wikimedia Commons）",
   "file": "taipingjing.jpg",
-  "license": "PD",
-  "source_url": ""
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/"
  },
  "taisha-shi": {
   "caption": "社殿の目録の始まり（左の丁）。本社の高さと広さ、中の神々の名を記す。底本2コマの見開き。『大社志』（島根大学附属図書館所蔵）（底本画像を縮小）",
@@ -3368,9 +3389,9 @@
  },
  "wuzhen-pian": {
   "caption": "董徳寧『悟真篇正義』巻上の首頁",
-  "credit": "董徳寧注『悟真篇正義』巻上の首頁（木版本）。Wikimedia Commons「File:Zhang Boduan Wuzhen pian 1-1.jpg」より。Wikimedia Commons ではパブリックドメインとして扱われている。 https://commons.wikimedia.org/wiki/File:Zhang_Boduan_Wuzhen_pian_1-1.jpg",
+  "credit": "Wikimedia Commons「File:Zhang Boduan Wuzhen pian 1-1.jpg」",
   "file": "wuzhen-pian.jpg",
-  "license": "PD",
+  "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Zhang_Boduan_Wuzhen_pian_1-1.jpg"
  },
  "xuetao-xieshi": {
@@ -3491,5 +3512,9 @@
   "file": "zohar.png",
   "license": "パブリックドメイン",
   "source_url": "https://commons.wikimedia.org/wiki/File:Zohar.png"
+ },
+ "nukemairi-yumemonogatari": {
+  "file": "nukemairi-yumemonogatari.jpg",
+  "source": "原稿フォルダの扉ヘッダー画像（京大・大惣本、free-license）"
  }
 }

@@ -1510,9 +1510,8 @@
 - 底本: Eulogikon 公開のギリシア語テキスト「Pseudo-Dionysius, Ecclesiastical Hierarchy」（識別子 urs-aa）https://eulogikon.org/works/pseudo-dionysius-ecclesiastical-hierarchy-urs-aa （GitHub 上の配布元 https://github.com/eulogikon/ancient-greek-texts ）。本文の頁番号と校訂記号は、G. Heil／A. M. Ritter 編『Corpus Dionysiacum II』（Patristische Texte und Studien 36, Berlin: de Gruyter, 1991）の63〜132頁に対応しており、同版にもとづくテキストと判断した。原文中の［　］は校訂者が削除を提案した語句、〈　〉は校訂者による補い、[p.数字] は同版の頁を示す。
 - 著作権: 原文は6世紀の著作で、著作権の保護期間はとうに過ぎている。底本の電子テキストは配布元が「Public Domain Mark 1.0」（https://creativecommons.org/publicdomain/mark/1.0/ ）を表示している。もとになった1991年の校訂版について、ドイツ著作権法の学術的校訂版の保護（第70条、刊行後25年）は2016年に終了していると考えられるが、この判断は訳者側の調査によるもので、法的な確認を経たものではない。訳文・解説は非営利目的で公開する。
 - 図版: アレオパゴスのディオニュシオスを描いた17世紀ロシアの正教会イコン（作者不詳）。Wikimedia Commons（File:Areopagita.jpg）所収、パブリックドメイン（PD-Art）。整形時に、原稿で指定されていたClaude作成の表紙図案（cover.png、実ファイルなし）に代えて取得した。
-- 訳者: 人工知能（Claude）による訳・解説を整えて公開した。翻訳はギリシア語原文から直接行い、既存の英訳・邦訳は参照していない。聖書の引用箇所は、原文の文言から訳者が訳し、該当箇所を語注に示した。
+- 訳者: 人工知能（Claude）による訳・解説を、人工知能（Muse Spark）が整え、hacchakeが手作業で公開した。翻訳はギリシア語原文から直接行い、既存の英訳・邦訳は参照していない。聖書の引用箇所は、原文の文言から訳者が訳し、該当箇所を語注に示した。
 - 翻刻・訳文・解説は人工知能によるもので、誤りを含む可能性があります。
 - 翻訳・解説：Claude（Opus 5.5）を使用
-- 整形はMuse Spark
 
 #古典 #現代語訳 #偽ディオニュシオス #教会位階論 #キリスト教 #典礼 #神秘主義 #東方教会

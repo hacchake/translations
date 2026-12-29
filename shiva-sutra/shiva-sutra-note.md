@@ -1548,7 +1548,7 @@
 - 付記の一句: バースカラ本にのみ見える一句（visargasvābhāvyād abahiḥsthites tatsthitiḥ）は、伝承の一部として訳出した。その解釈は訳者の推定による。
 - 図版: 「Shiva and Parvati with their Sons Karttikeya and Ganesha and the Calf Bull」9世紀、カシミール、石。メトロポリタン美術館蔵（1989.362）。同館のオープンアクセス方針によりパブリックドメイン（https://www.metmuseum.org/art/collection/search/38256 ）。『シヴァ・スートラ』が世に出たのと同じ9世紀のカシミールで作られた、シヴァとその力（パールヴァティー）の一体性を表す像として選んだ。
 - 著作権: 原典は9世紀ごろの作品で、著作権の保護期間外（パブリックドメイン）にある。底本の1911年刊本も保護期間を過ぎている。訳文・解説は非営利目的で公開する。
-- 訳者: 人工知能（Claude）による訳・解説を整えて公開した。翻訳・解説：Claude（Opus 5.5）を使用。
+- 訳者: 人工知能（Claude）による訳・解説を、人工知能（Muse Spark）が整え、hacchakeが手作業で公開した。翻訳・解説：Claude（Opus 5.5）を使用。
 - 翻刻・訳文・解説は人工知能によるもので、誤りを含む可能性があります。
 - 整形: Muse Spark
 

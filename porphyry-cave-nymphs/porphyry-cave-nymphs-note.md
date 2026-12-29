@@ -764,7 +764,7 @@
 - 底本: Eulogikon 公開のギリシア語テキスト「Porphyry of Tyre, On the Cave of the Nymphs」（識別子 udm-aq）https://eulogikon.org/works/porphyry-tyre-cave-nymphs-udm-aq （GitHub 上の配布元 https://github.com/eulogikon/ancient-greek-texts ）。全36節の区切りと節番号はこのテキストに従った。節番号と行番号の付け方からは、1969年にニューヨーク州立大学バッファローの古典学セミナー（Seminar Classics 609）が刊行した校訂本の系統の本文と考えられるが、配布元はもとの刊本を明記しておらず、確認はできていない。著作権の切れた刊本としては A. Nauck 編『Porphyrii philosophi Platonici opuscula selecta』（Teubner、1886年第2版）があるが、今回は照合できていない。第18節には底本に本文の乱れを示す印があり、訳文に〔読み不確か〕と記した。
 - 著作権: 原文は3世紀の著作で、著作権の保護期間はとうに過ぎている。底本の電子テキストは配布元が「Public Domain Mark 1.0」（https://creativecommons.org/publicdomain/mark/1.0/ ）を表示している。もとになった校訂本の校訂者に権利が生じるかどうかは確認できていない（法律上の判断ではない）。訳文・解説は非営利目的で公開する。
 - 表紙画像: ジュゼッペ・ボッターニ（1717〜1784年）《オデュッセウスにイタケーを示すアテナ》、18世紀、油彩・カンヴァス、パヴィア市立美術館マラスピーナ絵画館蔵。ウィキメディア・コモンズ所蔵の画像（https://commons.wikimedia.org/wiki/File:Giuseppe_Bottani_-_Athena_revealing_Ithaca_to_Ulysses.jpg ）。作者の没後100年以上を経たパブリックドメインの絵画を忠実に複製した写真として、同サイトでパブリックドメインと表示されている。本書が論じる『オデュッセイア』第13歌の、イタケーの浜でアテナがオデュッセウスに故郷を示す場面を描いたもの。
-- 訳者: 人工知能（Claude）による訳・解説を整えて公開した。翻訳はギリシア語原文から直接行い、既存の英訳・邦訳は参照していない。ホメロスなどの引用も原文から訳した。
+- 訳者: 人工知能（Claude）による訳・解説を、人工知能（Muse Spark）が整え、hacchakeが手作業で公開した。翻訳はギリシア語原文から直接行い、既存の英訳・邦訳は参照していない。ホメロスなどの引用も原文から訳した。
 - 翻刻・訳文・解説は人工知能によるもので、誤りを含む可能性があります。
 - 翻訳・解説：Claude（Opus 5.5）を使用
 - 整形: Muse Spark

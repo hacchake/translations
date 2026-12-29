@@ -27,11 +27,11 @@ GENRE_RULES = [
     ('神道・修験', '神道|修験|山伏|神社|神宮|大祓|祓詞|祝詞|神祇|神代|天照|スサノオ|素戔嗚|大国主|伊勢|吉田兼倶|吉田兼見|平田篤胤|本居宣長|賀茂真淵|垂加|卜部|両部神道|唯一神道|神名|神号|牛頭天王|役行者|蔵王|熊野|英彦山|大峰|葛城|白山|shinto|shugen'),
     # 2026-12-28新設: 神仏習合・密教儀礼・神道儀礼（単独「仏」「神」「寺」は使わない）
     ('神仏習合・日本宗教', '大師|弘法|吒枳尼|切紙|秘鈔|法流伝授|大嘗会|新嘗祭|託宣|中臣祓|三社|神国|須弥山|七福神|彦山|身延山|五嶽真形|宝鏡鈔|渓嵐拾葉|玄旨壇|素盞嗚|談義まいり|迷悟問答|塵滴問答|神儒|斥邪|切支丹|三業惑乱|釈氏|神明秘伝|みたまのたね|醮儀|祭典之事|口伝秘|封境弁|蟇目'),
-    ('ヒンドゥー・インド', 'ヴェーダ|ウパニシャッド|プラーナ|ギーター|マハーバーラタ|ラーマーヤナ|ヒンドゥー|シヴァ|ヴィシュヌ|クリシュナ|ソーマ|インドラ|アグニ|サンスクリット|ブラーフマナ|アーラニヤカ|シャンカラ|ラーマーヌジャ|タントラ|カーリー|デーヴィー|リグ|アタルヴァ|サーンキヤ|ヴェーダーンタ|vedic|veda|upanishad|purana|gita|hindu|shiva|vishnu|krishna|sanskrit'),
+    ('ヒンドゥー・インド', 'ヴェーダ|ウパニシャッド|プラーナ|ギーター|マハーバーラタ|ラーマーヤナ|ヒンドゥー|シヴァ|ヴィシュヌ|クリシュナ|ソーマ|インドラ|アグニ|サンスクリット|ブラーフマナ|アーラニヤカ|シャンカラ|ラーマーヌジャ|タントラ|カーリー|デーヴィー|リグ|アタルヴァ|サーンキヤ|ヴェーダーンタ|vedic|veda|upanishad|purana|gita|hindu|shiva|vishnu|krishna|sanskrit|スパンダ|ヴァスグプタ'),
     ('イスラム・スーフィー', 'イスラム|クルアーン|コーラン|スーフィー|ルーミー|イブン|アラビー|ガザーリー|マホメット|ムハンマド|アッラー|ペルシア|ニザーミー|アッタール|ハーフェズ|サアディー|ジャーミー|シャブスタリー|ファーラービー|スィーナー|ビールーニー|フワーリズミー|サドラー|islam|sufi|rumi|quran|persian|arabic'),
     ('ユダヤ・カバラ', 'ユダヤ|カバラ|セフェル|ゾーハル|タルムード|ミシュナー|トーラー|ヘブライ|イェツィラー|バーヒール|マイモニデス|jewish|kabbalah|hebrew|zohar|talmud|torah'),
     ('キリスト教', 'キリスト|聖書|福音|教会|修道|神学|アウグスティヌス|トマス|ディオニュシオス|エックハルト|神秘主義|christian|bible|gospel|church|theology|マギの啓示'),
-    ('ギリシア・ローマ', 'ギリシア|ギリシャ|プラトン|アリストテレス|プロクロス|ポルピュリオス|イアンブリコス|ヘルメス|ローマ|ラテン|ピタゴラス|ソクラテス|ホメーロス|イリアス|オデュッセイア|greek|roman|plato|aristotle|hermes|latin|ホメロス|ヘーシオドス|ピュタゴラス|キケロ|イーリアス|神統記'),
+    ('ギリシア・ローマ', 'ギリシア|ギリシャ|プラトン|アリストテレス|プロクロス|ポルピュリオス|イアンブリコス|ヘルメス|ローマ|ラテン|ピタゴラス|ソクラテス|ホメーロス|イリアス|オデュッセイア|greek|roman|plato|aristotle|hermes|latin|ホメロス|ヘーシオドス|ピュタゴラス|キケロ|イーリアス|神統記|ヒエロクレス|サッルスティオス|黄金の詩句'),
     # 2026-12-26細分化: 旧「東アジア」から分離
     ('道教・儒教', '道教|老子|荘子|儒教|孔子|孟子|荀子|易経|黄庭|内丹|張伯端|朱子|陽明|四書|五経|論語|tao|confuci|化書'),
     # 2026-12-26細分化: 旧「東アジア」から分離
@@ -946,9 +946,10 @@ RIGVEDA_FILES = [
 # not be skipped. An earlier "-note.md" exclusion silently dropped 10
 # published works from body-page generation (2026-12-27). Only memo-like
 # names are skipped; "notes.md" stays skipped, "-note.md" does not match it.
-# "todo" must not match work slugs like todoke-oboegaki (2026-12-28:
+# "todo"/"memo" must not match work slugs like todoke-oboegaki /
+# nukemairi-yumemonogatari (yu-memo-nogatari) (2026-12-28/29:
 # bare "todo" excluded 藤堂家覚書 manuscripts and generated fragment pages).
-SKIP_NAME = re.compile(r"(readme|license|changelog|todo(?![a-z])|memo|notes\.md$|index\.md$|ledger|format|sources|Muse|gemini|prompt|check|plan|draft-note)", re.I)
+SKIP_NAME = re.compile(r"(readme|license|changelog|todo(?![a-z])|(?<![a-z])memo(?![a-z])|notes\.md$|index\.md$|ledger|format|sources|Muse|gemini|prompt|check|plan|draft-note)", re.I)
 
 def pick_manuscripts(folder_path):
     """Publish-like md/txt files in a work folder (mechanical heuristics)."""
