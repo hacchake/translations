@@ -174,6 +174,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:En_gammeldags_Juleaften.jpg"
  },
+ "ashtavakra-gita": {
+  "caption": "聖仙アシュターヴァクラ。19世紀前半、インド（パトナ？）の水彩画。大英博物館蔵",
+  "credit": "大英博物館（Wikimedia Commons）",
+  "file": "ashtavakra-gita.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/"
+ },
  "augustine-adversus-judaeos": {
   "caption": "書斎の聖アウグスティヌス",
   "credit": "Philippe de Champaigne",
@@ -377,6 +384,13 @@
   "license": "CC0",
   "source_url": "https://clevelandart.org/art/1985.186"
  },
+ "claudian-de-raptu-proserpinae": {
+  "caption": "ピーテル・パウル・ルーベンス「プロセルピナの略奪」（プティ・パレ蔵）",
+  "credit": "Peter Paul Rubens",
+  "file": "claudian-de-raptu-proserpinae.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Abduction_of_Proserpina_(Petit_Palais).jpg"
+ },
  "conon-narrations": {
   "caption": "総主教フォティオス（マドリード・スキュリツェス写本の細密画）",
   "credit": "Madrid Skylitzes",
@@ -390,6 +404,13 @@
   "file": "coppee-sabots-petit-wolff.jpg",
   "license": "Public domain",
   "source_url": "https://github.com/hacchake/translations/tree/main/coppee-sabots-petit-wolff"
+ },
+ "corpus-hermeticum": {
+  "caption": "ヘルメス・メルクリウス・トリスメギストス。シエナ大聖堂の床の大理石象嵌（1488年）",
+  "credit": "R. H. Hobart Cust『The Pavement Masters of Siena』（1901年）",
+  "file": "corpus-hermeticum.png",
+  "license": "Public domain",
+  "source_url": ""
  },
  "cosmic-consciousness": {
   "caption": "渦巻銀河NGC 4414（ハッブル宇宙望遠鏡撮影）",
@@ -517,6 +538,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg"
  },
+ "dee-monas-hieroglyphica": {
+  "caption": "『モナス・ヒエログリフィカ』1564年アントワープ初版の扉",
+  "credit": "ウェルカム・コレクション所蔵本（Internet Archive b33350838）",
+  "file": "dee-monas-hieroglyphica.jpg",
+  "license": "Public Domain Mark",
+  "source_url": "https://archive.org/details/b33350838"
+ },
  "deledda-dono-natale": {
   "caption": "グラツィア・デレッダの肖像（プリニオ・ノメリーニ、1914年）",
   "credit": "Plinio Nomellini",
@@ -629,6 +657,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Enochian_letters_(1583_manuscript).png"
  },
+ "ficino-de-vita": {
+  "caption": "フィチーノ『生について三巻』1560年リヨン、ギヨーム・ルイエ版の扉",
+  "credit": "1560年リヨン版（Internet Archive Googleスキャン）",
+  "file": "ficino-de-vita.jpg",
+  "license": "Public domain",
+  "source_url": ""
+ },
  "fleeson-laos-folk-lore": {
   "caption": "ラオスの少女たち",
   "credit": "W. A. Briggs (photographer); Katherine Neville Fleeson (author)",
@@ -636,12 +671,26 @@
   "license": "Public domain (1899 publication; Project Gutenberg)",
   "source_url": "https://www.gutenberg.org/ebooks/35564"
  },
+ "fludd-utriusque-cosmi-historia": {
+  "caption": "巻頭図版「自然全体の鏡と技術の像（Integrae Naturae Speculum Artisque imago）」。最上部の雲の中に神名（テトラグラマトン）、そこから伸びる手が鎖で天球の上に立つ乙女「自然」の右手をつなぎ、自然は左手の鎖で足元の猿「技術」をつなぐ。外側から天使の環、恒星天、七惑星の天球、火と空気の元素圏、その内側に動物・植物・鉱物の領域と人間の技術（自由学芸ほか）が描かれている（ロバート・フラッド『両宇宙誌』第1巻、オッペンハイム、1617年、ゲッティ研究所所蔵本、Internet Archive、パブリック・ドメイン）",
+  "credit": "Robert Fludd, Utriusque Cosmi Historia (1617), Getty Research Institute copy via Internet Archive",
+  "file": "fludd-utriusque-cosmi-historia.jpg",
+  "license": "Public domain",
+  "source_url": "https://archive.org/details/utriusquecosmima01flud"
+ },
  "fontenelle-histoire-des-oracles": {
   "caption": "フォントネルの肖像（イアサント・リゴー原画）",
   "credit": "Hyacinthe Rigaud",
   "file": "fontenelle-histoire-des-oracles.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Bernard_de_Fontenelle,_PA01940.jpg"
+ },
+ "fonvizin-brigadir": {
+  "caption": "デーニス・フォンヴィージン肖像",
+  "credit": "O.V. Martynenko",
+  "file": "fonvizin-brigadir.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:DenisFonvizin2.jpg"
  },
  "fortune-love-marriage": {
   "caption": "月と青衣の女王、太陽と赤衣の王（錬金術の二原理）",
@@ -1637,6 +1686,13 @@
   "license": "CC0",
   "source_url": "https://clevelandart.org/art/1924.432.50"
  },
+ "liliuokalani-hawaiis-story": {
+  "caption": "1898年版の口絵に収められたハワイ王国最後の君主リリウオカラニ女王の公式肖像",
+  "credit": "Hawaii's Story by Hawaii's Queen, Liliuokalani (1898)",
+  "file": "liliuokalani-hawaiis-story.jpg",
+  "license": "Public domain",
+  "source_url": "https://archive.org/details/hawaiisstorybyh00lili"
+ },
  "lobato-menina-narizinho": {
   "caption": "ロバート『つんと上向いた鼻の女の子』 表紙（原稿フォルダの元画像：lobato-menina-narizinho/images/cover-front.jpg）",
   "credit": "Monteiro Lobato / Voltolino画",
@@ -1938,6 +1994,13 @@
   "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、申請不要、出典明示推奨（2026-12-23確認）。原典PD",
   "source_url": "https://www.digital.archives.go.jp/item/742065"
  },
+ "nakuina-hawaii-its-people-legends": {
+  "caption": "1904年初版の表紙",
+  "credit": "Hawaii, Its People, Their Legends (1904)",
+  "file": "nakuina-hawaii-its-people-legends.jpg",
+  "license": "Public domain",
+  "source_url": "https://archive.org/details/hawaiiitspeoplet00nakuiala"
+ },
  "naniwa-kyuchi-ko": {
   "caption": "若山棐の序の初め。底本3コマの左の丁。国立公文書館所蔵。（原稿フォルダの図版画像）",
   "credit": "国立公文書館 内閣文庫『摂津徴』 218-0038-0042",
@@ -2084,6 +2147,13 @@
   "file": "palaephatus-de-incredibilibus.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Terracotta_threatening_centaur_Staatliche_Antikensammlungen.jpg"
+ },
+ "pamphilus-de-amore": {
+  "caption": "『パンフィルス――愛について』インキュナブラ（1480〜1484年頃、サラゴサ刊）",
+  "credit": "Paulo Hurus & Johannes Planck",
+  "file": "pamphilus-de-amore.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pamphilus.jpg"
  },
  "paracelsus-aurora": {
   "caption": "パラケルスス（1666年銅版画）",
@@ -2358,6 +2428,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Nagarjuna_Conqueror_of_the_Serpent.jpg"
  },
+ "saicho-rokuten-koshiki": {
+  "caption": "『六天講式』巻頭および第一式「大黒天神式」冒頭。『伝教大師全集』第4巻、329頁",
+  "credit": "『伝教大師全集』第4巻（NDLデジタルコレクション）",
+  "file": "saicho-rokuten-koshiki.jpg",
+  "license": "PDM",
+  "source_url": "https://dl.ndl.go.jp/pid/1920949"
+ },
  "saisei-kiko-kiso": {
   "caption": "日記の初め。底本1コマの左の丁。国立公文書館所蔵。（原稿フォルダの図版画像）",
   "credit": "国立公文書館 内閣文庫『摂津徴』",
@@ -2518,6 +2595,13 @@
   "file": "setsuyo-ochiboshu.jpg",
   "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
   "source_url": "https://www.digital.archives.go.jp/item/742259"
+ },
+ "shahnameh": {
+  "caption": "玉座のキユーマルス。人々は豹の斑の衣を着て、獣たちもそばにいる。ウォルターズ美術館蔵 W.602 第12葉表（1618〜1619年）",
+  "credit": "Walters Art Museum W.602, fol. 12a",
+  "file": "shahnameh.jpg",
+  "license": "CC0",
+  "source_url": "https://art.thewalters.org/object/W.602/"
  },
  "shakushi-nijushiko": {
   "caption": "釈氏二十四孝（原稿フォルダのヘッダー画像：shakushi-nijushiko/shakushi-nijushiko-header.jpg）",
@@ -3337,5 +3421,12 @@
   "file": "zenkoji-nyorai-ryakuengi.jpg",
   "license": "free-license（京都大学貴重資料デジタルアーカイブ二次利用自由）",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00009255"
+ },
+ "zohar": {
+  "caption": "『ゾーハル』初版の扉。ねじれた円柱の門のなかに書名「ספר הזהר」と、印刷地「マントヴァにて」の文字がある（原稿フォルダの図版画像）",
+  "credit": "アメリカ議会図書館蔵（Wikimedia Commons「Zohar.png」）",
+  "file": "zohar.png",
+  "license": "パブリックドメイン",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Zohar.png"
  }
 }
