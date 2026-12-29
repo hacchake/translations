@@ -377,6 +377,13 @@
   "license": "CC0",
   "source_url": "https://clevelandart.org/art/1985.186"
  },
+ "claudian-de-raptu-proserpinae": {
+  "caption": "ピーテル・パウル・ルーベンス「プロセルピナの略奪」（プティ・パレ蔵）",
+  "credit": "Peter Paul Rubens",
+  "file": "claudian-de-raptu-proserpinae.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Abduction_of_Proserpina_(Petit_Palais).jpg"
+ },
  "conon-narrations": {
   "caption": "総主教フォティオス（マドリード・スキュリツェス写本の細密画）",
   "credit": "Madrid Skylitzes",
@@ -642,6 +649,13 @@
   "file": "fontenelle-histoire-des-oracles.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Bernard_de_Fontenelle,_PA01940.jpg"
+ },
+ "fonvizin-brigadir": {
+  "caption": "デーニス・フォンヴィージン肖像",
+  "credit": "O.V. Martynenko",
+  "file": "fonvizin-brigadir.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:DenisFonvizin2.jpg"
  },
  "fortune-love-marriage": {
   "caption": "月と青衣の女王、太陽と赤衣の王（錬金術の二原理）",
@@ -2085,6 +2099,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Terracotta_threatening_centaur_Staatliche_Antikensammlungen.jpg"
  },
+ "pamphilus-de-amore": {
+  "caption": "『パンフィルス――愛について』インキュナブラ（1480〜1484年頃、サラゴサ刊）",
+  "credit": "Paulo Hurus & Johannes Planck",
+  "file": "pamphilus-de-amore.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pamphilus.jpg"
+ },
  "paracelsus-aurora": {
   "caption": "パラケルスス（1666年銅版画）",
   "credit": "Wellcome Collection",
@@ -2357,6 +2378,13 @@
   "file": "ryuju-gomyoron.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Nagarjuna_Conqueror_of_the_Serpent.jpg"
+ },
+ "saicho-rokuten-koshiki": {
+  "caption": "『六天講式』巻頭および第一式「大黒天神式」冒頭。『伝教大師全集』第4巻、329頁",
+  "credit": "『伝教大師全集』第4巻（NDLデジタルコレクション）",
+  "file": "saicho-rokuten-koshiki.jpg",
+  "license": "PDM",
+  "source_url": "https://dl.ndl.go.jp/pid/1920949"
  },
  "saisei-kiko-kiso": {
   "caption": "日記の初め。底本1コマの左の丁。国立公文書館所蔵。（原稿フォルダの図版画像）",
