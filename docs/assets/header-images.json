@@ -3379,5 +3379,12 @@
   "file": "zenkoji-nyorai-ryakuengi.jpg",
   "license": "free-license（京都大学貴重資料デジタルアーカイブ二次利用自由）",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00009255"
+ },
+ "zohar": {
+  "caption": "『ゾーハル』初版の扉。ねじれた円柱の門のなかに書名「ספר הזהר」と、印刷地「マントヴァにて」の文字がある（原稿フォルダの図版画像）",
+  "credit": "アメリカ議会図書館蔵（Wikimedia Commons「Zohar.png」）",
+  "file": "zohar.png",
+  "license": "パブリックドメイン",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Zohar.png"
  }
 }
