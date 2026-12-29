@@ -174,6 +174,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:En_gammeldags_Juleaften.jpg"
  },
+ "ashtavakra-gita": {
+  "caption": "聖仙アシュターヴァクラ。19世紀前半、インド（パトナ？）の水彩画。大英博物館蔵",
+  "credit": "大英博物館（Wikimedia Commons）",
+  "file": "ashtavakra-gita.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/"
+ },
  "augustine-adversus-judaeos": {
   "caption": "書斎の聖アウグスティヌス",
   "credit": "Philippe de Champaigne",
@@ -398,6 +405,13 @@
   "license": "Public domain",
   "source_url": "https://github.com/hacchake/translations/tree/main/coppee-sabots-petit-wolff"
  },
+ "corpus-hermeticum": {
+  "caption": "ヘルメス・メルクリウス・トリスメギストス。シエナ大聖堂の床の大理石象嵌（1488年）",
+  "credit": "R. H. Hobart Cust『The Pavement Masters of Siena』（1901年）",
+  "file": "corpus-hermeticum.png",
+  "license": "Public domain",
+  "source_url": ""
+ },
  "cosmic-consciousness": {
   "caption": "渦巻銀河NGC 4414（ハッブル宇宙望遠鏡撮影）",
   "credit": "The Hubble Heritage Team (AURA/STScI/NASA)",
@@ -524,6 +538,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg"
  },
+ "dee-monas-hieroglyphica": {
+  "caption": "『モナス・ヒエログリフィカ』1564年アントワープ初版の扉",
+  "credit": "ウェルカム・コレクション所蔵本（Internet Archive b33350838）",
+  "file": "dee-monas-hieroglyphica.jpg",
+  "license": "Public Domain Mark",
+  "source_url": "https://archive.org/details/b33350838"
+ },
  "deledda-dono-natale": {
   "caption": "グラツィア・デレッダの肖像（プリニオ・ノメリーニ、1914年）",
   "credit": "Plinio Nomellini",
@@ -635,6 +656,13 @@
   "file": "farr-enochian-experiments.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Enochian_letters_(1583_manuscript).png"
+ },
+ "ficino-de-vita": {
+  "caption": "フィチーノ『生について三巻』1560年リヨン、ギヨーム・ルイエ版の扉",
+  "credit": "1560年リヨン版（Internet Archive Googleスキャン）",
+  "file": "ficino-de-vita.jpg",
+  "license": "Public domain",
+  "source_url": ""
  },
  "fleeson-laos-folk-lore": {
   "caption": "ラオスの少女たち",
