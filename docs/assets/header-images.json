@@ -2561,6 +2561,13 @@
   "license": "国立公文書館デジタルアーカイブ：複製・改変・再配布自由、出典明示推奨",
   "source_url": "https://www.digital.archives.go.jp/item/742259"
  },
+ "shahnameh": {
+  "caption": "玉座のキユーマルス。人々は豹の斑の衣を着て、獣たちもそばにいる。ウォルターズ美術館蔵 W.602 第12葉表（1618〜1619年）",
+  "credit": "Walters Art Museum W.602, fol. 12a",
+  "file": "shahnameh.jpg",
+  "license": "CC0",
+  "source_url": "https://art.thewalters.org/object/W.602/"
+ },
  "shakushi-nijushiko": {
   "caption": "釈氏二十四孝（原稿フォルダのヘッダー画像：shakushi-nijushiko/shakushi-nijushiko-header.jpg）",
   "credit": "京都大学貴重資料デジタルアーカイブ（大惣本 RB00036538・全30コマ・画像のみ・free-license）",
