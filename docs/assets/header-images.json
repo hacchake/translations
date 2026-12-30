@@ -265,6 +265,13 @@
   "license": "PDM",
   "source_url": "https://github.com/hacchake/translations/tree/main/bennett-wisdom-aryas"
  },
+ "bicchu-shi-kibitsu-engi": {
+  "caption": "吉備津宮神人装束古図「前之圖・後之圖」（『備中誌』賀陽郡巻之九）",
+  "credit": "国立国会図書館デジタルコレクション",
+  "file": "bicchu-shi-kibitsu-engi.jpg",
+  "license": "Public domain",
+  "source_url": "https://dl.ndl.go.jp/pid/766275"
+ },
  "boas-folk-lore-eskimo": {
   "caption": "1864年刊『Life with the Esquimaux』の雪原とイグルーの図版",
   "credit": "Charles Francis Hall",
@@ -2964,6 +2971,13 @@
   "license": "自由利用（free-license）",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00008940"
  },
+ "shui-ojo-den": {
+  "caption": "底本『大日本仏教全書』第107巻の扉",
+  "credit": "国立国会図書館デジタルコレクション",
+  "file": "shui-ojo-den.jpg",
+  "license": "Public domain",
+  "source_url": "https://dl.ndl.go.jp/pid/952811"
+ },
  "shunju-shanichi-shogi": {
   "caption": "陰陽道ゆかりの京都・晴明神社",
   "credit": "Hyppolyte de Saint-Rambert",
@@ -3579,5 +3593,12 @@
   "file": "zohar.png",
   "license": "パブリックドメイン",
   "source_url": "https://commons.wikimedia.org/wiki/File:Zohar.png"
+ },
+ "zoku-honcho-ojo-den": {
+  "caption": "『日本往生全伝』第2冊『続本朝往生伝』表紙・題簽（明治15年永田文昌堂刊）",
+  "credit": "国立国会図書館デジタルコレクション",
+  "file": "zoku-honcho-ojo-den.jpg",
+  "license": "Public domain",
+  "source_url": "https://dl.ndl.go.jp/pid/822292"
  }
 }
