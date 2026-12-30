@@ -1,0 +1,326 @@
+# 作業メモ：パーマー・コックス『ブラウニーたちの本』（cox-brownies-their-book）
+
+## 基本情報
+- work_id: `cox-brownies-their-book`
+- owner: `antigravity`
+- モデル・effort: `Antigravity Gemini Neon (Medium)`
+- 作業日: 2026-12-30
+- 予約前状態: `status=candidate`, `owner` 空（`articles.csv` 掲載なし）
+
+## 底本・権利表示・確認URL
+- 原書: Palmer Cox, *The Brownies: Their Book*（初版1887年、The Century Co., New York）
+- 底本: Project Gutenberg eBook 32210番（Internet Archive 提供の Appleton-Century-Crofts, Inc. 後刷り版画像に基づく公開電子テキストおよび全図版。奥付表記: Copyright 1887, by The Century Co. / Copyright renewed, 1915, by The Century Co.）
+- 確認URL（2026-12-30 実際にアクセス確認）:
+  - https://www.gutenberg.org/ebooks/32210
+  - https://www.gutenberg.org/files/32210/32210-h/32210-h.htm
+  - https://www.gutenberg.org/files/32210/32210-h/images/
+  - https://www.gutenberg.org/cache/epub/32210/pg32210.txt
+- 権利表示: Project Gutenberg 上で `Public domain in the USA.` と明記。著者・画家 Palmer Cox（1840–1924）は1924年没で日本法上も著作権保護期間満了済み。本文・図版とも日米パブリックドメインであることを確認。
+
+## 商業既訳の確認範囲
+- 確認日: 2026-12-30
+- 確認手段: 国立国会図書館サーチ（NDLサーチ）、CiNii Research、一般Web検索（「ブラウニーたちの本」「The Brownies: Their Book」「パーマー・コックス」等）。
+- 結果: 上記確認範囲において、日本国内で商業出版された日本語完訳は確認できなかった（確認範囲の記録であり、不存在を断定するものではない）。
+
+## 旧ルールファイルとの衝突記録
+- リポジトリ内の旧 `GEMINI.md`（owner=`neon` 指定）および旧 `CLAUDE.md` / `ledger/FORMAT.md` の一部規則は、2026-12-28 全AI共通フォーマット（今回のプロンプト）と衝突する。
+- 衝突箇所（owner=`antigravity`、題名1行目`#`なし、現代語訳の読み下し禁止、`### 深掘り1`〜`### 深掘り5` 書き切り、図版キャプション `（図版：…｜file: figXXX.png）` 形式、訳者クレジット1文、1回上限29万字未満）はすべて今回のプロンプトに従い、旧ルールファイル自体は書き換えていない。
+
+## 話数・構成と底本処理方針
+- 実数: 前付け（表紙・扉・著作権表示・序文・目次）1単位 ＋ 本文24編（第1編〜第24編、第24編末尾に `THE END` および裏表紙含む）＝ **全25単位**。目録（CONTENTS）の24編と本文24編は題名・順序とも完全一致（食い違い0件）。
+- ページ表示方針: 電子テキスト底本のため、底本HTMLの `pagenum` 表記に従い `〔p.ix〕`〜`〔p.144〕` 形式で原文中に示した。
+- 飾り頭文字・画像内詩行の復元: 底本HTMLで画像化されていた飾り頭文字13箇所（`<img>` 9点およびCSS背景挿絵4点）の行頭1文字、ならびに第14編冒頭の画像内詩行2行（`i078a.png` の `alt` 属性に収録）を原文へ復元した。
+- 底本HTMLのOCR由来誤植・2段組分割箇所（第7編 p.36-37、第8編 p.47-48、第11編 p.66、第16編の2段組、第17編の `Sortie`→`Some`、第18編の `Tip`→`Up`）は、原文欄では底本どおり保持しつつ、日本語訳では文脈に即して正確に完訳した。
+- 照合用資料: Project Gutenberg の同一書プレーンテキスト版 `pg32210.txt` をテキスト確認に参照したのみ。他書の注記・訳文は一切転載していない。
+
+## 判読不確か・欠落一覧
+- `〔判読不確か〕`: 0件
+- `〔欠落〕`: 0件
+
+## 投稿単位ゲート表
+- 本数: 1本（`cox-brownies-their-book-note.md`）
+- 原稿合計字数: 168,573字（平均 168,573字／本）
+- 翻刻（原文）テキスト字数: 90,463字（`cox-brownies-their-book-transcription.txt`）
+- 判定: 1本・29万字未満（168,573字）につき投稿単位ゲート通過。
+
+## 3段階チェック結果（実行後に実測値を確認・更新）
+- チェック用スクリプト: `cox-brownies-their-book/check_manuscript.py`
+- 混入サンプル自己テスト: 13/13パターン検出（PASS）
+- 第1段階: 題名1行目#なし（OK）／必須見出し全揃い（欠落0）／単位見出し `### 原文`・`### 日本語訳`・`### 解説` 各25（全25単位一致・第1〜24編連番欠け重複逆転なし）／目録と本文対応（24/24一致）／訳・原文比最小0.47（極端な短訳0件）／解説267〜337字／`〔判読不確か〕`0件・`〔欠落〕`0件／混入0件／読み下し残存0件／括弧対応全5種差分0（`（）`705対・`「」`226対・`『』`26対・`〔〕`174対・`()`1対）／クレジット1文一致・hacchake記載・末尾ハッシュタグ5個（モデル名なし）
+- 第2段階: `-transcription.txt` と原稿内 `### 原文` 25単位差分0／図版三点照合（原稿キャプション269＝作業メモ対応表269＝`images/`実ファイル269、順序・ファイル名完全一致、全269点Pillow開読OK）／書誌は実際に開いたURL・確認範囲のみ記載
+- 第3段階: 投稿単位ゲート通過（1本・168,573字・平均168,573字・29万字未満）／フォルダ構成正常／冒頭と末尾を開いて目視確認済み
+- 自己点検8点: ①〜⑧すべてPASS（`OVERALL STATUS: ALL PASS`）
+
+## 図版対応表（全269点・収録269点／候補269点・未収録0点）
+- 構成内訳: HTML `<img>` 要素 217点 ＋ CSS `background-image` 挿絵 52点 ＝ 合計269点（`https://www.gutenberg.org/files/32210/32210-h/images/` ディレクトリ内全269ファイルと過不足なく一致）。
+- 権利条件: 全点パブリックドメイン（PD）確認済み。未収録0点。
+
+- fig001.jpg | 前付け（表紙） | images/cover.jpg（img・473x600） | https://www.gutenberg.org/files/32210/32210-h/images/cover.jpg | 『ブラウニーたちの本』表紙。大勢のブラウニーたちが賑やかに集う装丁画（底本表紙）
+- fig002.png | 前付け（扉・蔵書票欄） | images/nameplate.png（img・500x413） | https://www.gutenberg.org/files/32210/32210-h/images/nameplate.png | 蔵書票・所有者記入欄の装飾枠。ブラウニーたちが囲む扉絵（底本扉・蔵書票欄）
+- fig003.png | 前付け（タイトルページ（出版社紋章）） | images/emblem.png（img・69x79） | https://www.gutenberg.org/files/32210/32210-h/images/emblem.png | 出版社ザ・センチュリー社／アプルトン＝センチュリー＝クロフツ社の紋章カット（底本タイトルページ（出版社紋章））
+- fig004.png | 前付け（序文ページ） | images/brownie_is.png（css:def・500x202） | https://www.gutenberg.org/files/32210/32210-h/images/brownie_is.png | 序文を囲む装飾カット。ブラウニーの定義文の周囲に描かれた小人たち（底本序文ページ）
+- fig005.png | 前付け（目次p.ix） | images/content1a.png（img・62x100） | https://www.gutenberg.org/files/32210/32210-h/images/content1a.png | 目次カット1。黒板を抱えるブラウニー（底本目次p.ix）
+- fig006.png | 前付け（目次p.ix） | images/content1b.png（img・67x75） | https://www.gutenberg.org/files/32210/32210-h/images/content1b.png | 目次カット2。手綱を握るブラウニー（底本目次p.ix）
+- fig007.png | 前付け（目次p.ix） | images/content1c.png（img・100x125） | https://www.gutenberg.org/files/32210/32210-h/images/content1c.png | 目次カット3。スケートで滑るブラウニー（底本目次p.ix）
+- fig008.png | 前付け（目次p.ix） | images/content1d.png（img・90x110） | https://www.gutenberg.org/files/32210/32210-h/images/content1d.png | 目次カット4。自転車に乗るブラウニー（底本目次p.ix）
+- fig009.png | 前付け（目次p.ix） | images/content1e.png（img・74x115） | https://www.gutenberg.org/files/32210/32210-h/images/content1e.png | 目次カット5。佇むブラウニー（底本目次p.ix）
+- fig010.png | 前付け（目次p.ix） | images/content1f.png（img・75x103） | https://www.gutenberg.org/files/32210/32210-h/images/content1f.png | 目次カット6。野菜を引き抜くブラウニー（底本目次p.ix）
+- fig011.png | 前付け（目次p.x） | images/content2a.png（img・74x110） | https://www.gutenberg.org/files/32210/32210-h/images/content2a.png | 目次カット7。棍棒を手にしたブラウニー（底本目次p.x）
+- fig012.png | 前付け（目次p.x） | images/content2b.png（img・66x93） | https://www.gutenberg.org/files/32210/32210-h/images/content2b.png | 目次カット8。ごちそうを頬張るブラウニー（底本目次p.x）
+- fig013.png | 前付け（目次p.x） | images/content2c.png（img・80x103） | https://www.gutenberg.org/files/32210/32210-h/images/content2c.png | 目次カット9。トボガンそりで滑るブラウニー（底本目次p.x）
+- fig014.png | 前付け（目次p.x） | images/content2d.png（img・77x100） | https://www.gutenberg.org/files/32210/32210-h/images/content2d.png | 目次カット10。ロープにしがみつくブラウニー（底本目次p.x）
+- fig015.png | 前付け（目次p.x） | images/content2e.png（img・81x98） | https://www.gutenberg.org/files/32210/32210-h/images/content2e.png | 目次カット11。櫂を持つブラウニー（底本目次p.x）
+- fig016.png | 前付け（目次p.x） | images/content2f.png（img・75x113） | https://www.gutenberg.org/files/32210/32210-h/images/content2f.png | 目次カット12。蛇と向き合うブラウニー（底本目次p.x）
+- fig017.png | 前付け（目次p.x） | images/content2g.png（img・69x80） | https://www.gutenberg.org/files/32210/32210-h/images/content2g.png | 目次カット13。輪くぐりをするブラウニー（底本目次p.x）
+- fig018.png | 前付け（目次p.x） | images/content2h-1.png（img・79x100） | https://www.gutenberg.org/files/32210/32210-h/images/content2h-1.png | 目次カット14。ボールを受け止めようとするブラウニー（底本目次p.x）
+- fig019.png | 前付け（目次p.x） | images/content2h-2.png（img・19x82） | https://www.gutenberg.org/files/32210/32210-h/images/content2h-2.png | 目次カット15。飛び来るボールのカット（底本目次p.x）
+- fig020.png | 前付け（目次p.x） | images/content2i.png（img・61x80） | https://www.gutenberg.org/files/32210/32210-h/images/content2i.png | 目次カット16。ミツバチに囲まれるブラウニー（底本目次p.x）
+- fig021.png | 前付け（目次p.x） | images/content2j.png（img・71x114） | https://www.gutenberg.org/files/32210/32210-h/images/content2j.png | 目次カット17。ローラースケートで滑るブラウニー（底本目次p.x）
+- fig022.png | 前付け（目次p.xi） | images/content3a.png（img・90x121） | https://www.gutenberg.org/files/32210/32210-h/images/content3a.png | 目次カット18。海辺に立つブラウニー（底本目次p.xi）
+- fig023.png | 前付け（目次p.xi） | images/content3b.png（img・76x111） | https://www.gutenberg.org/files/32210/32210-h/images/content3b.png | 目次カット19。毛糸玉を抱えるブラウニー（底本目次p.xi）
+- fig024.png | 前付け（目次p.xi） | images/content3c.png（img・80x110） | https://www.gutenberg.org/files/32210/32210-h/images/content3c.png | 目次カット20。船の手すりにつかまるブラウニー（底本目次p.xi）
+- fig025.png | 前付け（目次p.xi） | images/content3d.png（img・79x110） | https://www.gutenberg.org/files/32210/32210-h/images/content3d.png | 目次カット21。大きな鳥に運ばれるブラウニー（底本目次p.xi）
+- fig026.png | 前付け（目次p.xi） | images/content3e.png（img・77x102） | https://www.gutenberg.org/files/32210/32210-h/images/content3e.png | 目次カット22。指揮棒を振るブラウニー（底本目次p.xi）
+- fig027.png | 前付け（目次p.xi） | images/content3f.png（img・81x108） | https://www.gutenberg.org/files/32210/32210-h/images/content3f.png | 目次カット23。冬の装いのブラウニー（底本目次p.xi）
+- fig028.png | 前付け（目次p.xi） | images/content3g.png（img・76x113） | https://www.gutenberg.org/files/32210/32210-h/images/content3g.png | 目次カット24。花火を打ち上げるブラウニー（底本目次p.xi）
+- fig029.png | 前付け（目次p.xi） | images/content3h.png（img・80x103） | https://www.gutenberg.org/files/32210/32210-h/images/content3h.png | 目次カット25。子どもと並ぶブラウニー（底本目次p.xi）
+- fig030.png | 前付け（p.1） | images/i001a.png（img・440x142） | https://www.gutenberg.org/files/32210/32210-h/images/i001a.png | 第1編冒頭への導入カット。学校めがけて駆けていくブラウニーたちの群れ（底本p.1）
+- fig031.png | 第1編（p.1） | images/i001b-initial.png（img・162x147） | https://www.gutenberg.org/files/32210/32210-h/images/i001b-initial.png | 飾り頭文字Aのまわりに集まるブラウニーたち（底本p.1）
+- fig032.png | 第1編（p.1） | images/i001c.png（img・204x191） | https://www.gutenberg.org/files/32210/32210-h/images/i001c.png | ピアノの前で遊ぶブラウニーたち（底本p.1）
+- fig033.png | 第1編（p.1） | images/i001d.png（img・173x142） | https://www.gutenberg.org/files/32210/32210-h/images/i001d.png | 黒板に文字を書くブラウニー（底本p.1）
+- fig034.png | 第1編（p.2） | images/i002.png（img・510x573） | https://www.gutenberg.org/files/32210/32210-h/images/i002.png | 田舎の校舎の庭先をのぞき見るブラウニーたち（底本p.2）
+- fig035.png | 第1編（p.3） | images/i003a.png（img・600x159） | https://www.gutenberg.org/files/32210/32210-h/images/i003a.png | 教室へ忍び込む様子と韻文をあしらった装飾帯（底本p.3）
+- fig036.png | 第1編（p.3） | images/i003b.png（img・131x145） | https://www.gutenberg.org/files/32210/32210-h/images/i003b.png | 相手を指さして言い合うブラウニー（底本p.3）
+- fig037.png | 第1編（p.3） | images/i003c.png（img・145x362） | https://www.gutenberg.org/files/32210/32210-h/images/i003c.png | 腰掛けに乗って黒板に書き込むブラウニー（底本p.3）
+- fig038.png | 第1編（p.3） | images/i003d.png（img・85x146） | https://www.gutenberg.org/files/32210/32210-h/images/i003d.png | 自分を指さして先生役を名乗り出るブラウニー（底本p.3）
+- fig039.png | 第1編（p.4） | images/i004a.png（css:globe1・598x138） | https://www.gutenberg.org/files/32210/32210-h/images/i004a.png | 地球儀の場面を彩る上部装飾（底本p.4）
+- fig040.png | 第1編（p.4） | images/i004.png（css:globe・598x709） | https://www.gutenberg.org/files/32210/32210-h/images/i004.png | 大きな地球儀を取り囲んで回すブラウニーたち（底本p.4）
+- fig041.png | 第1編（p.5） | images/i005a.png（img・215x195） | https://www.gutenberg.org/files/32210/32210-h/images/i005a.png | 地図を広げて見入るブラウニーたち（底本p.5）
+- fig042.png | 第1編（p.5） | images/i005b.png（img・140x145） | https://www.gutenberg.org/files/32210/32210-h/images/i005b.png | 熱心に書き取りをするブラウニー（底本p.5）
+- fig043.png | 第1編（p.5） | images/i005c.png（img・115x152） | https://www.gutenberg.org/files/32210/32210-h/images/i005c.png | 鞭を振るって先生ぶるブラウニー（底本p.5）
+- fig044.png | 第1編（p.5） | images/i005d.png（img・146x164） | https://www.gutenberg.org/files/32210/32210-h/images/i005d.png | 本を開いて読みふけるブラウニー（底本p.5）
+- fig045.png | 第1編（p.6） | images/i006.png（img・510x535） | https://www.gutenberg.org/files/32210/32210-h/images/i006.png | 教室いっぱいに広がって授業ごっこをするブラウニーたち（底本p.6）
+- fig046.png | 第1編（p.7） | images/i007.png（img・510x489） | https://www.gutenberg.org/files/32210/32210-h/images/i007.png | 夜明けに慌てて校舎から飛び出すブラウニーたち（底本p.7）
+- fig047.png | 第1編（p.8） | images/i008a.png（img・99x126） | https://www.gutenberg.org/files/32210/32210-h/images/i008a.png | 次編『遠乗り』へのつなぎとなる小さな挿絵（底本p.8）
+- fig048.png | 第2編（p.8） | images/i008b-o.png（img・272x203） | https://www.gutenberg.org/files/32210/32210-h/images/i008b-o.png | 飾り頭文字Oのまわりに集まるブラウニーたち（底本p.8）
+- fig049.png | 第2編（p.8） | images/i008c.png（img・114x173） | https://www.gutenberg.org/files/32210/32210-h/images/i008c.png | 厩の戸の隙間から中をのぞき込むブラウニー（底本p.8）
+- fig050.png | 第2編（p.8） | images/i008d.png（img・174x152） | https://www.gutenberg.org/files/32210/32210-h/images/i008d.png | 馬具を興味深そうに検分するブラウニーたち（底本p.8）
+- fig051.png | 第2編（p.9） | images/i009a.png（img・251x121） | https://www.gutenberg.org/files/32210/32210-h/images/i009a.png | 力を合わせて綱を引くブラウニーたち（底本p.9）
+- fig052.png | 第2編（p.9） | images/i009b.png（img・462x456） | https://www.gutenberg.org/files/32210/32210-h/images/i009b.png | 農家の牝馬に馬具を取りつけるブラウニーたち（底本p.9）
+- fig053.png | 第2編（p.10） | images/i010.png（img・471x454） | https://www.gutenberg.org/files/32210/32210-h/images/i010.png | 牝馬を荷馬車につなぐ大仕事に取り組むブラウニーたち（底本p.10）
+- fig054.png | 第2編（p.11） | images/i011a.png（img・421x135） | https://www.gutenberg.org/files/32210/32210-h/images/i011a.png | 一列に並んで勢いよく駆ける様子（底本p.11）
+- fig055.png | 第2編（p.11） | images/i011b.png（img・218x125） | https://www.gutenberg.org/files/32210/32210-h/images/i011b.png | 荷馬車の後ろにしがみついて引かれるブラウニーたち（底本p.11）
+- fig056.png | 第2編（p.11） | images/i011c.png（img・196x317） | https://www.gutenberg.org/files/32210/32210-h/images/i011c.png | 橋を渡って街道を進むブラウニーたち（底本p.11）
+- fig057.png | 第2編（p.12） | images/i012a.png（img・471x446） | https://www.gutenberg.org/files/32210/32210-h/images/i012a.png | 手綱を操り馬車を走らせるブラウニーの一団（底本p.12）
+- fig058.png | 第2編（p.12） | images/i012b.png（img・242x175） | https://www.gutenberg.org/files/32210/32210-h/images/i012b.png | 走り去る荷馬車を見送るブラウニーたち（底本p.12）
+- fig059.png | 第2編（p.13） | images/i013a.png（img・139x133） | https://www.gutenberg.org/files/32210/32210-h/images/i013a.png | 杭に端綱を急いで巻きつけるブラウニー（底本p.13）
+- fig060.png | 第2編（p.13） | images/i013b.png（img・517x106） | https://www.gutenberg.org/files/32210/32210-h/images/i013b.png | 夜明け前に一目散に逃げ散るブラウニーたち（底本p.13）
+- fig061.png | 第2編（p.13） | images/i013c.png（img・446x173） | https://www.gutenberg.org/files/32210/32210-h/images/i013c.png | 遠乗りを満喫するブラウニーたちの尾絵（底本p.13）
+- fig062.png | 第3編（p.14） | images/i014a-o.png（img・137x181） | https://www.gutenberg.org/files/32210/32210-h/images/i014a-o.png | 飾り頭文字Oに寄り添うブラウニー（底本p.14）
+- fig063.png | 第3編（p.14） | images/i014b.png（css:show・442x550） | https://www.gutenberg.org/files/32210/32210-h/images/i014b.png | 凍った湖で滑る人々を高みから見物するブラウニーたち（底本p.14）
+- fig064.png | 第3編（p.15） | images/i015a.png（img・179x162） | https://www.gutenberg.org/files/32210/32210-h/images/i015a.png | 自分の足を自慢げに見せるブラウニー（底本p.15）
+- fig065.png | 第3編（p.15） | images/i015b.png（img・229x164） | https://www.gutenberg.org/files/32210/32210-h/images/i015b.png | 質屋の乳母車に入って遊ぶブラウニーたち（底本p.15）
+- fig066.png | 第3編（p.15） | images/i015c.png（css:gun・600x358） | https://www.gutenberg.org/files/32210/32210-h/images/i015c.png | 質屋の古い銃や雑多な品々をあしらった挿絵（底本p.15）
+- fig067.png | 第3編（p.15） | images/i015d.png（img・139x82） | https://www.gutenberg.org/files/32210/32210-h/images/i015d.png | 作戦にうなずくブラウニー（底本p.15）
+- fig068.png | 第3編（p.16） | images/i016.png（css:boldly・448x531） | https://www.gutenberg.org/files/32210/32210-h/images/i016.png | 雪原を越えて質屋へ忍び寄るブラウニーたち（底本p.16）
+- fig069.png | 第3編（p.17） | images/i017.png（img・446x523） | https://www.gutenberg.org/files/32210/32210-h/images/i017.png | 質屋からスケート靴を運び出すブラウニーたち（底本p.17）
+- fig070.png | 第3編（p.18） | images/i018a.png（img・123x160） | https://www.gutenberg.org/files/32210/32210-h/images/i018a.png | 氷上で足を宙に跳ね上げて転ぶブラウニー（底本p.18）
+- fig071.png | 第3編（p.18） | images/i018b.png（img・167x159） | https://www.gutenberg.org/files/32210/32210-h/images/i018b.png | スケート靴を返しに夜道を歩くブラウニー（底本p.18）
+- fig072.png | 第4編（p.19） | images/i019a-o.png（img・74x163） | https://www.gutenberg.org/files/32210/32210-h/images/i019a-o.png | 飾り頭文字Oの脇に立つブラウニー（底本p.19）
+- fig073.png | 第4編（p.19） | images/i019b.png（css:bicycle・517x509） | https://www.gutenberg.org/files/32210/32210-h/images/i019b.png | 大通りを行く自転車乗りを崖の上から眺めるブラウニーたち（底本p.19）
+- fig074.png | 第4編（p.20） | images/i020.png（img・361x332） | https://www.gutenberg.org/files/32210/32210-h/images/i020.png | ずらりと並んだ自転車を検分するブラウニーたち（底本p.20）
+- fig075.png | 第4編（p.21） | images/i021.png（css:hill・497x359） | https://www.gutenberg.org/files/32210/32210-h/images/i021.png | 自転車工場を目指して丘を下るブラウニーの一団（底本p.21）
+- fig076.png | 第4編（p.22） | images/i022.png（css:shop・517x559） | https://www.gutenberg.org/files/32210/32210-h/images/i022.png | 自転車工場の作業場で組み立てや塗装に奮闘するブラウニーたち（底本p.22）
+- fig077.png | 第4編（p.24） | images/i024.png（img・515x536） | https://www.gutenberg.org/files/32210/32210-h/images/i024.png | 夜の街道を自転車で疾走するブラウニーたち（底本p.24）
+- fig078.png | 第5編（p.25） | images/i025.png（css:tennis・446x177） | https://www.gutenberg.org/files/32210/32210-h/images/i025.png | ラケットとボールを手にしたブラウニーたちの見出し挿絵（底本p.25）
+- fig079.png | 第5編（p.26） | images/i026.png（css:laugh・511x628） | https://www.gutenberg.org/files/32210/32210-h/images/i026.png | 錠前の掛かった道具小屋を笑いながら開けようとするブラウニーたち（底本p.26）
+- fig080.png | 第5編（p.27） | images/i027.png（img・562x524） | https://www.gutenberg.org/files/32210/32210-h/images/i027.png | 小屋から芝生への小道をネットやラケットを抱えて運ぶブラウニーたち（底本p.27）
+- fig081.png | 第5編（p.28） | images/i028a.png（img・298x80） | https://www.gutenberg.org/files/32210/32210-h/images/i028a.png | ベンチにずらりと並んで試合を見物するブラウニーたち（底本p.28）
+- fig082.png | 第5編（p.28） | images/i028b.png（css:playingball・548x153） | https://www.gutenberg.org/files/32210/32210-h/images/i028b.png | ボールを打ち合うブラウニーたちの横長挿絵（底本p.28）
+- fig083.png | 第5編（p.29） | images/i029.png（img・560x577） | https://www.gutenberg.org/files/32210/32210-h/images/i029.png | 芝生コートに大勢が入り乱れてテニスに興じるブラウニーたち（底本p.29）
+- fig084.png | 第6編（p.30） | images/i030a.png（img・120x159） | https://www.gutenberg.org/files/32210/32210-h/images/i030a.png | 畑の惨状を身振り手振りで説明するブラウニー（底本p.30）
+- fig085.png | 第6編（p.30） | images/i030b.png（css:farm・600x492） | https://www.gutenberg.org/files/32210/32210-h/images/i030b.png | 手入れの行き届かない農家の畑と菜園を見渡すブラウニーたち（底本p.30）
+- fig086.png | 第6編（p.31） | images/i031a.png（img・131x139） | https://www.gutenberg.org/files/32210/32210-h/images/i031a.png | 傷みかけた野菜を突いて確かめるブラウニー（底本p.31）
+- fig087.png | 第6編（p.31） | images/i031b.png（img・182x215） | https://www.gutenberg.org/files/32210/32210-h/images/i031b.png | 熊手を手にしたブラウニー（底本p.31）
+- fig088.png | 第6編（p.31） | images/i031c.png（img・110x130） | https://www.gutenberg.org/files/32210/32210-h/images/i031c.png | さらに熱弁を振るって計画を説くブラウニー（底本p.31）
+- fig089.png | 第6編（p.32） | images/i032.png（img・402x494） | https://www.gutenberg.org/files/32210/32210-h/images/i032.png | 籠・樽・鎌・シャベルを携えて集合するブラウニーたち（底本p.32）
+- fig090.png | 第6編（p.33） | images/i033.png（css:druggist・454x182） | https://www.gutenberg.org/files/32210/32210-h/images/i033.png | 薬屋に忍び込んで丸薬を探すブラウニーたち（底本p.33）
+- fig091.png | 第6編（p.34） | images/i034.png（css:upstairs・500x363） | https://www.gutenberg.org/files/32210/32210-h/images/i034.png | 木の上や屋根辺りから様子をうかがう夜の情景（底本p.34）
+- fig092.png | 第6編（p.34） | images/i034c.png（img・283x255） | https://www.gutenberg.org/files/32210/32210-h/images/i034c.png | 農場の井戸ポンプのまわりで動くブラウニーたち（底本p.34）
+- fig093.png | 第6編（p.35） | images/i035a.png（img・396x485） | https://www.gutenberg.org/files/32210/32210-h/images/i035a.png | カボチャを積んだ一輪車がひっくり返る騒動の場面（底本p.35）
+- fig094.png | 第6編（p.35） | images/i035b.png（img・222x76） | https://www.gutenberg.org/files/32210/32210-h/images/i035b.png | 収穫を終えて満足げなブラウニー（底本p.35）
+- fig095.png | 第6編（p.36） | images/i036a.png（img・181x196） | https://www.gutenberg.org/files/32210/32210-h/images/i036a.png | 物語を締めくくるブラウニーの尾絵（底本p.36）
+- fig096.png | 第7編（p.36） | images/i036b-t.png（img・131x110） | https://www.gutenberg.org/files/32210/32210-h/images/i036b-t.png | 章冒頭の装飾文字「T」のそばに立つブラウニー（底本p.36）
+- fig097.png | 第7編（p.36） | images/i036c.png（img・175x113） | https://www.gutenberg.org/files/32210/32210-h/images/i036c.png | ボクシング・グローブをはめて拳闘の構えをとるブラウニーたち（底本p.36）
+- fig098.png | 第7編（p.37） | images/i037.png（css:lookingin・535x596） | https://www.gutenberg.org/files/32210/32210-h/images/i037.png | 大学の体育館の窓から中をのぞき込むブラウニーたち（底本p.37）
+- fig099.png | 第7編（p.38） | images/i038a.png（img・77x122） | https://www.gutenberg.org/files/32210/32210-h/images/i038a.png | 力試しに挑もうと袖をまくり上げるブラウニー（底本p.38）
+- fig100.png | 第7編（p.38） | images/i038b.png（img・244x177） | https://www.gutenberg.org/files/32210/32210-h/images/i038b.png | 山道でヤギの顎ひげを掴んで投げ飛ばす自慢話の挿絵（底本p.38）
+- fig101.png | 第7編（p.38） | images/i038c.png（img・289x308） | https://www.gutenberg.org/files/32210/32210-h/images/i038c.png | 高い鉄棒の上で軽業を披露するブラウニーたち（底本p.38）
+- fig102.png | 第7編（p.39） | images/i039a.png（img・546x402） | https://www.gutenberg.org/files/32210/32210-h/images/i039a.png | 空中ブランコに次々と飛び移って曲芸を繰り広げるブラウニーたち（底本p.39）
+- fig103.png | 第7編（p.39） | images/i039b.png（img・87x166） | https://www.gutenberg.org/files/32210/32210-h/images/i039b.png | 空中ブランコに逆さまにぶら下がるブラウニー（底本p.39）
+- fig104.png | 第7編（p.40） | images/i040a.png（css:trapeze・613x557） | https://www.gutenberg.org/files/32210/32210-h/images/i040a.png | 空中ブランコと吊り輪で危うい離れ業を演じるブラウニーたち（底本p.40）
+- fig105.png | 第7編（p.40） | images/i040b.png（img・88x108） | https://www.gutenberg.org/files/32210/32210-h/images/i040b.png | 激しい綱引きの末にコートをビリビリに破かれたブラウニー（底本p.40）
+- fig106.png | 第7編（p.41） | images/i041a.png（css:judges・600x688） | https://www.gutenberg.org/files/32210/32210-h/images/i041a.png | 白熱する綱引きと、判定に困って駆け回る審判のブラウニー（底本p.41）
+- fig107.png | 第7編（p.41） | images/i041b.png（img・600x64） | https://www.gutenberg.org/files/32210/32210-h/images/i041b.png | 綱引きのロープで「Brownnie」の文字をかたどった章末飾り（底本p.41）
+- fig108.png | 第7編（p.42） | images/i042a.png（img・460x123） | https://www.gutenberg.org/files/32210/32210-h/images/i042a.png | 次章『ブラウニーたちの大宴会』の章題飾り（底本p.42）
+- fig109.png | 第8編（p.42） | images/i042b-i.png（img・53x102） | https://www.gutenberg.org/files/32210/32210-h/images/i042b-i.png | 章冒頭の装飾文字「I」とブラウニー（底本p.42）
+- fig110.png | 第8編（p.42） | images/i042c.png（img・104x132） | https://www.gutenberg.org/files/32210/32210-h/images/i042c.png | プディング作りの計画を熱心に語るブラウニー（底本p.42）
+- fig111.png | 第8編（p.42） | images/i042d.png（img・156x134） | https://www.gutenberg.org/files/32210/32210-h/images/i042d.png | 大釜の下の熾火に息を吹きかけて火をおこすブラウニーたち（底本p.42）
+- fig112.png | 第8編（p.43） | images/i043a.png（css:window・556x263） | https://www.gutenberg.org/files/32210/32210-h/images/i043a.png | 製粉所の割れた窓から次々と忍び込むブラウニーたち（底本p.43）
+- fig113.png | 第8編（p.43） | images/i043b.png（img・129x317） | https://www.gutenberg.org/files/32210/32210-h/images/i043b.png | 柵の支柱のそばに佇み様子をうかがうブラウニー（底本p.43）
+- fig114.png | 第8編（p.44） | images/i044.png（img・465x488） | https://www.gutenberg.org/files/32210/32210-h/images/i044.png | 小麦粉や卵、干し果物を担いで隊列を組み森へ戻るブラウニーたち（底本p.44）
+- fig115.png | 第8編（p.45） | images/i045a.png（img・373x126） | https://www.gutenberg.org/files/32210/32210-h/images/i045a.png | 大きな小麦粉の袋を力を合わせて運ぶブラウニーたち（底本p.45）
+- fig116.png | 第8編（p.45） | images/i045b.png（css:stick・565x344） | https://www.gutenberg.org/files/32210/32210-h/images/i045b.png | シーツで包んだ巨大なプディングを棒で押し上げるブラウニーたち（底本p.45）
+- fig117.png | 第8編（p.46） | images/i046a.png（img・455x477） | https://www.gutenberg.org/files/32210/32210-h/images/i046a.png | 大釜の縁を越えて巨大なプディングの袋を引き上げるブラウニーたち（底本p.46）
+- fig118.png | 第8編（p.46） | images/i046b.png（img・221x158） | https://www.gutenberg.org/files/32210/32210-h/images/i046b.png | 袋からこぼれ落ちそうになる中身をあわてて支えるブラウニーたち（底本p.46）
+- fig119.png | 第8編（p.47） | images/i047a.png（img・182x123） | https://www.gutenberg.org/files/32210/32210-h/images/i047a.png | 大石の上のごちそうを囲んで群がるブラウニーたち（底本p.47）
+- fig120.png | 第8編（p.47） | images/i047b.png（img・175x119） | https://www.gutenberg.org/files/32210/32210-h/images/i047b.png | 腰を下ろして夢中でプディングを頬張るブラウニーたち（底本p.47）
+- fig121.png | 第8編（p.47） | images/i047c.png（img・126x126） | https://www.gutenberg.org/files/32210/32210-h/images/i047c.png | 食べ過ぎて満腹のお腹を抱え込むブラウニー（底本p.47）
+- fig122.png | 第8編（p.48） | images/i048.png（css:toboggan・627x733） | https://www.gutenberg.org/files/32210/32210-h/images/i048.png | 次章『トボガン滑りをするブラウニーたち』の見出し図版（底本p.48）
+- fig123.png | 第9編（p.49） | images/i049a.png（img・169x198） | https://www.gutenberg.org/files/32210/32210-h/images/i049a.png | トボガンが売られている町の方角を指さして話すブラウニー（底本p.49）
+- fig124.png | 第9編（p.49） | images/i049b.png（img・275x649） | https://www.gutenberg.org/files/32210/32210-h/images/i049b.png | 材木置き場の高い塀を次々とよじ登るブラウニーたち（底本p.49）
+- fig125.png | 第9編（p.50） | images/i050.png（css:run・583x735） | https://www.gutenberg.org/files/32210/32210-h/images/i050.png | 強風の中、選んだ木材をかついで駆け運ぶブラウニーたち（底本p.50）
+- fig126.png | 第9編（p.51） | images/i051a.png（css:tob1・571x163） | https://www.gutenberg.org/files/32210/32210-h/images/i051a.png | 木板を曲げてトボガンの先端を反り上げる作業の様子（底本p.51）
+- fig127.png | 第9編（p.51） | images/i051b.png（img・300x308） | https://www.gutenberg.org/files/32210/32210-h/images/i051b.png | 完成したトボガンを点検し乗り込むブラウニーたち（底本p.51）
+- fig128.png | 第9編（p.51） | images/i051c.png（css:tob2・567x259） | https://www.gutenberg.org/files/32210/32210-h/images/i051c.png | 両端が反り上がった工夫たっぷりのトボガンの図（底本p.51）
+- fig129.png | 第9編（p.52） | images/i052.png（img・504x502） | https://www.gutenberg.org/files/32210/32210-h/images/i052.png | 急斜面を猛スピードで滑り下りるブラウニーたちの行列（底本p.52）
+- fig130.png | 第9編（p.53） | images/i053.png（css:ride・600x402） | https://www.gutenberg.org/files/32210/32210-h/images/i053.png | 雪煙を上げ、柵や門を突き破って平原へ飛び出すトボガン滑走（底本p.53）
+- fig131.png | 第9編（p.53） | images/i053c.png（img・250x246） | https://www.gutenberg.org/files/32210/32210-h/images/i053c.png | 切り株や立ち木に衝突してトボガンから放り出されたブラウニーたち（底本p.53）
+- fig132.png | 第9編（p.54） | images/i054.png（css:down・515x697） | https://www.gutenberg.org/files/32210/32210-h/images/i054.png | 春の雪解けまで毎晩のように斜面を滑り降りるブラウニーたち（底本p.54）
+- fig133.png | 第10編（p.55） | images/i055.png（img・402x346） | https://www.gutenberg.org/files/32210/32210-h/images/i055.png | 森の茂みにしぼんで横たわる古い気球を発見したブラウニーたち（底本p.55）
+- fig134.png | 第10編（p.56） | images/i056a.png（img・200x169） | https://www.gutenberg.org/files/32210/32210-h/images/i056a.png | 気球を飛ばす作戦を真剣に話し合うブラウニーたち（底本p.56）
+- fig135.png | 第10編（p.56） | images/i056b.png（img・281x271） | https://www.gutenberg.org/files/32210/32210-h/images/i056b.png | 気球の袋を引っ張ってまとめ上げるブラウニーたち（底本p.56）
+- fig136.png | 第10編（p.56） | images/i056c.png（img・227x181） | https://www.gutenberg.org/files/32210/32210-h/images/i056c.png | 輪になって飛行の打ち合わせをするブラウニーたち（底本p.56）
+- fig137.png | 第10編（p.57） | images/i057.png（img・408x491） | https://www.gutenberg.org/files/32210/32210-h/images/i057.png | 柵の上にしぼんだ気球を引っ掛けながら運搬するブラウニーたち（底本p.57）
+- fig138.png | 第10編（p.58） | images/i058.png（css:under・554x410） | https://www.gutenberg.org/files/32210/32210-h/images/i058.png | ガスを詰めて膨らみ始めた気球の下で押さえ込むブラウニーたち（底本p.58）
+- fig139.png | 第10編（p.59） | images/i059a.png（img・454x204） | https://www.gutenberg.org/files/32210/32210-h/images/i059a.png | 切り株や門扉ごと夜空へ舞い上がった気球とブラウニーたち（底本p.59）
+- fig140.png | 第10編（p.59） | images/i059b.png（img・105x326） | https://www.gutenberg.org/files/32210/32210-h/images/i059b.png | 教会の尖塔の風見鶏をかすめて飛ぶ気球のシルエット（底本p.59）
+- fig141.png | 第10編（p.60） | images/i060.png（css:lea・565x486） | https://www.gutenberg.org/files/32210/32210-h/images/i060.png | コウモリやフクロウと共に雲間を漂いながら大地を恋しがるブラウニーたち（底本p.60）
+- fig142.png | 第10編（p.61） | images/i061.png（css:gale・600x424） | https://www.gutenberg.org/files/32210/32210-h/images/i061.png | 突風に流され、切り株が錨となって木々の梢に引っかかる気球（底本p.61）
+- fig143.png | 第11編（p.62） | images/i062a-a.png（img・104x104） | https://www.gutenberg.org/files/32210/32210-h/images/i062a-a.png | 章冒頭の装飾文字「A」とブラウニー（底本p.62）
+- fig144.png | 第11編（p.62） | images/i062b.png（css:floating・502x535） | https://www.gutenberg.org/files/32210/32210-h/images/i062b.png | 夕暮れの川面を滑る学生たちのカヌーを土手から見下ろすブラウニーたち（底本p.62）
+- fig145.png | 第11編（p.63） | images/i063a.png（img・325x161） | https://www.gutenberg.org/files/32210/32210-h/images/i063a.png | 倒木のそばに立って作戦を練るブラウニーたち（底本p.63）
+- fig146.png | 第11編（p.63） | images/i063b.png（img・148x488） | https://www.gutenberg.org/files/32210/32210-h/images/i063b.png | 学生たちのあとを追って川岸を駆け下りるブラウニーたち（底本p.63）
+- fig147.png | 第11編（p.63） | images/i063c.png（img・102x327） | https://www.gutenberg.org/files/32210/32210-h/images/i063c.png | さらに急ぎ足で艇庫へ向かって走るブラウニーたち（底本p.63）
+- fig148.png | 第11編（p.63） | images/i063d.png（img・165x77） | https://www.gutenberg.org/files/32210/32210-h/images/i063d.png | 手をつないで楽しそうに駆けるブラウニーたち（底本p.63）
+- fig149.png | 第11編（p.64） | images/i064.png（img・504x529） | https://www.gutenberg.org/files/32210/32210-h/images/i064.png | 月明かりの下、艇庫からカヌーを押し出して乗り込むブラウニーたち（底本p.64）
+- fig150.png | 第11編（p.65） | images/i065.png（css:rapids・506x598） | https://www.gutenberg.org/files/32210/32210-h/images/i065.png | 岩と渦巻きの急流にもまれながら必死に川を下るカヌー艦隊（底本p.65）
+- fig151.png | 第11編（p.66） | images/i066a.png（img・412x150） | https://www.gutenberg.org/files/32210/32210-h/images/i066a.png | カヌーを担いで移動するブラウニーたち（底本p.66）
+- fig152.png | 第11編（p.66） | images/i066b.png（img・277x154） | https://www.gutenberg.org/files/32210/32210-h/images/i066b.png | 息を合わせてパドルを漕ぐブラウニーたち（底本p.66）
+- fig153.png | 第11編（p.66） | images/i066c.png（img・346x158） | https://www.gutenberg.org/files/32210/32210-h/images/i066c.png | パドルの奪い合いをしながら川を進むブラウニーたち（底本p.66）
+- fig154.png | 第11編（p.67） | images/i067a.png（img・285x138） | https://www.gutenberg.org/files/32210/32210-h/images/i067a.png | どうにか転覆せずに水面を漂い続けるカヌーとブラウニーたち（底本p.67）
+- fig155.png | 第11編（p.67） | images/i067b.png（img・527x278） | https://www.gutenberg.org/files/32210/32210-h/images/i067b.png | 岸辺の木の根にカヌーを結びつけて森へ引き揚げるブラウニーたち（底本p.67）
+- fig156.png | 第12編（p.68） | images/i068.png（css:menagerie・600x742） | https://www.gutenberg.org/files/32210/32210-h/images/i068.png | 動物園の館内に忍び込み、珍しい生き物たちを見物するブラウニーたち（底本p.68）
+- fig157.png | 第12編（p.69） | images/i069.png（css:off・510x500） | https://www.gutenberg.org/files/32210/32210-h/images/i069.png | サルの曲芸やクマ、眠るライオンの檻を巡って観察するブラウニーたち（底本p.69）
+- fig158.png | 第12編（p.70） | images/i070a.png（img・258x339） | https://www.gutenberg.org/files/32210/32210-h/images/i070a.png | 巨大なゾウガメの甲羅に乗って乗り回すブラウニーたち（底本p.70）
+- fig159.png | 第12編（p.70） | images/i070b.png（img・202x160） | https://www.gutenberg.org/files/32210/32210-h/images/i070b.png | ヘビの曲芸をやるべきか否かで議論するブラウニーたち（底本p.70）
+- fig160.png | 第12編（p.71） | images/i071.png（css:dealing・513x269） | https://www.gutenberg.org/files/32210/32210-h/images/i071.png | ヘビを紐のように結んだり編み上げたりして遊ぶブラウニーたち（底本p.71）
+- fig161.png | 第12編（p.72） | images/i072.png（img・306x373） | https://www.gutenberg.org/files/32210/32210-h/images/i072.png | 猛獣の咆哮とライオンの猛威に驚き、檻の前から逃げ出すブラウニーたち（底本p.72）
+- fig162.png | 第13編（p.73） | images/i073.png（img・302x308） | https://www.gutenberg.org/files/32210/32210-h/images/i073.png | サーカスのテントのロープに登るブラウニーたち（底本p.73）
+- fig163.png | 第13編（p.74） | images/i074a.png（img・113x165） | https://www.gutenberg.org/files/32210/32210-h/images/i074a.png | 自分を差し示して名乗りを上げるブラウニー（底本p.74）
+- fig164.png | 第13編（p.74） | images/i074b.png（img・256x237） | https://www.gutenberg.org/files/32210/32210-h/images/i074b.png | 団長用の鞭を目指して駆け出すブラウニー（底本p.74）
+- fig165.png | 第13編（p.74） | images/i074c.png（img・85x147） | https://www.gutenberg.org/files/32210/32210-h/images/i074c.png | がに股で立つ道化役のブラウニー（底本p.74）
+- fig166.png | 第13編（p.75） | images/i075.png（img・465x185） | https://www.gutenberg.org/files/32210/32210-h/images/i075.png | 高所の綱渡りワイヤーの上を進むブラウニーたち（底本p.75）
+- fig167.png | 第13編（p.76） | images/i076.png（img・506x396） | https://www.gutenberg.org/files/32210/32210-h/images/i076.png | サーカスの輪の中で玉乗りや曲芸を繰り広げるブラウニーたち（底本p.76）
+- fig168.png | 第13編（p.77） | images/i077.png（img・508x591） | https://www.gutenberg.org/files/32210/32210-h/images/i077.png | おとなしく佇む象の背を列になって渡るブラウニーたち（底本p.77）
+- fig169.png | 第14編（p.78） | images/i078a.png（img・560x127） | https://www.gutenberg.org/files/32210/32210-h/images/i078a.png | 木陰から平らな野球場を眺めるブラウニーたち（底本p.78）
+- fig170.png | 第14編（p.78） | images/i078b.png（css:level・510x512） | https://www.gutenberg.org/files/32210/32210-h/images/i078b.png | 平らなグラウンドを見下ろすブラウニーたち（底本p.78）
+- fig171.png | 第14編（p.79） | images/i079a.png（img・206x254） | https://www.gutenberg.org/files/32210/32210-h/images/i079a.png | 野球の試合計画を語り合うブラウニーたち（底本p.79）
+- fig172.png | 第14編（p.79） | images/i079b.png（img・16x17） | https://www.gutenberg.org/files/32210/32210-h/images/i079b.png | 野球のボールの小さなカット（底本p.79）
+- fig173.png | 第14編（p.79） | images/i079c.png（img・171x150） | https://www.gutenberg.org/files/32210/32210-h/images/i079c.png | 飛んできたボールを捕ろうとするブラウニー（底本p.79）
+- fig174.png | 第14編（p.79） | images/i079d.png（css:baseball・600x277） | https://www.gutenberg.org/files/32210/32210-h/images/i079d.png | 用具店から野球道具を運び出すブラウニーたち（底本p.79）
+- fig175.png | 第14編（p.80） | images/i080.png（css:turnabout・504x568） | https://www.gutenberg.org/files/32210/32210-h/images/i080.png | グラウンドに集まり試合の準備をするブラウニーたち（底本p.80）
+- fig176.png | 第14編（p.81） | images/i081a.png（img・110x173） | https://www.gutenberg.org/files/32210/32210-h/images/i081a.png | バットを構えてボールを打とうとするブラウニー（底本p.81）
+- fig177.png | 第14編（p.81） | images/i081b.png（img・508x208） | https://www.gutenberg.org/files/32210/32210-h/images/i081b.png | 塁へ滑り込むブラウニー（底本p.81）
+- fig178.png | 第14編（p.81） | images/i081c.png（img・139x151） | https://www.gutenberg.org/files/32210/32210-h/images/i081c.png | 腹部にボールを受けて驚くブラウニー（底本p.81）
+- fig179.png | 第14編（p.81） | images/i081d.png（img・81x158） | https://www.gutenberg.org/files/32210/32210-h/images/i081d.png | 警官姿のブラウニー（底本p.81）
+- fig180.png | 第14編（p.82） | images/i082.png（img・506x529） | https://www.gutenberg.org/files/32210/32210-h/images/i082.png | 芝生の上で熱戦を繰り広げるブラウニーたちの野球試合（底本p.82）
+- fig181.png | 第15編（p.83） | images/i083-w.png（img・158x118） | https://www.gutenberg.org/files/32210/32210-h/images/i083-w.png | 冒頭の装飾頭文字「W」（底本p.83）
+- fig182.png | 第15編（p.84） | images/i084.png（css:farmer・510x514） | https://www.gutenberg.org/files/32210/32210-h/images/i084.png | 鐘と角笛を手に逃げたミツバチの群れを追う農夫（底本p.84）
+- fig183.png | 第15編（p.85） | images/i085a.png（img・179x281） | https://www.gutenberg.org/files/32210/32210-h/images/i085a.png | ミツバチに襲われて慌てるブラウニー（底本p.85）
+- fig184.png | 第15編（p.85） | images/i085b.png（img・142x136） | https://www.gutenberg.org/files/32210/32210-h/images/i085b.png | ミツバチを追い払おうと手を振る警官ブラウニー（底本p.85）
+- fig185.png | 第15編（p.85） | images/i085c.png（img・62x47） | https://www.gutenberg.org/files/32210/32210-h/images/i085c.png | 急降下するミツバチ（底本p.85）
+- fig186.png | 第15編（p.85） | images/i085d.png（img・136x89） | https://www.gutenberg.org/files/32210/32210-h/images/i085d.png | 急降下するミツバチから逃げ惑うブラウニー（底本p.85）
+- fig187.png | 第15編（p.86） | images/i086.png（img・510x485） | https://www.gutenberg.org/files/32210/32210-h/images/i086.png | 巣箱を運ぶ途中で飛び出したミツバチに苦戦するブラウニーたち（底本p.86）
+- fig188.png | 第15編（p.87） | images/i087.png（img・510x593） | https://www.gutenberg.org/files/32210/32210-h/images/i087.png | ミツバチの攻撃を受けながら柵を越えて巣箱を運ぶブラウニーたち（底本p.87）
+- fig189.png | 第15編（p.88） | images/i088.png（img・307x97） | https://www.gutenberg.org/files/32210/32210-h/images/i088.png | ハチに刺されて腫れた顔を見せる二人のブラウニーのカメオ風カット（底本p.88）
+- fig190.png | 第16編（p.89） | images/i089-t.png（img・134x84） | https://www.gutenberg.org/files/32210/32210-h/images/i089-t.png | 冒頭の装飾頭文字「T」（底本p.89）
+- fig191.png | 第16編（p.89） | images/i089.png（img・513x496） | https://www.gutenberg.org/files/32210/32210-h/images/i089.png | 増水した川の橋を渡って町へ向かうブラウニーたち（底本p.89）
+- fig192.png | 第16編（p.90） | images/i090.png（img・550x165） | https://www.gutenberg.org/files/32210/32210-h/images/i090.png | スケート場を目指して急ぎ足で駆け抜けるブラウニーたち（底本p.90）
+- fig193.png | 第16編（p.91） | images/i091.png（img・563x552） | https://www.gutenberg.org/files/32210/32210-h/images/i091.png | 屋根の上の天窓から階下のローラースケート場を覗き込むブラウニーたち（底本p.91）
+- fig194.png | 第16編（p.92） | images/i092a.png（img・97x181） | https://www.gutenberg.org/files/32210/32210-h/images/i092a.png | 仲間の肩に乗って滑るブラウニー（底本p.92）
+- fig195.png | 第16編（p.92） | images/i092b.png（img・186x104） | https://www.gutenberg.org/files/32210/32210-h/images/i092b.png | 勢いよく転倒してぶつかり合うブラウニーたち（底本p.92）
+- fig196.png | 第16編（p.92） | images/i092c.png（img・108x154） | https://www.gutenberg.org/files/32210/32210-h/images/i092c.png | ローラースケートを履いたまま馬跳びをするブラウニーたち（底本p.92）
+- fig197.png | 第16編（p.93） | images/i093.png（img・556x537） | https://www.gutenberg.org/files/32210/32210-h/images/i093.png | リンクを滑走し次々と折り重なって転ぶブラウニーたち（底本p.93）
+- fig198.png | 第16編（p.94） | images/i094a.png（img・173x144） | https://www.gutenberg.org/files/32210/32210-h/images/i094a.png | 転倒して怪我をしたブラウニーを介抱する仲間たち（底本p.94）
+- fig199.png | 第17編（p.94） | images/i094b-w.png（css:seaside・554x323） | https://www.gutenberg.org/files/32210/32210-h/images/i094b-w.png | 森の中で海辺への遠出を語り合うブラウニーたち（底本p.94）
+- fig200.png | 第17編（p.95） | images/i095.png（css:bough・502x519） | https://www.gutenberg.org/files/32210/32210-h/images/i095.png | 森の枝の上で遊ぶブラウニーたち（底本p.95）
+- fig201.png | 第17編（p.96） | images/i096.png（css:moon・600x390） | https://www.gutenberg.org/files/32210/32210-h/images/i096.png | 月明かりの下、海へ向かって野原を駆けるブラウニーたち（底本p.96）
+- fig202.png | 第17編（p.97） | images/i097.png（img・519x426） | https://www.gutenberg.org/files/32210/32210-h/images/i097.png | 浜辺を目指して一斉に駆け出すブラウニーたち（底本p.97）
+- fig203.png | 第17編（p.98） | images/i098.png（css:locks・517x648） | https://www.gutenberg.org/files/32210/32210-h/images/i098.png | 鍵のかかった脱衣所から水着を運び出して着替えるブラウニーたち（底本p.98）
+- fig204.png | 第17編（p.99） | images/i099a.png（img・176x111） | https://www.gutenberg.org/files/32210/32210-h/images/i099a.png | 浜辺でカニと出くわすブラウニー（底本p.99）
+- fig205.png | 第17編（p.99） | images/i099b.png（img・248x77） | https://www.gutenberg.org/files/32210/32210-h/images/i099b.png | カニに挟まれて驚くブラウニー（底本p.99）
+- fig206.png | 第17編（p.99） | images/i099c.png（img・104x124） | https://www.gutenberg.org/files/32210/32210-h/images/i099c.png | 浜辺を追いかけて走る警官ブラウニー（底本p.99）
+- fig207.png | 第17編（p.99） | images/i099d.png（img・165x119） | https://www.gutenberg.org/files/32210/32210-h/images/i099d.png | 手を挟まれて慌てるブラウニー（底本p.99）
+- fig208.png | 第17編（p.100） | images/i100.png（img・515x544） | https://www.gutenberg.org/files/32210/32210-h/images/i100.png | 波打ち際で海水浴や飛び込みを楽しむブラウニーたち（底本p.100）
+- fig209.png | 第17編（p.101） | images/i101a.png（img・127x123） | https://www.gutenberg.org/files/32210/32210-h/images/i101a.png | 散らかった浜辺の様子を眺める警官ブラウニー（底本p.101）
+- fig210.png | 第18編（p.101） | images/i101b.png（img・175x248） | https://www.gutenberg.org/files/32210/32210-h/images/i101b.png | もつれた糸と格闘するブラウニー（底本p.101）
+- fig211.png | 第18編（p.102） | images/i102.png（img・515x511） | https://www.gutenberg.org/files/32210/32210-h/images/i102.png | 未亡人の小屋の外に集まって相談するブラウニーたち（底本p.102）
+- fig212.png | 第18編（p.103） | images/i103a.png（img・85x361） | https://www.gutenberg.org/files/32210/32210-h/images/i103a.png | 柵の隙間から様子を覗くブラウニー（底本p.103）
+- fig213.png | 第18編（p.103） | images/i103b.png（img・108x343） | https://www.gutenberg.org/files/32210/32210-h/images/i103b.png | 糸車を敵と勘違いして頭突きで壊すヤギ（底本p.103）
+- fig214.png | 第18編（p.104） | images/i104.png（img・513x473） | https://www.gutenberg.org/files/32210/32210-h/images/i104.png | 借り出した糸車を悪路の中で苦労して運ぶブラウニーたち（底本p.104）
+- fig215.png | 第18編（p.105） | images/i105.png（img・513x557） | https://www.gutenberg.org/files/32210/32210-h/images/i105.png | 柵を乗り越えて糸車を小屋へと担ぎ込むブラウニーたち（底本p.105）
+- fig216.png | 第18編（p.106） | images/i106a.png（img・225x277） | https://www.gutenberg.org/files/32210/32210-h/images/i106a.png | 糸車の輪を回して糸を紡ぐブラウニーたち（底本p.106）
+- fig217.png | 第18編（p.106） | images/i106b.png（img・149x127） | https://www.gutenberg.org/files/32210/32210-h/images/i106b.png | 糸車の台の下にもぐり込むブラウニー（底本p.106）
+- fig218.png | 第18編（p.107） | images/i107.png（img・506x479） | https://www.gutenberg.org/files/32210/32210-h/images/i107.png | 仕事を終えて借りた糸車を元の家へ返しに行くブラウニーたち（底本p.107）
+- fig219.png | 第18編（p.108） | images/i108a.png（img・406x275） | https://www.gutenberg.org/files/32210/32210-h/images/i108a.png | 次の計画を練りながら集まるブラウニーたち（底本p.108）
+- fig220.png | 第19編（p.108） | images/i108b-o.png（css:voyage-o・600x290） | https://www.gutenberg.org/files/32210/32210-h/images/i108b-o.png | 航海の章題飾り絵と海へ思いを馳せるブラウニーたち（底本p.108）
+- fig221.png | 第19編（p.109） | images/i109a.png（img・222x222） | https://www.gutenberg.org/files/32210/32210-h/images/i109a.png | 造船の道具や資材を抱えて運ぶブラウニーたち（底本p.109）
+- fig222.png | 第19編（p.109） | images/i109b.png（img・398x371） | https://www.gutenberg.org/files/32210/32210-h/images/i109b.png | 森で船材となる大木を斧で切り倒すブラウニーたち（底本p.109）
+- fig223.png | 第19編（p.110） | images/i110a.png（img・166x177） | https://www.gutenberg.org/files/32210/32210-h/images/i110a.png | 船体に釘を打ち込む金槌仕事のブラウニー（底本p.110）
+- fig224.png | 第19編（p.110） | images/i110b.png（img・85x125） | https://www.gutenberg.org/files/32210/32210-h/images/i110b.png | 瓶を掲げて船の命名・進水式を行うブラウニー（底本p.110）
+- fig225.png | 第19編（p.110） | images/i110c.png（img・177x134） | https://www.gutenberg.org/files/32210/32210-h/images/i110c.png | 作業中に金槌を取り落として慌てるブラウニー（底本p.110）
+- fig226.png | 第19編（p.111） | images/i111a.png（img・110x66） | https://www.gutenberg.org/files/32210/32210-h/images/i111a.png | 嵐と船酔いにすっかり意気消沈して座り込むブラウニー（底本p.111）
+- fig227.png | 第19編（p.111） | images/i111b.png（img・403x453） | https://www.gutenberg.org/files/32210/32210-h/images/i111b.png | 嵐のなかでマストや索具にしがみつき奮闘するブラウニーたち（底本p.111）
+- fig228.png | 第19編（p.111） | images/i111c.png（img・158x91） | https://www.gutenberg.org/files/32210/32210-h/images/i111c.png | 帆桁の端にぶら下がり揺られるブラウニー（底本p.111）
+- fig229.png | 第19編（p.112） | images/i112.png（img・188x478） | https://www.gutenberg.org/files/32210/32210-h/images/i112.png | 荒波に翻弄されながら大海原を進む帆船（底本p.112）
+- fig230.png | 第19編（p.113） | images/i113.png（img・417x473） | https://www.gutenberg.org/files/32210/32210-h/images/i113.png | 岩礁へ迫る嵐の海を必死に帆走するブラウニーたち（底本p.113）
+- fig231.png | 第20編（p.114） | images/i114.png（img・335x337） | https://www.gutenberg.org/files/32210/32210-h/images/i114.png | 孤島の木陰で帰還策を語り合うブラウニーたち（底本p.114）
+- fig232.png | 第20編（p.116） | images/i116a.png（img・103x232） | https://www.gutenberg.org/files/32210/32210-h/images/i116a.png | 切り立った岩壁の片側をよじ登るブラウニーたち（底本p.116）
+- fig233.png | 第20編（p.116） | images/i116b.png（img・129x286） | https://www.gutenberg.org/files/32210/32210-h/images/i116b.png | 反対側の岩壁から頂上を目指すブラウニーたち（底本p.116）
+- fig234.png | 第20編（p.117） | images/i117.png（css:signal・435x441） | https://www.gutenberg.org/files/32210/32210-h/images/i117.png | 眠る海鳥たちに忍び寄り合図を待つブラウニーたち（底本p.117）
+- fig235.png | 第20編（p.118） | images/i118.png（img・429x514） | https://www.gutenberg.org/files/32210/32210-h/images/i118.png | 飛び立つ海鳥の背にしがみつき空へ舞い上がるブラウニーたち（底本p.118）
+- fig236.png | 第20編（p.119） | images/i119.png（img・435x489） | https://www.gutenberg.org/files/32210/32210-h/images/i119.png | おびただしい海鳥の群れに乗って海を渡るブラウニーたち（底本p.119）
+- fig237.png | 第20編（p.120） | images/i120a.png（img・188x190） | https://www.gutenberg.org/files/32210/32210-h/images/i120a.png | 岸辺に着地できず真っ逆さまに落ちる鳥とブラウニー（底本p.120）
+- fig238.png | 第21編（p.120） | images/i120b-a.png（img・86x96） | https://www.gutenberg.org/files/32210/32210-h/images/i120b-a.png | 章頭を飾る装飾頭文字「A」とブラウニー（底本p.120）
+- fig239.png | 第21編（p.121） | images/i121.png（css:grumbling・504x575） | https://www.gutenberg.org/files/32210/32210-h/images/i121.png | 公会堂の歌唱教室の様子を仲間に語って聞かせるブラウニー（底本p.121）
+- fig240.png | 第21編（p.122） | images/i122.png（css:scholars・515x627） | https://www.gutenberg.org/files/32210/32210-h/images/i122.png | 壁の隙間や窓から人間の歌唱教室を覗き聞きするブラウニーたち（底本p.122）
+- fig241.png | 第21編（p.123） | images/i123.png（img・500x151） | https://www.gutenberg.org/files/32210/32210-h/images/i123.png | 「ジョニー・モーガンはオルガンを弾き…」の歌詞を添えた楽譜カット（底本p.123）
+- fig242.png | 第21編（p.124） | images/i124.png（img・508x496） | https://www.gutenberg.org/files/32210/32210-h/images/i124.png | 夜中の公会堂で歌集を広げ思い思いに熱唱するブラウニーたち（底本p.124）
+- fig243.png | 第21編（p.125） | images/i125.png（img・108x87） | https://www.gutenberg.org/files/32210/32210-h/images/i125.png | 歌集を抱えたまま転んでしまったブラウニー（底本p.125）
+- fig244.png | 第22編（p.126） | images/i126.png（css:woodsupply・563x608） | https://www.gutenberg.org/files/32210/32210-h/images/i126.png | 雪の降る夜に牧師の薪不足を話し合うブラウニーたち（底本p.126）
+- fig245.png | 第22編（p.128） | images/i128.png（img・408x500） | https://www.gutenberg.org/files/32210/32210-h/images/i128.png | 雪深い森で枯れ木や丸太を力を合わせて引っ張り出すブラウニーたち（底本p.128）
+- fig246.png | 第22編（p.129） | images/i129a.png（img・317x129） | https://www.gutenberg.org/files/32210/32210-h/images/i129a.png | 長い丸太を連なって引きずり運ぶブラウニーたち（底本p.129）
+- fig247.png | 第22編（p.129） | images/i129b.png（img・101x80） | https://www.gutenberg.org/files/32210/32210-h/images/i129b.png | 転びそうになった仲間を支え起こすブラウニーたち（底本p.129）
+- fig248.png | 第22編（p.129） | images/i129c.png（img・102x94） | https://www.gutenberg.org/files/32210/32210-h/images/i129c.png | 冷え切った足や痛めた足を押さえるブラウニー（底本p.129）
+- fig249.png | 第22編（p.129） | images/i129d.png（img・81x87） | https://www.gutenberg.org/files/32210/32210-h/images/i129d.png | 重い丸太の下敷きになりかけているブラウニー（底本p.129）
+- fig250.png | 第22編（p.130） | images/i130.png（img・131x113） | https://www.gutenberg.org/files/32210/32210-h/images/i130.png | 深い雪のなかに転げ落ちたブラウニー（底本p.130）
+- fig251.png | 第22編（p.131） | images/i131.png（img・454x502） | https://www.gutenberg.org/files/32210/32210-h/images/i131.png | 牧師の家のまわりに丸太を運び込み高く積み上げるブラウニーたち（底本p.131）
+- fig252.png | 第23編（p.132） | images/i132.png（css:slope・506x514） | https://www.gutenberg.org/files/32210/32210-h/images/i132.png | 独立記念日を前に丘の上で計画を練るブラウニーたち（底本p.132）
+- fig253.png | 第23編（p.133） | images/i133a.png（img・85x125） | https://www.gutenberg.org/files/32210/32210-h/images/i133a.png | 大きな爆竹を抱えて得意げなブラウニー（底本p.133）
+- fig254.png | 第23編（p.133） | images/i133b.png（img・85x133） | https://www.gutenberg.org/files/32210/32210-h/images/i133b.png | 手元の爆竹が破裂して驚くブラウニー（底本p.133）
+- fig255.png | 第23編（p.134） | images/i134.png（img・341x89） | https://www.gutenberg.org/files/32210/32210-h/images/i134.png | 樽のなかから花火が爆発して吹き飛ぶ様子（底本p.134）
+- fig256.png | 第23編（p.135） | images/i135.png（img・506x537） | https://www.gutenberg.org/files/32210/32210-h/images/i135.png | 花火工場から大量の仕掛け花火や爆竹を運び出すブラウニーたち（底本p.135）
+- fig257.png | 第23編（p.136） | images/i136.png（css:firework・600x786） | https://www.gutenberg.org/files/32210/32210-h/images/i136.png | 夜空に高く打ち上がる大花火と歓喜するブラウニーたち（底本p.136）
+- fig258.png | 第23編（p.137） | images/i137a.png（img・502x415） | https://www.gutenberg.org/files/32210/32210-h/images/i137a.png | ワシントン像や鷲の仕掛け花火で丘の夜を照らし出すブラウニーたち（底本p.137）
+- fig259.png | 第23編（p.137） | images/i137b.png（img・123x121） | https://www.gutenberg.org/files/32210/32210-h/images/i137b.png | 騒ぎを聞きつけた警官に必死で言い訳をするブラウニー（底本p.137）
+- fig260.png | 第24編（p.138） | images/i138.png（css:toystore・560x525） | https://www.gutenberg.org/files/32210/32210-h/images/i138.png | おもちゃ屋のショーウィンドウに群がり店内を覗き込むブラウニーたち（底本p.138）
+- fig261.png | 第24編（p.140） | images/i140a.png（img・519x137） | https://www.gutenberg.org/files/32210/32210-h/images/i140a.png | 輪回しのおもちゃを転がして遊ぶブラウニーたち（底本p.140）
+- fig262.png | 第24編（p.140） | images/i140b.png（img・273x331） | https://www.gutenberg.org/files/32210/32210-h/images/i140b.png | バネで飛び出したびっくり箱の人形と戯れるブラウニーたち（底本p.140）
+- fig263.png | 第24編（p.141） | images/i141.png（css:ship・510x504） | https://www.gutenberg.org/files/32210/32210-h/images/i141.png | ブリキの武器や軍艦模型を囲んで戦争ごっこに興じるブラウニーたち（底本p.141）
+- fig264.png | 第24編（p.142） | images/i142a.png（img・290x288） | https://www.gutenberg.org/files/32210/32210-h/images/i142a.png | おもちゃの箱のなかに収まって騒ぐブラウニーたち（底本p.142）
+- fig265.png | 第24編（p.142） | images/i142b.png（img・335x106） | https://www.gutenberg.org/files/32210/32210-h/images/i142b.png | 樽や水槽から飛び出したおもちゃの魚たちと遊ぶブラウニーたち（底本p.142）
+- fig266.png | 第24編（p.143） | images/i143a.png（img・100x115） | https://www.gutenberg.org/files/32210/32210-h/images/i143a.png | 鳴り独楽を夢中で回して遊ぶブラウニー（底本p.143）
+- fig267.png | 第24編（p.143） | images/i143.png（css:teeter・517x367） | https://www.gutenberg.org/files/32210/32210-h/images/i143.png | 揺り木馬に大勢でまたがり激しく揺らすブラウニーたち（底本p.143）
+- fig268.png | 第24編（p.144） | images/i144.png（img・115x93） | https://www.gutenberg.org/files/32210/32210-h/images/i144.png | 物語の完結を告げる「THE END」の装飾カット（底本p.144）
+- fig269.jpg | 第24編（裏表紙） | images/bcover.jpg（img・399x500） | https://www.gutenberg.org/files/32210/32210-h/images/bcover.jpg | 『ブラウニーたちの本』の装飾的な裏表紙（底本裏表紙）
