@@ -54,6 +54,7 @@
 ## 図版対応表（全269点・収録269点／候補269点・未収録0点）
 - 構成内訳: HTML `<img>` 要素 217点 ＋ CSS `background-image` 挿絵 52点 ＝ 合計269点（`https://www.gutenberg.org/files/32210/32210-h/images/` ディレクトリ内全269ファイルと過不足なく一致）。
 - 権利条件: 全点パブリックドメイン（PD）確認済み。未収録0点。
+- 解像度拡大処理（2026-12-31 依頼者指示により実施）: 元画像が小サイズ（幅16〜627px）であったため、粗くなりすぎない範囲で高品質拡大（Pillow `LANCZOS` ＋軽微 `UnsharpMask`）を全269点に適用した（長辺150px未満: 3.0倍・63点／150〜300px: 2.5倍・66点／301px以上: 2.0倍・140点。拡大後の幅は48〜1,254px、表紙946×1200px。下表のサイズ表記は取得時の元サイズ）。
 
 - fig001.jpg | 前付け（表紙） | images/cover.jpg（img・473x600） | https://www.gutenberg.org/files/32210/32210-h/images/cover.jpg | 『ブラウニーたちの本』表紙。大勢のブラウニーたちが賑やかに集う装丁画（底本表紙）
 - fig002.png | 前付け（扉・蔵書票欄） | images/nameplate.png（img・500x413） | https://www.gutenberg.org/files/32210/32210-h/images/nameplate.png | 蔵書票・所有者記入欄の装飾枠。ブラウニーたちが囲む扉絵（底本扉・蔵書票欄）
