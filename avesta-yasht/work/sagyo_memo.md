@@ -129,4 +129,4 @@ avesta.org に載るダルメステテール英訳を、第5の第61〜114節と
 - 第2回以降：未作成。部全体の本数・平均は全篇の完成後に表にする
 
 ## 18. 翻刻の道具（dougu/）
-底本頁の取得 pg.py、文字認識 ocr.sh・comp2.py・seg.py・read.py（見本 ex.npz）、突き合わせ vote.py・bt.py（al.c を共有ライブラリにして使う）、行の切り出し lc.py、TITUS 頁の読み込み titus.py。保存先のパスは作業環境のものなので、別の環境では書き換えて使う。
+底本頁の取得 pg.py、文字認識 ocr.sh・comp2.py・seg.py・read.py（見本 ex.npz は、保存用に字ごと最大70例へ減らしたもの）、突き合わせ vote.py・bt.py（al.c を共有ライブラリにして使う）、行の切り出し lc.py、TITUS 頁の読み込み titus.py。保存先のパスは作業環境のものなので、別の環境では書き換えて使う。

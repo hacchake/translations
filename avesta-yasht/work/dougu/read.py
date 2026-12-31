@@ -1,7 +1,7 @@
 
 import pickle,numpy as np,sys,cv2
 S='/tmp/claude-0/s/791622158720/scratchpad/'
-E=np.load(S+'ocr/ex.npz'); FK,GK,KL=E['F'],E['G'],E['L']
+E=np.load(S+'ocr/ex.npz'); lo,hi=E['lohi']; FK=E['F'].astype(np.float32)/255*(hi-lo)+lo; GK,KL=E['G'],E['L']
 def feat(q):
     m=np.unpackbits(q['m'])[:q['sh'][0]*q['sh'][1]].reshape(q['sh']).astype(np.float32)
     h,w=m.shape; s=36/max(h,w); r=cv2.resize(m,(max(1,round(w*s)),max(1,round(h*s))),interpolation=cv2.INTER_AREA)
