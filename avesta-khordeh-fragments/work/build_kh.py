@@ -45,8 +45,8 @@ def body(fig0):
     own=lambda k:k in J or k in R
     for b,ti,pg,lead,so,ge in HEN:
         f=f'fig{n:02d}.jpg'; n+=1; F.append((f,pg,ti)); p=pg+2
-        side='左段' if False else ''
-        o+=[f'## {ti}','',f'（図版：「{ti.split("　",1)[1]}」の始まりを含む底本の頁。アヴェスター文字の活字で印刷され、右から左へ読む。ゲルドナー校訂『アヴェスター』第2巻{p}頁｜file: {f}）','',lead,'']
+        side={'Kf':'の上半分','NkB':'の下半分','Hb':'の上半分','Ny1':'の下半分'}.get(b,'')
+        o+=[f'## {ti}','',f'（図版：「{ti.split("　",1)[1]}」の始まりを含む底本の頁。アヴェスター文字の活字で印刷され、右から左へ読む。ゲルドナー校訂『アヴェスター』第2巻{p}頁{side}｜file: {f}）','',lead,'']
         ks=[k for k in nk if k.split('.')[0]==b]; i=0
         while i<len(ks):
             j=i+1
