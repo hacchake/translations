@@ -1,0 +1,199 @@
+%% FE|断片八　エールバディスターン（祭官の務めと学びの書）|d78|同書、78頁
+L 『ニーランギスターン』と呼ばれる書物は、失われた巻フスパーラムのうち、祭りと儀礼を扱う二つの部分を、中世ペルシア語の訳と長い注釈とともに伝える。初めの1〜18節は「エールバディスターン」といい、祭官の務めに出ること、弟子の学び、教える相手の制限を定める。底本は二つを続けて『ニーランギスターン』とし、節番号も通しで付けているので、それに従う。
+L 伝わる写本は二つしかなく、どちらも傷みがはげしい。底本の編者が訳を見合わせた箇所も多い。語の切れ目の誤りなど、意味に関わらない書き誤りは、底本の注の訂正に従って整え、意味を左右するものだけを語釈に記した。訳せない語や句は〔語義不確か〕とし、推測で埋めなかった。
+[FE.1|第1〜2節]
+1　kəmō nmānahe aθaurunəm pāraiiāt̰
+yō aṣāi bərəǰiiąstəmō
+huuōištō vā yōištō vā
+yim vā ainim haδō.gaēθa hazaoṣ́iiā … caiiąm
+2　para paoiriiō āiti para bitiiō āiti para θritiiō āiti
+aētaδa parāiiaiti yaθa gaēθābiiō həṇti
+aēṣō gaēθanąm iriṣiṇtanąm raēṣe
+kat̰ dātahe zaraθuštrōiš
+maγnō mąθrō
+θrixṣaparəm hāθrakəm
+gaēθanąm vā aspərənō auuōit̰
+yōi auuapa aiβiiāsti
+ā paiti bərətīm ərəciṣtəm
+nōit̰ frāurusti
+mastəm āθrnəṇtəm āstāθa
+paiti bərətiš arštištim
+=
+1　家のうちの、だれが、祭官の務めのために出かけるべきか。アシャを最も強く慕う者である。年長の者でも、若い者でもよい。あるいは、財産を共にする者のうち、ほかの者を、望みを同じくして……〔語義不確か〕。
+
+2　一人目が出かけ、二人目が出かけ、三人目が出かける。財産のために残る者があるように、出かけるべきである〔語義不確か〕。その者は、損なわれた財産の、損ないについて〔責めを負う〕。ザラスシュトラの掟では、どのように〔定められているか〕。裸の祈りの言葉。三夜の道のり。または、財産の無事を見守ること……〔以下、語義不確か〕。
+> 祭官の家は、財産を共有する一つの組合でもあった。だれかが巡回の務めに出れば、だれかが家の財産を守らなければならない。この章の初めの四節は、その分担を定める。
+> 2の後半は、この部分の章句の書き出しを並べた目次のようなもので、一つずつは3・4・15節の本文に対応する。「祈りの言葉だけ」「三夜の道のり」「財産の無事」といった、短い見出しである。最後の数句は、本文が崩れて意味がとれない。
+[FE.3|第3〜4節]
+3　katārəm āθrauua aθaurunəm vā pāraiiāt̰ gaēθanąm vā aspərənō auuāt̰
+gaēθanąm aspərənō auuōit̰
+yezica aēšaiia daēne
+yezica vəhrkō gaēθanąm
+yezica aēṣa daēne
+yezica aēšaiia daēne
+yezica vəhrkō gaēθå
+paoiriiąm hīm varəm ādərəzaiiōit̰ he yāhiia he huuanəm
+4　cuuat̰ nā āθrauua aθaurunəm haca gaēθābiš pāraiiāt̰
+yat̰ hīš θriš yā hama aiβiš iti
+aθaurunąmca
+cuuat̰ aiβištəm pāraiiat̰
+θrixṣaparəm hāθrakəm xṣuuaš xṣafnō āca paraca
+θriṣūm asnąm xṣafnąmca
+yō baoiiō aētahmāt̰ parāiti
+nōit̰ pascaēta anaiβištīm āstriiaṇti
+=
+3　祭官は、祭官の務めに出かけるべきか、それとも、財産の無事を見守るべきか。財産の無事を見守るべきである。もし……〔中略された引用が続く〕。もし、狼が財産を……。初めの冬に、それを囲いの中につなぐがよい〔語義不確か〕。
+
+4　祭官は、どれほどの回数、財産のもとを離れて、祭官の務めに出かけるべきか。一年に三度、出かけるだけの回数である。教えのためには、どれほど遠くまで出かけるべきか。三夜の道のりである。行きと帰りで、六夜になる。昼と夜の、三分の一ずつを〔学びに〕。それよりも遠くへ行く〔ことになる〕者は、そののちに教えないでも、罪を負わない。
+> 家の財産を守ることのほうが、務めに出ることよりも優先される。中世ペルシア語の注も、「ここから、財産をつかさどることは、祭官の務めをすることよりもまさると分かる」と述べる。
+> 「もし、狼が」以下は、ヴィーデーヴダード第13章10節の、番犬を傷つけた者が、狼や盗人による損害を償うという規定の引用とみられる。
+[FE.5|第5〜6節]
+5　katārō aθaurunəm pāraiiāt̰ nāirika vā nmānō.paitiš vā
+yezica vā gaēθå vīmā katārō pāraiiāt̰
+nairiiō ratuš kara
+nmānō.paitiš gaēθå nāirika pāraiiāt̰
+nāirika gaēθå vīš nmānō.paitiš pāraiiāt̰
+nōit̰ auuacinō dāitīm vīnāt̰
+aēuuacina dāitīm vīnāθat̰
+6　yō ainiiehe nāirika anāhaxtō aθaurunəm parāŋhacaiti
+kat̰ hē vā aṣəm vərəziiāt̰ yā nāirika nmānō.paiti vərəziieiti
+vərəziiāt̰ usaiti nōit̰ anusaiti
+āhaxtō parāŋhacaiti
+vərəziiāt̰ usaitica anusaitica
+frōit̰ varə̄ parāŋhacaite
+ākå hazaŋha anākåse tāiiuš
+āhaxtō u anāhaxtō
+=
+5　女と家の主とのどちらが、祭官の務めに出かけるべきか。二人とも財産を見守ることができるなら、どちらが出かけるべきか。家の主が財産を〔見守るなら〕、女が出かけるべきである。女が財産を〔見守るなら〕、家の主が出かけるべきである。……〔語義不確か〕。
+
+6　ほかの男の妻を、許しを得ずに、祭官の務めに連れて行く者がいる。その女は、家の主のために行うアシャの務めを、その男のために行うべきか。女が望むなら行い、望まないなら行わない。許しを得て連れて行くなら、女が望んでも望まなくても、行うべきである。欲情のために連れて行くなら、おおっぴらにすれば強盗であり、ひそかにすれば盗人である。許しを得たのであれ、得ていないのであれ。
+> 5は、女も祭官の務めに出ることができたことを示す、きわめて重要な証言である。決め手は性別ではなく、どちらが財産の管理に向いているかに置かれている。40節にも、女や子供が儀式の唱え手を務めうるという規定がある。
+> 他方で6は、許しを与える者を夫とし、夫の許しがあれば、女は本人が望まなくても務めを行わなければならないとする。女の意思より夫の権限を上に置く、当時の家の秩序の表れである。
+[FE.7|第7〜9節]
+7　paṇcadasaiia sarəiδe
+yō ainiiehe apərənāiiūkahe anāhaxtō aθaurunəm parāŋhacāi
+pasca hāra tanūm pairiieiti
+yat̰ aēṣa yō apərənāiiūkō sraoṣi vā anu.tacaite
+aoxtō vā hē aoxte θβat̰ pairi aŋha
+pasca hāθra afrasrūiti ṣē paiti tanūm pairiieite
+yeŋ́he aoxtō aēṣa yeŋ́he apərənāiiūkāi
+8　ahmi nmāne aŋ́he vīse ahmi zaṇtuuō aŋ́he daŋ́huuō
+cuuat̰ bīš aiiå vīcaiiå aŋhən
+yuǰaiiastiš haca nmānāt̰ aθa vīsat̰
+hāθrəm zaṇtaot̰ ā daŋ́haot̰
+yaθa dāitiia spasaniia
+yaθa para vaiiō nmānəmca vīsəmca zaṇtə̄ušca daŋ́hə̄ušca
+9　āat̰ yat̰ hē aoxte aēṣa yeŋ́he apərənāiiūkō
+hacaŋha mē hana apərənāiiūka
+yaθa vaṣi aθa haxṣaēte
+vana pascaēta uzdaŋ́hucit̰ paθa haxtōit̰
+cuuat̰ anābdōištəm aiianəm parāŋhacaite
+yā fraiiarəna vā uzaiieirine vā auuąn aiβiiāstiš aŋhat̰
+yō aētahmāt̰ parāŋhacaiti
+nabānazdištəm he para pascaēta raēšaca aδβadāitiiasca āstriieiṇti
+=
+7　……〔語義不確か〕。ほかの者の子供を、許しを得ずに、祭官の務めに連れて行く者は、一年ののち〔語義不確か〕、身をもって償うべき罪を負う。その子供が、言うことを聞いて、あとについて走るとき、あるいは、男が子供に「私はお前と一緒に行こう」と言ったときは、一ハースラ進む間に、〔祈りを〕唱えなければ、男は身をもって償うべき罪を負う。……〔語義不確か〕。
+
+8　この家、この村、この部族、この国からは、どれほどまで離れてよいのか。家からも、村からも、一ユジャイアスティまで。部族からも、国からも、一ハースラまで。適切に見守ることができるように。家と、村と、部族と、国とが、それを知るように〔語義不確か〕。
+
+9　しかし、その子供の持ち主である者が、彼にこう言ったなら、「私の子よ、この人と一緒に行きなさい」と。そのときは、子供は、お前の望むとおりについて行くべきである。そののちは、国の外の道にも、ついて行かせることができる。最も長くて、どれほどの道のりを連れて行ってよいか。午前のうち、または午後のうちに行き着けるだけの道のりである。それよりも遠くへ連れて行くなら、その者は、子供に最も近い血縁の者に対して、傷害と、道の定めに背いた罪とを負う。
+> 子供を弟子や手伝いとして連れ歩くときの決まりである。親や保護者の許しを必要とし、一日のうちに無理なく歩ける距離を限りとする。違反を、子供本人ではなく保護者への罪とする点に、古代の家の考え方が出ているが、子供の体力に合わせて距離を限った規定は注目される。
+> 9の「道の定めに背いた罪」（アズワダーイティヤ）は、家畜や働き手に、ふさわしい食べ物を与えないで道を行かせる罪とも説明される。
+[FE.10|第10〜11節前半]
+10　āat̰ hauua tąm … aēθrapaitīm
+yeŋ́he nisritīm frāra
+āhi anistritim
+yezi āat̰ hē nōit̰ aiβi.sritīm frāra
+nōit̰ ainisritīm āstriiaṇti
+yaθra apərənāiiūkō
+nōit̰ hē anisriš
+aθa aiβiiaŋhəm yaθra ratuš θβaiiaŋhəm yaθra apərənāiiūkō
+āhe aiθisritīm āstriieiti
+aδa yat̰ vā yaθra θβaiiaŋhəm vā θβaiiaŋhəm vā
+11　daēuuaiiasnahe vā tanu.pərəθahe vā apərənāiiūka parāŋhacaite
+nisritat̰ aētahe āstriieiti nōit̰ asriti
+yaθa dahmahe fraŋharəzōit̰
+yauuatahe nāfō huuāuuarištō
+=
+10　……師のもとに〔語義不確か〕。返す時を定めて預けたのなら、返さないことが罪となる。時を定めずに預けたのなら、返さなくても罪とならない〔語義不確か〕。そこに子供がいる場合は……〔以下、語義不確か〕。危険のない所に師がいるか、危険のある所に子供がいるか……〔語義不確か〕。
+
+11　ダエーワを崇める者、または、身をもって償うべき罪人の子供を連れて行く場合は、その子供を返すことで罪を負い、返さないことでは罪を負わない。敬虔な者の子を手放すのと同じように……自分の手で生み出した血縁の者であるかのように。
+> 10節の本文は、写本の乱れが大きく、底本の編者は訳を断念している。ここでは中世ペルシア語訳を手がかりに、弟子として預けられた子を親元へ返す義務について述べたもの、とみて、分かる部分だけを訳した。
+> 11は、異教徒や罪人の子を預かった場合に、親のもとへ返せば罪になるとする。親の信仰や罪を理由に、子を親から引き離すことを正しいとした規定である。語調を和らげずに訳したが、家族を分ける根拠を親の信仰に求める考えは、今日の人権の考えとは相いれない。
+[FE.11b|第11節後半〜第12節]
+cuuat̰ nā aēθrapaitīm upāisāt̰ yārə.drāǰō
+θrizarəmaēm xratūm aṣauuanəm aiβiiåŋhat̰
+spaiieiti
+vīspaēibiiō apərənāiiūbiiō nōit̰ cahmāi apərənāiiunąm
+barō
+yeŋ́he aētaδa mazdaiiasnanąm nāirika auuaiiå xṣudrå hąm.raēθβaiieiti
+mazdaiiasnanąmca daēuuaiiasnanąmca
+yezi aṇtarāt̰ naēmāt̰ aētahe drənǰaiieiti para paitiiāiti vīraoδaiieiti
+hāθrahe … aēθrapaitīm upōisōit̰
+aθa θritīm upōisōit̰ aθa tūirīm upōisōit̰
+yezi auuat̰ vaēθat̰ vaēnaθa aṇtarāt̰ naēmāt̰
+hāθrahe drənǰaiiāt̰ca naēmca pascaēta vīraoδi
+θrixṣaparəm dąžrəm
+12　kəm aēmat̰ aēθrapaitīm upaiiāt̰ apnōtəməm dahməm
+yese tat̰ apaiieiti pāraṇtarəm isōit̰
+yauuat̰ aētahmiia zruuāne staotanąm yesniianąm dādrāǰōiš
+yaθa tat̰ āfrimari nəmō x́iiāt̰ aθa tat̰ āfrimnō āstāraiieiti
+aētauuatca aēšascit̰ āstāraiieite
+=
+〔弟子は〕どれほどの年月、師のもとに通うべきか。三つの春の間、アシャの者として、知恵を帯のように締めるべきである。〔それは罪を〕取り去る。すべての子供に。子供のうちのだれにも、ではなく。……。マズダーを崇める者の妻が、マズダーを崇める者と、ダエーワを崇める者との種を、身の内で混ぜ合わせるなら……〔中略された引用〕。もし、暗誦している途中で、ある箇所を飛ばし、忘れてしまうなら、〔ふたたび〕師のもとに通うべきである。三度目にも同じように通い、四度目にも同じように通うべきである。もし、その箇所をよく知っているなら、一定の長さを暗誦し、そののち忘れてはならない。三夜の間の忘却〔語義不確か〕。
+
+12　私たちは、どの師のもとに、最も高く到り達した、敬虔な者として、通うべきか。……〔語義不確か〕。その間に、スタオタ・イェスニヤを、お前が覚え込んでしまうまで。唱えることが損なわれるだけ、唱えなかった者は罪を負う〔語義不確か〕。そして、師も、それと同じだけの罪を負う。
+> 師のもとでの修業は三年とされ、その目標は、スタオタ・イェスニヤ（ガーターを中心とするヤスナの中核部分）を暗誦できるようになることに置かれた。忘れたら二度、三度、四度でも通い直してよい。覚えられなかったときの責任は、弟子だけでなく師も同じ重さで負う。
+> 「ダエーワを崇める者との種を」の句は、ヴィーデーヴダード第18章62節からの引用で、なぜここにあるのかは分からない。異教徒との交わりを汚れとみなす句である。
+[FE.13|第13〜14節]
+13　yō hē apərəmnāi nōit̰ vīsāiti framrūiti
+kō hē paourunąm aēθrapaitinąm afraoxte āstriieiti
+nabānazdištō
+āat̰ hauuatąm nana yahmi parəiti
+vīspaēṣu parəṇti vīspaēṣu afraoxti āstriieiti
+14　yō asrut̰.gaoṣō vā afrauuāxš vā nōit̰ ōim cinəm vācim aiβiiāiš
+nōit̰ pascaēta anaiβišti āstriieiti
+yezi āat̰ ōiiumcit̰ vācim aiβiiāiš anaiβišti āstriieite
+iθā āat̰ yazamaide
+aṣəm vohū
+=
+13　問いを出す弟子に、答えて語ることを引き受けない場合、多くの師のうちの、だれが、答えないことによって罪を負うのか。最も近い血縁の者である。同じ近さの者が何人もいるなら、弟子が問いかけた者である。すべての者に問いかけたのなら、すべての者が、答えないことによって罪を負う。
+
+14　耳の聞こえない者、または、声の出ない者で、ただの一言も唱えることのできない者は、そののち、唱えないことによって罪を負うことはない。しかし、ただの一言でも唱えることができるなら、唱えないことによって罪を負う。「イサー・アート・ヤザマイデ」または「アシェム・ヴォフー」〔のような短い祈りでも〕。
+> 13は、教える者の義務を定める。教えを求める者を放っておくことは、教えないほうの罪である。
+> 14は、耳や声に障害のある人に、できないことを求めない。同時に、一言でも唱えられるなら、その一言を求める。できることの範囲を一人一人に合わせて量る考え方である。
+[FE.15|第15〜16節]
+15　yō auuaδa nōit̰ aiβiiāsti aṣaone arəduṣa hauuaiiaŋhəm axtəm
+darətō vā … tāiia vā
+šnā vā aodra vā taršna vā auruuaš aŋra vā aodra vā taršna
+aŋha vāca taŋrō.piθβå ahmāt̰ paiti aδβā
+nōit̰ anaiβišti āstriieiti
+vaθmaini aṣaiiā xᵛafna vā anaiβišti āstriieite
+16　kat̰ vā daēuuaiiasnāt̰ vā tanu.pərəθāt̰ aēθra.patōit̰ pairi aiβiiaŋhat̰
+frasrāuuaiiō auua dāθra yim dim vaēnāt̰ əuuisaēšuua vaṇdānəm
+nōit̰ auua yā vistaēšuua
+nōit̰ hē aṣaone š́iiaoθnanąm vərəziiōit̰
+=
+15　傷を負って病んだために、正しい者が学ばない場合。あるいは、痛みによって……。渇き〔または、飢え〕、寒さ、のどの渇き……によって。あるいは、道中の乏しい食べ物によって。そうした場合は、唱えなくても罪を負わない。だるさや、気の滅入りや、眠気のために唱えないなら、罪を負う〔語義不確か〕。
+
+16　ダエーワを崇める者、または、身をもって償うべき罪人である師のもとで、学んでよいか。その者が、進んで受け入れない者たちの間にいる、と見分けられるなら、〔教えを〕唱え聞かせてよい〔語義不確か〕。すでに受け入れた者たちの間にいるなら、そうではない。その者のために、正しい者にするような行いをしてはならない。
+> 15は、学びを休んでよい正当な理由と、そうでない理由とを分けている。怪我、寒さ、渇き、食べ物の不足は認められ、だるさや眠気は認められない。
+> 16は本文が乱れ、底本の編者も訳を示していない。大意は、信仰を異にする者、罪ある者を師としてはならない、ということであろう。
+[FE.17|第17〜18節]
+17　nā daēuuaiiasnāi vā tanu.pərəθāi vā aēθraiiāi caṣāiti
+dahmō niuruzdō aδāitiiō.draonå
+dāitiiehe draonaŋhō upa ǰanåŋha
+pairi gərəftaiiāt̰ paiti zəmanaiiå nōit̰ api gərəftaiiāt̰ paiti
+cuuaiti ṣē aēṣa zəmana aŋhat̰ yaθa gāuš frauuaiti
+vəhrkāi hizuuąm daδāiti yō azrazdāi mąθrəm caste
+18　kat̰ nā daēuuaiiasnāi vā tanu.pərəθāi vā gə̄uš aδāitiia āstriieiti
+nōit̰ āstriieiti
+aniiō ahmāt̰ yō hē gauua varəš daiδīt̰ aētahmāi
+=
+17　ダエーワを崇める者、または、身をもって償うべき罪人である弟子に、教えてよいか。敬虔な者が、困窮して、ふさわしい食べ物を得られず、ふさわしい食べ物を求めている場合は、前もって受け取る報酬と引き換えに教えてよい。報酬を受け取らずに教えてはならない。その報酬は、どれほどであるべきか。牛一頭が耕すだけの値である。しかし、心を寄せない者に聖なる言葉を教える者は、狼に舌を与える。
+
+18　ダエーワを崇める者、または、身をもって償うべき罪人に、肉を与えないことによって、人は罪を負うか。罪を負わない。ただし、その者のために、牛を使って働いた者に与えない場合は、別である。
+> 17は、飢えた祭官が、生きるために異教徒へ教えて報酬を得ることを、ぎりぎりの例外として認める。原則と、背に腹は代えられない現実との折り合いのつけ方が見える。結びの句は、タフムラス断片の3にも引かれている。
+> 18は、異教徒には施しの義務がないとしながら、働いた者への報酬は、信仰にかかわらず払わなければならないと、線を引いている。ただし、施しの相手を信仰によって分けること自体は、今日の人道の考え方とは異なる。
+SO だれが務めに出て、だれが家を守るか。女も出られるか。子供を連れて歩ける距離はどれだけか。弟子は何年学び、忘れたらどうするか。耳の聞こえない人は、怪我をした人は、どうするか。異教徒に教えてよいか。どの規定も、実際に起こった問題に答える形で書かれている。神学ではなく、巡回する祭官の暮らしと、教育の現場とを写した文書である。
+GE 学校の規則として読むと、驚くほど具体的である。修業は三年、忘れたら四度でもやり直せる。教師は質問を無視してはならず、弟子が覚えられなければ、教師も責任を負う。体の事情で学べない者は責められない。その一方で、教えを授ける相手は信仰によって厳しく分けられ、夫や保護者の許しが本人の意思より先に置かれる。教育を受ける権利を、だれに、どんな条件で認めるのかという問いを、古代の人々も、自分たちの限界の中で考えていた。

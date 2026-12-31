@@ -1,0 +1,399 @@
+%M PSO|paiti.šē aoxta ahurō mazdå\nhāu bā aṣāum zaraθuštra
+%M JPSO|アフラ・マズダーは彼に答えて言われた。「それは、正しいザラスシュトラよ、
+%M MAS|masanaca vaŋhanaca sraiianaca\narəǰaiti
+%M AST|aṣəm staoiti\nfrastauuanō humatāca hūxtāca huuarštāca\nniẓ̌barəmnō dušmatāca dužūxtāca dužuuarštāca
+%M AST0|aṣəm staoiti⟨\nfrastauuanō humatāca hūxtāca huuarštāca\nniẓ̌barəmnō dušmatāca dužūxtāca dužuuarštāca⟩
+%M DAT|pərəsat̰ zaraθuštrō ahurəm mazdąm\nahura mazda mainiiō spəništa\ndātarə gaēθanąm astuuaitinąm aṣāum
+%M JDAT|ザラスシュトラはアフラ・マズダーに問うた。「アフラ・マズダーよ、最も恵み深い霊よ、形ある世界の造り主よ、正しい方よ。
+%M UST|asne vaγδanāt̰ nišhiδaiti\nuštauuaitīm gāθąm srāuuaiiō\nuštatātəm nimraomnō\nuštā ahmāi yahmāi uštā kahmāicīt̰\nvasə̄.xṣaiiąs mazdå dāiiāt̰ ahurō
+%M JUST|「頭の近くに座っている。ウシュタワティー・ガーターを歌い、幸いを告げながら。『幸いあれ、その人に、だれであれ幸いを望むその人に。思いのままに治めるマズダー・アフラが、幸いを与えてくださるように』と。
+%M SAT|auuauuat̰ šātōiš uruua iṣaite\nyaθa vīspəm imat̰\nyat̰ juiiō aŋhuš
+%M KEM|auuaδa bā aṣāum zaraθuštra\nasne kamərəδāt̰ haṇduuaraiti\nkimąm gāθβiiąm vacō srāuuaiiō\nkąm nəmōi ząm ahura mazda\nkuθra nəmōi aiieni
+%M JKEM|「その時には、正しいザラスシュトラよ、頭の近くを走り回っている。『どの地へ逃れるために、アフラ・マズダーよ、どこへ逃れるために、私は行こうか』という、ガーターの言葉を歌いながら。
+%M ASAT|auuauuat̰ aṣātōiš uruua iṣaite\nyaθa vīspəm imat̰\nyat̰ juiiō aŋhuš
+%% HN1|断片一　ハードーフト・ナスク　第1章　アシャをほめる一言の値打ち|h371|ハウグ＆ウェスト『アルダー・ウィーラーフの書』附録、269頁
+L ハードーフト・ナスクは、サーサーン朝期に二十一巻あったと伝えられる『アヴェスター』の一巻の名である。その巻から残ったとされる三章が、中世ペルシア語訳とともに伝わった。第1章は、短い祈りアシェム・ヴォフー（アシャは善きもの）を一度唱えることの値打ちを、問答の形で数え上げる。節番号は、底本の欄外に記されたヴェステルゴーの番号（ヤシュト断片第21）による。
+[HN1.1|第1節]
+{DAT}
+kahmiia tē aēuuahmi paiti vacō
+vīspanąm vohunąm vīspanąm aṣa.ciθranąm frauuākəm
+=
+{JDAT}あなたのどの一つの言葉のうちに、すべての善いもの、アシャから生まれたすべてのものを告げることが、含まれているのですか」。
+[HN1.2|第2節]
+paiti.šē aoxta ahurō mazdå
+aṣəm.stūtō zaraθuštra
+=
+アフラ・マズダーは彼に答えて言われた。「アシャをほめる祈りのうちにである、ザラスシュトラよ。
+> アシャをほめる祈りとは、「アシャは善きもの、最上のものである」で始まる十二語の祈り、アシェム・ヴォフーをさす。底本に添えられた中世ペルシア語訳も、ここにその名を書き加えている。
+[HN1.3|第3節]
+yō aṣəm staoiti fraorət̰.fraxṣni
+auui manō zarazdātōit̰ aŋhuiiat̰ haca
+hō mąm staoiti yim ahurəm mazdąm
+hō āpəm staoiti hō ząm staoiti
+hō gąm staoiti hō uruuarå staoiti
+hō vīspa vohū mazdaδāta aṣa.ciθra staoiti
+=
+心から進んで思いを凝らし、信じ切った内なる命からアシャをほめる者は、この私、アフラ・マズダーをほめるのである。その者は水をほめ、その者は大地をほめ、その者は牛をほめ、その者は草木をほめ、マズダーが造り、アシャから生まれたすべての善いものをほめるのである。
+> 祈りの効き目の条件として、声の大きさや回数ではなく、進んで行う心と信頼が先に挙げられている。
+[HN1.4|第4節]
+aēšō zī vāxš zaraθuštra
+ərəžuxδō framruuānō ā vacō
+ahunō vairiiō fraoxtō
+amaheca vərəθraγnaheca
+urunaēca daēnaiiāica spanuuaṇti
+=
+正しく語られたこの言葉が、ザラスシュトラよ、唱えられるとき、また、アフナ・ヴァイリヤの言葉が唱えられるとき、それらは力と勝利とをもって、魂と内なる自己とを栄えさせる。
+> 「内なる自己」はダエーナーの訳である。宗教、信仰という意味もあるが、ここでは、その人の信仰と行いとが形づくる自己をいう。第2章では、このダエーナーが乙女の姿で現れる。
+[HN1.5|第5節]
+arəǰaiti zī spitama zaraθuštra
+aēuuō aṣō.stūitiš
+ōim vā aṣaonō xṣnaoθrəm
+satəm xᵛafnanąm
+hazaŋrəm gə̄uš xᵛarəitinąm
+baēuuarə anumaiianąm
+kaŋ́håscit̰ tanunąm parō.astī ǰasōiθiiå
+=
+スピタマ・ザラスシュトラよ、正しい者を満足させるための、一度のアシャの称讃は、百の眠り、肉を食べること千度、小さな家畜一万頭に値する。それが、かなたの命へ赴く、だれの体のためであろうとも。
+> 「小さな家畜」と訳した語を、底本の中世ペルシア語訳は「男女の交わり」と解している。眠り、食事、交わりという体の喜びに比べたものとみるか、供物の数に比べたものとみるかで、解釈が分かれる。終わりの一句も、語義が定まらない。
+[HN1.6|第6節]
+kā aēuua aṣō.stūitiš
+yā dasa aniiaēšąm aṣō.stūitinąm
+{MAS}
+=
+「ほかの十度のアシャの称讃に、大きさと善さと美しさとにおいて値する、一度のアシャの称讃とは、どのようなものですか」。
+[HN1.7|第7節]
+{PSO}
+yąm bā nā fraŋuharəta
+hauruuat̰biia amərətat̰biia {AST}
+=
+{JPSO}人が、ハルワタートとアムルタートのために食事をとりながら唱えるものである。よく思われたこと、よく語られたこと、よく行われたことをたたえつつ、悪く思われたこと、悪く語られたこと、悪く行われたことを捨てつつ、アシャをほめるのである」。
+> ハルワタート（全きこと）とアムルタート（不死）は、水と草木を守る神格である。食べ物と飲み物は二柱に属するので、食事の時の祈りがその二柱に結びつけられる。
+[HN1.8|第8節]
+kā aēuua aṣō.stūitiš
+yā satəm aniiaēšąm aṣō.stūitinąm
+{MAS}
+=
+「ほかの百度のアシャの称讃に、大きさと善さと美しさとにおいて値する、一度のアシャの称讃とは、どのようなものですか」。
+[HN1.9|第9節]
+{PSO}
+yąm bā nā pasca fraŋuharəiti haomahe hutahe
+{AST}
+=
+{JPSO}人が、搾ったハオマを飲んだあとに唱えるものである。よく思われたこと、よく語られたこと、よく行われたことをたたえつつ、悪く思われたこと、悪く語られたこと、悪く行われたことを捨てつつ、アシャをほめるのである」。
+[HN1.10|第10節]
+kā aēuua aṣō.stūitiš
+yā hazaŋrəm aniiaēšąm aṣō.stūitinąm
+{MAS}
+=
+「ほかの千度のアシャの称讃に、大きさと善さと美しさとにおいて値する、一度のアシャの称讃とは、どのようなものですか」。
+[HN1.11|第11節]
+{PSO}
+yąm bā nā xᵛafnāδa ustriiamnō
+auuaŋuhabdəmnō {AST0}
+=
+{JPSO}人が、眠りから身を起こしたとき、あるいは眠りに就こうとするときに唱えるものである。よく思われたこと、よく語られたこと、よく行われたことをたたえつつ、悪く思われたこと、悪く語られたこと、悪く行われたことを捨てつつ、アシャをほめるのである」。
+> 底本の写本は、終わりの三行を「前に同じ」として略している。以下、第13節と第15節の一部も同様である。
+[HN1.12|第12節]
+kā aēuua aṣō.stūitiš
+yā baēuuarə aniiaēšąm aṣō.stūitinąm
+{MAS}
+=
+「ほかの一万度のアシャの称讃に、大きさと善さと美しさとにおいて値する、一度のアシャの称讃とは、どのようなものですか」。
+[HN1.13|第13節]
+{PSO}
+yąm bā nā xᵛafnāδa fraγrisəmnō
+frabuiδiiamnō {AST0}
+=
+{JPSO}人が、眠りから目を覚まし、意識を取り戻したときに唱えるものである。よく思われたこと、よく語られたこと、よく行われたことをたたえつつ、悪く思われたこと、悪く語られたこと、悪く行われたことを捨てつつ、アシャをほめるのである」。
+[HN1.14|第14節]
+kā aēuua aṣō.stūitiš
+yā vīspəm imat̰ karṣuuarə yat̰ xᵛaniraθəm
+mat̰.fšum mat̰.raθəm paiti.vīrəm
+{MAS}
+=
+「家畜の群れと、車と、男たち〔語義不確か〕とを含めた、この大陸フワニラサのすべてに、大きさと善さと美しさとにおいて値する、一度のアシャの称讃とは、どのようなものですか」。
+> フワニラサは、七つに分かれた大地の中央にあり、人の住む大陸である。「家畜の群れと……男たち」の一行を、底本の一写本は欄外に記す。中世ペルシア語訳は「人を除いて」と逆に解している。
+[HN1.15|第15節]
+{PSO}
+yąm bā nā ustəme uruuaēse gaiiehe {AST0}
+=
+{JPSO}人が、命の最後の折り返しに唱えるものである。よく思われたこと、よく語られたこと、よく行われたことをたたえつつ、悪く思われたこと、悪く語られたこと、悪く行われたことを捨てつつ、アシャをほめるのである」。
+> 臨終の人に代わって、または臨終の人の耳元で、この祈りを唱える習わしの典拠になった一節である。
+[HN1.16|第16節]
+kā aēuua aṣō.stūitiš
+yā vīspəm imat̰ yat̰ aṇtarəca ząm aṇtarəca asmanəm
+imąmca ząm auuāca raocå
+vīspāca vohū mazdaδāta aṣa.ciθra
+{MAS}
+=
+「大地と天空との間にあるこのすべてと、この大地と、かなたの光と、マズダーが造り、アシャから生まれたすべての善いものとに、大きさと善さと美しさとにおいて値する、一度のアシャの称讃とは、どのようなものですか」。
+[HN1.17|第17節]
+{PSO}
+yat̰ fraoirisaiti pairi
+dušmataēibiiasca dužūxtaēibiiasca dužuuarštaēibiiasca
+=
+{JPSO}人が、悪く思われたことと、悪く語られたことと、悪く行われたこととから向き直るときのものである」。
+> 食事、ハオマ、眠り、目覚め、臨終と階段を上ってきた問答は、特別な時と所ではなく、悪から向きを変えるその時の一言に、天地すべてと同じ値打ちを認めて終わる。
+SO 同じ十二語の祈りが、唱える時によって、十倍、百倍、千倍、一万倍の値打ちをもつ。問いのたびに桁が上がり、やがて一つの大陸に等しくなり、最後に天地の間のすべてに等しくなる。その頂点に置かれるのは、儀礼の時ではなく、悪から離れると決めた時である。
+GE 祈りの功徳を数で比べる考え方は、機械的なものに見えやすい。だが、この章の数は、どれほど多く唱えたかではなく、どのような時に唱えたかを測っている。目覚めた時、食べる時、死に臨む時、行いを改める時。人の一日と一生の節目に、短い言葉を一つずつ置いていく仕組みであり、読む者を最後の「向き直る時」へ導くために、数字が使われている。
+%% HN2|断片二　ハードーフト・ナスク　第2章　正しい者の魂の旅|h381|同書、279頁
+L 死後の三夜と、四日目の夜明けに魂が出会うものを語る、『アヴェスター』のうちで最も名高い断片の一つである。魂は、香り高い風の中に、美しい乙女の姿をした自分自身のダエーナー（信仰と行いとが形づくる内なる自己）を見る。底本で第2章とされる部分を、ヴェステルゴーの番号（ヤシュト断片第22の1〜18節）で示す。
+[HN2.1|第1節]
+{DAT}
+yat̰ aṣauua para.iriθiieiti
+kuua aētąm xṣapanəm hauuō uruua vaŋhaiti
+=
+{JDAT}正しい者が世を去るとき、その者の魂は、その夜、どこに留まるのですか」。
+[HN2.2|第2節]
+āat̰ mraot̰ ahurō mazdå
+{UST}
+upa aētąm xṣapanəm {SAT}
+=
+アフラ・マズダーは言われた。{JUST}その夜、魂は、生きている世界がこれまでに味わったすべてに等しいほどの、喜びを感じるのである」。
+> ウシュタワティー・ガーターは、ヤスナ第43章から第46章までの、「幸い」（ウシュター）という語で始まるガーターである。引かれているのは、その冒頭、ヤスナ第43章1節の二行である。
+[HN2.3|第3節]
+yąm bitiiąm
+kuua aētąm xṣapanəm hauuō uruua vaŋhaiti
+=
+「二日目の夜、その者の魂は、どこに留まるのですか」。
+[HN2.4|第4節]
+āat̰ mraot̰ ahurō mazdå
+⟨{UST}⟩
+upa aētąmcit̰ xṣapanəm {SAT}
+=
+アフラ・マズダーは言われた。{JUST}その夜も、魂は、生きている世界がこれまでに味わったすべてに等しいほどの、喜びを感じるのである」。
+[HN2.5|第5節]
+yąm θritiiąm
+kuua aētąmcit̰ xṣapanəm hauuō uruua vaŋhaiti
+=
+「三日目の夜もまた、その者の魂は、どこに留まるのですか」。
+[HN2.6|第6節]
+āat̰ mraot̰ ahurō mazdå
+⟨{UST}⟩
+upāca aētąmcit̰ xṣapanəm {SAT}
+=
+アフラ・マズダーは言われた。{JUST}その夜にもまた、魂は、生きている世界がこれまでに味わったすべてに等しいほどの、喜びを感じるのである。
+> 魂が三夜の間、体のそばに留まるという考えから、葬儀では三日三晩の祈りが続けられる。四日目の夜明けが、旅立ちの時とされる。
+[HN2.7|第7節]
+θritiiå xṣapō θraošta
+viiusą saδaiieiti yō narš aṣaonō uruua
+uruuarāhuca paiti baoiδīšca vīδiδārəmnō saδaiieiti
+ā dim vātō upa.vāuuō saδaiieiti
+rapiθβitarat̰ haca naēmāt̰
+rapiθβitaraēibiiō haca naēmaēibiiō
+hubaoiδiš hubaoiδitarō aniiaēibiiō vātaēibiiō
+=
+三日目の夜が終わり、夜が明け初めるとき、正しい者の魂は、草木の中を、芳しい香りの中を運ばれていくように感じる。南の方角から、南の諸方から、ほかのどの風よりもよく香る、香り高い風が、自分に向かって吹いてくるように感じる。
+> 南は光と温かさの方角で、天上の世界に通じる。反対に、北は冷えと魔の方角とされ、第3章では、悪い者の魂に向かって北から悪臭の風が吹く。
+[HN2.8|第8節]
+āat̰ təm vātəm nåŋhaiia
+uzgərəmbaiiō saδaiieiti yō narš aṣaonō uruua
+kudat̰.šaēm vātō vāiti
+yim yauua vātəm nåŋhābiia hubaoiδitəməm ǰigauruua
+=
+正しい者の魂は、その風を鼻に受けて吸い込み、こう思うように感じる。『どこからこの風は吹いてくるのか。私がこれまでに鼻で受けた、最も香り高いこの風は』と。
+[HN2.9|第9節]
+aŋ́hå dim vātaiiå
+frərəṇta saδaiieiti yā hauua daēna
+kainīnō kəhrpa srīraiiå
+xṣōiθniiå auruṣa.bāzuuō amaiiå
+huraoδaiiå huzarštaiiå bərəzaitiiå
+ərəduuafšniiå sraotanuuō āzātaiiå
+raēuuasciθraiiå paṇcadasaiiå raoδaēšuua
+kəhrpa auuauuatō sraiiå yaθa dāmąn sraēštāiš
+=
+その風の中を、自分自身のダエーナーが、こちらへ進んでくるように感じる。美しい乙女の姿をして、輝かしく、腕は白く、力強く、姿うるわしく、よく育ち、丈高く、胸は豊かに張り、体は美しく、気高く、輝かしい血筋に生まれ、体つきは十五歳で、その姿は、造られたものの中の最も美しいものに等しいほど美しい。
+> 十五歳は、古いイランで人の体が最も充実する年齢とされ、ヤシュトの神々も「十五歳の若者の姿」で現れる。女神アナーヒターの描写（ヤシュト第5の64節など）と、多くの語が共通している。
+[HN2.10|第10節]
+āat̰ hīm aoxta pərəsō yō narš aṣaonō uruua
+cišca carāitiš ahi yąm it̰ yauua carāitinąm
+kəhrpa sraēštąm dādarəsa
+=
+そこで正しい者の魂は、彼女に尋ねて言う。『あなたは、どのような娘なのか。私がこれまでに見た娘たちの中で、姿の最も美しいあなたは』と。
+[HN2.11|第11節]
+āat̰ hē paiti.aoxta yā hauua daēna
+azəm bā tē ahmi yum humanō huuacō
+huš́iiaoθana hudaēna yā hauua daēna xᵛaēpaiθe tanuuō
+cišca θβąm cakana auua masanaca vaŋhanaca
+sraiianaca hubaoiδitāca vərəθraǰąstāca
+paiti.duuaēšaiiaṇtāca yaθa yat̰ mē saδaiiehi
+=
+すると、その者自身のダエーナーが答えて言う。『善い思いをもち、善い言葉をもち、善い行いをもち、善いダエーナーをもつ若者よ、私は、あなた自身の、あなたの身のダエーナーなのです』。『その大きさ、その善さ、その美しさ、その香り高さ、その勝利の力、その敵を退ける力をもって、私の前に現れているとおりのあなたを、だれが愛したのか』。
+> 前半は乙女の答え、後半は、魂が重ねて問う言葉と解した。底本では話し手の切れ目が示されておらず、後半も乙女の言葉とみる訳がある。
+[HN2.12|第12節]
+tum mąm cakana yum humanō huuacō
+huš́iiaoθana hudaēna auua masanaca vaŋhanaca ⟨sraiianaca
+hubaoiδitāca vərəθraǰąstāca paiti.duuaēšaiiaṇtāca⟩
+yaθa yat̰ tē saδaiiemi
+=
+『善い思いをもち、善い言葉をもち、善い行いをもち、善いダエーナーをもつ若者よ、あなたが私を愛したのです。その大きさ、その善さ、その美しさ、その香り高さ、その勝利の力、その敵を退ける力をもって、私があなたの前に現れているとおりに。
+[HN2.13|第13節]
+yat̰ tum ainīm auuaēnōiš saocaiiaca kərənauuaṇtəm
+baosauuasca varaxəδråsca varōžiṇtəm
+uruuarō.straiiąsca kərənauuaṇtəm
+āat̰ tum nišhiδōiš gāθåsca srāuuaiiō
+apasca vaŋuhīš yazəmnō
+ātrəmca ahurahe mazdå
+narəmca aṣauuanəm kuxṣnuuānō
+asnāat̰ca ⟨ǰasəṇtəm dūrāat̰ca⟩
+=
+あなたは、ほかの者が嘲り、偶像を拝み〔語義不確か〕、人をはねつけ、草木を切り倒しているのを見たとき、座って、ガーターを歌い、善い水とアフラ・マズダーの火とを祭り、近くから来た正しい者も、遠くから来た正しい者も、満足させました。
+> 「嘲り」から「草木を切り倒し」までに並ぶ語には、ほかに用例のないものが多い。中世ペルシア語訳は、嘲り、偶像崇拝にあたるふるまい、願い求める者に物を与えないこと、草木の扱いの過ちをいうと解しており、それを参考にした。終わりの⟨ ⟩の二語は、すべての写本に欠けており、底本の校訂者が、同じ文章をもつヴィシュタースプ・ヤシュト第59節によって補ったものである。
+[HN2.14|第14節]
+āat̰ mąm friθąm haitīm friθōtarąm
+srīrąm haitīm srīrōtarąm
+bərəxδąm haitīm bərəxδōtarąm
+frataire gātuuō åŋhanąm
+fratarō.taire gātuuō nišāδaiiōiš
+aēta humata aēta hūxta aēta huuaršta
+āat̰ mąm narō paskāt̰ yazəṇte ahurəm mazdąm
+darəγō.yaštəmca hąm.parštəmca
+=
+こうしてあなたは、愛されていた私をいっそう愛されるものに、美しかった私をいっそう美しく、慕われていた私をいっそう慕われるものにし、高い座にいた私を、いっそう高い座に座らせてくれました。その善い思いによって、その善い言葉によって、その善い行いによって。こうして人々は、のちには私を、長く祭られ、語り合いの相手とされてきたアフラ・マズダーとして、祭るのです』と。
+> 結びの一文は文法が整わず、「人々は、私を通して、長く祭られ、語り合われてきたアフラ・マズダーを祭る」という意味にも解される。
+[HN2.15|第15節]
+paoirīm gāma frabarat̰ yō narš aṣaonō uruua
+humate paiti nidaδāt̰
+bitīm gāma frabarat̰ yō narš aṣaonō uruua
+hūxte paiti nidaδāt̰
+θritīm gāma frabarat̰ yō narš aṣaonō uruua
+huuaršte paiti nidaδāt̰
+tūirīm gāma frabarat̰ yō narš aṣaonō uruua
+anaγraēšuua raocōhuua nidaδāt̰
+=
+正しい者の魂は、第一の歩みを進め、善い思いのうちに足を下ろした。正しい者の魂は、第二の歩みを進め、善い言葉のうちに足を下ろした。正しい者の魂は、第三の歩みを進め、善い行いのうちに足を下ろした。正しい者の魂は、第四の歩みを進め、限りない光のうちに足を下ろした。
+> 善い思い、善い言葉、善い行いが、天に昇る三つの段の名になっている。後の中世ペルシア語の書物では、三段はそれぞれ星、月、太陽の天に当てられる。
+[HN2.16|第16節]
+ā dim aoxta pərəsō pauruuō aṣauua para.iriθiiō
+kaθa aṣāum para.iriθiiō
+kaθa aṣāum apa.ǰasō
+š́itibiiasca haca gaomaitibiiasca vaiiaēibiiasca
+haca māiiauuaitibiiasca
+astuuatat̰ haca aŋhaot̰ manahīm auui ahūm
+iθiieǰaŋuhatat̰ haca aŋhaot̰ aiθiieǰaŋhəṇtəm auui ahūm
+kaθa tē darəγəm ušte abauuat̰
+=
+先に世を去った正しい者が、彼に尋ねて言った。『正しい人よ、どのようにして世を去ったのか。正しい人よ、どのようにして、牛に恵まれた住まいから、また、喜びのある大気の中の世界〔語義不確か〕から離れ、形ある世界から思いの世界へ、危うさのある世界から危うさのない世界へと、来たのか。どのようにして、長い幸いがあなたのものとなったのか』と」。
+[HN2.17|第17節]
+āat̰ mraot̰ ahurō mazdå
+mā dim pərəsō yim pərəsahi
+yim xruuaṇtəm āθβiuuaṇtəm uruuištrəm paṇtąm aiβitəm
+yat̰ astasca baoδaŋhasca vī.uruuištīm
+=
+アフラ・マズダーは言われた。「あなたの問うその者に、問うてはならない。その者は、体と意識とが分かれるという、むごく、恐ろしく、苦しい道を通って来たのである。
+> 死の苦しみを思い出させないように、という心遣いである。正しい者にとっても、死そのものは恐ろしい道であると認めている。
+[HN2.18|第18節]
+xᵛarəθanąm hē bərətanąm zarəmaiiehe raoγnahe
+tat̰ asti yūnō humanaŋhō huuacaŋhō
+huš́iiaoθnahe hudaēnahe
+xᵛarəθəm pasca para.iristīm
+tat̰ nāirikaiiāi frāiiō.humataiiāi
+frāiiō.hūxtaiiāi frāiiō.huuarštaiiāi
+huš.hąm.sāstaiiāi ratuxṣaθraiiāi aṣaoniiāi
+xᵛarəθəm pasca para.iristīm
+=
+彼のもとに運ばれる食べ物の中から、春の盛りのバターを。それが、善い思いをもち、善い言葉をもち、善い行いをもち、善いダエーナーをもつ若者の、世を去ったあとの食べ物である。それが、善い思いに富み、善い言葉に富み、善い行いに富み、よく教えを受け、夫である主人に従う、正しい女の、世を去ったあとの食べ物である」。
+> 「春の盛りのバター」は、年に六度ある季節の祭りの第一、マイズヨーイ・ザルマヤ（春の盛りの祭り）のころの、最も豊かなバターをいう。
+> 女については、信仰と善い行いに加えて、主人（ラトゥ）に従うことが条件に加えられている。中世ペルシア語訳は、これを「夫を主人とする」と説明する。男と女に同じ天の食べ物を約束しながら、女には家の中の従属を求めた、当時の社会の規範がそのまま表れた一節である。
+SO 三夜の喜び、香る風、乙女との対面、三つの歩みと限りない光、先に着いた者の問いかけ、天の食べ物。死の直後からの出来事が、順を追って語られる。物語の中心は乙女との対面にある。魂が称讃する相手は、外から来た神ではなく、自分が生前に育てたもう一人の自分である。
+GE 裁き手の名も、秤も、この章には出てこない。生きている間の思いと言葉と行いとが、死後に一人の人の姿となって歩み寄り、「あなたが私を愛したから、私はいっそう美しくなった」と告げる。人が最後に向き合うのは、自分の積み重ねそのものだという考えである。乙女の姿の描写には、当時の男の理想が色濃く、女の魂が出会うものについては何も語られない。そうした偏りをもちながらも、行いと自己との関係を一場面に描き切った力が、この断片を長く読み継がせてきた。
+%% HN3|断片三　ハードーフト・ナスク　第3章　悪い者の魂の旅|h395|同書、293頁
+L 第2章と対になる章で、偽りに従う者（ドルグワント）の魂がたどる道を語る。言葉は第2章を一つずつ裏返したものである。写本は、悪い者が自分のダエーナーに出会う中央の部分を省いており、底本にも本文がない。ヴェステルゴーの番号（ヤシュト断片第22の19〜36節）で示す。
+[HN3.19|第19節]
+pərəsat̰ zaraθuštrō ⟨ahurəm mazdąm
+ahura mazda mainiiō spəništa
+dātarə gaēθanąm astuuaitinąm aṣāum⟩
+yat̰ druuå auua.mairiiāite
+kuua aētąm xṣapanəm hauuō uruua vaŋhaiti
+=
+{JDAT}偽りに従う者がくたばるとき、その者の魂は、その夜、どこに留まるのですか」。
+> 「くたばる」（アワ・マル）は、悪い者の死にだけ使われる語である。正しい者については「世を去る」（パラ・イリス）という。『アヴェスター』には、体の部分、歩く、話す、死ぬなど、善い者と悪い者とで使い分ける語の組がある。次の節の「頭」や「走り回る」も同様である。
+[HN3.20|第20節]
+āat̰ mraot̰ ahurō mazdå
+{KEM}
+upa aētąm xṣapanəm {ASAT}
+=
+アフラ・マズダーは言われた。{JKEM}その夜、魂は、生きている世界がこれまでに味わったすべてに等しいほどの、苦しみを感じるのである」。
+> 引かれているのは、ヤスナ第46章1節の冒頭である。もとは、迫害されたザラスシュトラ自身の嘆きの言葉で、それが、ここでは逃げ場を失った悪い者の魂の叫びに転用されている。
+[HN3.21|第21節]
+yąm bitiiąm
+⟨kuua aētąm xṣapanəm hauuō uruua vaŋhaiti⟩
+=
+「二日目の夜、その者の魂は、どこに留まるのですか」。
+[HN3.22|第22節]
+⟨āat̰ mraot̰ ahurō mazdå
+{KEM}
+upa aētąmcit̰ xṣapanəm {ASAT}⟩
+=
+アフラ・マズダーは言われた。{JKEM}その夜も、魂は、生きている世界がこれまでに味わったすべてに等しいほどの、苦しみを感じるのである」。
+[HN3.23|第23節]
+yąm θritiiąm
+⟨kuua aētąmcit̰ xṣapanəm hauuō uruua vaŋhaiti⟩
+=
+「三日目の夜もまた、その者の魂は、どこに留まるのですか」。
+[HN3.24|第24節]
+⟨āat̰ mraot̰ ahurō mazdå
+{KEM}
+upāca aētąmcit̰ xṣapanəm {ASAT}⟩
+=
+アフラ・マズダーは言われた。{JKEM}その夜にもまた、魂は、生きている世界がこれまでに味わったすべてに等しいほどの、苦しみを感じるのである。
+> 第21節から第24節までは、写本が「前に同じ」として書き出しの語だけを記す。⟨ ⟩の部分は、底本の校訂者の指示（第19〜20節に従い、第2章と見比べて続ける）によって補った。
+[HN3.25|第25節]
+θritiiå xṣapō θraošta aṣāum zaraθuštra
+viiusą saδaiieiti yō narš druuatō uruua
+aēiθāhuca paiti gaiṇtīšca vīδiδārəmnō saδaiieiti
+ā dim vātō upa.vāuuō saδaiieiti
+apāxtarat̰ haca naēmāt̰
+apāxtaraēibiiō haca naēmaēibiiō
+dužgaiṇtiš dužgaiṇtitarō aniiaēibiiō vātaēibiiō
+=
+三日目の夜が終わり、正しいザラスシュトラよ、夜が明け初めるとき、偽りに従う者の魂は、寒さの中を〔語義不確か〕、悪臭の中を運ばれていくように感じる。北の方角から、北の諸方から、ほかのどの風よりも臭い、悪臭の風が、自分に向かって吹いてくるように感じる。
+[HN3.26|第26節]
+āat̰ təm vātəm nåŋhaiia
+uzgərəmbaiiō saδaiieiti yō narš druuatō uruua
+kudat̰.šaēm vātō vāiti
+yim yauua vātəm nåŋhābiia dužgaiṇtitəməm ǰigauruua
+=
+偽りに従う者の魂は、その風を鼻に受けて吸い込み、こう思うように感じる。『どこからこの風は吹いてくるのか。私がこれまでに鼻で受けた、最も臭いこの風は』と。
+[HN3.27|第27〜32節]
+（底本に本文なし）
+=
+（この六節は写本に本文がなく、底本は「第2章22〜33節の逆にあたるので、写本では省かれている」と注記する。）
+> 悪い者の魂が出会うダエーナーと、第一から第三までの歩みを語る部分である。ヴェステルゴーの番号では第27節から第33節の途中までにあたる。電子テキストのなかには、第2章の文をそのまま補ったものもあるが、底本にない文なので採らない。中世ペルシア語の『アルダー・ウィーラーフの書』第17章は、この場面を、醜い女の姿の行いが現れて男を責める話として伝えており、失われた部分の内容を推し量る手がかりになる。
+[HN3.33|第33節]
+tūirīm gāma frabarat̰ yō narš druuatō uruua
+anaγraēšuua təmōhuua nidaδāt̰
+=
+偽りに従う者の魂は、第四の歩みを進め、限りない闇のうちに足を下ろした。
+[HN3.34|第34節]
+ā dim aoxta pərəsō pauruuō druuō auua.mərətō
+kaθa druuō auua.mairiiaŋuha kaθa druuō apa.ǰasō
+š́itibiiasca haca gaomaitibiiasca vaiiaēibiiasca
+haca māiiauuaitibiiasca
+astuuatat̰ haca aŋhaot̰ manahīm auui ahūm
+iθiieǰaŋuhatat̰ haca aŋhaot̰ aiθiieǰaŋhəṇtəm auui ahūm
+kaθa tē darəγəm āuuōiia aŋhat̰
+=
+先にくたばった偽りに従う者が、彼に尋ねて言った。『偽りに従う者よ、どのようにしてくたばったのか。偽りに従う者よ、どのようにして、牛に恵まれた住まいから、また、喜びのある大気の中の世界〔語義不確か〕から離れ、形ある世界から思いの世界へ、危うさのある世界から危うさのない世界へと、来たのか。どのようにして、長い災いがあなたのものとなるのか』と。
+> 「危うさのない世界」は、第2章の文をそのまま写した形で、悪い者の行き先には合わない。中世ペルシア語訳は、「いっそう危うく、いっそう災いの多い世界」と読み替えている。
+[HN3.35|第35節]
+adauuata aŋrō mainiiuš
+mā dim pərəsō yim pərəsahi
+yim xruuaṇtəm āθβiuuaṇtəm uruuištrəm paṇtąm aiβitəm
+yat̰ astasca baoδaŋhasca vī.uruuištīm
+=
+悪しき霊アンラ・マンユが口を利いた。『おまえの問うその者に、問うてはならない。その者は、体と意識とが分かれるという、むごく、恐ろしく、苦しい道を通って来たのだ。
+[HN3.36|第36節]
+xᵛarəθanąm hē bərətanąm višaiiāat̰ca viš.gaiṇtaiiāat̰ca
+tat̰ asti yūnō dušmanaŋhō dužuuacaŋhō
+duš.š́iiaoθnahe duždaēnahe
+xᵛarəθəm pasca auua.mərəitīm
+tat̰ ǰahikaiiāi frāiiō.dušmataiiāi
+frāiiō.dužūxtaiiāi frāiiō.dužuuarštaiiāi
+duš.hąm.sāstaiiāi aratuxṣaθraiiāi druuaitiiāi
+xᵛarəθəm pasca auua.mərəitīm
+=
+彼のもとに運ばれる食べ物の中から、毒を、毒の臭いのするものを。それが、悪い思いをもち、悪い言葉をもち、悪い行いをもち、悪いダエーナーをもつ若者の、くたばったあとの食べ物だ。それが、悪い思いに富み、悪い言葉に富み、悪い行いに富み、悪い教えを受け、主人に従わない、偽りに従う身持ちの悪い女の、くたばったあとの食べ物だ』と。
+> 悪い女には、妻を表すナーイリカーではなく、卑しめる語ジャヒカー（身持ちの悪い女、淫婦）が使われる。男は思いと言葉と行いだけで裁かれるのに、女にはさらに、主人への従順が問われている。語調を和らげずに訳したが、これは古代の家父長制の規範を映したもので、今日の価値観とは相いれない。
+SO 第2章を鏡に映したように、喜びは苦しみに、南は北に、香りは悪臭に、光は闇に置き換わる。会話の相手も、アフラ・マズダーからアンラ・マンユに代わる。中央の、自分自身との対面の場面だけが、本文に残されていない。
+GE 書き手は、悪い者の章を、善い者の章の言葉の裏返しとして作った。省略された中央部分は、写した人々にとって、書かなくても分かるものだったのだろう。悪い者への裁きが、火や責め苦ではなく、寒さと臭いと闇、そして自分が作り出したものとの同居として描かれていることは、後世の地獄の絵と比べて注目に値する。
