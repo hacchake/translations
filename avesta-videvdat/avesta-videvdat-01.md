@@ -8265,7 +8265,7 @@ nōit̰ spaētəm⟩ zairi.gaoṣəm
 vārəθraγnīš vacō framrū
 yaθā ahū vairiiō ⟨aθā ratuš aṣāt̰cīt̰ hacā
 vaŋhə̄uš dazdā manaŋhō š́iiaoθananąm aŋhə̄uš mazdāi
-xšaθrəmcā ahurāi.ā yim drigubiiō dadat̰⟩ vāstārəm
+xṣaθrəmcā ahurāi ā yim drigubiiō dadat̰⟩ vāstārəm
 
 ### 現代語訳
 
@@ -9487,7 +9487,7 @@ aθa imą vacō drəṇǰaiiōiš
 yōi aŋhən vārəθraγniiōtəməmca baēṣaziiōtəməmca
 yaθā ahū vairiiō aθā ratuš aṣāt̰cīt̰ hacā
 vaŋhə̄uš dazdā manaŋhō š́iiaoθananąm aŋhə̄uš mazdāi
-xšaθrəmcā ahurāi.ā yim drigubiiō dadat̰ vāstārəm
+xṣaθrəmcā ahurāi ā yim drigubiiō dadat̰ vāstārəm
 kə̄m.nā mazdā mauuaitē pāiiūm dadāt̰
 hiiat̰ mā drəguuå dīdarəṣatā aēnaŋhē
 aniiə̄m θβahmāt̰ āθrascā manaŋhascā
