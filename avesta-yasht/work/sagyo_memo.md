@@ -243,3 +243,58 @@ avesta.org 相違 1 節欠け []
 
 ## 24. 英訳の参照
 avesta.org に載るダルメステテール英訳（SBE 23）を、第8〜12の文意の確認に参照した。底本にはしていない。日本語既訳は参照していない。
+
+## 25. 第4回（第13・14）の頁対応と図版
+- 第13：167〜205頁（画像165〜203）／第14：205〜220頁（画像203〜218）
+- fig15＝167頁（第13冒頭）、fig16＝205頁（第14冒頭）。どちらも底本の頁画像で、底本に挿絵はない。
+- 投稿単位：第4回＝第13・14（約19.6万字）。20万字をわずかに下回るが、第15〜21を加えると上限を超えるため、この区切りとする。
+
+## 26. 第13・14の照合
+要確認の語（第13＝72、第14＝18）を画像か字形で判定した。TITUS：avest086・087.htm、avesta.org：yt13・yt14.htm。TITUS との相違は、すべて底本の読みを採った。
+- 画像207（209頁）は、段を分ける罫線がかすれて行の検出が途中で切れていたため、読み取りをやり直した（左段16行・右段16行）。
+- 13.4〜8 は底本が初めと終わりだけを示すので、間を第5の1〜5節から補った。13.155 の daēnō.sācąm は、頭の字が d とも k とも見えるが d と判断した。同節の祈りは底本の「八度」の表示に従い、全文を一度掲げて回数を添えた。
+- 訳に影響するもの：13.18（hō「その者は」／TITUS yō「〜する者は」）、14.38（tərəsəṇtu「恐れるがよい」／TITUS tərəsəṇti「恐れる」）、14.63（apąš「背後に」／TITUS apąm「水の」）。いずれも語釈に書いた。
+下は shogo.py の出力（自分の転写→電子テキスト）。avesta.org の第14の節欠け31・33は、同サイトが30〜31、32〜33を一続きに載せているため。
+
+### 第13
+TITUS 相違 18
+13.4 frāδan[ą→a]maṣao
+13.5 garəβą[n→]yaožd
+13.7 zraiiā[i→]vouru
+13.8 garəβą[n→]hāxṣa
+13.18 xṣaθrō[h→y]ōaŋhā
+13.24 aptəmc[a→i]kuṣed
+13.41 dāθr[ī→i]šahmā
+13.48 ŋraγnā[i→ī]baēuu
+13.87 frauua[ṣ→š́]īmyaz
+13.87 cayahm[a→ā]t̰haca
+13.87 frauua[ṣ→š́]īmcay
+13.107 auuōaē[ṣ→š]ištōy
+13.155 amaide[→hōrməzdiaβazūnīmardummardumsardagąhambāyaštivahąvaēmvahədīnimazdaiiasnąāgāhīāstuuąnīnə̄kīrasąnāt̰ə̄duṇbāt̰]yaθāa
+13.155 stārəm[(→yaθāahūvairiiōaθāratušaṣāt̰cīt̰]haštb
+13.155 rəm(ha[→cāvaŋhə̄u]štbār
+13.155 əm(haš[→dazdāmanaŋhōš́iiaoθananąmaŋhə̄ušmazdāixṣaθrəmcāahurāiāyimdrigubiiōdadat̰vās]tbār)
+13.155 m(hašt[b→]ār)
+13.155 aštbār[)→əmyaθāahūvairiiōaθāratušaṣāt̰cīt̰hacāvaŋhə̄ušdazdāmanaŋhōš́iiaoθananąmaŋhə̄ušmazdāixṣaθrəmcāahurāiāyimdr…（祈りの反復。底本は「八度」と略記）
+avesta.org 相違 222 節欠け []
+うち 194 件は、底本が y°. と略した yazamaide（⟨ ⟩で補った）
+13.5 [→yâvîspanãmaršnãmxšudråyaoždadhâitiyâvîsp] | 13.7 [→yaozentivîspekaranôzrayâvourukašayaâvîsp] | 13.54 zdadhât[ã→e]mpaiti | 13.64 dhememc[i→î]tmyezd | 13.75 espentå[→fravašayô]yazama | 13.97 ôfrânye[h→y]eašaon | 13.111 taheaša[heaša→]onôfra | 13.124 pouruba[n→]ngahez | 13.127 ušašaon[å→ô]fravaš | 13.127 ušašaon[å→ô]fravaš | 13.139 yåašaon[yå→ô]fravaš | 13.139 yåašaon[yå→ô]fravaš | 13.139 yåašaon[yå→ô]fravaš | 13.139 yåašaon[yå→ô]fravaš | 13.139 yåašaon[yå→ô]fravaš | 13.139 yåašaon[yå→ô]fravaš | 13.139 yåašaon[yå→ô]fravaš | 13.139 zamaide[→uštavaityåašaonôfravašîmyazamaidetušnâma] | 13.141 yåašaon[yå→ô]fravaš | 13.141 yåašaon[yå→ô]fravaš | 13.141 yåašaon[yå→ô]fravaš | 13.143 ãmašaon[ãm→ô]fravaš | 13.143 mfravaš[ayô→îm]yazama | 13.143 ãmašaon[ãm→ô]fravaš | 13.143 mfravaš[ayô→îm]yazama | 13.148 îspanãm[ca→]ångãma | 13.155 gêhâtãm[→âatyesnepaitîvangômazdåahurôvaêthâašâtha]tåscây | 13.155 ûvairyô[haštbâr→]
+
+### 第14
+TITUS 相違 8
+14.7 ōauuaθ[a→ō]āǰasa
+14.15 hmāipu[xδ→θr]ōāǰas
+14.38 rəsəṇt[u→i]auruu
+14.38 rəsəṇt[u→i]dušma
+14.56 iąnəmf[ṣ→r]ānaii
+14.56 it̰ǰanə[n→m]haδah
+14.57 uizait[i→e]niuua
+14.63 nąmapą[š→m]gauuō
+avesta.org 相違 4 節欠け [31, 33]
+14.30 šôkarem[→aomcasûkemyimbaraitiaspôaršayôtãthryasci] | 14.32 šôkarem[→aomcasûkemyimbaraitikahrkâsôzarenumainiš] | 14.40 zafanem[→thrikameredhemxšvašašîmhazangrâyaoxštîma]mahrkâ | 14.57 erethrâ[j→c]anemba
+
+## 27. 第13・14の訳で不確かな箇所
+- 第13：11（胎児の節の動詞）、13、26、45〜46、64、71〜73、89、99〜100、105、111、125〜126（地名か人名か）、129、146、151 など。人名は属格形から戻したもので、語幹の確かでないものがある。
+- 第14：11〜13（駱駝の形容）、19〜20（猛禽）、28〜29、33、36〜37、43〜48、55〜57、59〜61、63 など。
+- 今日の価値観と衝突する箇所：13.48（敵国をまとめて討つ）、13.99〜100（武力による布教）、13.105（異説の者を打つ）、13.142（ジャヒー）、14.50〜53（祭儀からの排除と罰）。語調を和らげずに訳し、語釈か解説に位置づけを書いた。
+- 英訳（ダルメステテール、SBE 23）を文意の確認に参照。日本語既訳は参照していない。
