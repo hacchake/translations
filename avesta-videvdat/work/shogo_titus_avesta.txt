@@ -43,7 +43,9 @@
 34 āa[t̰→t]mraot̰
 == 第6章 avesta.org 相違 7 節欠け [35]
 26 dâtare[→ašavm]yataêt | 30 icapiva[→t]icaâhi | 34 aushaca[→yathaparacit] | 40 manaidh[i→î]mvîspe | 42 mayaožd[→a]yãnang | 43 nantare[m→]aredhe | 45 avazanã[n→m]sûnôvâ
-== 第7章 TITUS 相違 6 節なし []
+== 第7章 TITUS 相違 8 節なし []
+8 āa[t̰→t]yezia
+19 īneniž[b→d]arāt̰
 24 itisru[u→ii]ēaēṣa
 35 arštan[ą→a]maēta
 35 t̰batan[ą→a]maēta
@@ -52,12 +54,140 @@
 66 uaaēte[d→b]axmau
 == 第7章 avesta.org 相違 6 節欠け [6, 7, 8, 18, 19, 20, 21, 22, 61, 62, 63, 64, 65, 66, 67, 68, 69]
 5 môgâtvô[→yezipuxdhemfrâšnaoititûirîmpaitiraêthvay] | 17 hãmyûta[→acištâianguhe] | 37 miryâit[ê→e]anâmât | 53 dâtare[→ašavm]kvaast | 60 îmjasât[→apâcanavaupamagempaitiavathayaoždayãn] | 79 baraiti[ašemvohû→]
+== 第8章 TITUS 相違 19 節なし []
+2 uazaną[n→m]auuaa
+3 uazaną[n→m]auuaa
+10 āa[t̰→t]yat̰hī
+10 uazaną[n→m]sūnōv
+14 ānāiri[n→ṇ]ąmvāā
+16 airiga[o→ō]ṣəmāθ
+16 īuuāδa[ii→uu]aṇtua
+19 azdāix[ṣ→š]aθrəm
+23 ēnəmvā[ī→i]zaēnə
+31 idaēuu[a→ō]kōdaē
+31 sdaēuu[a→ō]kōvīs
+31 ōdaēuu[a→ō]kōpar
+31 ōdaēuu[a→ō]kōpas
+31 adaēuu[a→ō]fraba
+39 ītaāpō[n→ṇ]ōit̰ma
+44 aitiāa[t̰→t]mraot̰
+47 myezic[a→ā]āpōva
+72 azdāix[ṣ→š]aθrəm
+99 āa[t̰→t]yezin
+== 第8章 avesta.org 相違 12 節欠け [6, 7, 29, 30, 92, 93, 94, 96]
+5 raêštem[→thrigâimhacanerebyôašavabyô] | 28 kvaaêva[→perenâyušcithãmthveresaiti] | 31 stidaêv[a→ô]kôdaêv | 31 vãsdaêv[a→ô]kôvîsp | 31 spôdaêv[a→ô]kôpara | 31 etôdaêv[a→ô]kôpasc | 32 avadaêv[ô→a]frabav | 59 [→dâtareyezicaâpôvanguhîšhaxti]paitij | 84 bathaca[yâ→ze]môpaci | 84 hacayâm[ô→aini]pacikâ | 91 aokanãm[→yôâtremdištathacapancâsatemâtresaokanãmy] | 95 aokanãm[→yôâtremnazdištathacaâatmraotahurômazdåya]
+== 第9章 TITUS 相違 8 節なし []
+27 azdāix[ṣ→š]aθrəm
+28 azdāix[ṣ→š]aθrəm
+28 azdāix[ṣ→š]aθrəm
+28 azdāix[ṣ→š]aθrəm
+28 azdāix[ṣ→š]aθrəm
+28 azdāix[ṣ→š]aθrəm
+28 azdāix[ṣ→š]aθrəm
+35 åṇteāa[t̰→t]pasca
+== 第9章 avesta.org 相違 4 節欠け [4, 5]
+3 tememca[→thrigâimhacanerebyôašavabyô] | 27 tememca[→yathâahûvairyôathâratušmâmerencainîšgaêt] | 46 ûtaimev[a→â]cafram | 56 raošôaš[a→]yôfrây
+== 第10章 TITUS 相違 8 節なし []
+4 mahīai[b→d]īǰarə
+4 ārōyaθ[a→ə]nāvoh
+8 əmāibā[→ā]t̰xṣaθ
+8 cāhuuą[→n]mahic
+8 īdriga[o→]uuēva
+12 azdāix[ṣ→š]aθrəm
+12 uštrah[ē→e]vaŋhə̄
+20 azdāix[ṣ→š]aθrəm
+== 第10章 avesta.org 相違 0 節欠け []
+
+== 第11章 TITUS 相違 20 節なし []
+3 azdāix[ṣ→š]aθrəm
+3 azdāix[ṣ→š]aθrəm
+3 azdāix[ṣ→š]aθrəm
+3 azdāix[ṣ→š]aθrəm
+3 azdāix[ṣ→š]aθrəm
+3 azdāix[ṣ→š]aθrəm
+7 uštrah[ē→e]vaŋhə̄
+8 azdāix[ṣ→š]aθrəm
+8 azdāix[ṣ→š]aθrəm
+8 azdāix[ṣ→š]aθrəm
+8 azdāix[ṣ→š]aθrəm
+8 azdāix[ṣ→š]aθrəm
+8 azdāix[ṣ→š]aθrəm
+8 azdāix[ṣ→š]aθrəm
+8 azdāix[ṣ→š]aθrəm
+17 azdāix[ṣ→š]aθrəm
+17 azdāix[ṣ→š]aθrəm
+17 azdāix[ṣ→š]aθrəm
+17 azdāix[ṣ→š]aθrəm
+17 azdāix[ṣ→š]aθrəm
+== 第11章 avesta.org 相違 3 節欠け [16]
+6 im[at→ãm]gãmyao | 7 [→imatnaremašavanemyaoždathâneimatnâirikãm]manang | 14 išmazdâ[→at]môi
+== 第12章 TITUS 相違 3 節なし []
+13 ərəθan[ą→a]m
+17 ərəθan[ą→a]māat̰m
+19 ərəθan[ą→a]m
+== 第12章 avesta.org 相違 0 節欠け [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+
+== 第13章 TITUS 相違 2 節なし []
+20 ōpaitī[m→š]paiti
+30 āa[t̰→t]mraot̰
+== 第13章 avesta.org 相違 3 節欠け []
+11 ntiyimv[i→î]šhaurv | 17 dâtare[k→d]vaasti | 40 hêtåvîs[→p]ôtâyuš
+== 第14章 TITUS 相違 2 節なし []
+5 mkutak[a→u]nąmdu
+7 nəmvīk[u→a]srəma
+== 第14章 avesta.org 相違 4 節欠け []
+17 duy[ê→e]navait | 17 uyâtduy[ê→e]navait | 17 hvãmpai[t→r]iyaožd | 17 aitiduy[ê→e]navait
+== 第15章 TITUS 相違 0 節なし []
+
+== 第15章 avesta.org 相違 0 節欠け [25, 28, 31, 34, 37]
+
+== 第16章 TITUS 相違 0 節なし []
+
+== 第16章 avesta.org 相違 2 節欠け []
+1 âneyatm[a→â]zdayas | 17 âtpaiti[âthre→]ûthemb
 == 第17章 TITUS 相違 2 節なし []
 5 aṣāmaz[d→δ]åuruu
 5 åuruua[r→n]åvaxṣ
 == 第17章 avesta.org 相違 0 節欠け []
 
-== 第22章 TITUS 相違 59 節なし [27]
+== 第18章 TITUS 相違 2 節なし []
+43 δāt̰ahu[n→r]əmvai
+76 aŋhaēn[ə→ą]mtəma
+== 第18章 avesta.org 相違 4 節欠け []
+8 remmazd[å→ã]mahura | 36 cišaing[å→e]astiuz | 47 thaanyå[a→]scitar | 57 geastiu[z→r]vareze
+== 第19章 TITUS 相違 18 節なし []
+2 azdāix[ṣ→š]aθrəm
+4 rōfraṣ[ū→u]sat̰za
+4 aŋhaxr[ū→u]ždiia
+4 stadra[ž→z]imnōk
+6 yaθavi[ṇ→n]dat̰va
+10 azdāix[ṣ→š]aθrəm
+13 əṇtasr[ī→ū]raduγ
+16 əṇtasr[ī→ū]raduγ
+16 aēnąmm[ā→a]zdaii
+21 yaoždā[t→t̰]afrab
+22 uōišbi[ž→θ]uuat̰a
+29 ōdātan[ą→a]mǰasa
+29 stuuai[ṇ→n]tiaŋh
+32 aməṣan[ą→a]mspəṇ
+45 ōuruθə[ṇ→ṣ]taadā
+45 ōduždå[ŋ→ṇ]hōimə
+45 kamərə[δ→θ]əm
+47 tōdaož[→d]aŋuha
+== 第19章 avesta.org 相違 6 節欠け []
+1 amerenc[i→a]nguhaa | 21 mayasôi[š→t]zarath | 27 dâtare[k→d]vatâdâ | 27 avainti[k→d]vatâdâ | 27 ayeinti[k→d]vatâdâ | 27 avainti[k→d]vatâdâ
+== 第20章 TITUS 相違 3 節なし []
+4 baēuua[n→r]ōōiiu
+11 īmyąmi[š́→ṣ]iiąma
+13 azdāix[ṣ→š]aθrəm
+== 第20章 avesta.org 相違 1 節欠け [14]
+13 ûvairyô[→mâmerencainîšgaêthåastvaitîšašaheašemvoh]
+== 第21章 TITUS 相違 2 節なし []
+20 uštrah[ē→e]vaŋhə̄
+22 azdāix[ṣ→š]aθrəm
+== 第21章 avesta.org 相違 1 節欠け [19, 20, 21, 22, 23]
+18 neašire[→astvaitîšašaheašemvohû]
+== 第22章 TITUS 相違 61 節なし [27]
 9 amayōi[š́→ṣ]iiō
 10 zaŋrəm[→g]aspan
 10 aŋrəma[sp→uuąmaxṣaēn]anąma
@@ -116,95 +246,8 @@
 20 amayōi[š́→ṣ]iiōna
 20 amayōi[š́→ṣ]iiōna
 20 amayōi[š́→ṣ]iiōna
+23 uštrah[ē→e]vaŋhə̄
+25 azdāix[ṣ→š]aθrəm
 26 āiaṣəm[→nāismīdaēuuōfrauuarānēmazdaiiasnōzaraθuštrišvīdaēuuōahurat̰k]
 == 第22章 avesta.org 相違 3 節欠け [11, 12, 15, 16, 17, 18, 22, 23, 24, 25, 26, 27]
 10 dathâni[→kerenaoiti] | 14 rômazdå[→kerenaoiti] | 21 neašire[→ašaheašemvohûnâismîdaêvôaêvôpantåyôašahe]
-== 第14章 TITUS 相違 2 節なし []
-5 mkutak[a→u]nąmdu
-7 nəmvīk[u→a]srəma
-== 第14章 avesta.org 相違 4 節欠け []
-17 duy[ê→e]navait | 17 uyâtduy[ê→e]navait | 17 hvãmpai[t→r]iyaožd | 17 aitiduy[ê→e]navait
-== 第15章 TITUS 相違 0 節なし []
-
-== 第15章 avesta.org 相違 0 節欠け [25, 28, 31, 34, 37]
-
-== 第21章 TITUS 相違 0 節なし []
-
-== 第21章 avesta.org 相違 1 節欠け [19, 20, 21, 22, 23]
-18 neašire[→astvaitîšašaheašemvohû]
-== 第16章 TITUS 相違 0 節なし []
-
-== 第16章 avesta.org 相違 2 節欠け []
-1 âneyatm[a→â]zdayas | 17 âtpaiti[âthre→]ûthemb
-== 第12章 TITUS 相違 3 節なし []
-13 ərəθan[ą→a]m
-17 ərəθan[ą→a]māat̰m
-19 ərəθan[ą→a]m
-== 第12章 avesta.org 相違 0 節欠け [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
-
-== 第20章 TITUS 相違 2 節なし []
-4 baēuua[n→r]ōōiiu
-11 īmyąmi[š́→ṣ]iiąma
-== 第20章 avesta.org 相違 1 節欠け [14]
-13 ûvairyô[→mâmerencainîšgaêthåastvaitîšašaheašemvoh]
-== 第10章 TITUS 相違 0 節なし []
-
-== 第10章 avesta.org 相違 0 節欠け []
-
-== 第13章 TITUS 相違 2 節なし []
-20 ōpaitī[m→š]paiti
-30 āa[t̰→t]mraot̰
-== 第13章 avesta.org 相違 3 節欠け []
-11 ntiyimv[i→î]šhaurv | 17 dâtare[k→d]vaasti | 40 hêtåvîs[→p]ôtâyuš
-== 第18章 TITUS 相違 2 節なし []
-43 δāt̰ahu[n→r]əmvai
-76 aŋhaēn[ə→ą]mtəma
-== 第18章 avesta.org 相違 4 節欠け []
-8 remmazd[å→ã]mahura | 36 cišaing[å→e]astiuz | 47 thaanyå[a→]scitar | 57 geastiu[z→r]vareze
-== 第19章 TITUS 相違 16 節なし []
-4 rōfraṣ[ū→u]sat̰za
-4 aŋhaxr[ū→u]ždiia
-4 stadra[ž→z]imnōk
-6 yaθavi[ṇ→n]dat̰va
-13 əṇtasr[ī→ū]raduγ
-16 əṇtasr[ī→ū]raduγ
-16 aēnąmm[ā→a]zdaii
-21 yaoždā[t→t̰]afrab
-22 uōišbi[ž→θ]uuat̰a
-29 ōdātan[ą→a]mǰasa
-29 stuuai[ṇ→n]tiaŋh
-32 aməṣan[ą→a]mspəṇ
-45 ōuruθə[ṇ→ṣ]taadā
-45 ōduždå[ŋ→ṇ]hōimə
-45 kamərə[δ→θ]əm
-47 tōdaož[→d]aŋuha
-== 第19章 avesta.org 相違 6 節欠け []
-1 amerenc[i→a]nguhaa | 21 mayasôi[š→t]zarath | 27 dâtare[k→d]vatâdâ | 27 avainti[k→d]vatâdâ | 27 ayeinti[k→d]vatâdâ | 27 avainti[k→d]vatâdâ
-== 第11章 TITUS 相違 0 節なし []
-
-== 第11章 avesta.org 相違 2 節欠け [16]
-6 im[at→ãm]gãmyao | 14 išmazdâ[→at]môi
-== 第8章 TITUS 相違 17 節なし []
-2 uazaną[n→m]auuaa
-3 uazaną[n→m]auuaa
-10 āa[t̰→t]yat̰hī
-10 uazaną[n→m]sūnōv
-14 ānāiri[n→ṇ]ąmvāā
-16 airiga[o→ō]ṣəmāθ
-16 īuuāδa[ii→uu]aṇtua
-23 ēnəmvā[ī→i]zaēnə
-31 idaēuu[a→ō]kōdaē
-31 sdaēuu[a→ō]kōvīs
-31 ōdaēuu[a→ō]kōpar
-31 ōdaēuu[a→ō]kōpas
-31 adaēuu[a→ō]fraba
-39 ītaāpō[n→ṇ]ōit̰ma
-44 aitiāa[t̰→t]mraot̰
-47 myezic[a→ā]āpōva
-99 āa[t̰→t]yezin
-== 第8章 avesta.org 相違 12 節欠け [6, 7, 29, 30, 92, 93, 94, 96]
-5 raêštem[→thrigâimhacanerebyôašavabyô] | 28 kvaaêva[→perenâyušcithãmthveresaiti] | 31 stidaêv[a→ô]kôdaêv | 31 vãsdaêv[a→ô]kôvîsp | 31 spôdaêv[a→ô]kôpara | 31 etôdaêv[a→ô]kôpasc | 32 avadaêv[ô→a]frabav | 59 [→dâtareyezicaâpôvanguhîšhaxti]paitij | 84 bathaca[yâ→ze]môpaci | 84 hacayâm[ô→aini]pacikâ | 91 aokanãm[→yôâtremdištathacapancâsatemâtresaokanãmy] | 95 aokanãm[→yôâtremnazdištathacaâatmraotahurômazdåya]
-== 第9章 TITUS 相違 1 節なし []
-35 åṇteāa[t̰→t]pasca
-== 第9章 avesta.org 相違 4 節欠け [4, 5]
-3 tememca[→thrigâimhacanerebyôašavabyô] | 27 tememca[→yathâahûvairyôathâratušmâmerencainîšgaêt] | 46 ûtaimev[a→â]cafram | 56 raošôaš[a→]yôfrây
