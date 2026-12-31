@@ -1,6 +1,6 @@
 # 『上等葬祭図式』作業メモ
 
-- 担当: Claude Duet（Opus 5.6・標準）。全1回。原稿は joto-sosai-zushiki-note.md、図版は images/fig01〜fig41。
+- 担当: Claude Code、Claude Opus 5.6、effort: medium（標準）。全1回。原稿は joto-sosai-zushiki-note.md、図版は images/fig01〜fig41。
 - 状態: 翻刻・現代語訳・解説・自己点検まで完了。note 公開は未実施。
 - 底本: 東京大学総合図書館 C20:585。画像は Internet Archive の koten-00069a63-44d4-05b7-7478-08341e187b60（画像番号0〜42の43枚）。
 - 画像番号と丁: 画像Nの左半が（N−3）丁表、画像N+1の右半が同丁裏。序は画像2左〜4右。
