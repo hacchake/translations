@@ -8,11 +8,16 @@ from vote import titus,tok
 n=int(sys.argv[2]); T=load(f'text_yt{n:02d}.txt'); ks=[k for k in T][1:]
 last=max(int(k.split('.')[1]) for k in ks)
 q=lambda s:re.sub(r'[\s.:,/⟨⟩^]','',s)
-TT=dict(titus(n)); c=0; out=[]
+TT={}
+for k_,v_ in titus(n):
+    TT.setdefault(k_ if k_ not in TT else ('30' if (n,k_)==(17,'10') else k_),v_)
+c=0; out=[]
+no=[]
 for k in ks[:-1]:
+    if k.split('.')[1] not in TT: no.append(k); continue
     a=tok(q(pz(T[k]))); b=tok(q(TT[k.split('.')[1]]))
     for i1,i2,j1,j2 in diffs(a,b): c+=1; out.append(f"{k} {''.join(a[max(0,i1-6):i1])}[{''.join(a[i1:i2])}→{''.join(b[j1:j2])}]{''.join(a[i2:i2+5])}")
-print('TITUS 相違',c); print('\n'.join(out))
+print('TITUS 相違',c,'節なし',no); print('\n'.join(out))
 x=open(S+f'dl/av/yt{n}.htm',encoding='latin-1').read(); x=html.unescape(re.sub('<[^>]+>','',x)); x=re.sub(r'\[[^\]]*\]|\([^)]*\)|\.\.\.','',x)
 P=re.split(r'(?m)^\s*(\d+)(?:-\d+)?\.\s*$|(?<=\s)(\d+)(?:-\d+)?\.\s',x); sec={};cur=None;exp=1
 i=1

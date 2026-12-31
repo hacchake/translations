@@ -3749,8 +3749,8 @@ yaθā ahū vairiiō ⟨aθā ratuš aṣāt̰cīt̰ hacā vaŋhə̄uš dazdā m
 yasnəmca ⟨vahməmca aoǰasca zauuarəca⟩ āfrīnāmi miθrahe vouru.gaoiiaoitōiš rāmanasca xᵛāstrahe
 aṣəm vohū ⟨vahištəm astī uštā astī uštā ahmāi hiiat̰ aṣāi vahištāi aṣəm⟩
 ahmāi raēšca ⟨xᵛarənasca ahmāi tanuuō druuatātəm ahmāi tanuuō vazduuarə ahmāi tanuuō vərəθrəm ahmāi īštīm pouruš.xᵛāθrąm ahmāi āsnąmcit̰ frazaṇtīm ahmāi darəγąm darəγō.ǰītīm ahmāi vahištəm ahūm aṣaonąm raocaŋhəm vīspō.xᵛāθrəm⟩
-hazaŋrəm ⟨baēṣazanąm baēuuarə baēṣazanąm⟩
-ǰasa.mē auuaŋhe ⟨mazda (si bār)⟩
+hazaŋrəm ⟨baēṣazanąm baēuuarə baēṣazanąm
+ǰasa.mē auuaŋhe mazda (si bār)⟩
 kərba mažd ⟨gunāh guzārašni rā kunōm ašahī ruuą dušārəm rā ham kərbaī i hamā vahą i haft kəšβar zamī zamī pahanā rōt̰ drānā xᵛaršə̄t̰ bālā buṇdahihā bə̄ rasāt̰ aṣō bə̄t̰ də̄r zī⟩
 aṣəm vohū ⟨vahištəm astī uštā astī uštā ahmāi hiiat̰ aṣāi vahištāi aṣəm⟩
 
@@ -3761,8 +3761,8 @@ aṣəm vohū ⟨vahištəm astī uštā astī uštā ahmāi hiiat̰ aṣāi vah
 ヤスネムチャ 〈ヴァフメムチャ アオジャスチャ ザヴァレチャ〉 アーフリーナーミ ミスラヘ ヴォウル・ガオヤオイトーイシュ ラーマナスチャ フヴァーストラヘ
 アシェム ヴォフー 〈ヴァヒシュテム アスティー ウシュター アスティー ウシュター アフマーイ ヒヤト アシャーイ ヴァヒシュターイ アシェム〉
 アフマーイ ラエーシュチャ 〈フヴァレナスチャ アフマーイ タンヴォー ドルヴァターテム アフマーイ タンヴォー ヴァズドヴァレ アフマーイ タンヴォー ヴェレスレム アフマーイ イーシュティーム ポウルシュ・フヴァースランム アフマーイ アースナンムチト フラザンティーム アフマーイ ダレガンム ダレゴー・ジーティーム アフマーイ ヴァヒシュテム アフーム アシャオナンム ラオチャンヘム ヴィースポー・フヴァースレム〉
-ハザンレム 〈バエーシャザナンム バエーヴァレ バエーシャザナンム〉
-ジャサ・メー アヴァンヘ 〈マズダ (スィ バール)〉
+ハザンレム 〈バエーシャザナンム バエーヴァレ バエーシャザナンム
+ジャサ・メー アヴァンヘ マズダ (スィ バール)〉
 ケルバ マジュド 〈グナーフ グザーラシュニ ラー クノーム アシャヒー ルヴァン ドゥシャーレム ラー ハム ケルバイー イ ハマー ヴァハン イ ハフト ケシュヴァル ザミー ザミー パハナー ロート ドラーナー フヴァルシェート バーラー ブンダヒハー ベー ラサート アショー ベート デール ズィー〉
 アシェム ヴォフー 〈ヴァヒシュテム アスティー ウシュター アスティー ウシュター アフマーイ ヒヤト アシャーイ ヴァヒシュターイ アシェム〉
 
@@ -4891,8 +4891,8 @@ yaθā ahū vairiiō ⟨aθā ratuš aṣāt̰cīt̰ hacā vaŋhə̄uš dazdā m
 yasnəmca ⟨vahməmca aoǰasca zauuarəca⟩ āfrīnāmi sraoṣahe aṣiiehe taxmahe tanumąθrahe darṣi.draoš āhūiriiehe
 aṣəm vohū ⟨vahištəm astī uštā astī uštā ahmāi hiiat̰ aṣāi vahištāi aṣəm⟩
 ahmāi raēšca ⟨xᵛarənasca ahmāi tanuuō druuatātəm ahmāi tanuuō vazduuarə ahmāi tanuuō vərəθrəm ahmāi īštīm pouruš.xᵛāθrąm ahmāi āsnąmcit̰ frazaṇtīm ahmāi darəγąm darəγō.ǰītīm ahmāi vahištəm ahūm aṣaonąm raocaŋhəm vīspō.xᵛāθrəm⟩
-hazaŋrəm ⟨baēṣazanąm baēuuarə baēṣazanąm⟩
-ǰasa.mē auuaŋhe ⟨mazda (si bār)⟩
+hazaŋrəm ⟨baēṣazanąm baēuuarə baēṣazanąm
+ǰasa.mē auuaŋhe mazda (si bār)⟩
 kərba mažd ⟨gunāh guzārašni rā kunōm ašahī ruuą dušārəm rā ham kərbaī i hamā vahą i haft kəšβar zamī zamī pahanā rōt̰ drānā xᵛaršə̄t̰ bālā buṇdahihā bə̄ rasāt̰ aṣō bə̄t̰ də̄r zī⟩
 aṣəm vohū ⟨vahištəm astī uštā astī uštā ahmāi hiiat̰ aṣāi vahištāi aṣəm⟩
 
@@ -4903,8 +4903,8 @@ aṣəm vohū ⟨vahištəm astī uštā astī uštā ahmāi hiiat̰ aṣāi vah
 ヤスネムチャ 〈ヴァフメムチャ アオジャスチャ ザヴァレチャ〉 アーフリーナーミ スラオシャヘ アシイェヘ タフマヘ タヌマンスラヘ ダルシ・ドラオシュ アーフーイリイェヘ
 アシェム ヴォフー 〈ヴァヒシュテム アスティー ウシュター アスティー ウシュター アフマーイ ヒヤト アシャーイ ヴァヒシュターイ アシェム〉
 アフマーイ ラエーシュチャ 〈フヴァレナスチャ アフマーイ タンヴォー ドルヴァターテム アフマーイ タンヴォー ヴァズドヴァレ アフマーイ タンヴォー ヴェレスレム アフマーイ イーシュティーム ポウルシュ・フヴァースランム アフマーイ アースナンムチト フラザンティーム アフマーイ ダレガンム ダレゴー・ジーティーム アフマーイ ヴァヒシュテム アフーム アシャオナンム ラオチャンヘム ヴィースポー・フヴァースレム〉
-ハザンレム 〈バエーシャザナンム バエーヴァレ バエーシャザナンム〉
-ジャサ・メー アヴァンヘ 〈マズダ (スィ バール)〉
+ハザンレム 〈バエーシャザナンム バエーヴァレ バエーシャザナンム
+ジャサ・メー アヴァンヘ マズダ (スィ バール)〉
 ケルバ マジュド 〈グナーフ グザーラシュニ ラー クノーム アシャヒー ルヴァン ドゥシャーレム ラー ハム ケルバイー イ ハマー ヴァハン イ ハフト ケシュヴァル ザミー ザミー パハナー ロート ドラーナー フヴァルシェート バーラー ブンダヒハー ベー ラサート アショー ベート デール ズィー〉
 アシェム ヴォフー 〈ヴァヒシュテム アスティー ウシュター アスティー ウシュター アフマーイ ヒヤト アシャーイ ヴァヒシュターイ アシェム〉
 
@@ -8117,8 +8117,8 @@ yaθā ahū vairiiō ⟨aθā ratuš aṣāt̰cīt̰ hacā vaŋhə̄uš dazdā m
 yasnəmca ⟨vahməmca aoǰasca zauuarəca⟩ āfrīnāmi raṣnaoš razištahe arštātasca frādat̰.gaēθaiiå varədat̰.gaēθaiiå aršuxδahe vacaŋhō yat̰ frādat̰.gaēθahe
 aṣəm vohū ⟨vahištəm astī uštā astī uštā ahmāi hiiat̰ aṣāi vahištāi aṣəm⟩
 ahmāi raēšca ⟨xᵛarənasca ahmāi tanuuō druuatātəm ahmāi tanuuō vazduuarə ahmāi tanuuō vərəθrəm ahmāi īštīm pouruš.xᵛāθrąm ahmāi āsnąmcit̰ frazaṇtīm ahmāi darəγąm darəγō.ǰītīm ahmāi vahištəm ahūm aṣaonąm raocaŋhəm vīspō.xᵛāθrəm⟩
-hazaŋrəm ⟨baēṣazanąm baēuuarə baēṣazanąm⟩
-ǰasa.mē auuaŋhe ⟨mazda (si bār)⟩
+hazaŋrəm ⟨baēṣazanąm baēuuarə baēṣazanąm
+ǰasa.mē auuaŋhe mazda (si bār)⟩
 kərba mažd ⟨gunāh guzārašni rā kunōm ašahī ruuą dušārəm rā ham kərbaī i hamā vahą i haft kəšβar zamī zamī pahanā rōt̰ drānā xᵛaršə̄t̰ bālā buṇdahihā bə̄ rasāt̰ aṣō bə̄t̰ də̄r zī⟩
 aṣəm vohū ⟨vahištəm astī uštā astī uštā ahmāi hiiat̰ aṣāi vahištāi aṣəm⟩
 
@@ -8129,8 +8129,8 @@ aṣəm vohū ⟨vahištəm astī uštā astī uštā ahmāi hiiat̰ aṣāi vah
 ヤスネムチャ 〈ヴァフメムチャ アオジャスチャ ザヴァレチャ〉 アーフリーナーミ ラシュナオシュ ラズィシュタヘ アルシュタータスチャ フラーダト・ガエーサヤー ヴァレダト・ガエーサヤー アルシュフダヘ ヴァチャンホー ヤト フラーダト・ガエーサヘ
 アシェム ヴォフー 〈ヴァヒシュテム アスティー ウシュター アスティー ウシュター アフマーイ ヒヤト アシャーイ ヴァヒシュターイ アシェム〉
 アフマーイ ラエーシュチャ 〈フヴァレナスチャ アフマーイ タンヴォー ドルヴァターテム アフマーイ タンヴォー ヴァズドヴァレ アフマーイ タンヴォー ヴェレスレム アフマーイ イーシュティーム ポウルシュ・フヴァースランム アフマーイ アースナンムチト フラザンティーム アフマーイ ダレガンム ダレゴー・ジーティーム アフマーイ ヴァヒシュテム アフーム アシャオナンム ラオチャンヘム ヴィースポー・フヴァースレム〉
-ハザンレム 〈バエーシャザナンム バエーヴァレ バエーシャザナンム〉
-ジャサ・メー アヴァンヘ 〈マズダ (スィ バール)〉
+ハザンレム 〈バエーシャザナンム バエーヴァレ バエーシャザナンム
+ジャサ・メー アヴァンヘ マズダ (スィ バール)〉
 ケルバ マジュド 〈グナーフ グザーラシュニ ラー クノーム アシャヒー ルヴァン ドゥシャーレム ラー ハム ケルバイー イ ハマー ヴァハン イ ハフト ケシュヴァル ザミー ザミー パハナー ロート ドラーナー フヴァルシェート バーラー ブンダヒハー ベー ラサート アショー ベート デール ズィー〉
 アシェム ヴォフー 〈ヴァヒシュテム アスティー ウシュター アスティー ウシュター アフマーイ ヒヤト アシャーイ ヴァヒシュターイ アシェム〉
 

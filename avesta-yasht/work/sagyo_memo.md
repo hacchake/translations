@@ -1,4 +1,4 @@
-# 作業メモ：avesta-yasht（第1〜4ヤシュト分）
+# 作業メモ：avesta-yasht（全21篇）
 
 担当：Claude Duet（Claude Opus 5.6・effort medium）／2026-12-31
 
@@ -298,3 +298,124 @@ avesta.org 相違 4 節欠け [31, 33]
 - 第14：11〜13（駱駝の形容）、19〜20（猛禽）、28〜29、33、36〜37、43〜48、55〜57、59〜61、63 など。
 - 今日の価値観と衝突する箇所：13.48（敵国をまとめて討つ）、13.99〜100（武力による布教）、13.105（異説の者を打つ）、13.142（ジャヒー）、14.50〜53（祭儀からの排除と罰）。語調を和らげずに訳し、語釈か解説に位置づけを書いた。
 - 英訳（ダルメステテール、SBE 23）を文意の確認に参照。日本語既訳は参照していない。
+
+## 28. 第5回（第15〜21）の頁対応と図版
+- 第15：220頁から／第16：228頁から／第17：231頁から／第18：239頁から／第19：242頁から／第20：258頁から／第21：259頁（画像番号＋2＝印刷頁）
+- fig17＝220頁、fig18＝228頁、fig19＝231頁、fig20＝239頁、fig21＝242頁、fig22＝258頁、fig23＝259頁。各篇の冒頭の頁画像で、底本に挿絵はない。
+- 節：第15＝導入〜58、第16＝〜20、第17＝〜62、第18＝〜9、第19＝〜97、第20＝〜3、第21＝〜2。計258単位、欠番・重複なし。
+
+## 29. 第15〜21の照合
+要確認の語（第15＝16、第16＝2、第17＝9、第18＝6、第19＝28、第20＝2）を画像か字形で判定した。TITUS：avest088〜094.htm、avesta.org：yt15〜yt21.htm。相違は底本の読みを採った。
+- 225頁は行の検出が途中で切れていたため、読み取りをやり直した。15.55〜57は略記ではなく全文が印刷されている。
+- 17.10 に紛れていた17.29〜30の補いを、本来の位置へ移した。17.30 は底本では番号のない略記部分にある。
+- 19.24 は TITUS では19.20に重なっているため、同サイトに節がない。底本に従って立てた。
+- 19.42 と19.96の「…」は、底本が点線で示す欠落。18.7の祈りの反復は、底本の回数表示（四度、三度）のまま。
+- 訳に影響するもの：18.8（TITUS だけに aṣəm vohū がある）。語釈に書いた。
+- 未確定：17.59 は本文を stāuuištəm としたが、機械読み取りは stauuištəm。意味は変わらない。
+- 21の末尾の奥書「vīst u yak yašt tamąm šut」は、底本が一つの写本（E1）から載せたもの。本文に入れた。
+下は shogo.py の出力（自分の転写→電子テキスト）。
+
+### 第15
+TITUS 相違 13 節なし []
+15.6 acahii[→a]eheca
+15.10 acahii[→a]eheca
+15.14 acahii[→a]eheca
+15.18 acahii[→a]eheca
+15.22 acahii[→a]eheca
+15.24 zāitə̄e[g→]aēθii
+15.26 acahii[→a]eheca
+15.30 acahii[→a]eheca
+15.34 acahii[→a]eheca
+15.38 acahii[→a]eheca
+15.42 acahii[→a]eheca
+15.43 maahmi[a→ā]ṣāumz
+15.54 aiiamn[å→ō]hamōx
+avesta.org 相違 2 節欠け []
+15.24 eredhem[→hvarenangacatemyazâisurunvatayasnaugremv]mahrkâ | 15.28 ôurvâxš[→a]yayatj
+
+### 第16
+TITUS 相違 1 節なし []
+16.11 razišt[ą→a]mcist
+avesta.org 相違 0 節欠け []
+
+### 第17
+TITUS 相違 26 節なし []
+17.4 amaide[x→]ṣōiθn
+17.4 anat̰ca[x→θ]rąmam
+17.17 ōzbaii[ə→e]ṇtąms
+17.20 vairii[a→ō]auuau
+17.23 amaide[x→]ṣōiθn
+17.23 anat̰ca[x→θ]rąmam
+17.27 amaide[x→]ṣōiθn
+17.27 anat̰ca[x→θ]rąmam
+17.32 amaide[x→]ṣōiθn
+17.32 anat̰ca[x→θ]rąmam
+17.36 amaide[x→]ṣōiθn
+17.36 anat̰ca[x→θ]rąmam
+17.38 išcaēc[i→a]stahe
+17.40 amaide[x→]ṣōiθn
+17.40 anat̰ca[x→θ]rąmam
+17.42 išcaēc[i→a]stahe
+17.44 amaide[x→]ṣōiθn
+17.44 anat̰ca[x→θ]rąmam
+17.47 zaitiv[i→ī]ṇdāt̰t
+17.48 amaide[x→]ṣōiθn
+17.48 anat̰ca[x→θ]rąmam
+17.51 tąθrii[ā→a]uuaṇt
+17.51 ŋraγnā[i→ī]baēuu
+17.53 amaide[x→]ṣōiθn
+17.53 anat̰ca[x→θ]rąmam
+17.56 zdaiia[ṇ→n]taāsu
+avesta.org 相違 7 節欠け []
+17.18 råscaye[h→ng]ezãtha | 17.26 ezaitiv[i→î]ndâtte | 17.29 thaazem[→fšaonivãthvaavabarâniavimazdådâmabyôyath] | 17.35 ôputhrô[â→a]thvyân | 17.38 thaazem[→bandayenimairîmtûirîmfrangrasyânemutabas]narava | 17.42 haazemn[→ijanânimairîmtûirîmfrangrasyânempasnevar]aravah | 17.51 [→utaazemnijanânitãthryâvantemduždaênemuta]ahãxšt
+
+### 第18
+TITUS 相違 12 節なし []
+18.7 stārəm[(c→yaθāahūva]ihārb
+18.7 rəm(ci[h→riiōaθ]ārbār
+18.7 (cihār[→atušaṣāt̰cīt̰hacāvaŋhə̄ušdazdāmanaŋhōš́iiaoθananąmaŋhə̄ušmazdāixṣaθrəmcāahurāiāyimdrigu]bār)a
+18.7 cihārb[→iiōdadat̰vāst]ār)aṣ
+18.7 hārbār[)→əmyaθāahūvairiiōaθāratušaṣāt̰cīt̰hacāvaŋhə̄ušdazdāmanaŋhōš́iiaoθananąmaŋhə̄ušmazdāixṣaθrəmcāahurāiāyimdrigubiiōdadat̰vāstārəmyaθāahūvairiiōaθāratušaṣāt̰cīt̰hacāvaŋhə̄ušdazdāmanaŋhōš́iiaoθananąmaŋhə̄ušmazdāixṣaθrəmcāahurāiāyimdrigubiiōdadat̰vāstārəm]aṣəmv
+18.7 āiaṣəm[→aṣəmvohūvahištəmastīuštāastīuštāahmāihiiat̰aṣāivahištāiaṣəmaṣəmvohūvahištəmastīuštāastīuštāahmāihiiat̰aṣāivahištāiaṣəm]
+18.8 amaide[→aṣəmvohū]aṣəmv
+18.8 amaide[→aṣəmvohū]vacaa
+18.8 amaide[→aṣəmvohū]baēṣa
+18.8 amaide[→aṣəmvohū]mąθra
+18.8 maidea[→ṣəmvohūa]iriia
+18.8 amaide[→aṣəmvohū]yeŋ́hē
+avesta.org 相違 1 節欠け []
+18.7 ûvairyô[cihârbâr→]ašemvo
+
+### 第19
+TITUS 相違 6 節なし ['19.24']
+19.1 ršhāha[m→c]apāir
+19.42 zuštəm[…→]uštəm
+19.54 əmyazā[i→ī]surun
+19.64 əmyazā[i→ī]surun
+19.92 [y→ā]at̰ast
+19.96 θaoxtō[…→]ərəžu
+avesta.org 相違 6 節欠け []
+19.21 mkavaêm[→yavaêjimyavaêsumvasôxšathremyatiristapai]anyâiš | 19.37 mdahâke[→mthrizafanemthrikameredhemxšvašašîmhazan]mmahrk | 19.44 sâspôav[a→i]apanem | 19.48 aažišbi[v→ž]ivånga | 19.64 zâtanãm[→ca]yatcaa | 19.64 aheraya[→hvarenangacatemyazâisurunvatayasnaugremk]tåscây
+
+### 第20
+TITUS 相違 2 節なし []
+20.1 uuaiie[n→m]i
+20.2 uaṣīmc[ā→a]yazam
+avesta.org 相違 1 節欠け []
+20.2 avašîmc[â→a]yazama
+
+### 第21
+TITUS 相違 1 節なし []
+21.1 afstra[vanaṇtəmstārəmmazdaδātəmaṣauuanəmaṣaheratūmyazamaideyazāivanaṇtəmamauuaṇtəmaoxtōnāmanəmbaēṣazəmpaitištātə̄eaǰastacazōiždištacaapaiiaṇtamahecaaŋrahemainiiə̄ušxrafstra(yakuduusibār)→]
+avesta.org 相違 0 節欠け []
+
+## 30. 補いの印（⟨ ⟩）の範囲の訂正（第5〜18、21）
+結びの祈りで、底本が印刷している語と省いている語の境を見直した。第5・7・16・18・21は「ahmāi raēšca〜」に続けて hazaŋrəm の句も省いており、そのほかは hazaŋrəm の頭だけを印刷して ǰasa.mē の句を省いている。これに合わせて ⟨ ⟩ の範囲を直し、第1〜4回の原稿も作り直した。語そのものは変わっていない。第1〜4は底本の66・70・75頁を読み直し、直す必要がないことを確かめた。
+
+## 31. 第15〜21の訳で不確かな箇所
+- 第15：43〜48（名の列）、第16：2〜3、第17：54〜60の一部、第18：3〜7、第19：1〜8（山名）、12、42〜44、57〜63（罵りの叫び）、93 など。記事では〔訳不確か〕〔語義不確か〕を付けた。
+- 今日の価値観と衝突する箇所：17.10〜11、17.54、17.57〜58、18.2、19.68。語調を和らげずに訳し、語釈か解説に位置づけを書いた。
+- 英訳（ダルメステテール、SBE 23）を文意の確認に参照。日本語既訳は参照していない。
+
+## 32. 投稿単位（ヤシュトの部、確定）
+第1回＝1〜7／第2回＝8・9・10の0〜78節／第3回＝10の79〜146節・11・12／第4回＝13・14／第5回＝15〜21。5本。

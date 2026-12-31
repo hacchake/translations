@@ -17,3 +17,5 @@
 - Tištriia：ティシュトリヤ／Apaoša：アパオシャ／Druuāspā：ドルヴァースパー／Miθra：ミスラ／Sraoša：スラオシャ（aṣ̌iia は「アシを伴う」）／Rašnu：ラシュヌ／Arštāt：アルシュタート
 - Nairiiō.saŋha：ナイリヨー・サンハ／dāmōiš upamana：造り主の呪い〔語義不確か〕／varah：試罪（ヴァル）／ratu：導き手／kaiiaδa：カヤザ（罪人の一種）
 - xᵛaniraθa：フヴァニラサ、ほか七大陸はアルザヒー、サヴァヒー、フラダザフシュ、ヴィーダザフシュ、ヴォウルバルシュティー、ヴォウルジャルシュティー／vouru.gaoiiaoiti：広い牧野をもつ
+- Vaiiu：ヴァユ／Rāman：ラーマン／Cistā：チスター／Cisti：チスティ／Aṣi：アシ／Ərəθe：エルス／Rasąstāt：ラサーンスタート／airiianąm xᵛarənō：アルヤの栄光／kauuaēm xᵛarənō：カヴィの栄光／axᵛarətəm xᵛarənō：捉えられない栄光
+- Apąm Napāt：アパーム・ナパート／Aka Manah：アカ・マナフ／Astuuat̰.ərəta：アストヴァト・ルタ／Kąsaoiia：カンサオヤ湖／Haētumaṇt：ハエートゥマント川／Taxma Urupi：タフマ・ウルパ／Vanaṇt：ヴァナント／xrafstra：フラフストラ／Huuōuuī：フヴォーヴィー／Vārəγna：ヴァーラグナ
