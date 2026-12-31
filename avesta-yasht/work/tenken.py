@@ -1,6 +1,9 @@
-# 自己点検: python3 tenken.py ../avesta-yasht-01.md text_yt01-04.py
+# 自己点検: python3 tenken.py <回>
 import re,sys,runpy,os,unicodedata
-p=sys.argv[1]; s=open(p,encoding='utf-8').read(); T=runpy.run_path(sys.argv[2])['T']; L=s.split('\n'); bad=0
+from teikei import load
+KIJI={1:(1,7)}; K=int(sys.argv[1]); p=f'../avesta-yasht-{K:02d}.md'; s=open(p,encoding='utf-8').read(); T=runpy.run_path('text_yt01-04.py')['T'] if K==1 else {}
+for n in range(max(5,KIJI[K][0]),KIJI[K][1]+1): T.update(load(f'text_yt{n:02d}.txt'))
+L=s.split('\n'); bad=0
 def ck(n,ok,d=''):
     global bad; bad+=not ok; print('OK ' if ok else 'NG ',n,d)
 ck('題名が1行目・#なし',L[0] and not L[0].startswith('#'))

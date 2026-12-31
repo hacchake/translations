@@ -11,3 +11,6 @@
 - nasu：死の穢れの魔ナス／karṣ̌a：溝／zaoθra：献酒／haoma：ハオマ／barəsman：バルスマン
 - Airiiana Vaējah：アルヤ人の地ヴァエージャ／airiia：アルヤ人
 - 部の名：ヤシュト、ヴィーデーヴダード（章はファルガルド）、小アヴェスター、ニヤーイシュン、スィーローザ、アーフリナガーン
+- Arəduuī Sūrā Anāhitā：アルドヴィー・スーラー・アナーヒター／Vouru.kaṣ̌a：ヴォウルカシャ／Hukairiia：フカルヤ／Raŋhā：ランハー
+- Haoš́iiaŋha：ハオシュヤンハ／Yima：イマ／Aži Dahāka：アジ・ダハーカ／Θraētaona：スラエータオナ／Kərəsāspa：クルサースパ／Fraŋrasiian：フランラスヤン／Kauui Usan：カヴィ・ウサン／Haosrauuah：ハオスラヴァ／Vīštāspa：ヴィーシュタースパ／Arəǰat̰.aspa：アルジャトアスパ／Zairiuuairi：ザイリヴァリ
+- āiiapta：恵み／uparatāt：優越（vanaiṇtī uparatāt：打ち勝つ優越）／Tūra：トゥーラ／karṣ̌uuar：大陸
