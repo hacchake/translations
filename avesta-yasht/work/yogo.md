@@ -1,0 +1,13 @@
+# 用語表（3部共通で使う訳語・表記）
+- Ahura Mazdā：アフラ・マズダー（パーザンド部分はオフルマズド）
+- Aŋra Mainiiu：アンラ・マンユ／aməṣ̌a spəṇta：アムシャ・スプンタ
+- Vohu Manah：ヴォフ・マナフ／Aṣ̌a Vahišta：アシャ・ヴァヒシュタ／Xšaθra Vairiia：フシャスラ・ヴァイリヤ
+- Spəṇtā Ārmaiti：スペンター・アールマイティ／Hauruuatāt：ハウルヴァタート／Amərətāt：アメレタート
+- aṣ̌a：アシャ（音のまま）／aṣ̌auuan：アシャに従う（者）／druuant：不義の者／druj：偽りの魔
+- mąθra spəṇta：聖なる言葉／yazamaide：私たちは崇める／yasna：祭祀／vahma：賛美／xšnaoθra：満足／frasasti：称讃
+- daēuua：ダエーヴァ／yātu：呪術者／pairikā：魔女／sāθra・sāstar：暴君・人を虐げる者／mairiia：無法者／aṣ̌əmaoγa：アシャを乱す者
+- xᵛarənah：栄光／raii：光輝／ama：攻める力／vərəθraγna：勝利（神格はヴェレスラグナ）
+- frauuaṣ̌i：フラヴァシ／gāh：刻限／zaotar：ザオタル祭官／āθrauuan：祭官／raθaēštar：戦士
+- nasu：死の穢れの魔ナス／karṣ̌a：溝／zaoθra：献酒／haoma：ハオマ／barəsman：バルスマン
+- Airiiana Vaējah：アルヤ人の地ヴァエージャ／airiia：アルヤ人
+- 部の名：ヤシュト、ヴィーデーヴダード（章はファルガルド）、小アヴェスター、ニヤーイシュン、スィーローザ、アーフリナガーン
