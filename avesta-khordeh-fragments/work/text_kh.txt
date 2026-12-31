@@ -189,7 +189,7 @@ at̰ hōi vohū səraoṣō ǰaṇtū manaŋhā
 mazdā ahmāi yahmāi vaṣī kahmāicīt̰
 pāta nō t̰biṣiiaṇtat̰ pairi
 mazdåsca ārmaitišca spəṇtasca
-nase daēuui druxš
+nase daēuuī druxš
 nase daēuuō.ciθre
 nase daēuuō.frakaršte
 nase daēuuō.fradāiti
@@ -197,7 +197,7 @@ apa druxš nase
 apa druxš duuāra
 apa druxš vīnase
 apāxəδre apanasiiehe
-mā mərəṇcainīš gaēθå astuuaitiš aṣahe
+mā mərəṇcainīš gaēθå astuuaitīš aṣahe
 nəmascā⟩ yā ārmaitiš īžācā
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
@@ -600,9 +600,9 @@ zruuānahe akaranahe
 zruuānahe darəγō.xᵛaδātahe⟩
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
-hiiat̰ aṣāi vahištāi aṣəm
-kərba mažd gunāh guzārašni rā kunōm ašahī ruuą
-dušārəm rā ham⟩ kərbaī ⟨i hamā vahą i haft buṇdahihā bə̄ rasāt̰
+hiiat̰ aṣāi vahištāi aṣəm⟩
+kərba ⟨mažd gunāh guzārašni rā kunōm ašahī ruuą
+dušārəm rā ham kərbaī i hamā vahą i haft buṇdahihā bə̄ rasāt̰
 aṣō bə̄t̰ də̄r zī
 aθa ǰamiiāt̰ yaθa āfrīnāmi⟩
 aṣəm vohū ⟨vahištəm astī
@@ -610,8 +610,8 @@ uštā astī uštā ahmāi
 hiiat̰ aṣāi vahištāi aṣəm⟩
 
 [Ny1.19]
-rōž māh ⟨gāh
-namāž⟩ i gə̄hą dąmą
+rōž māh gāh
+namāž i dādār i gə̄hą dąmą
 xṣnaoθra ahurahe mazdå
 ⟨tarōidīti aŋrahe mainiiə̄uš
 haiθiiāuuarštąm hiiat̰ vasnā fəraṣōtəməm⟩
@@ -619,21 +619,12 @@ staomi aṣəm
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
 hiiat̰ aṣāi vahištāi aṣəm⟩
-gurz i raiiōmaṇd i auruuaṇd asp amāβaṇd pərōžgar
-⟨amāβaṇdī pərōžgarī dāt̰ dīn i vahə i mazdaiiasną
-āgāhī raβāī vāfrīṇgānī dāt̰
-haft kə̄šβar zamī ə̄duṇ bāt̰
-mən ānō āβāiiat̰ šudan
-gurz i raiiōmaṇd i auruuaṇd asp amāβaṇd pərōžgar
-amāβaṇdī pərōžgarī⟩ dāt̰ dīn i vahə i mazdaiiasną
-⟨āgāhī raβāī⟩ vāfrīṇgānī dāt̰
-haft ⟨kə̄šβar zamī ə̄duṇ bāt̰
-mən ānō āβāiiat̰ šudan
-gurz i raiiōmaṇd i auruuaṇd asp amāβaṇd pərōžgar
+gurz xᵛarahe aβazāiiāt̰
+xᵛaršə̄t̰ i amarg i raiiōmaṇd i auruuaṇd asp amāβaṇd pərōžgar
 amāβaṇdī pərōžgarī dāt̰ dīn i vahə i mazdaiiasną
 āgāhī raβāī vāfrīṇgānī dāt̰
-haft kə̄šβar⟩ zamī ə̄duṇ bāt̰
-mən ānō āβāiiat̰ šudan
+haft kə̄šβar zamī ə̄duṇ bāt̰
+mən ānō āβāiiat̰ šudan (si bār)
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
 hiiat̰ aṣāi vahištāi aṣəm⟩
@@ -652,7 +643,8 @@ huuarəxṣaētəm aməṣəm raēm auruuat̰.aspəm yazamaide
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
 hiiat̰ aṣāi vahištāi aṣəm⟩
-gurz ⟨i raiiōmaṇd i⟩ auruuat̰ asp bə̄ rasāt̰
+gurz ⟨xᵛarahe aβazāiiāt̰
+xᵛaršə̄t̰ i amarg i raiiōmaṇd i⟩ auruuat̰ asp bə̄ rasāt̰
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
 hiiat̰ aṣāi vahištāi aṣəm⟩
@@ -902,30 +894,20 @@ zruuānahe akaranahe
 zruuānahe darəγō.xᵛaδātahe⟩
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
-hiiat̰ aṣāi vahištāi aṣəm
-kərba mažd gunāh guzārašni rā kunōm ašahī ruuą
-dušārəm rā ham⟩ kərbaī ⟨i hamā vahą i haft buṇdahihā bə̄ rasāt̰
+hiiat̰ aṣāi vahištāi aṣəm⟩
+kərba ⟨mažd gunāh guzārašni rā kunōm ašahī ruuą
+dušārəm rā ham kərbaī i hamā vahą i haft buṇdahihā bə̄ rasāt̰
 aṣō bə̄t̰ də̄r zī
 aθa ǰamiiāt̰ yaθa āfrīnāmi⟩
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
 hiiat̰ aṣāi vahištāi aṣəm⟩
-rōž ⟨māh gurz xᵛarahe aβazāiiāt̰⟩
-mihir i ⟨frāgaiiōt̰ i dāβar i rāst amāβaṇd pərōžgar
+rōž māh ⟨gurz xᵛarahe⟩ aβazāiiāt̰
+mihir i frāgaiiōt̰ i dāβar i rāst amāβaṇd ⟨pərōžgar
 amāβaṇdī pərōžgarī dāt̰ dīn i vahə i mazdaiiasną
 āgāhī raβāī vāfrīṇgānī dāt̰
 haft kə̄šβar zamī ə̄duṇ bāt̰
-mən ānō āβāiiat̰ šudan
-mihir i frāgaiiōt̰ i dāβar i rāst amāβaṇd pərōžgar
-amāβaṇdī pərōžgarī dāt̰ dīn i vahə i mazdaiiasną
-āgāhī raβāī vāfrīṇgānī dāt̰
-haft kə̄šβar zamī ə̄duṇ bāt̰
-mən ānō āβāiiat̰ šudan
-mihir i frāgaiiōt̰⟩ i dāβar i rāst ⟨amāβaṇd pərōžgar
-amāβaṇdī pərōžgarī dāt̰⟩ dīn i ⟨vahə i mazdaiiasną
-āgāhī raβāī vāfrīṇgānī dāt̰
-haft kə̄šβar zamī ə̄duṇ bāt̰
-mən ānō āβāiiat̰ šudan⟩
+mən ānō āβāiiat̰ šudan (si bār)⟩
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
 hiiat̰ aṣāi vahištāi aṣəm⟩
@@ -934,20 +916,10 @@ aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
 hiiat̰ aṣāi vahištāi aṣəm⟩
 mihir ⟨i frāgaiiōt̰ i dāβar i⟩ rāst ⟨amāβaṇd pərōžgar
-amāβaṇdī pərōžgarī dāt̰ dīn⟩ i vahə ⟨i mazdaiiasną
-āgāhī raβāī vāfrīṇgānī dāt̰
-haft kə̄šβar zamī ə̄duṇ bāt̰
-mən ānō āβāiiat̰ šudan
-mihir i frāgaiiōt̰ i dāβar i rāst amāβaṇd pərōžgar
 amāβaṇdī pərōžgarī dāt̰ dīn i vahə i mazdaiiasną
 āgāhī raβāī vāfrīṇgānī dāt̰
 haft kə̄šβar zamī ə̄duṇ bāt̰
-mən ānō āβāiiat̰ šudan⟩
-mihir ⟨i frāgaiiōt̰ i dāβar i rāst amāβaṇd pərōžgar
-amāβaṇdī pərōžgarī dāt̰ dīn i vahə i mazdaiiasną
-āgāhī raβāī vāfrīṇgānī dāt̰
-haft kə̄šβar zamī ə̄duṇ bāt̰
-mən ānō āβāiiat̰ šudan⟩
+mən ānō āβāiiat̰ šudan (si bār)⟩
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
 hiiat̰ aṣāi vahištāi aṣəm⟩
@@ -1137,49 +1109,39 @@ zruuānahe akaranahe
 zruuānahe darəγō.xᵛaδātahe⟩
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
-hiiat̰ aṣāi vahištāi aṣəm
-kərba mažd gunāh guzārašni rā kunōm ašahī ruuą
-dušārəm rā ham⟩ kərbaī ⟨i hamā vahą i haft buṇdahihā bə̄ rasāt̰
+hiiat̰ aṣāi vahištāi aṣəm⟩
+kərba ⟨mažd gunāh guzārašni rā kunōm ašahī ruuą
+dušārəm rā ham kərbaī i hamā vahą i haft buṇdahihā bə̄ rasāt̰
 aṣō bə̄t̰ də̄r zī
 aθa ǰamiiāt̰ yaθa āfrīnāmi⟩
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
-hiiat̰ aṣāi vahištāi aṣəm
-rōž māh gāh
-namāž i gə̄hą dąmą
+hiiat̰ aṣāi vahištāi aṣəm⟩
+rōž māh ⟨gāh
+namāž i dādār i gə̄hą dąmą
 xṣnaoθra ahurahe⟩ mazdå
-nəmō ahurāi ⟨mazdāi
+nəmō ⟨ahurāi mazdāi
 nəmō aməṣaēibiiō spəṇtaēibiiō
 nəmō måŋhāi gaociθrāi
 nəmō paiti.dītāi nəmō⟩ paiti.dīti
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
 hiiat̰ aṣāi vahištāi aṣəm⟩
-gurz xᵛarahe ⟨aβazāiiāt̰
-māh i buxtār amāβaṇd pərōžgar
+gurz xᵛarahe aβazāiiāt̰
+māh i buxtār amāβaṇd ⟨pərōžgar
 amāβaṇdī pərōžgarī dāt̰ dīn i vahə i mazdaiiasną
 āgāhī raβāī vāfrīṇgānī dāt̰
 haft kə̄šβar zamī ə̄duṇ bāt̰
-mən ānō āβāiiat̰ šudan
-māh i buxtār amāβaṇd pərōžgar
-amāβaṇdī pərōžgarī dāt̰ dīn i vahə i mazdaiiasną
-āgāhī raβāī vāfrīṇgānī dāt̰
-haft kə̄šβar zamī ə̄duṇ bāt̰
-mən ānō āβāiiat̰ šudan
-māh⟩ i buxtār ⟨amāβaṇd pərōžgar
-amāβaṇdī pərōžgarī dāt̰ dīn i vahə i mazdaiiasną
-āgāhī raβāī vāfrīṇgānī dāt̰
-haft kə̄šβar zamī ə̄duṇ bāt̰
-mən ānō āβāiiat̰ šudan⟩
+mən ānō āβāiiat̰ šudan (si bār)⟩
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
 hiiat̰ aṣāi vahištāi aṣəm⟩
 måŋhəm ⟨gaociθrəm aṣauuanəm aṣahe ratūm⟩ yazamaide
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
-hiiat̰ aṣāi vahištāi aṣəm
-gurz xᵛarahe aβazāiiāt̰
-māh⟩ i buxtār ⟨bə̄ rasāt̰⟩
+hiiat̰ aṣāi vahištāi aṣəm⟩
+gurz ⟨xᵛarahe aβazāiiāt̰⟩
+māh i buxtār bə̄ rasāt̰
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
 hiiat̰ aṣāi vahištāi aṣəm⟩
@@ -1351,9 +1313,9 @@ zruuānahe akaranahe
 zruuānahe darəγō.xᵛaδātahe⟩
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
-hiiat̰ aṣāi vahištāi aṣəm
-kərba mažd gunāh guzārašni rā kunōm ašahī ruuą
-dušārəm rā ham⟩ kərbaī ⟨i hamā vahą i haft buṇdahihā bə̄ rasāt̰
+hiiat̰ aṣāi vahištāi aṣəm⟩
+kərba ⟨mažd gunāh guzārašni rā kunōm ašahī ruuą
+dušārəm rā ham kərbaī i hamā vahą i haft buṇdahihā bə̄ rasāt̰
 aṣō bə̄t̰ də̄r zī
 aθa ǰamiiāt̰ yaθa āfrīnāmi⟩
 aṣəm vohū ⟨vahištəm astī
@@ -1361,22 +1323,12 @@ uštā astī uštā ahmāi
 hiiat̰ aṣāi vahištāi aṣəm⟩
 
 [Ny4.11]
-⟨rōž māh gurz xᵛarahe aβazāiiāt̰
-arduī sūr bānō bə̄ rasāt̰ amāβaṇd pərōžgar
+rōž māh ⟨gurz xᵛarahe⟩ aβazāiiāt̰
+arduī sūr bānō bə̄ rasāt̰ amāβaṇd ⟨pərōžgar
 amāβaṇdī pərōžgarī dāt̰ dīn i vahə i mazdaiiasną
 āgāhī raβāī vāfrīṇgānī dāt̰
 haft kə̄šβar zamī ə̄duṇ bāt̰
-mən ānō āβāiiat̰ šudan⟩
-arduī sūr bānō bə̄ ⟨rasāt̰ amāβaṇd pərōžgar
-amāβaṇdī pərōžgarī dāt̰ dīn i vahə i mazdaiiasną
-āgāhī raβāī vāfrīṇgānī dāt̰
-haft kə̄šβar zamī ə̄duṇ bāt̰
-mən ānō āβāiiat̰ šudan
-arduī sūr bānō bə̄ rasāt̰ amāβaṇd pərōžgar
-amāβaṇdī pərōžgarī dāt̰ dīn i vahə i mazdaiiasną
-āgāhī raβāī vāfrīṇgānī dāt̰
-haft kə̄šβar zamī ə̄duṇ bāt̰
-mən ānō āβāiiat̰ šudan⟩
+mən ānō āβāiiat̰ šudan (si bār)⟩
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
 hiiat̰ aṣāi vahištāi aṣəm⟩
@@ -1641,26 +1593,25 @@ uštā astī uštā ahmāi
 hiiat̰ aṣāi vahištāi aṣəm⟩
 
 [Ny5.20]
-rōž ⟨māh gāh
-namāž i gə̄hą dąmą
-xṣnaoθra ahurahe⟩ mazdå
-nəmasə tē
-⟨ātarš mazdå ahurahe
+rōž māh ⟨gāh
+namāž i dādār i gə̄hą dąmą
+xṣnaoθra ahurahe mazdå⟩
+nəmasə.tē ⟨ātarš mazdå ahurahe
 huδå⟩ mazišta yazata
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
 hiiat̰ aṣāi vahištāi aṣəm⟩
-gurz xᵛarahe ⟨aβazāiiāt̰
-ātaš⟩ i ⟨bahirām ādar i frā ādarą šāh⟩ i pərōžgar
-⟨ādar i⟩ gušasp ādar i ⟨xᵛardāt̰ ādar i⟩ buržīn
-mihir ⟨aβarə̄ ādarą⟩ u ⟨ātašą
-kə̄ pa⟩ dāt̰gāh nišāst əstəṇd
-gurz xᵛarahe ⟨aβazāiiāt̰
-mainiiō kardō amāβaṇd pərōžgar
+gurz xᵛarahe aβazāiiāt̰
+ātaš i bahirām ādar i frā ādarą šāh i pərōžgar
+ādar i gušasp ādar i xᵛardāt̰ ādar i buržīn mihir
+aβarə̄ ādarą u ātašą
+kə̄ pa dāt̰gāh nišāst əstəṇd
+gurz xᵛarahe aβazāiiāt̰
+mainiiō kardō amāβaṇd ⟨pərōžgar
 amāβaṇdī pərōžgarī dāt̰ dīn i vahə i mazdaiiasną
 āgāhī raβāī vāfrīṇgānī dāt̰
 haft kə̄šβar zamī ə̄duṇ bāt̰
-mən⟩ ānō ⟨āβāiiat̰ šudan⟩
+mən ānō āβāiiat̰ šudan⟩
 aṣəm vohū ⟨vahištəm astī
 uštā astī uštā ahmāi
 hiiat̰ aṣāi vahištāi aṣəm⟩
