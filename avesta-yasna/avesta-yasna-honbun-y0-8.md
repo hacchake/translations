@@ -219,7 +219,7 @@ mąθrahe spəṇtahe aṣ̌aonō vərəzyaŋuhahe
 dātahe vīdaēvahe dātahe zaraθuštrōiš  
 darəγayā̊ upayanayā̊ daēnayā̊ vaŋhuyā̊ māzdayasnōiš  
 zarazdātōiš mąθrahe spəṇtahe ∵  
-*uši.darəθrəm daēnayā̊ māzdayasnōiš  
+*uṣ̌i.darəθrəm daēnayā̊ māzdayasnōiš  
 vaēδīm mąθrahe spəṇtahe* ∵  
 āsnahe xraθβō mazdaδātahe  
 gaoṣ̌ō.srūtahe xraθβō mazdaδātahe ∵
@@ -247,7 +247,7 @@ gaoṣ̌ō.srūtahe xraθβō mazdaδātahe ∵
 āθrō ahurahe mazdā̊ puθrahe  
 tava ātarš puθra ahurahe mazdā̊  
 mat̰ vīspaēibyō ātərəbyō ∵  
-garōiš uši.darənahe mazdaδātahe aṣ̌axʷāθrahe ∵
+garōiš uṣ̌i.darənahe mazdaδātahe aṣ̌axʷāθrahe ∵
 
 ### 現代語訳
 
@@ -533,7 +533,7 @@ vanaiṇtyā̊sca uparatātō ∵
 nivaēδayemi haṇkārayemi uṣ̌ahināi aṣ̌aone aṣ̌ahe raθβe ∵  
 nivaēδayemi haṇkārayemi bərəjyāi nmānyāica aṣ̌aone aṣ̌ahe raθβe ∵  
 nivaēδayemi haṇkārayemi sraoṣ̌ahe aṣ̌yehe aṣ̌ivatō vərəθrājanō frādat̰.gaēθahe ∵  
-rašnaoš razištahe arštātasca frādat̰.gaēθayā̊ varədat̰.gaēθayā̊ ∵
+raṣ̌naoš razištahe arštātasca frādat̰.gaēθayā̊ varədat̰.gaēθayā̊ ∵
 
 ### 現代語訳
 
@@ -691,7 +691,7 @@ darəγayā̊ upayanayā̊ daēnayā̊ vaŋhuyā̊ māzdayasnōiš ∵
 
 ### 原文（転写）
 
-nivaēδayemi haṇkārayemi garōiš uši.darənahe mazdaδātahe aṣ̌axʷāθrahe  
+nivaēδayemi haṇkārayemi garōiš uṣ̌idarənahe mazdaδātahe aṣ̌axʷāθrahe  
 vīspaēṣ̌ąmca gairinąm aṣ̌axʷāθranąm pouru.xʷāθranąm mazdaδātanąm  
 kāvayeheca xʷarənaŋhō mazdaδātahe  
 axʷarətaheca xʷarənaŋhō mazdaδātahe ∵  
@@ -1252,7 +1252,7 @@ daēnąm vaŋuhīm māzdayasnīm āyese yešti ∵
 
 ### 原文（転写）
 
-ahmya zaoθre barəsmanaēca gairīm uši.darənəm mazdaδātəm aṣ̌axʷāθrəm yazatəm āyese yešti ∵  
+ahmya zaoθre barəsmanaēca gairīm uṣ̌idarənəm mazdaδātəm aṣ̌axʷāθrəm yazatəm āyese yešti ∵  
 vīspā̊ garayō aṣ̌axʷāθrā̊ pouru.xʷāθrā̊ mazdaδāta  
 aṣ̌avana aṣ̌ahe ratavō āyese yešti ∵  
 uγrəm kavaēm xʷarənō mazdaδātəm āyese yešti ∵  
@@ -1705,7 +1705,7 @@ darəγayā̊ upayanayā̊ daēnayā̊ vaŋhuyā̊ māzdayasnōiš ∵
 
 ### 原文（転写）
 
-āyese yešti garōiš uši.darənahe mazdaδātahe aṣ̌axʷāθrahe  
+āyese yešti garōiš uṣ̌idarənahe mazdaδātahe aṣ̌axʷāθrahe  
 vīspaēṣ̌ąmca gairinąm aṣ̌axʷāθranąm pouru.xʷāθranąm mazdaδātanąm  
 kāvayeheca xʷarənaŋhō mazdaδātahe  
 axʷarətaheca xʷarənaŋhō mazdaδātahe ∵  
@@ -2295,7 +2295,7 @@ yasnāica vahmāica xṣ̌naoθrāica frasastayaēca ∵
 
 ### 原文（転写）
 
-āat̰ dīš āvaēδayamahī garōiš uši.darənahe mazdaδātahe aṣ̌axʷāθrahe  
+āat̰ dīš āvaēδayamahī garōiš uṣ̌idarənahe mazdaδātahe aṣ̌axʷāθrahe  
 vīspaēṣ̌ąmca gairinąm aṣ̌axʷāθranąm pouru.xʷāθranąm mazdaδātanąm  
 kāvayeheca xʷarənaŋhō mazdaδātahe  
 axʷarətaheca xʷarənaŋhō mazdaδātahe  
@@ -2869,7 +2869,7 @@ daēnąm vaŋuhīm māzdayasnīm yazamaide ∵
 
 ### 原文（転写）
 
-gairīm uši.darənəm mazdaδātəm aṣ̌axʷāθrəm yazatəm yazamaide ∵  
+gairīm uṣ̌idarənəm mazdaδātəm aṣ̌axʷāθrəm yazatəm yazamaide ∵  
 vīspā̊ garayō aṣ̌axʷāθrā̊ pouru.xʷāθrā̊ mazdaδāta  
 aṣ̌avana aṣ̌ahe ratavō yazamaide ∵  
 uγrəm kavaēm xʷarənō mazdaδātəm yazamaide ∵  
@@ -3386,7 +3386,7 @@ darəγayā̊ upayanayā̊ daēnayā̊ vaŋhuyā̊ māzdayasnōiš ∵
 
 ### 原文（転写）
 
-aṣ̌aya daδąmi garōiš uši.darənahe mazdaδātahe aṣ̌axʷāθrahe  
+aṣ̌aya daδąmi garōiš uṣ̌idarənahe mazdaδātahe aṣ̌axʷāθrahe  
 vīspaēṣ̌ąmca gairinąm aṣ̌axʷāθranąm pouru.xʷāθranąm mazdaδātanąm  
 kāvayeheca xʷarənaŋhō mazdaδātahe  
 axʷarətaheca xʷarənaŋhō mazdaδātahe ∵  
