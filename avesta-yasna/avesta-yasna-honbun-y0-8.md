@@ -2352,7 +2352,7 @@ yasnāica vahmāica xṣ̌naoθrāica frasastayaēca ∵
 
 āat̰ dīš āvaēδayamahī raθβō bərəzatō yō aṣ̌ahe ∵  
 raθβąm ayaranąmca asnyanąmca māhyanąmca yāiryanąmca sarəδanąmca  
-yōi həṇti aṣ̌ahe ratavō ∵ hāvanōiš raθβō  
+yōi həṇti aṣ̌ahe ratavō hāvanōiš raθβō  
 yasnāica vahmāica xṣ̌naoθrāica frasastayaēca ∵
 
 ### 現代語訳
@@ -3173,7 +3173,7 @@ xṣ̌nūmaine havaheca urunō ∵
 
 aṣ̌aya daδąmi asnyaēibyō aṣ̌ahe ratubyō ∵  
 hāvanə̄e aṣ̌aone aṣ̌ahe raθβe ∵  
-aṣ̌aya daδąmi sāvaŋhə̄e vīsyāica aṣ̌aone aṣ̌ahe raθβe  
+aṣ̌aya daδąmi sāvaŋhə̄e vīsyāica aṣ̌aone aṣ̌ahe raθβe ∵  
 aṣ̌aya daδąmi miθrahe vouru.gaoyaotōiš  
 hazaŋrō.gaoṣ̌ahe baēvarə.caṣ̌manō aoxtō.nāmanō yazatahe  
 rāmanō xʷāstrahe ∵
