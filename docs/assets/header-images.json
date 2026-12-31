@@ -195,6 +195,48 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hortus_deliciarum_Bastard_folio_10.jpg"
  },
+ "avesta-gatha-haptanhaiti": {
+  "caption": "ゲルドナー校訂『アヴェスター』第1巻の扉（1896年）",
+  "credit": "Karl F. Geldner校訂版",
+  "file": "avesta-gatha-haptanhaiti.jpg",
+  "license": "Public domain",
+  "source_url": "https://archive.org/details/avestasacredbook01geld"
+ },
+ "avesta-khordeh-fragments": {
+  "caption": "ゲルドナー校訂『アヴェスター』第2巻・小アヴェスターの部の扉（1889年）",
+  "credit": "Karl F. Geldner校訂版",
+  "file": "avesta-khordeh-fragments.jpg",
+  "license": "Public domain",
+  "source_url": "https://archive.org/details/avestasacredbook02geld"
+ },
+ "avesta-videvdat": {
+  "caption": "ゲルドナー校訂『アヴェスター』第3巻の扉（1896年）",
+  "credit": "Karl F. Geldner校訂版",
+  "file": "avesta-videvdat.jpg",
+  "license": "Public domain",
+  "source_url": "https://archive.org/details/avestasacredbook03geld_269"
+ },
+ "avesta-visperad": {
+  "caption": "ゲルドナー校訂『アヴェスター』第2巻『ヴィスペラド』冒頭頁（1889年）",
+  "credit": "Karl F. Geldner校訂版",
+  "file": "avesta-visperad.jpg",
+  "license": "Public domain",
+  "source_url": "https://archive.org/details/avestasacredbook02geld"
+ },
+ "avesta-yasht": {
+  "caption": "ゲルドナー校訂『アヴェスター』第2巻の扉（1889年）",
+  "credit": "Karl F. Geldner校訂版",
+  "file": "avesta-yasht.jpg",
+  "license": "Public domain",
+  "source_url": "https://archive.org/details/avestasacredbook02geld"
+ },
+ "avesta-yasna": {
+  "caption": "ゲルドナー校訂『アヴェスター』第1巻の扉（1896年）",
+  "credit": "Karl F. Geldner校訂版",
+  "file": "avesta-yasna.jpg",
+  "license": "Public domain",
+  "source_url": "https://archive.org/details/avestasacredbook01geld"
+ },
  "bardon-initiation-hermetics": {
   "caption": "錬金術の諸作業（1540〜1550年頃）",
   "credit": "Domenico Beccafumi",
@@ -300,6 +342,11 @@
   "license": "PDM",
   "source_url": "https://github.com/hacchake/translations/tree/main/book-of-alze"
  },
+ "book-of-the-dead": {
+  "caption": "死者の書",
+  "file": "book-of-the-dead.jpg",
+  "source": "原稿フォルダの図版"
+ },
  "brooke-johnny-crows-garden": {
   "caption": "レスリー・ブルック『ジョニー・クロウの庭』 表紙（原稿フォルダの元画像：brooke-johnny-crows-garden/images/cover-front.jpg）",
   "credit": "L. Leslie Brooke",
@@ -391,6 +438,11 @@
   "license": "CC0",
   "source_url": "https://clevelandart.org/art/1985.186"
  },
+ "chuyen-doi-xua": {
+  "caption": "chuyen-doi-xua",
+  "file": "chuyen-doi-xua.jpg",
+  "source": "原稿フォルダの図版"
+ },
  "claudian-de-raptu-proserpinae": {
   "caption": "ピーテル・パウル・ルーベンス「プロセルピナの略奪」（プティ・パレ蔵）",
   "credit": "Peter Paul Rubens",
@@ -411,6 +463,11 @@
   "file": "coppee-sabots-petit-wolff.jpg",
   "license": "Public domain",
   "source_url": "https://github.com/hacchake/translations/tree/main/coppee-sabots-petit-wolff"
+ },
+ "cornutus-greek-theology": {
+  "caption": "cornutus-greek-theology",
+  "file": "cornutus-greek-theology.jpg",
+  "source": "原稿フォルダの図版"
  },
  "corpus-hermeticum": {
   "caption": "ヘルメス・メルクリウス・トリスメギストス。シエナ大聖堂の床の大理石象嵌（1488年）",
@@ -692,6 +749,11 @@
   "license": "Public domain",
   "source_url": ""
  },
+ "firmicus-maternus-de-errore": {
+  "caption": "firmicus-maternus-de-errore",
+  "file": "firmicus-maternus-de-errore.jpg",
+  "source": "原稿フォルダの図版"
+ },
  "fleeson-laos-folk-lore": {
   "caption": "ラオスの少女たち",
   "credit": "W. A. Briggs (photographer); Katherine Neville Fleeson (author)",
@@ -874,6 +936,11 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Kasuga_Deer_Mandala_(Nara_National_Museum).jpg"
  },
+ "goshui-ojo-den": {
+  "caption": "goshui-ojo-den",
+  "file": "goshui-ojo-den.jpg",
+  "source": "原稿フォルダの図版"
+ },
  "gosokui-yoshihobei": {
   "caption": "御即位由奉幣次第（神祇官行幸儀）（原稿フォルダのヘッダー画像：gosokui-yoshihobei/gosokui-yoshihobei-header.jpg）",
   "credit": "京都大学貴重資料デジタルアーカイブ（平松文庫 RB00006119・全9コマ・画像のみ・free-license）",
@@ -979,6 +1046,18 @@
   "license": "Public domain",
   "source_url": "https://github.com/hacchake/translations/tree/main/headland-chinese-mother-goose"
  },
+ "hekhalot-rabbati": {
+  "caption": "エゼキエル書第1章の戦車の幻視（マテウス・メーリアン、17世紀前半）",
+  "credit": "Wikimedia Commons",
+  "file": "hekhalot-rabbati.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ezekiel-Vision-Merkaba.jpg"
+ },
+ "hekhalot-zutarti": {
+  "caption": "hekhalot-zutarti",
+  "file": "hekhalot-zutarti.jpg",
+  "source": "原稿フォルダの図版"
+ },
  "heraclitus-paradoxographus-de-incredibilibus": {
   "caption": "アントニオ・テンペスタ画「ヘーラクレースとケルベロス」",
   "credit": "Antonio Tempesta",
@@ -1062,6 +1141,11 @@
   "file": "hoki-naiden.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Gozu-Tenno.jpg"
+ },
+ "hoki-naiden-genkai": {
+  "caption": "hoki-naiden-genkai",
+  "file": "hoki-naiden-genkai.jpg",
+  "source": "原稿フォルダの図版"
  },
  "hokkoku-kidan-junjoki-vol1": {
   "caption": "北国奇談巡杖記 巻之一（原稿フォルダのヘッダー画像：hokkoku-kidan-junjoki-vol1/hokkoku-kidan-junjoki-vol1-header.jpg）",
@@ -1259,6 +1343,11 @@
   "license": "Public domain",
   "source_url": "https://assets.st-note.com/img/1798436798-HBQEg24Sj1vJn5zxPpt06AuX.jpg"
  },
+ "inga-monogatari": {
+  "caption": "inga-monogatari",
+  "file": "inga-monogatari.jpg",
+  "source": "原稿フォルダの図版"
+ },
  "issai-chi-komyo-sennin-kyo": {
   "caption": "弥勒菩薩立像",
   "credit": "Metropolitan Museum of Art, New York (Public Domain)",
@@ -1420,6 +1509,11 @@
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/912998"
  },
+ "julian-hymn-king-helios": {
+  "caption": "julian-hymn-king-helios",
+  "file": "julian-hymn-king-helios.jpg",
+  "source": "原稿フォルダの図版"
+ },
  "julian-hymn-mother-of-gods": {
   "caption": "座るキュベレ像（神々の母）",
   "credit": "J. Paul Getty Museum",
@@ -1461,6 +1555,11 @@
   "file": "karaku-fukyoben.jpg",
   "license": "free-license（京都大学貴重資料デジタルアーカイブ・二次利用自由）",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00011899"
+ },
+ "kaso-hiden-shu": {
+  "caption": "kaso-hiden-shu",
+  "file": "kaso-hiden-shu.jpg",
+  "source": "原稿フォルダの図版"
  },
  "katsuoji-engi": {
   "caption": "本文の書き出し。左の丁に「攝津國勝尾寺縁起」とある。『摂津徴』（国立公文書館所蔵",
@@ -1707,6 +1806,11 @@
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/53176"
  },
+ "la-mettrie-anti-seneque": {
+  "caption": "la-mettrie-anti-seneque",
+  "file": "la-mettrie-anti-seneque.jpg",
+  "source": "原稿フォルダの図版"
+ },
  "lang-modern-mythology": {
   "caption": "アンドルー・ラング（アルヴィン・ラングドン・コバーン撮影、1904年）",
   "credit": "Alvin Langdon Coburn / National Portrait Gallery",
@@ -1790,6 +1894,11 @@
   "file": "maier-subtle-allegory.jpg",
   "license": "PDM",
   "source_url": "https://github.com/hacchake/translations/tree/main/maier-subtle-allegory"
+ },
+ "maimonides-guide": {
+  "caption": "maimonides-guide",
+  "file": "maimonides-guide.jpg",
+  "source": "原稿フォルダの図版"
  },
  "maimonides-hilchot-melachim-11-12": {
   "caption": "マイモニデス肖像（18世紀銅版画）",
@@ -2148,6 +2257,11 @@
   "license": "CC0",
   "source_url": "https://clevelandart.org/art/1987.39"
  },
+ "ninso-shokan-taizen": {
+  "caption": "ninso-shokan-taizen",
+  "file": "ninso-shokan-taizen.jpg",
+  "source": "原稿フォルダの図版"
+ },
  "nukemairi-yume-monogatari": {
   "caption": "抜参夢物語（序に続く本文の始まり、底本7コマ左丁。原稿フォルダの図版画像）",
   "credit": "京都大学附属図書館 谷村文庫",
@@ -2242,6 +2356,13 @@
   "file": "pamphilus-de-amore.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Pamphilus.jpg"
+ },
+ "paracelsus-astronomia-magna": {
+  "caption": "パラケルススの肖像（アウグスティン・ヒルシュフォーゲル、1540年）",
+  "credit": "ズートホフ編『パラケルスス全集』第1部第12巻（1929年）口絵、ウェルカム・コレクション所蔵デジタル画像",
+  "file": "paracelsus-astronomia-magna.png",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/h6xay2hh"
  },
  "paracelsus-aurora": {
   "caption": "パラケルスス（1666年銅版画）",
@@ -2341,6 +2462,11 @@
   "license": "PDM",
   "source_url": "https://github.com/hacchake/translations/tree/main/paracelsus-planets"
  },
+ "parthenius-erotica-pathemata": {
+  "caption": "parthenius-erotica-pathemata",
+  "file": "parthenius-erotica-pathemata.jpg",
+  "source": "原稿フォルダの図版"
+ },
  "philalethes-open-entrance": {
   "caption": "王の閉ざされた宮殿への開かれた入口（原稿フォルダのヘッダー画像：philalethes-open-entrance/images/title-1667.jpg）",
   "credit": "Eirenaeus Philalethes『An Open Entrance to the Closed Palace of the King』（ラテン語原典1667年。英訳による。扉図版つき）",
@@ -2397,6 +2523,11 @@
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Poggio_Bracciolini_florentinus.jpg"
  },
+ "poliziano-fabula-di-orfeo": {
+  "caption": "poliziano-fabula-di-orfeo",
+  "file": "poliziano-fabula-di-orfeo.jpg",
+  "source": "原稿フォルダの図版"
+ },
  "porphyry-cave-nymphs": {
   "caption": "ジュゼッペ・ボッターニ《オデュッセウスにイタケーを示すアテナ》（18世紀、パヴィア市立美術館マラスピーナ絵画館蔵）",
   "credit": "Giuseppe Bottani（Wikimedia Commons）",
@@ -2410,6 +2541,11 @@
   "file": "proclus-elements-theology.png",
   "license": "作成図版（既存作品の複製ではない）",
   "source_url": ""
+ },
+ "proclus-platonic-theology": {
+  "caption": "proclus-platonic-theology",
+  "file": "proclus-platonic-theology.png",
+  "source": "原稿フォルダの図版"
  },
  "pronaos": {
   "caption": "真の薔薇十字団員と偽の薔薇十字団員の象徴図",
@@ -2459,6 +2595,11 @@
   "file": "reikiki-7-18.jpg",
   "license": "CC0",
   "source_url": "https://clevelandart.org/art/1940.990"
+ },
+ "rej-figliki": {
+  "caption": "rej-figliki",
+  "file": "rej-figliki.jpg",
+  "source": "原稿フォルダの図版"
  },
  "rekirin-mondoshu": {
   "caption": "1867年の日本の暦の彩色木版画",
@@ -3307,6 +3448,11 @@
   "license": "SUL-Open-NoC（島根大学附属図書館利用条件：資料名・所蔵・加工明示）",
   "source_url": "https://da.lib.shimane-u.ac.jp/content/ja/710"
  },
+ "unzu-sho": {
+  "caption": "unzu-sho",
+  "file": "unzu-sho.jpg",
+  "source": "原稿フォルダの図版"
+ },
  "vaughan-anima-magica": {
   "caption": "世界霊魂アニマ・ムンディ（フラッド『両宇宙誌』）",
   "credit": "Robert Fludd",
@@ -3454,6 +3600,11 @@
   "license": "Public domain",
   "source_url": "https://wellcomecollection.org/works/paerxp8c"
  },
+ "wonhyo-miroku-josho-shuyo": {
+  "caption": "wonhyo-miroku-josho-shuyo",
+  "file": "wonhyo-miroku-josho-shuyo.jpg",
+  "source": "原稿フォルダの図版"
+ },
  "works-and-days": {
   "caption": "『仕事と日』ギリシア語写本（ハウトン図書館蔵）",
   "credit": "Hesiod / John Tzetzes",
@@ -3516,6 +3667,11 @@
   "file": "yambo-ciuffettino.jpg",
   "license": "Public domain",
   "source_url": "https://note.com/magic_pothos3723/n/n1410ce07c0fe"
+ },
+ "yoga-vasistha": {
+  "caption": "yoga-vasistha",
+  "file": "yoga-vasistha.jpg",
+  "source": "原稿フォルダの図版"
  },
  "yoshida-kanemi-jingi": {
   "caption": "神祇（吉田兼見答問聞書）（原稿フォルダのヘッダー画像：yoshida-kanemi-jingi/yoshida-kanemi-jingi-header.jpg）",
@@ -3607,119 +3763,5 @@
   "file": "zoku-honcho-ojo-den.jpg",
   "license": "Public domain",
   "source_url": "https://dl.ndl.go.jp/pid/822292"
- },
- "chuyen-doi-xua": {
-  "file": "chuyen-doi-xua.jpg",
-  "caption": "chuyen-doi-xua",
-  "source": "原稿フォルダの図版"
- },
- "cornutus-greek-theology": {
-  "file": "cornutus-greek-theology.jpg",
-  "caption": "cornutus-greek-theology",
-  "source": "原稿フォルダの図版"
- },
- "firmicus-maternus-de-errore": {
-  "file": "firmicus-maternus-de-errore.jpg",
-  "caption": "firmicus-maternus-de-errore",
-  "source": "原稿フォルダの図版"
- },
- "goshui-ojo-den": {
-  "file": "goshui-ojo-den.jpg",
-  "caption": "goshui-ojo-den",
-  "source": "原稿フォルダの図版"
- },
- "hekhalot-zutarti": {
-  "file": "hekhalot-zutarti.jpg",
-  "caption": "hekhalot-zutarti",
-  "source": "原稿フォルダの図版"
- },
- "hoki-naiden-genkai": {
-  "file": "hoki-naiden-genkai.jpg",
-  "caption": "hoki-naiden-genkai",
-  "source": "原稿フォルダの図版"
- },
- "inga-monogatari": {
-  "file": "inga-monogatari.jpg",
-  "caption": "inga-monogatari",
-  "source": "原稿フォルダの図版"
- },
- "julian-hymn-king-helios": {
-  "file": "julian-hymn-king-helios.jpg",
-  "caption": "julian-hymn-king-helios",
-  "source": "原稿フォルダの図版"
- },
- "kaso-hiden-shu": {
-  "file": "kaso-hiden-shu.jpg",
-  "caption": "kaso-hiden-shu",
-  "source": "原稿フォルダの図版"
- },
- "la-mettrie-anti-seneque": {
-  "file": "la-mettrie-anti-seneque.jpg",
-  "caption": "la-mettrie-anti-seneque",
-  "source": "原稿フォルダの図版"
- },
- "maimonides-guide": {
-  "file": "maimonides-guide.jpg",
-  "caption": "maimonides-guide",
-  "source": "原稿フォルダの図版"
- },
- "ninso-shokan-taizen": {
-  "file": "ninso-shokan-taizen.jpg",
-  "caption": "ninso-shokan-taizen",
-  "source": "原稿フォルダの図版"
- },
- "parthenius-erotica-pathemata": {
-  "file": "parthenius-erotica-pathemata.jpg",
-  "caption": "parthenius-erotica-pathemata",
-  "source": "原稿フォルダの図版"
- },
- "poliziano-fabula-di-orfeo": {
-  "file": "poliziano-fabula-di-orfeo.jpg",
-  "caption": "poliziano-fabula-di-orfeo",
-  "source": "原稿フォルダの図版"
- },
- "proclus-platonic-theology": {
-  "file": "proclus-platonic-theology.png",
-  "caption": "proclus-platonic-theology",
-  "source": "原稿フォルダの図版"
- },
- "rej-figliki": {
-  "file": "rej-figliki.jpg",
-  "caption": "rej-figliki",
-  "source": "原稿フォルダの図版"
- },
- "unzu-sho": {
-  "file": "unzu-sho.jpg",
-  "caption": "unzu-sho",
-  "source": "原稿フォルダの図版"
- },
- "wonhyo-miroku-josho-shuyo": {
-  "file": "wonhyo-miroku-josho-shuyo.jpg",
-  "caption": "wonhyo-miroku-josho-shuyo",
-  "source": "原稿フォルダの図版"
- },
- "yoga-vasistha": {
-  "file": "yoga-vasistha.jpg",
-  "caption": "yoga-vasistha",
-  "source": "原稿フォルダの図版"
- },
- "book-of-the-dead": {
-  "file": "book-of-the-dead.jpg",
-  "caption": "死者の書",
-  "source": "原稿フォルダの図版"
- },
- "paracelsus-astronomia-magna": {
-  "caption": "パラケルススの肖像（アウグスティン・ヒルシュフォーゲル、1540年）",
-  "credit": "ズートホフ編『パラケルスス全集』第1部第12巻（1929年）口絵、ウェルカム・コレクション所蔵デジタル画像",
-  "file": "paracelsus-astronomia-magna.png",
-  "license": "Public domain",
-  "source_url": "https://wellcomecollection.org/works/h6xay2hh"
- },
- "hekhalot-rabbati": {
-  "caption": "エゼキエル書第1章の戦車の幻視（マテウス・メーリアン、17世紀前半）",
-  "credit": "Wikimedia Commons",
-  "file": "hekhalot-rabbati.jpg",
-  "license": "Public domain",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Ezekiel-Vision-Merkaba.jpg"
  }
 }
