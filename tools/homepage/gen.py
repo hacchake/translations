@@ -400,9 +400,16 @@ def inline(s):
     s = esc(s)
     # Figure embeds: render as an image with its caption (alt) below it.
     # The image file must sit beside the generated page (docs/works/<id>/).
-    s = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)\)",
-               r'<img src="\2" alt="\1" loading="lazy" style="max-width:100%">'
-               r'<br><span class="meta">\1</span>', s)
+    # Local figure files are copied to docs/works/<id>/images/ by main(),
+    # so a bare manuscript-relative src must gain the images/ prefix
+    # (2027-01-01: paracelsus-astronomia-magna md images would 404).
+    def _img_repl(m):
+        src = m.group(2)
+        if not re.match(r"(https?://|/|\.\./|images/)", src):
+            src = "images/" + src
+        return (f'<img src="{src}" alt="{m.group(1)}" loading="lazy" '
+                f'style="max-width:100%"><br><span class="meta">{m.group(1)}</span>')
+    s = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)\)", _img_repl, s)
     s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2">\1</a>', s)
     s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<em>\1</em>", s)

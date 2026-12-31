@@ -3707,5 +3707,19 @@
   "file": "book-of-the-dead.jpg",
   "caption": "死者の書",
   "source": "原稿フォルダの図版"
+ },
+ "paracelsus-astronomia-magna": {
+  "caption": "パラケルススの肖像（アウグスティン・ヒルシュフォーゲル、1540年）",
+  "credit": "ズートホフ編『パラケルスス全集』第1部第12巻（1929年）口絵、ウェルカム・コレクション所蔵デジタル画像",
+  "file": "paracelsus-astronomia-magna.png",
+  "license": "Public domain",
+  "source_url": "https://wellcomecollection.org/works/h6xay2hh"
+ },
+ "hekhalot-rabbati": {
+  "caption": "エゼキエル書第1章の戦車の幻視（マテウス・メーリアン、17世紀前半）",
+  "credit": "Wikimedia Commons",
+  "file": "hekhalot-rabbati.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ezekiel-Vision-Merkaba.jpg"
  }
 }
