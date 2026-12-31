@@ -14,11 +14,11 @@ for k in ks[:-1]:
     for i1,i2,j1,j2 in diffs(a,b): c+=1; out.append(f"{k} {''.join(a[max(0,i1-6):i1])}[{''.join(a[i1:i2])}→{''.join(b[j1:j2])}]{''.join(a[i2:i2+5])}")
 print('TITUS 相違',c); print('\n'.join(out))
 x=open(S+f'dl/av/yt{n}.htm',encoding='latin-1').read(); x=html.unescape(re.sub('<[^>]+>','',x)); x=re.sub(r'\[[^\]]*\]|\([^)]*\)|\.\.\.','',x)
-P=re.split(r'(?m)^\s*(\d+)\.\s*$|(?<=\s)(\d+)\.\s',x); sec={};cur=None;exp=1
+P=re.split(r'(?m)^\s*(\d+)(?:-\d+)?\.\s*$|(?<=\s)(\d+)(?:-\d+)?\.\s',x); sec={};cur=None;exp=1
 i=1
 while i<len(P):
     m=P[i] or P[i+1]
-    if m and int(m)<=last and (int(m)==exp or (cur and int(m)==cur+1)): cur=int(m);exp=cur+1;sec[cur]=P[i+2]
+    if m and int(m)<=last and (int(m)==exp or (cur and cur<int(m)<=cur+3)): cur=int(m);exp=cur+1;sec[cur]=P[i+2]
     elif cur: sec[cur]+=P[i+2]
     i+=3
 c=0;out=[];mi=[]

@@ -14,3 +14,6 @@
 - Arəduuī Sūrā Anāhitā：アルドヴィー・スーラー・アナーヒター／Vouru.kaṣ̌a：ヴォウルカシャ／Hukairiia：フカルヤ／Raŋhā：ランハー
 - Haoš́iiaŋha：ハオシュヤンハ／Yima：イマ／Aži Dahāka：アジ・ダハーカ／Θraētaona：スラエータオナ／Kərəsāspa：クルサースパ／Fraŋrasiian：フランラスヤン／Kauui Usan：カヴィ・ウサン／Haosrauuah：ハオスラヴァ／Vīštāspa：ヴィーシュタースパ／Arəǰat̰.aspa：アルジャトアスパ／Zairiuuairi：ザイリヴァリ
 - āiiapta：恵み／uparatāt：優越（vanaiṇtī uparatāt：打ち勝つ優越）／Tūra：トゥーラ／karṣ̌uuar：大陸
+- Tištriia：ティシュトリヤ／Apaoša：アパオシャ／Druuāspā：ドルヴァースパー／Miθra：ミスラ／Sraoša：スラオシャ（aṣ̌iia は「アシを伴う」）／Rašnu：ラシュヌ／Arštāt：アルシュタート
+- Nairiiō.saŋha：ナイリヨー・サンハ／dāmōiš upamana：造り主の呪い〔語義不確か〕／varah：試罪（ヴァル）／ratu：導き手／kaiiaδa：カヤザ（罪人の一種）
+- xᵛaniraθa：フヴァニラサ、ほか七大陸はアルザヒー、サヴァヒー、フラダザフシュ、ヴィーダザフシュ、ヴォウルバルシュティー、ヴォウルジャルシュティー／vouru.gaoiiaoiti：広い牧野をもつ

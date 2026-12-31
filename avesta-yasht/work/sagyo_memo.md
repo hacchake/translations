@@ -130,3 +130,116 @@ avesta.org に載るダルメステテール英訳を、第5の第61〜114節と
 
 ## 18. 翻刻の道具（dougu/）
 底本頁の取得 pg.py、文字認識 ocr.sh・comp2.py・seg.py・read.py（見本 ex.npz は、保存用に字ごと最大70例へ減らしたもの）、突き合わせ vote.py・bt.py（al.c を共有ライブラリにして使う）、行の切り出し lc.py、TITUS 頁の読み込み titus.py。保存先のパスは作業環境のものなので、別の環境では書き換えて使う。
+
+# 第8〜12ヤシュトの追加分（2026-12-31、第2回・第3回の記事）
+
+## 19. 底本の頁対応（第2巻、画像番号＋2＝印刷頁）
+- 第8：105〜118頁（画像103〜116）／第9：118〜125頁（画像116〜123）／第10：125〜157頁（画像123〜155）／第11：157〜162頁（画像155〜160）／第12：162〜167頁（画像161〜165、標題は163頁）
+- 第10の第57〜59節は底本が一括した番号で、内部の区切りがない。記事では第57節に一括（欠けではない）。
+
+## 20. 投稿単位
+- 第2回＝第8・9と第10の第78節まで（底本の第19カルデの終わり）。第3回＝第10の第79節から・第11・第12。
+- 理由：第8〜10を1本にすると約28.4万字となり、上限の28万字を超えるため。割り付けは kiji.py。
+- 予定：第4回＝第13・14、第5回＝第15〜21。
+
+## 21. 図版
+- fig09：105頁→第8冒頭／fig10：119頁→第9冒頭／fig11：125頁→第10冒頭／fig12：142頁→第10後半の冒頭（第79節）／fig13：157頁→第11冒頭／fig14：163頁→第12冒頭／fig15：167頁→第13冒頭（第4回用）。底本のこの範囲に挿絵・図表はない。
+
+## 22. 三者照合と付け合わせ
+手順は第11章と同じ。底本の読み取り・TITUS・avesta.org を突き合わせ、要確認の語（第8＝26、第9＝12、第10＝47、第11＝8、第12＝9）を画像か字形で判定した。TITUS：avest081〜085.htm、avesta.org：yt8〜yt12.htm。
+下は shogo.py の出力（自分の転写→電子テキスト。導入と結びの祈りを除く）。TITUS との相違は、すべて底本の読みを採った。8.12 strə̄uš、10.136 maēθanəm などは底本の印刷がそうなっている。12.9〜37 の parakauuistəma は、初出の12.7（底本に印刷）に補いを合わせたもの。第9の ahmāi の重なりと caxrąm／caθrąm は、補い部分を底本の初出（9.2ほか）に合わせたもの。
+avesta.org の相違の多くは同サイトの綴りの揺れ・入力の誤りと、略記の範囲の違い。
+訳に影響するもの：なし（10.113、10.136は語釈または〔訳不確か〕の印の範囲）。
+
+### 第8
+TITUS 相違 5
+8.2 bərəza[ṇ→n]təmdū
+8.12 uuestr[ə̄→å]ušyąh
+8.41 maidey[i→ī]māpōp
+8.56 stišnō[i→ī]t̰haēn
+8.59 iriiōg[ə→ə̄]uruua
+avesta.org 相違 5 節欠け [27, 28, 53]
+8.9 yådaing[a→â]vôhuyâ | 8.26 rukašem[→tåyûidhyathôzarathuštraârapithvinemzrvân] | 8.38 aoitišh[e→ê]mithrô | 8.52 tištrîm[→huyâiryãmnãmaaojaite] | 8.58 yådaing[a→â]vôpasû
+
+### 第9
+TITUS 相違 15
+9.7 anat̰ca[x→θ]rąmfṣ
+9.12 anat̰ca[x→θ]rąmfṣ
+9.15 daθat̰[→ahmāi]ahmāi
+9.16 anat̰ca[x→θ]rąmfṣ
+9.18 išcaēc[i→a]stahe
+9.19 daθat̰[→ahmāi]ahmāi
+9.20 anat̰ca[x→θ]rąmfṣ
+9.21 išcaēc[i→a]stahe
+9.22 išcaēc[i→a]stahe
+9.23 daθat̰[→ahmāi]ahmāi
+9.24 anat̰ca[x→θ]rąmfṣ
+9.27 daθat̰[→ahmāi]ahmāi
+9.28 anat̰ca[x→θ]rąmfṣ
+9.31 tąθrii[ā→a]uuaṇt
+9.31 ŋraγnā[i→ī]baēuu
+avesta.org 相違 6 節欠け []
+9.9 extîmav[a→i]barâni | 9.18 ôišcaêc[i→a]stahej | 9.21 ôišcaêc[i→a]stahej | 9.22 ôišcaêc[i→a]stahej | 9.31 mnijanâ[n→]ispinj | 9.32 tahmâit[at→ãm]avatây
+
+### 第10
+TITUS 相違 10
+10.13 nāitia[δ→d]āt̰vīs
+10.45 uǰəmhi[š→s]pōsəm
+10.55 azaiia[ṇ→n]tayaθ
+10.94 biṣiia[ṇ→n]tąmah
+10.104 ṇtimiθ[r→]ōaoǰa
+10.113 aiiōta[δ→γ]ahuna
+10.118 tōzaoṣ[ą→å]ahera
+10.133 iiaoit[→ō]ištar
+10.136 maēθan[ə→ą]m
+10.141 ərəθra[uu→ii]åzaēn
+avesta.org 相違 16 節欠け []
+10.5 myâtava[i→]ngeâca | 10.5 yâtrava[i→]ngeâca | 10.5 ithûrôy[e→a]snyôva | 10.5 ividrux[dh→t]ôvîspe | 10.7 fnemjag[a→â]urvång | 10.20 manyent[e→i]apašiv | 10.41 aêcayei[→n]tiyath | 10.45 rujemhi[š→s]pôsemn | 10.50 urufrao[→r]vaêsyã | 10.66 âtemugr[as→em]cadâmô | 10.74 zayanta[→y]athaan | 10.78 aoyaoit[ô→]ištûmt | 10.86 azimnab[â→a]dhaust | 10.86 mnabâdh[a→â]ustâna | 10.98 ugaoyao[→i]tôišgr | 10.134 rateres[en→ai]tivîsp
+
+### 第11
+TITUS 相違 2
+11.11 [→†]yōana
+11.14 åspəṇt[a→å]aoiha
+avesta.org 相違 2 節欠け []
+11.3 ištôahu[n→r]ôvairy | 11.8 acaaing[å→e]amaver
+
+### 第12
+TITUS 相違 30
+12.7 uistəm[→c]araṣn
+12.9 uistəm[→c]araṣn
+12.10 uistəm[→c]araṣn
+12.11 uistəm[→c]araṣn
+12.12 uistəm[→c]araṣn
+12.13 uistəm[→c]araṣn
+12.14 uistəm[→c]araṣn
+12.15 uistəm[→c]araṣn
+12.16 uistəm[→c]araṣn
+12.17 uistəm[→c]araṣn
+12.18 uistəm[→c]araṣn
+12.19 uistəm[→c]araṣn
+12.20 uistəm[→c]araṣn
+12.21 uistəm[→c]araṣn
+12.22 uistəm[→c]araṣn
+12.23 uistəm[→c]araṣn
+12.24 uistəm[→c]araṣn
+12.25 uistəm[→c]araṣn
+12.26 uistəm[→c]araṣn
+12.27 uistəm[→c]araṣn
+12.28 uistəm[→c]araṣn
+12.29 uistəm[→c]araṣn
+12.30 uistəm[→c]araṣn
+12.31 uistəm[→c]araṣn
+12.32 uistəm[→c]araṣn
+12.33 uistəm[→c]araṣn
+12.34 uistəm[→c]araṣn
+12.35 uistəm[→c]araṣn
+12.36 uistəm[→c]araṣn
+12.37 uistəm[→c]araṣn
+avesta.org 相違 1 節欠け []
+12.9 ayamahi[frînâmahi→]rašnûm
+
+## 23. 訳が不確かな箇所
+〔訳不確か〕〔語義不確か〕の印を付けた。多いのは第10（造り主の呪い、136〜140節など）と第12（3節の供物の名、8節末尾）。第12の8節末尾（kəṣa vašta 以下）は語義不明のため訳さず、そのむねを本文と語釈に示した。
+
+## 24. 英訳の参照
+avesta.org に載るダルメステテール英訳（SBE 23）を、第8〜12の文意の確認に参照した。底本にはしていない。日本語既訳は参照していない。

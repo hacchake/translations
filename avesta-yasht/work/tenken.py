@@ -1,15 +1,17 @@
 # 自己点検: python3 tenken.py <回>
 import re,sys,runpy,os,unicodedata
 from teikei import load
-KIJI={1:(1,7)}; K=int(sys.argv[1]); p=f'../avesta-yasht-{K:02d}.md'; s=open(p,encoding='utf-8').read(); T=runpy.run_path('text_yt01-04.py')['T'] if K==1 else {}
+from kiji import KIJI,CUT
+K=int(sys.argv[1]); p=f'../avesta-yasht-{K:02d}.md'; s=open(p,encoding='utf-8').read(); T=runpy.run_path('text_yt01-04.py')['T'] if K==1 else {}
 for n in range(max(5,KIJI[K][0]),KIJI[K][1]+1): T.update(load(f'text_yt{n:02d}.txt'))
+T={k:v for k,v in T.items() if CUT(K,k)}
 L=s.split('\n'); bad=0
 def ck(n,ok,d=''):
     global bad; bad+=not ok; print('OK ' if ok else 'NG ',n,d)
 ck('題名が1行目・#なし',L[0] and not L[0].startswith('#'))
 # 節番号の連続
 for n in sorted({k.split('.')[0] for k in T},key=int):
-    a=[int(k.split('.')[1]) for k in T if k.split('.')[0]==n]; ck(f'第{n}ヤシュト節番号',a==list(range(len(a))),f'0-{a[-1]}')
+    a=[int(k.split('.')[1]) for k in T if k.split('.')[0]==n]; ck(f'第{n}ヤシュト節番号',[x for x in range(a[0],a[-1]+1) if x not in a]==([58,59] if n=='10' and K==2 else []) and a[0]==(79 if n=='10' and K==3 else 0),f'{a[0]}-{a[-1]}')
 B=re.split(r'\n---\n',s); U=[b for b in B if '### 原文（転写）' in b]
 ck('単位数',len(U)==len(T),f'{len(U)}/{len(T)}')
 for b,(k,v) in zip(U,T.items()):
@@ -24,7 +26,7 @@ mix=r'^続行$|下さい|いただければ|他 ?\d+ ?件|\[cite|<!--|添付フ�
 ck('混入なし',not re.findall(mix,s,re.M),re.findall(mix,s,re.M))
 ck('#数字なし',not re.search(r'#\d',s)); ck('画像埋め込みなし','![' not in s)
 ck('ハッシュタグは末尾1行だけ',[i for i,l in enumerate(L) if re.match(r'#[^#\s]',l)]==[len(L)-2])
-F=re.findall(r'^（図版：.+｜file: (fig\d+\.jpg)）$',s,re.M); ck('図版1対1',sorted(F)==sorted(os.listdir(os.path.dirname(os.path.abspath(p))+'/images')),F)
+F=re.findall(r'^（図版：.+｜file: (fig\d+\.jpg)）$',s,re.M); ck('図版1対1',len(F)==len(set(F)) and set(F)<=set(os.listdir(os.path.dirname(os.path.abspath(p))+'/images')),F)
 ck('深掘り5件',len(re.findall(r'^### 深掘り\d',s,re.M))==5)
 t=s.split('## 主な登場人物と用語')[1].split('**翻刻の凡例')[0]; tr=s.split('## 本文')[1]
 J=''.join(re.findall(r'### 現代語訳\n(.*?)\n###',tr+'\n###',re.S)); 
