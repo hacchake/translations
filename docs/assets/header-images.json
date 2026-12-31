@@ -3607,5 +3607,105 @@
   "file": "zoku-honcho-ojo-den.jpg",
   "license": "Public domain",
   "source_url": "https://dl.ndl.go.jp/pid/822292"
+ },
+ "chuyen-doi-xua": {
+  "file": "chuyen-doi-xua.jpg",
+  "caption": "chuyen-doi-xua",
+  "source": "原稿フォルダの図版"
+ },
+ "cornutus-greek-theology": {
+  "file": "cornutus-greek-theology.jpg",
+  "caption": "cornutus-greek-theology",
+  "source": "原稿フォルダの図版"
+ },
+ "firmicus-maternus-de-errore": {
+  "file": "firmicus-maternus-de-errore.jpg",
+  "caption": "firmicus-maternus-de-errore",
+  "source": "原稿フォルダの図版"
+ },
+ "goshui-ojo-den": {
+  "file": "goshui-ojo-den.jpg",
+  "caption": "goshui-ojo-den",
+  "source": "原稿フォルダの図版"
+ },
+ "hekhalot-zutarti": {
+  "file": "hekhalot-zutarti.jpg",
+  "caption": "hekhalot-zutarti",
+  "source": "原稿フォルダの図版"
+ },
+ "hoki-naiden-genkai": {
+  "file": "hoki-naiden-genkai.jpg",
+  "caption": "hoki-naiden-genkai",
+  "source": "原稿フォルダの図版"
+ },
+ "inga-monogatari": {
+  "file": "inga-monogatari.jpg",
+  "caption": "inga-monogatari",
+  "source": "原稿フォルダの図版"
+ },
+ "julian-hymn-king-helios": {
+  "file": "julian-hymn-king-helios.jpg",
+  "caption": "julian-hymn-king-helios",
+  "source": "原稿フォルダの図版"
+ },
+ "kaso-hiden-shu": {
+  "file": "kaso-hiden-shu.jpg",
+  "caption": "kaso-hiden-shu",
+  "source": "原稿フォルダの図版"
+ },
+ "la-mettrie-anti-seneque": {
+  "file": "la-mettrie-anti-seneque.jpg",
+  "caption": "la-mettrie-anti-seneque",
+  "source": "原稿フォルダの図版"
+ },
+ "maimonides-guide": {
+  "file": "maimonides-guide.jpg",
+  "caption": "maimonides-guide",
+  "source": "原稿フォルダの図版"
+ },
+ "ninso-shokan-taizen": {
+  "file": "ninso-shokan-taizen.jpg",
+  "caption": "ninso-shokan-taizen",
+  "source": "原稿フォルダの図版"
+ },
+ "parthenius-erotica-pathemata": {
+  "file": "parthenius-erotica-pathemata.jpg",
+  "caption": "parthenius-erotica-pathemata",
+  "source": "原稿フォルダの図版"
+ },
+ "poliziano-fabula-di-orfeo": {
+  "file": "poliziano-fabula-di-orfeo.jpg",
+  "caption": "poliziano-fabula-di-orfeo",
+  "source": "原稿フォルダの図版"
+ },
+ "proclus-platonic-theology": {
+  "file": "proclus-platonic-theology.png",
+  "caption": "proclus-platonic-theology",
+  "source": "原稿フォルダの図版"
+ },
+ "rej-figliki": {
+  "file": "rej-figliki.jpg",
+  "caption": "rej-figliki",
+  "source": "原稿フォルダの図版"
+ },
+ "unzu-sho": {
+  "file": "unzu-sho.jpg",
+  "caption": "unzu-sho",
+  "source": "原稿フォルダの図版"
+ },
+ "wonhyo-miroku-josho-shuyo": {
+  "file": "wonhyo-miroku-josho-shuyo.jpg",
+  "caption": "wonhyo-miroku-josho-shuyo",
+  "source": "原稿フォルダの図版"
+ },
+ "yoga-vasistha": {
+  "file": "yoga-vasistha.jpg",
+  "caption": "yoga-vasistha",
+  "source": "原稿フォルダの図版"
+ },
+ "book-of-the-dead": {
+  "file": "book-of-the-dead.jpg",
+  "caption": "死者の書",
+  "source": "原稿フォルダの図版"
  }
 }
