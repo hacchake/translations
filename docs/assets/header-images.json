@@ -1039,6 +1039,13 @@
   "license": "原稿フォルダの記録参照",
   "source_url": "https://github.com/hacchake/translations/tree/main/hasshoin-ise-hobei"
  },
+ "hatsuhikage-shichifuku-sokushou": {
+  "caption": "下巻9丁裏〜10丁表、七福神と吉祥天が勢揃いして宝船に乗り、鶴・亀・鯛が舞い泳ぐ大団円。底本『初日影七福即生』（原稿フォルダの図版画像）",
+  "credit": "国立国会図書館デジタルコレクション",
+  "file": "hatsuhikage-shichifuku-sokushou.jpg",
+  "license": "PDM（保護期間満了。本文・図版とも有料利用可）",
+  "source_url": "https://dl.ndl.go.jp/pid/9892927"
+ },
  "headland-chinese-mother-goose": {
   "caption": "ヘッドランド『中国のマザーグース』 表紙（原稿フォルダの元画像：headland-chinese-mother-goose/images/cover-front.jpg）",
   "credit": "Isaac Taylor Headland",
@@ -1120,6 +1127,13 @@
   "file": "himitsu-sanmaya-bukkaigi.jpg",
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/45523"
+ },
+ "hishikawa-tsukunami-asobi": {
+  "caption": "表紙。題簽に「菱川　月次乃あそひ　全」とある。元禄四年版『月次のあそひ』（東京大学総合図書館所蔵、原稿フォルダの図版画像を切り抜き・縮小して改変）",
+  "credit": "東京大学総合図書館",
+  "file": "hishikawa-tsukunami-asobi.jpg",
+  "license": "東京大学総合図書館の公開画像: 複製・改変・商業利用とも申請不要。所蔵機関名の明示、改変時はその旨の明示が必要",
+  "source_url": "https://www.lib.u-tokyo.ac.jp/ja/library/general/reuse"
  },
  "hizo-hoyaku": {
   "caption": "百万塔と陀羅尼",
@@ -1321,6 +1335,13 @@
   "file": "ikyo-biboroku.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hyakki-Yagyo-Emaki_Tsukumogami_1.jpg"
+ },
+ "ikyoku-suzukuregusa": {
+  "caption": "上巻第1見開き、正月・江戸城の石垣と大手門へ向かう大名行列。底本『十廻松』（原稿フォルダの図版画像）",
+  "credit": "国立国会図書館デジタルコレクション",
+  "file": "ikyoku-suzukuregusa.jpg",
+  "license": "PDM（保護期間満了。本文・図版とも有料利用可）",
+  "source_url": "https://dl.ndl.go.jp/pid/2533947"
  },
  "iliad": {
   "caption": "ヘクトールの遺体を引きずるアキレウス（銅版画）",
@@ -2215,6 +2236,13 @@
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/206049"
  },
+ "nenshi-onreicho": {
+  "caption": "上巻1丁裏〜2丁表、松飾りと四方連の立札のもとで「子孫繁昌」の巻物を広げる烏帽子姿の人々。底本『年始御礼帳』（東京大学総合図書館所蔵、原稿フォルダの図版画像）",
+  "credit": "東京大学総合図書館 霞亭文庫",
+  "file": "nenshi-onreicho.jpg",
+  "license": "Public Domain（東大総合図書館利用条件により商業目的二次利用OK・申請不要・所蔵機関名明示要、有料利用可）",
+  "source_url": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/4eed966a-5acc-4dcc-896e-3b3b619861c1"
+ },
  "neville-isle-of-pines": {
   "caption": "パインズ島（原稿フォルダのヘッダー画像：neville-isle-of-pines/images/title-1668.jpg）",
   "credit": "Henry Neville『The Isle of Pines』（1668年。初版扉つき）",
@@ -2328,6 +2356,13 @@
   "file": "ordo-virtutum.jpg",
   "license": "Public domain",
   "source_url": "https://archive.org/details/analectasanctae00hildgoog"
+ },
+ "otoshinashi-nenchu-gyoji": {
+  "caption": "上巻の表紙。文机に寄りかかって本を読む女。行灯に「正蔵作　貞秀画」「おとしはなし」とある。『おとしはなし年中行事』（東京大学総合図書館所蔵、原稿フォルダの図版画像を切り抜き・縮小して改変）",
+  "credit": "東京大学総合図書館",
+  "file": "otoshinashi-nenchu-gyoji.jpg",
+  "license": "東京大学総合図書館の公開画像: 複製・改変・商業利用とも申請不要。所蔵機関名の明示、改変時はその旨の明示が必要",
+  "source_url": "https://www.lib.u-tokyo.ac.jp/ja/library/general/reuse"
  },
  "ouchi-yume-monogatari": {
   "caption": "大内夢物語",
@@ -2902,6 +2937,13 @@
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%B1%B1%E7%A5%87%E7%A5%9E%E7%A4%BE%E8%83%BD%E8%88%9E%E5%8F%B0.jpg"
  },
+ "shimadai-me-no-shogatsu": {
+  "caption": "上巻2丁裏〜3丁表、浅草観音堂の前で祈る若旦那へ、瑞雲に乗って遠眼鏡を授ける天女。底本『島台眼正月』（原稿フォルダの図版画像）",
+  "credit": "国立国会図書館デジタルコレクション",
+  "file": "shimadai-me-no-shogatsu.jpg",
+  "license": "PDM（保護期間満了。本文・図版とも有料利用可）",
+  "source_url": "https://dl.ndl.go.jp/pid/9892604"
+ },
  "shingaku-taigi": {
   "caption": "神学太義（原稿フォルダのヘッダー画像：shingaku-taigi/shingaku-taigi-header.jpg）",
   "credit": "京都大学貴重資料デジタルアーカイブ 大惣本 RB00036502 (19コマ)",
@@ -3069,6 +3111,13 @@
   "file": "shiva-sutra.jpg",
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/38256"
+ },
+ "shogatsu-zoroe": {
+  "caption": "巻一の表紙。題簽に「絵入 正月揃 一」とある。底本『正月揃』（原稿フォルダの図版画像を切り抜き・縮小したもの）",
+  "credit": "国立国会図書館デジタルコレクション",
+  "file": "shogatsu-zoroe.jpg",
+  "license": "NDL公開区分PDM（保護期間満了、自由に利用できる。図版全点に適用）",
+  "source_url": "https://dl.ndl.go.jp/pid/2591938"
  },
  "shoji-jissogi": {
   "caption": "両界の梵字真言（寂厳）",
