@@ -1404,6 +1404,13 @@
   "license": "原典PD。画像はSUL-Open-NoC（所蔵館表示とサイトへのリンクで二次利用自由）",
   "source_url": "https://da.lib.shimane-u.ac.jp/content/ja/683"
  },
+ "izumo-mondo": {
+  "caption": "表紙。題簽に書名と編集人二人の名がある。底本『出雲問答』1879年版（島根大学附属図書館蔵、原稿フォルダの図版画像）",
+  "credit": "島根大学附属図書館",
+  "file": "izumo-mondo.jpg",
+  "license": "SUL-Open-NoC: 所蔵館表示・デジタルアーカイブへのリンク・加工の明示が必要。有料利用の可否は明文なし（全画像対象、除外図版なし）",
+  "source_url": "https://da.lib.shimane-u.ac.jp/content/ja/681"
+ },
  "izumoji-nikki": {
   "caption": "本文の始まり。底本2コマの見開き（左の丁）。『出雲路日記』（島根大学附属図書館所蔵）（底本画像を縮小）",
   "credit": "島根大学附属図書館所蔵",
@@ -1644,6 +1651,13 @@
   "file": "kibi-oni-suyama--kinojo.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Kinojo,_enkei-2.jpg"
+ },
+ "kibizen-hiroku": {
+  "caption": "表紙。題簽に「吉備前秘録　完」とある。底本『吉備前秘録』写本（岡山県立図書館蔵、原稿フォルダの図版画像）",
+  "credit": "岡山県立図書館",
+  "file": "kibizen-hiroku.jpg",
+  "license": "CC BY（表示）: 所蔵館を表示すれば有料利用可、NC・SAなし（全画像対象、除外図版なし）",
+  "source_url": "https://adeac.jp/okayama-pref-digioka/catalog/M2004093020022442741"
  },
  "kinai-chika-ki": {
   "caption": "『畿内治河記』の初め。題の次の行に「白石　新井君美　著」とある。底本1コマの左の丁。国立公文書館所蔵。（原稿フォルダの図版画像）",
@@ -2018,6 +2032,13 @@
   "file": "mikagegatani-sairei-engi.jpg",
   "license": "京都大学貴重資料デジタルアーカイブ：二次利用自由（所蔵表示） https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license（2026-12-23確認）。原典PD",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/RB00006118"
+ },
+ "mimasaka-kojiki": {
+  "caption": "表紙と題簽「美作古事記　完」。底本『美作古事記』写本（岡山県立図書館蔵、原稿フォルダの図版画像）",
+  "credit": "岡山県立図書館",
+  "file": "mimasaka-kojiki.jpg",
+  "license": "CC BY（表示）: 所蔵館を表示すれば有料利用可、NC・SAなし（全画像対象、除外図版なし）",
+  "source_url": "https://adeac.jp/okayama-pref-digioka/catalog/M2004093019582742527"
  },
  "minakata-kumagusu": {
   "caption": "十二支図（岸駒、18世紀末〜19世紀初）",
