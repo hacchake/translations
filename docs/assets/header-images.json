@@ -90,6 +90,13 @@
   "license": "free-license（京都大学貴重資料デジタルアーカイブ自由利用）",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00009129"
  },
+ "amduat": {
+  "caption": "太陽の舟と神々の列を描く『アムドゥアト』パピルス（トリノ・エジプト博物館蔵 C 1776、原稿図版fig01）",
+  "credit": "Museo Egizio Turin",
+  "file": "amduat.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Book_of_the_Amduat,_papyrus_-_Museo_Egizio_Turin_C_1776_p02.jpg"
+ },
  "amerika-iki-tairyaku-nikki": {
   "caption": "亜米利加行大略日記（原稿フォルダのヘッダー画像：amerika-iki-tairyaku-nikki/amerika-iki-tairyaku-nikki-header.jpg）",
   "credit": "京都大学貴重資料デジタルアーカイブ RB00011881 https://rmda.kulib.kyoto-u.ac.jp/item/rb00011881",
@@ -195,6 +202,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hortus_deliciarum_Bastard_folio_10.jpg"
  },
+ "averroes-fasl-al-maqal": {
+  "caption": "コルドバに立つイブン・ルシュド（アヴェロエス）の像（原稿図版fig01）",
+  "credit": "AbdullahAlhariri0",
+  "file": "averroes-fasl-al-maqal.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Close_up_shot_of_Averroes_statue_in_C%C3%B3rdoba,_Spain.jpg"
+ },
  "avesta": {
   "caption": "ゲルドナー校訂『アヴェスター』第1巻の扉（1896年）",
   "credit": "Karl F. Geldner校訂版",
@@ -243,6 +257,13 @@
   "file": "avesta-yasna.jpg",
   "license": "Public domain",
   "source_url": "https://archive.org/details/avestasacredbook01geld"
+ },
+ "balagtas-florante-at-laura": {
+  "caption": "フランシスコ・バルタサル（バラグタス）を描いた1953年フィリピンの5センターボ切手（原稿図版fig01）",
+  "credit": "Philippine Postal Corporation",
+  "file": "balagtas-florante-at-laura.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_Balagtas_1953_stamp_of_the_Philippines.jpg"
  },
  "bardon-initiation-hermetics": {
   "caption": "錬金術の諸作業（1540〜1550年頃）",
@@ -299,6 +320,13 @@
   "file": "benedek-csudafa.jpg",
   "license": "著者・画家とも著作権切れ、MEK画像はCC BY-SA 4.0",
   "source_url": "https://www.gutenberg.org/files/72738/72738-h/72738-h.htm"
+ },
+ "benjamin-tudela-itinerary": {
+  "caption": "アドラー版（1907年）巻頭地図『サラディン時代の西アジア（1190年）』（原稿図版fig01）",
+  "credit": "S. Lane-Poole設計、W. & A. K. Johnston製版",
+  "file": "benjamin-tudela-itinerary.jpg",
+  "license": "Public domain",
+  "source_url": "https://archive.org/details/itinerary-benjamin-tudela-adler"
  },
  "benkenmitsu-nikyoron": {
   "caption": "十三仏曼荼羅",
@@ -463,6 +491,13 @@
   "file": "conon-narrations.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Patriarch_Photius,_Madrid_Skylitzes.jpg"
+ },
+ "conway-principles": {
+  "caption": "サミュエル・ファン・ホーホストラーテン「手紙を読む女性の透視図」（原稿図版fig01）",
+  "credit": "マウリッツハイス蔵",
+  "file": "conway-principles.jpg",
+  "license": "Public domain",
+  "source_url": ""
  },
  "coppee-sabots-petit-wolff": {
   "caption": "『フランソワ・コペー全集』散文第3巻（1890年）215ページ。「小さなヴォルフの木靴　クリスマスの物語」の題がある（原稿フォルダの図版画像）",
@@ -672,12 +707,26 @@
   "license": "パブリックドメイン（京都大学貴重資料デジタルアーカイブ free-license）",
   "source_url": "https://github.com/hacchake/translations/tree/main/dogen-irohauta-sho"
  },
+ "du-chatelet-discours-bonheur": {
+  "caption": "エミリー・デュ・シャトレの肖像（原稿図版fig01）",
+  "credit": "Wikimedia Commons",
+  "file": "du-chatelet-discours-bonheur.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Du_Chatelet_(Emilie_Le_Tonnelier_de_Breteuil),_PA02710.jpg"
+ },
  "dunbar-speakin-o-christmas": {
   "caption": "ポール・ローレンス・ダンバー（1903年）",
   "credit": "Baker, photographer",
   "file": "dunbar-speakin-o-christmas.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Laurence_Dunbar_1903.png"
+ },
+ "eastman-wigwam-evenings": {
+  "caption": "口絵：木の枝から「笑いを作る者」と熊たちの様子を見守る見知らぬ男（原稿図版fig01）",
+  "credit": "Edwin Willard Deming",
+  "file": "eastman-wigwam-evenings.jpg",
+  "license": "Public domain",
+  "source_url": "https://www.gutenberg.org/files/28099/28099-h/images/ifrontis.jpg"
  },
  "egyptian-magic": {
   "caption": "エジプトの魔術（原稿フォルダのヘッダー画像：egyptian-magic/images/00_cover.jpg）",
@@ -1210,6 +1259,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Kongokai.jpg"
  },
+ "holberg-erasmus-montanus": {
+  "caption": "ルドヴィ・ホルベアの肖像（クリスティアン・フリッチュの銅版画、1731年、原稿図版fig01）",
+  "credit": "Christian Fritzsch",
+  "file": "holberg-erasmus-montanus.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Engraved_portrait_of_Ludvig_Holberg_1731.jpg"
+ },
  "honganji-500ki-teigi": {
   "caption": "本願寺聖人五百年忌大御法会庭儀之図（原稿フォルダのヘッダー画像：honganji-500ki-teigi/honganji-500ki-teigi-header.jpg）",
   "credit": "京都大学貴重資料デジタルアーカイブ（大惣本 RB00036541・全20コマ・画像のみ・free-license）",
@@ -1265,6 +1321,13 @@
   "file": "hoytama-vogels-koning.jpg",
   "license": "Public domain",
   "source_url": "https://github.com/hacchake/translations/tree/main/hoytama-vogels-koning"
+ },
+ "hrotsvitha-dramata": {
+  "caption": "1501年ニュルンベルク刊『ロスヴィータ作品集』の木版画。皇帝に自作を献呈するロスヴィータ（原稿図版fig01）",
+  "credit": "メトロポリタン美術館",
+  "file": "hrotsvitha-dramata.jpg",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Rosvitha_Presenting_the_Comedies_to_the_Emperor_Otto_I._illustration_from_the_Opera_Hrosvita,_1501_MET_DP816436.jpg"
  },
  "huangting-jing": {
   "caption": "内経図（北京・白雲観の石刻、1886年）",
@@ -1438,6 +1501,13 @@
   "file": "jeon-uchi-jeon.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Gaehwasa_temple_by_Jeong_Seon.jpg"
+ },
+ "jeong-sujeong-jeon": {
+  "caption": "鄭敾「金剛全図」（原稿図版fig01）",
+  "credit": "鄭敾",
+  "file": "jeong-sujeong-jeon.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Geumgangjeondo.jpg"
  },
  "jeu-dadam": {
   "caption": "アダムとエヴァ（中世写本挿絵）",
@@ -2537,6 +2607,13 @@
   "file": "parthenius-erotica-pathemata.jpg",
   "source": "原稿フォルダの図版"
  },
+ "peter-damian-de-divina-omnipotentia": {
+  "caption": "ペトルス・ダミアニ胸像（フィレンツェ、原稿図版fig01）",
+  "credit": "Srnec",
+  "file": "peter-damian-de-divina-omnipotentia.jpg",
+  "license": "CC BY 2.5（表示条件、非営利制限なし）",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Damian_bust.JPG"
+ },
  "philalethes-open-entrance": {
   "caption": "王の閉ざされた宮殿への開かれた入口（原稿フォルダのヘッダー画像：philalethes-open-entrance/images/title-1667.jpg）",
   "credit": "Eirenaeus Philalethes『An Open Entrance to the Closed Palace of the King』（ラテン語原典1667年。英訳による。扉図版つき）",
@@ -3301,12 +3378,26 @@
   "license": "著者・画家とも著作権切れ",
   "source_url": "https://digital.library.upenn.edu/women/steel/punjab/punjab.html"
  },
+ "suihua-jili-pu": {
+  "caption": "明・陳継儒『宝顔堂秘笈』所収『宝顔堂訂正歳華紀麗譜』巻頭（原稿図版fig01）",
+  "credit": "台湾国家図書館蔵・明宝顔堂刻本",
+  "file": "suihua-jili-pu.jpg",
+  "license": "Public domain",
+  "source_url": ""
+ },
  "suika-o-shinsetsu": {
   "caption": "垂加翁神説（山崎闇斎）（原稿フォルダのヘッダー画像：suika-o-shinsetsu/suika-o-shinsetsu-header.jpg）",
   "credit": "国立公文書館デジタルアーカイブ 内閣文庫『片玉集』巻11（請求番号 217-0026-0058） https://www.digital.archives.go.jp/item/729628 ／神道大系 論説編12 垂加神道 上（1984）",
   "file": "suika-o-shinsetsu.jpg",
   "license": "原典PD（山崎闇斎1619-1682・跡部良顕1658-1729）。国立公文書館デジタルコンテンツは申請不要で複製・改変・再配布自由（2026-12-24確認）",
   "source_url": "https://www.digital.archives.go.jp/item/729628"
+ },
+ "sukhyang-jeon": {
+  "caption": "1915年徳興書林刊『淑香伝』第1頁（原稿図版fig01）",
+  "credit": "韓国国立中央図書館蔵本スキャン",
+  "file": "sukhyang-jeon.jpg",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%EC%88%99%ED%96%A5%EC%A0%84_(%EB%8D%95%ED%9D%A5%EC%84%9C%EB%A6%BC,_1915).djvu"
  },
  "sumisen-zukai": {
   "caption": "須弥山図解（原稿フォルダのヘッダー画像：sumisen-zukai/sumisen-zukai-header.jpg）",
@@ -3627,6 +3718,13 @@
   "file": "weatherly-maskelyne-supernatural.jpg",
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Mahatmas_Outdone!_presented_by_Maskelyne_and_Cooke_at_the_Egyptian_Hall,_1891_-_British_Library_Evanion_Collection_-024-000000269-331.jpg"
+ },
+ "werner-natives-british-central-africa": {
+  "caption": "チロモで水瓶を運ぶ女性たち（1906年刊初版口絵、原稿図版fig01）",
+  "credit": "Alice Werner『The Natives of British Central Africa』1906年版",
+  "file": "werner-natives-british-central-africa.jpg",
+  "license": "Public domain",
+  "source_url": "https://www.gutenberg.org/files/71018/71018-h/images/plate01.jpg"
  },
  "westcott-alchymy": {
   "caption": "賢者の石への道を表すエンブレム（1768年エッチング）",
