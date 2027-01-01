@@ -485,6 +485,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Abduction_of_Proserpina_(Petit_Palais).jpg"
  },
+ "codex-borbonicus": {
+  "caption": "『コーデックス・ボルボニクス』原本第34葉：52年周期の「新しい火の儀式（シウモルピリ）」（原稿図版fig32）",
+  "credit": "1899年Loubat／Hamy版複製",
+  "file": "codex-borbonicus.jpg",
+  "license": "Public domain",
+  "source_url": ""
+ },
  "conon-narrations": {
   "caption": "総主教フォティオス（マドリード・スキュリツェス写本の細密画）",
   "credit": "Madrid Skylitzes",
@@ -2722,6 +2729,20 @@
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/263214"
  },
+ "qianchun-suishi-ji": {
+  "caption": "『乾淳歳時記』巻頭「元正」・南宋臨安の大朝会儀（原稿図版fig02）",
+  "credit": "ハーバード大学漢和図書館蔵『説郛』弓第六十九",
+  "file": "qianchun-suishi-ji.jpg",
+  "license": "Public domain",
+  "source_url": ""
+ },
+ "qinzhong-nianxia-suishi-ji": {
+  "caption": "『説郛』弓第六十九『輦下歳時記』巻頭「大閲」「出宮女歌舞」の条（原稿図版fig01）",
+  "credit": "ハーバード大学漢和図書館蔵『説郛』弓第六十九",
+  "file": "qinzhong-nianxia-suishi-ji.jpg",
+  "license": "Public domain",
+  "source_url": ""
+ },
  "raphael-talismanic-magic": {
   "caption": "ラファエルの護符魔術古写本（原稿フォルダのヘッダー画像：raphael-talismanic-magic/images/00_cover.jpg）",
   "credit": "ラファエル『Raphael's Ancient Manuscript of Talismanic Magic』（1880年の手稿、de Laurence 刊1916年。ペンタクル・護符・魔方陣の図版つき）",
@@ -2768,6 +2789,13 @@
   "file": "rigveda.jpg",
   "license": "CC0",
   "source_url": "https://clevelandart.org/art/1955.51"
+ },
+ "rimbegla": {
+  "caption": "1780年コペンハーゲン版『Rymbegla』扉絵銅版画・アルニ・マグヌッソン胸像と天球儀・アイスランド地図（原稿図版fig01）",
+  "credit": "1780年コペンハーゲン版",
+  "file": "rimbegla.jpg",
+  "license": "Public domain",
+  "source_url": ""
  },
  "rishukyo": {
   "caption": "般若波羅蜜菩薩像（9世紀、インドネシア）",
@@ -3377,6 +3405,13 @@
   "file": "steel-tales-of-punjab.jpg",
   "license": "著者・画家とも著作権切れ",
   "source_url": "https://digital.library.upenn.edu/women/steel/punjab/punjab.html"
+ },
+ "suihua-jili": {
+  "caption": "『歳華紀麗』巻第一巻頭「春」・唐韓鄂撰、明鮑山在斎較（原稿図版fig04）",
+  "credit": "天一閣蔵・明刻本",
+  "file": "suihua-jili.jpg",
+  "license": "Public domain",
+  "source_url": ""
  },
  "suihua-jili-pu": {
   "caption": "明・陳継儒『宝顔堂秘笈』所収『宝顔堂訂正歳華紀麗譜』巻頭（原稿図版fig01）",
