@@ -1916,6 +1916,13 @@
   "license": "Public domain",
   "source_url": "https://github.com/hacchake/translations/tree/main/lobato-menina-narizinho"
  },
+ "lydus-de-mensibus-4-january": {
+  "caption": "底本Wünsch 1898年Teubner版63頁、第4巻「一月」冒頭（原稿フォルダの図版fig01）",
+  "credit": "Richard Wünsch校訂",
+  "file": "lydus-de-mensibus-4-january.jpg",
+  "license": "Public domain（1898年刊）",
+  "source_url": "https://archive.org/details/liberdemensibus00lydugoog"
+ },
  "macaria": {
   "caption": "理想のルネサンス都市の舞台装置デザイン（1550〜60年頃）",
   "credit": "Anonymous, Italian, 16th century / The Metropolitan Museum of Art",
@@ -2740,6 +2747,13 @@
   "file": "ryuju-gomyoron.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Nagarjuna_Conqueror_of_the_Serpent.jpg"
+ },
+ "sahagun-historia-libro7-fuego-nuevo": {
+  "caption": "底本ブスタマンテ1829年版第2巻260頁、第7巻第10章冒頭（原稿フォルダの図版fig01）",
+  "credit": "Bustamante版1829年",
+  "file": "sahagun-historia-libro7-fuego-nuevo.jpg",
+  "license": "Public domain（1829年刊）",
+  "source_url": "https://archive.org/details/historiagenerald02saha"
  },
  "saicho-rokuten-koshiki": {
   "caption": "『六天講式』巻頭および第一式「大黒天神式」冒頭。『伝教大師全集』第4巻、329頁",
@@ -3695,6 +3709,13 @@
   "file": "wuzhen-pian.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Zhang_Boduan_Wuzhen_pian_1-1.jpg"
+ },
+ "xia-xiaozheng": {
+  "caption": "底本の表紙と「夏小正傳」の整理票（原稿フォルダの図版fig01）",
+  "credit": "中国国家図書館蔵『夏小正傳』清抄本",
+  "file": "xia-xiaozheng.jpg",
+  "license": "Public Domain Mark 1.0（底本画像、非営利・継承条件なし）",
+  "source_url": "https://archive.org/details/nlc-892-312001198574-386535"
  },
  "xiaolin-guangji": {
   "caption": "清代の市井や官衙の風俗を伝える版画・風俗画",
