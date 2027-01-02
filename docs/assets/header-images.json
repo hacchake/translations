@@ -188,6 +188,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/"
  },
+ "asuke-hachimangu-engi": {
+  "caption": "国立国会図書館蔵『続群書類従』巻67-68所収『足助八幡宮縁起』巻頭〈コマ30〉。天地開闢の神代から説き起こす冒頭部分（原稿フォルダの図版画像）",
+  "credit": "原稿フォルダの図版画像（出典・利用条件は原稿の書誌・出典欄）",
+  "file": "asuke-hachimangu-engi.jpg",
+  "license": "NDLデジタルコレクション（インターネット公開・保護期間満了とみられる。着手時にpdm表示を確認し台帳・書誌に記録。有料可否は表示に従う）",
+  "source_url": ""
+ },
  "augustine-adversus-judaeos": {
   "caption": "書斎の聖アウグスティヌス",
   "credit": "Philippe de Champaigne",
@@ -714,6 +721,13 @@
   "license": "パブリックドメイン（京都大学貴重資料デジタルアーカイブ free-license）",
   "source_url": "https://github.com/hacchake/translations/tree/main/dogen-irohauta-sho"
  },
+ "dojoji-ryakuengi-kii": {
+  "caption": "『紀伊国日高郡道成寺略縁起』表紙。左端に題簽「紀伊國 日高郡 道成寺略縁起」、右上に東北大学狩野文庫の請求票が見える（原稿フォルダの図版画像）",
+  "credit": "原稿フォルダの図版画像（出典・利用条件は原稿の書誌・出典欄）",
+  "file": "dojoji-ryakuengi-kii.jpg",
+  "license": "東北大学デジタルアーカイブ コンテンツの二次利用 CC BY（表示。manifestメタデータで2027-01-02確認。有料記事・有料販売可、表示必須）。メタデータCC0",
+  "source_url": ""
+ },
  "du-chatelet-discours-bonheur": {
   "caption": "エミリー・デュ・シャトレの肖像（原稿図版fig01）",
   "credit": "Wikimedia Commons",
@@ -907,6 +921,13 @@
   "file": "fugen-shomei-kyo.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Fugen_Bosatsu.jpg"
+ },
+ "fukutoku-kaho-hyoe-den": {
+  "caption": "黄色い表紙。左上に墨で「福徳果報兵衛傳」とある。第1コマ（原稿フォルダの図版画像）",
+  "credit": "原稿フォルダの図版画像（出典・利用条件は原稿の書誌・出典欄）",
+  "file": "fukutoku-kaho-hyoe-den.jpg",
+  "license": "NDLデジタルコレクション pdm（著作権保護期間満了、自由利用可。有料利用可）",
+  "source_url": ""
  },
  "fulgentius-mythologies": {
   "caption": "雲の上の神々の集い（コルネリス・ファン・プーレンブルフ）",
@@ -1813,6 +1834,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:%E9%B0%90%E5%8F%A3%E3%81%AE%E5%A6%96%E6%80%AA.jpg"
  },
+ "komachidera-ryakuengi": {
+  "caption": "『画入小町寺略縁起』表紙。左端に題簽「畫入 小町寺略縁起」、右上に東北大学狩野文庫の請求票が見える（原稿フォルダの図版画像）",
+  "credit": "原稿フォルダの図版画像（出典・利用条件は原稿の書誌・出典欄）",
+  "file": "komachidera-ryakuengi.jpg",
+  "license": "東北大学デジタルアーカイブ コンテンツの二次利用 CC BY（表示。manifestメタデータで2027-01-02確認。有料記事・有料販売可、表示必須）。メタデータCC0",
+  "source_url": ""
+ },
  "kongo-hannyakyo-kaidai": {
   "caption": "金剛般若経（868年、敦煌本）の巻頭絵と本文",
   "credit": "作者不詳（868年）／大英図書館蔵",
@@ -1854,6 +1882,13 @@
   "file": "konopnicka-na-jagody.jpg",
   "license": "Public domain",
   "source_url": "https://github.com/hacchake/translations/tree/main/konopnicka-na-jagody"
+ },
+ "konpira-engi": {
+  "caption": "表紙。中央に「金毘羅縁起」と書かれ、紙を透かして次の頁の字が見える。第2コマ（原稿フォルダの図版画像）",
+  "credit": "原稿フォルダの図版画像（出典・利用条件は原稿の書誌・出典欄）",
+  "file": "konpira-engi.jpg",
+  "license": "国書データベース CC BY 4.0（表示すれば有料利用も可） 【確認2027-01-02】CC BY 4.0。表示のみが条件でNC・SAなし、有料記事・有料販売も可。全画像対象、除外・差し替え図版なし",
+  "source_url": ""
  },
  "kosugesan-ganryuji-ryakuengi": {
   "caption": "信州高井郡小菅山元隆寺略縁起（本文の始まり、底本4コマ左丁。原稿フォルダの図版画像）",
@@ -3007,6 +3042,13 @@
   "license": "CC0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Zerubbabel_voor_koning_Darius,_RP-P-OB-45.155.jpg"
  },
+ "seiganji-engi-ekotoba-yoryaku": {
+  "caption": "表紙。黄色の表紙の左上に、「繪詞要畧　誓願寺縁起　全」と刷った題簽が貼られている。第1コマ（原稿フォルダの図版画像）",
+  "credit": "原稿フォルダの図版画像（出典・利用条件は原稿の書誌・出典欄）",
+  "file": "seiganji-engi-ekotoba-yoryaku.jpg",
+  "license": "国書データベース CC BY 4.0（表示すれば有料利用も可）",
+  "source_url": ""
+ },
  "seihoku-kiko": {
   "caption": "西北紀行（延宝九年）（原稿フォルダのヘッダー画像：seihoku-kiko/seihoku-kiko-header.jpg）",
   "credit": "京都大学貴重資料デジタルアーカイブ RB00011940 https://rmda.kulib.kyoto-u.ac.jp/item/rb00011940",
@@ -3273,6 +3315,13 @@
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/921040"
  },
+ "shoryakuji-engi-yamato": {
+  "caption": "国立国会図書館蔵『正暦寺起縁』巻子本表紙。題簽に「正暦寺縁起」、右上に貴重書ラベルおよび請求記号「貴6-2」が見える（原稿フォルダの図版画像）",
+  "credit": "原稿フォルダの図版画像（出典・利用条件は原稿の書誌・出典欄）",
+  "file": "shoryakuji-engi-yamato.jpg",
+  "license": "NDLデジタルコレクション pdm（著作権保護期間満了、自由利用可。有料記事・有料販売可。着手時にpdm表示を再確認し記録）",
+  "source_url": ""
+ },
  "shugen-gakusoku": {
   "caption": "修験学則（原稿フォルダのヘッダー画像：shugen-gakusoku/shugen-gakusoku-header.jpg）",
   "credit": "画像のみ: 京都大学貴重資料デジタルアーカイブ（島田文庫） https://rmda.kulib.kyoto-u.ac.jp/item/rb00008965",
@@ -3517,6 +3566,13 @@
   "file": "tansho-kasho.jpg",
   "license": "CC0",
   "source_url": "https://www.metmuseum.org/art/collection/search/53201"
+ },
+ "tatsuji-engi-awa": {
+  "caption": "表紙。左上の題簽に「阿波國大龍寺縁起」とある。第1コマ（原稿フォルダの図版画像）",
+  "credit": "原稿フォルダの図版画像（出典・利用条件は原稿の書誌・出典欄）",
+  "file": "tatsuji-engi-awa.jpg",
+  "license": "NDLデジタルコレクション インターネット公開（保護期間満了）。PDM、転載申込不要、有料利用可。出典表示は任意だが書誌に明記",
+  "source_url": ""
  },
  "tengu-meigiko": {
   "caption": "天狗の王と牛若丸（歌川広重）",
