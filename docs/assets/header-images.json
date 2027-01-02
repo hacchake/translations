@@ -195,6 +195,13 @@
   "license": "NDLデジタルコレクション（インターネット公開・保護期間満了とみられる。着手時にpdm表示を確認し台帳・書誌に記録。有料可否は表示に従う）",
   "source_url": ""
  },
+ "atsuta-jingu-engi-owari": {
+  "caption": "国立国会図書館蔵『群書類従』巻24所収『尾張國熱田太神宮縁記』巻頭〈コマ82左面〉。草薙剣の由緒と景行天皇の皇子・大碓命・小碓尊の誕生から説き起こす（原稿フォルダの図版画像）",
+  "credit": "原稿フォルダの図版画像（出典・利用条件は原稿の書誌・出典欄）",
+  "file": "atsuta-jingu-engi-owari.jpg",
+  "license": "NDLデジタルコレクション（インターネット公開・保護期間満了とみられる。着手時にpdm表示を確認し台帳・書誌に記録。有料可否は表示に従う）",
+  "source_url": ""
+ },
  "augustine-adversus-judaeos": {
   "caption": "書斎の聖アウグスティヌス",
   "credit": "Philippe de Champaigne",
@@ -957,6 +964,13 @@
   "license": "CC BY 4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Mary,_Joseph,_the_ass_and_the_ox_genuflect_before_the_infant_Wellcome_V0034623.jpg"
  },
+ "gankoji-engi": {
+  "caption": "国立国会図書館蔵『元興寺縁起』〈古典保存会・醍醐寺本影印〉表紙。題簽に「元興寺縁起」と墨書する（原稿フォルダの図版画像）",
+  "credit": "原稿フォルダの図版画像（出典・利用条件は原稿の書誌・出典欄）",
+  "file": "gankoji-engi.jpg",
+  "license": "NDLデジタルコレクション（インターネット公開・保護期間満了とみられる。着手時にpdm表示を確認し台帳・書誌に記録。有料可否は表示に従う）",
+  "source_url": ""
+ },
  "garcon-et-aveugle": {
   "caption": "中世ファルス『パトラン先生』の図版",
   "credit": "Gallica / Bibliothèque nationale de France",
@@ -1682,6 +1696,13 @@
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:Descent_of_Maitreya_Sutra_Illustration_(Chion-in).jpg"
  },
+ "kankyo-no-tomo": {
+  "caption": "名古屋大学附属図書館蔵・寛文二年刊『閑居友』上巻第一冊表紙〈コマ2〉。題簽に「閑居友 一」と記す（原稿フォルダの図版画像）",
+  "credit": "原稿フォルダの図版画像（出典・利用条件は原稿の書誌・出典欄）",
+  "file": "kankyo-no-tomo.jpg",
+  "license": "国書データベース画像 Public Domain Mark（manifest license欄で2027-01-02確認。有料記事・有料販売可）。近代校注本文の転載は不可、画像から自前翻刻",
+  "source_url": ""
+ },
  "karagoz-yazici": {
   "caption": "オスマン朝の祝祭図（『スルナーメ』細密画、18世紀）",
   "credit": "Levni",
@@ -2166,6 +2187,13 @@
   "license": "京都大学貴重資料デジタルアーカイブ：二次利用自由（所蔵表示） https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license（2026-12-23確認）。原典PD",
   "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/RB00006118"
  },
+ "mimasaka-jikata-sho": {
+  "caption": "岡山県立図書館蔵『美作地方抄』表紙〈コマ1左〉。題簽に「美作地方抄 全」と記す（原稿フォルダの図版画像）",
+  "credit": "原稿フォルダの図版画像（出典・利用条件は原稿の書誌・出典欄）",
+  "file": "mimasaka-jikata-sho.jpg",
+  "license": "CC BY（表示。カタログの権利関係・利用条件欄で2027-01-02確認。有料記事・有料販売可、表示必須。NC/SAなし）",
+  "source_url": ""
+ },
  "mimasaka-kojiki": {
   "caption": "表紙と題簽「美作古事記　完」。底本『美作古事記』写本（岡山県立図書館蔵、原稿フォルダの図版画像）",
   "credit": "岡山県立図書館",
@@ -2179,6 +2207,13 @@
   "file": "minakata-kumagusu.jpg",
   "license": "Public domain",
   "source_url": "https://commons.wikimedia.org/wiki/File:%27Twelve_Zodiac_Animals%27_by_Ganku_Kishi,_late_18th-early_19th_century,_Dayton_Art_Institute.JPG"
+ },
+ "minkan-nenju-koji-yogen": {
+  "caption": "京都府立京都学・歴彩館蔵・元禄十年刊『民間年中故事要言』第一冊表紙〈コマ1〉。題簽に「民間年中故事要言 一」と記す（原稿フォルダの図版画像）",
+  "credit": "原稿フォルダの図版画像（出典・利用条件は原稿の書誌・出典欄）",
+  "file": "minkan-nenju-koji-yogen.jpg",
+  "license": "国書データベース画像 CC BY 4.0（表示。manifest license欄で2027-01-02確認。有料記事・有料販売可、表示必須。NC/SAなし）",
+  "source_url": ""
  },
  "minobusan-ki": {
   "caption": "身延山記（原稿フォルダのヘッダー画像：minobusan-ki/minobusan-ki-header.jpg）",
